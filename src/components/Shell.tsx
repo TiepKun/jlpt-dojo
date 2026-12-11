@@ -20,6 +20,7 @@ import {
   SpeakerWaveIcon,
   ClockIcon,
   ArchiveBoxIcon,
+  UserCircleIcon,
   AcademicCapIcon,
 } from '@heroicons/react/24/outline';
 import {useProgress} from '@/lib/progress';
@@ -37,7 +38,7 @@ const NAV = [
 
 export function Shell({children}: {children: ReactNode}) {
   const path = usePathname();
-  const {p, setLevel} = useProgress();
+  const {p, setLevel, user} = useProgress();
   return (
     <LinkProvider component={Link}>
       <AppShell
@@ -58,6 +59,12 @@ export function Shell({children}: {children: ReactNode}) {
                   icon={ArchiveBoxIcon}
                   href="/kho-de"
                   isSelected={path === '/kho-de'}
+                />
+                <SideNavItem
+                  label={user ? 'Tài khoản' : 'Đăng nhập'}
+                  icon={UserCircleIcon}
+                  href="/tai-khoan"
+                  isSelected={path === '/tai-khoan'}
                 />
               </SideNavSection>
             }>

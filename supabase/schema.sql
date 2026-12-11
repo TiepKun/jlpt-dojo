@@ -1,0 +1,30 @@
+-- Chạy một lần trong Supabase → SQL Editor.
+
+-- Tiến độ học: mỗi người một dòng, chỉ chính chủ đọc/ghi được.
+create table if not exists public.progress (
+  user_id uuid primary key references auth.users on delete cascade,
+  data jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+alter table public.progress enable row level security;
+drop policy if exists "own progress" on public.progress;
+create policy "own progress" on public.progress
+  for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- Chủ web: thêm user id của bạn vào đây sau khi đăng nhập lần đầu.
+create table if not exists public.owners (user_id uuid primary key references auth.users on delete cascade);
+alter table public.owners enable row level security;
+drop policy if exists "see self" on public.owners;
+create policy "see self" on public.owners for select using (auth.uid() = user_id);
+
+-- Kho đề riêng: chỉ chủ web xem được link Drive.
+create table if not exists public.private_exams (
+  level text not null,
+  session text not null,
+  drive_url text not null,
+  primary key (level, session)
+);
+alter table public.private_exams enable row level security;
+drop policy if exists "owners only" on public.private_exams;
+create policy "owners only" on public.private_exams
+  for select using (exists (select 1 from public.owners o where o.user_id = auth.uid()));
