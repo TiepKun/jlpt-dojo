@@ -17,3 +17,7 @@ npm run dev
 ## Cấu trúc dữ liệu
 
 `src/lib/types.ts`. Mỗi câu hỏi (`Question`) để đáp án đúng ở vị trí đầu tiên; giao diện tự xáo trộn.
+
+## Hình minh họa
+
+Hình trong `public/illust` lấy từ [いらすとや](https://www.irasutoya.com/) (web không quảng cáo, không thu phí nên dùng theo điều khoản miễn phí). `tools/fetch_illust.py` dò hình theo tiêu đề bài, kết quả ở `data-src/illust.tsv` (từ, file, trang gốc); các hình không khớp nghĩa đã được loại tay. Ngữ pháp dùng hình của từ vựng xuất hiện trong câu ví dụ.

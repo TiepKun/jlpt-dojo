@@ -9,6 +9,15 @@ const file = path.join(root, 'src/data/content.json');
 const content = JSON.parse(fs.readFileSync(file, 'utf8'));
 const src = path.join(root, 'data-src');
 
+// illust.tsv: word<TAB>/illust/file<TAB>trang nguồn irasutoya (do tools/fetch_illust.py tạo)
+const illust = new Map();
+const illustFile = path.join(src, 'illust.tsv');
+if (fs.existsSync(illustFile))
+  for (const l of fs.readFileSync(illustFile, 'utf8').split('\n')) {
+    const [w, img] = l.split('\t');
+    if (w && img) illust.set(w, img);
+  }
+
 for (const level of ['N3', 'N2', 'N1']) {
   const files = fs.readdirSync(src).filter(f => f.startsWith(level.toLowerCase() + '-vocab')).sort();
   if (!files.length) continue;
@@ -21,7 +30,7 @@ for (const level of ['N3', 'N2', 'N1']) {
       const key = word + '|' + reading;
       if (seen.has(key)) continue;
       seen.add(key);
-      vocab.push({id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi});
+      vocab.push({id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, ...(illust.has(word) ? {image: illust.get(word)} : {})});
     }
   content[level].vocab = vocab;
   console.log(level, 'vocab', vocab.length);
@@ -41,6 +50,11 @@ for (const level of ['N3', 'N2', 'N1']) {
     content[level].grammar = g.filter(r => !seen.has(r[0]) && seen.add(r[0])).map((r, i) => ({
       id: `${level}-g${i}`, pattern: r[0], structure: r[1], meaning: r[2], example: r[3], exampleVi: r[4],
       quiz: {stem: r[5], options: r.slice(6, 10), ...(r[10] ? {explanation: r[10]} : {})},
+      // Hình minh họa: lấy hình của từ vựng (≥2 ký tự) xuất hiện trong câu ví dụ.
+      ...(() => {
+        const w = [...illust.keys()].filter(k => k.length >= 2 && r[3]?.includes(k.replace(/な$/, '')))[0];
+        return w ? {image: illust.get(w)} : {};
+      })(),
     }));
     console.log(level, 'grammar', content[level].grammar.length);
   }

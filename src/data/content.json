@@ -127,7 +127,8 @@
     "reading": "せいちょう",
     "meaning": "trưởng thành, tăng trưởng",
     "example": "子どもの成長は早い。",
-    "exampleVi": "Trẻ con lớn nhanh."
+    "exampleVi": "Trẻ con lớn nhanh.",
+    "image": "/illust/a9a0e915a1eb.jpg"
    },
    {
     "id": "N3-v16",
@@ -143,7 +144,8 @@
     "reading": "ごうかく",
     "meaning": "thi đỗ",
     "example": "試験に合格した。",
-    "exampleVi": "Tôi đã thi đỗ."
+    "exampleVi": "Tôi đã thi đỗ.",
+    "image": "/illust/4fd078e9e475.jpg"
    },
    {
     "id": "N3-v18",
@@ -167,7 +169,8 @@
     "reading": "たいしょく",
     "meaning": "nghỉ việc",
     "example": "父は来年退職する。",
-    "exampleVi": "Bố tôi sẽ nghỉ hưu năm sau."
+    "exampleVi": "Bố tôi sẽ nghỉ hưu năm sau.",
+    "image": "/illust/bddd669565e7.png"
    },
    {
     "id": "N3-v21",
@@ -175,7 +178,8 @@
     "reading": "しつぎょう",
     "meaning": "thất nghiệp",
     "example": "会社が倒産して失業した。",
-    "exampleVi": "Công ty phá sản nên tôi thất nghiệp."
+    "exampleVi": "Công ty phá sản nên tôi thất nghiệp.",
+    "image": "/illust/ec9ba47c251f.png"
    },
    {
     "id": "N3-v22",
@@ -199,7 +203,8 @@
     "reading": "つうきん",
     "meaning": "đi làm",
     "example": "電車で通勤している。",
-    "exampleVi": "Tôi đi làm bằng tàu điện."
+    "exampleVi": "Tôi đi làm bằng tàu điện.",
+    "image": "/illust/da8bdb288655.png"
    },
    {
     "id": "N3-v25",
@@ -223,7 +228,8 @@
     "reading": "めんせつ",
     "meaning": "phỏng vấn",
     "example": "明日、会社の面接がある。",
-    "exampleVi": "Ngày mai có buổi phỏng vấn ở công ty."
+    "exampleVi": "Ngày mai có buổi phỏng vấn ở công ty.",
+    "image": "/illust/69bc7e0c9e8d.png"
    },
    {
     "id": "N3-v28",
@@ -263,7 +269,8 @@
     "reading": "きたく",
     "meaning": "về nhà",
     "example": "毎日7時に帰宅する。",
-    "exampleVi": "Ngày nào tôi cũng về nhà lúc 7 giờ."
+    "exampleVi": "Ngày nào tôi cũng về nhà lúc 7 giờ.",
+    "image": "/illust/55ee3cafb21f.jpg"
    },
    {
     "id": "N3-v33",
@@ -303,7 +310,8 @@
     "reading": "せいこう",
     "meaning": "thành công",
     "example": "実験は成功した。",
-    "exampleVi": "Thí nghiệm đã thành công."
+    "exampleVi": "Thí nghiệm đã thành công.",
+    "image": "/illust/51991a5d111a.png"
    },
    {
     "id": "N3-v38",
@@ -375,7 +383,8 @@
     "reading": "おもいで",
     "meaning": "kỷ niệm",
     "example": "学生時代の思い出。",
-    "exampleVi": "Kỷ niệm thời học sinh."
+    "exampleVi": "Kỷ niệm thời học sinh.",
+    "image": "/illust/fb4ebf5f9192.png"
    },
    {
     "id": "N3-v47",
@@ -391,7 +400,8 @@
     "reading": "おしゃべり",
     "meaning": "tán gẫu, người nói nhiều",
     "example": "友達とおしゃべりする。",
-    "exampleVi": "Tán gẫu với bạn bè."
+    "exampleVi": "Tán gẫu với bạn bè.",
+    "image": "/illust/671626714d1d.png"
    },
    {
     "id": "N3-v49",
@@ -399,7 +409,8 @@
     "reading": "えんりょ",
     "meaning": "ngại, khách sáo",
     "example": "遠慮しないで食べてください。",
-    "exampleVi": "Đừng ngại, cứ ăn đi."
+    "exampleVi": "Đừng ngại, cứ ăn đi.",
+    "image": "/illust/6fc1284a2453.png"
    },
    {
     "id": "N3-v50",
@@ -407,7 +418,8 @@
     "reading": "がまん",
     "meaning": "chịu đựng, nhịn",
     "example": "痛いのを我慢した。",
-    "exampleVi": "Tôi đã chịu đau."
+    "exampleVi": "Tôi đã chịu đau.",
+    "image": "/illust/f4c6a69204c9.png"
    },
    {
     "id": "N3-v51",
@@ -415,7 +427,8 @@
     "reading": "めいわく",
     "meaning": "phiền phức",
     "example": "人に迷惑をかけないで。",
-    "exampleVi": "Đừng làm phiền người khác."
+    "exampleVi": "Đừng làm phiền người khác.",
+    "image": "/illust/2c7613a60515.png"
    },
    {
     "id": "N3-v52",
@@ -431,7 +444,8 @@
     "reading": "さんせい",
     "meaning": "tán thành",
     "example": "その意見に賛成です。",
-    "exampleVi": "Tôi tán thành ý kiến đó."
+    "exampleVi": "Tôi tán thành ý kiến đó.",
+    "image": "/illust/0ebd8c6be74c.jpg"
    },
    {
     "id": "N3-v54",
@@ -439,7 +453,8 @@
     "reading": "はんたい",
     "meaning": "phản đối, ngược lại",
     "example": "計画に反対する。",
-    "exampleVi": "Phản đối kế hoạch."
+    "exampleVi": "Phản đối kế hoạch.",
+    "image": "/illust/49be16ea6f92.jpg"
    },
    {
     "id": "N3-v55",
@@ -471,7 +486,8 @@
     "reading": "ちきゅう",
     "meaning": "trái đất",
     "example": "地球を守ろう。",
-    "exampleVi": "Hãy bảo vệ trái đất."
+    "exampleVi": "Hãy bảo vệ trái đất.",
+    "image": "/illust/a04d7faed1e8.png"
    },
    {
     "id": "N3-v59",
@@ -591,7 +607,8 @@
     "reading": "めいし",
     "meaning": "danh thiếp",
     "example": "名刺を交換する。",
-    "exampleVi": "Trao đổi danh thiếp."
+    "exampleVi": "Trao đổi danh thiếp.",
+    "image": "/illust/6106ca1d1492.png"
    },
    {
     "id": "N3-v74",
@@ -599,7 +616,8 @@
     "reading": "めんきょ",
     "meaning": "giấy phép, bằng lái",
     "example": "運転免許を取った。",
-    "exampleVi": "Tôi đã lấy bằng lái xe."
+    "exampleVi": "Tôi đã lấy bằng lái xe.",
+    "image": "/illust/8cff67869987.png"
    },
    {
     "id": "N3-v75",
@@ -1159,7 +1177,8 @@
     "reading": "ひやす",
     "meaning": "làm lạnh",
     "example": "スイカを冷やす。",
-    "exampleVi": "Làm lạnh dưa hấu."
+    "exampleVi": "Làm lạnh dưa hấu.",
+    "image": "/illust/7e226b5194d0.png"
    },
    {
     "id": "N3-v145",
@@ -1191,7 +1210,8 @@
     "reading": "わかす",
     "meaning": "đun sôi",
     "example": "お湯を沸かす。",
-    "exampleVi": "Đun nước sôi."
+    "exampleVi": "Đun nước sôi.",
+    "image": "/illust/301b8d2527b5.png"
    },
    {
     "id": "N3-v149",
@@ -1823,7 +1843,8 @@
     "reading": "あくしゅ",
     "meaning": "bắt tay",
     "example": "選手と握手した。",
-    "exampleVi": "Tôi đã bắt tay cầu thủ."
+    "exampleVi": "Tôi đã bắt tay cầu thủ.",
+    "image": "/illust/5052e6da7a55.jpg"
    },
    {
     "id": "N3-v228",
@@ -1839,7 +1860,8 @@
     "reading": "いたずら",
     "meaning": "nghịch ngợm",
     "example": "子どもがいたずらをした。",
-    "exampleVi": "Bọn trẻ nghịch ngợm."
+    "exampleVi": "Bọn trẻ nghịch ngợm.",
+    "image": "/illust/0c4587dc7ff5.png"
    },
    {
     "id": "N3-v230",
@@ -1919,7 +1941,8 @@
     "reading": "はくしゅ",
     "meaning": "vỗ tay",
     "example": "大きな拍手が起きた。",
-    "exampleVi": "Tiếng vỗ tay vang lên."
+    "exampleVi": "Tiếng vỗ tay vang lên.",
+    "image": "/illust/5aa76a672ede.png"
    },
    {
     "id": "N3-v240",
@@ -1935,7 +1958,8 @@
     "reading": "うわさ",
     "meaning": "tin đồn",
     "example": "変なうわさを聞いた。",
-    "exampleVi": "Tôi nghe một tin đồn lạ."
+    "exampleVi": "Tôi nghe một tin đồn lạ.",
+    "image": "/illust/15eaec69384e.png"
    },
    {
     "id": "N3-v242",
@@ -1951,7 +1975,8 @@
     "reading": "こうかん",
     "meaning": "trao đổi, thay",
     "example": "電池を交換する。",
-    "exampleVi": "Thay pin."
+    "exampleVi": "Thay pin.",
+    "image": "/illust/719c03e57892.png"
    },
    {
     "id": "N3-v244",
@@ -2023,7 +2048,8 @@
     "reading": "こんざつ",
     "meaning": "đông đúc",
     "example": "駅が混雑している。",
-    "exampleVi": "Nhà ga đông đúc."
+    "exampleVi": "Nhà ga đông đúc.",
+    "image": "/illust/91ab7202ce7b.png"
    },
    {
     "id": "N3-v253",
@@ -2031,7 +2057,8 @@
     "reading": "じゅうたい",
     "meaning": "tắc đường",
     "example": "道が渋滞している。",
-    "exampleVi": "Đường đang tắc."
+    "exampleVi": "Đường đang tắc.",
+    "image": "/illust/07c4a60611fc.png"
    },
    {
     "id": "N3-v254",
@@ -2071,7 +2098,8 @@
     "reading": "ていでん",
     "meaning": "mất điện",
     "example": "雷で停電した。",
-    "exampleVi": "Mất điện do sét."
+    "exampleVi": "Mất điện do sét.",
+    "image": "/illust/022934f1a6f0.jpg"
    },
    {
     "id": "N3-v259",
@@ -2079,7 +2107,8 @@
     "reading": "きんちょう",
     "meaning": "căng thẳng, hồi hộp",
     "example": "面接で緊張した。",
-    "exampleVi": "Tôi hồi hộp khi phỏng vấn."
+    "exampleVi": "Tôi hồi hộp khi phỏng vấn.",
+    "image": "/illust/7ce5658c889d.png"
    },
    {
     "id": "N3-v260",
@@ -2247,7 +2276,8 @@
     "reading": "しょるい",
     "meaning": "giấy tờ",
     "example": "書類を提出する。",
-    "exampleVi": "Nộp giấy tờ."
+    "exampleVi": "Nộp giấy tờ.",
+    "image": "/illust/aad0bc9770d4.png"
    },
    {
     "id": "N3-v281",
@@ -2271,7 +2301,8 @@
     "reading": "しめきり",
     "meaning": "hạn chót",
     "example": "締め切りに間に合わない。",
-    "exampleVi": "Không kịp hạn chót."
+    "exampleVi": "Không kịp hạn chót.",
+    "image": "/illust/9bea72ff31ed.png"
    },
    {
     "id": "N3-v284",
@@ -2407,7 +2438,8 @@
     "reading": "しゅうきょう",
     "meaning": "tôn giáo",
     "example": "宗教の自由。",
-    "exampleVi": "Tự do tôn giáo."
+    "exampleVi": "Tự do tôn giáo.",
+    "image": "/illust/5c33c1da802d.png"
    },
    {
     "id": "N3-v301",
@@ -2895,7 +2927,8 @@
     "reading": "アドバイス",
     "meaning": "lời khuyên",
     "example": "先輩にアドバイスをもらう。",
-    "exampleVi": "Nhận lời khuyên từ đàn anh."
+    "exampleVi": "Nhận lời khuyên từ đàn anh.",
+    "image": "/illust/2129038bf6d5.png"
    },
    {
     "id": "N3-v362",
@@ -2943,7 +2976,8 @@
     "reading": "コンタクトレンズ",
     "meaning": "kính áp tròng",
     "example": "コンタクトレンズをつける。",
-    "exampleVi": "Đeo kính áp tròng."
+    "exampleVi": "Đeo kính áp tròng.",
+    "image": "/illust/efbf87b9fa92.jpg"
    },
    {
     "id": "N3-v368",
@@ -3055,7 +3089,8 @@
     "reading": "インタビュー",
     "meaning": "phỏng vấn",
     "example": "選手にインタビューする。",
-    "exampleVi": "Phỏng vấn cầu thủ."
+    "exampleVi": "Phỏng vấn cầu thủ.",
+    "image": "/illust/073eafeb0c95.png"
    },
    {
     "id": "N3-v382",
@@ -3175,7 +3210,8 @@
     "reading": "じゅうような",
     "meaning": "quan trọng",
     "example": "重要な会議。",
-    "exampleVi": "Cuộc họp quan trọng."
+    "exampleVi": "Cuộc họp quan trọng.",
+    "image": "/illust/25979d8837cd.png"
    },
    {
     "id": "N3-v397",
@@ -3263,7 +3299,8 @@
     "reading": "こくさいてきな",
     "meaning": "mang tính quốc tế",
     "example": "国際的な会議。",
-    "exampleVi": "Hội nghị quốc tế."
+    "exampleVi": "Hội nghị quốc tế.",
+    "image": "/illust/50c963484774.png"
    },
    {
     "id": "N3-v408",
@@ -3271,7 +3308,8 @@
     "reading": "ぼろぼろな",
     "meaning": "rách nát",
     "example": "ぼろぼろの靴。",
-    "exampleVi": "Đôi giày rách nát."
+    "exampleVi": "Đôi giày rách nát.",
+    "image": "/illust/37531f9540aa.png"
    },
    {
     "id": "N3-v409",
@@ -3511,7 +3549,8 @@
     "reading": "うっかり",
     "meaning": "lơ đễnh, sơ ý",
     "example": "うっかり忘れた。",
-    "exampleVi": "Sơ ý quên mất."
+    "exampleVi": "Sơ ý quên mất.",
+    "image": "/illust/9bfbdc85eb97.png"
    },
    {
     "id": "N3-v439",
@@ -3567,7 +3606,8 @@
     "reading": "えんそう",
     "meaning": "biểu diễn (nhạc)",
     "example": "ピアノを演奏する。",
-    "exampleVi": "Biểu diễn piano."
+    "exampleVi": "Biểu diễn piano.",
+    "image": "/illust/bca467da0d84.png"
    },
    {
     "id": "N3-v446",
@@ -3583,7 +3623,8 @@
     "reading": "けんさ",
     "meaning": "kiểm tra, xét nghiệm",
     "example": "病院で検査を受ける。",
-    "exampleVi": "Xét nghiệm ở bệnh viện."
+    "exampleVi": "Xét nghiệm ở bệnh viện.",
+    "image": "/illust/09adc5a1f57f.png"
    },
    {
     "id": "N3-v448",
@@ -3631,7 +3672,8 @@
     "reading": "しぼう",
     "meaning": "tử vong",
     "example": "事故で死亡した。",
-    "exampleVi": "Tử vong vì tai nạn."
+    "exampleVi": "Tử vong vì tai nạn.",
+    "image": "/illust/f5cee561ae89.png"
    },
    {
     "id": "N3-v454",
@@ -3663,7 +3705,8 @@
     "reading": "こうかい",
     "meaning": "hối hận",
     "example": "言ったことを後悔する。",
-    "exampleVi": "Hối hận vì điều đã nói."
+    "exampleVi": "Hối hận vì điều đã nói.",
+    "image": "/illust/a7becfde947d.png"
    },
    {
     "id": "N3-v458",
@@ -3727,7 +3770,8 @@
     "reading": "きんし",
     "meaning": "cấm",
     "example": "駐車禁止。",
-    "exampleVi": "Cấm đỗ xe."
+    "exampleVi": "Cấm đỗ xe.",
+    "image": "/illust/c5a804b2c015.png"
    },
    {
     "id": "N3-v466",
@@ -3743,7 +3787,8 @@
     "reading": "かだい",
     "meaning": "bài tập, vấn đề",
     "example": "夏休みの課題。",
-    "exampleVi": "Bài tập kỳ nghỉ hè."
+    "exampleVi": "Bài tập kỳ nghỉ hè.",
+    "image": "/illust/c32ac303a7d3.png"
    },
    {
     "id": "N3-v468",
@@ -4047,7 +4092,8 @@
     "reading": "ぶっか",
     "meaning": "vật giá",
     "example": "物価が上がった。",
-    "exampleVi": "Giá cả tăng."
+    "exampleVi": "Giá cả tăng.",
+    "image": "/illust/71057ac5d8e7.png"
    },
    {
     "id": "N3-v506",
@@ -4647,7 +4693,8 @@
     "reading": "マナー",
     "meaning": "phép lịch sự",
     "example": "食事のマナー。",
-    "exampleVi": "Phép lịch sự khi ăn."
+    "exampleVi": "Phép lịch sự khi ăn.",
+    "image": "/illust/9a459cea045e.png"
    },
    {
     "id": "N3-v581",
@@ -4663,7 +4710,8 @@
     "reading": "スケジュール",
     "meaning": "lịch trình",
     "example": "スケジュールを立てる。",
-    "exampleVi": "Lập lịch trình."
+    "exampleVi": "Lập lịch trình.",
+    "image": "/illust/e9d361d3d926.png"
    },
    {
     "id": "N3-v583",
@@ -4695,7 +4743,8 @@
     "reading": "ヒット",
     "meaning": "thành công, ăn khách",
     "example": "新曲がヒットした。",
-    "exampleVi": "Bài hát mới ăn khách."
+    "exampleVi": "Bài hát mới ăn khách.",
+    "image": "/illust/f5c94c17e24e.png"
    },
    {
     "id": "N3-v587",
@@ -4775,7 +4824,8 @@
     "reading": "ペンキ",
     "meaning": "sơn",
     "example": "壁にペンキを塗る。",
-    "exampleVi": "Sơn tường."
+    "exampleVi": "Sơn tường.",
+    "image": "/illust/f965715d5265.png"
    },
    {
     "id": "N3-v597",
@@ -4791,7 +4841,8 @@
     "reading": "にる",
     "meaning": "ninh, nấu",
     "example": "野菜を煮る。",
-    "exampleVi": "Ninh rau."
+    "exampleVi": "Ninh rau.",
+    "image": "/illust/b44c0f4c268b.png"
    },
    {
     "id": "N3-v599",
@@ -4799,7 +4850,8 @@
     "reading": "いためる",
     "meaning": "xào",
     "example": "肉を炒める。",
-    "exampleVi": "Xào thịt."
+    "exampleVi": "Xào thịt.",
+    "image": "/illust/95df49d0f57f.png"
    },
    {
     "id": "N3-v600",
@@ -4823,7 +4875,8 @@
     "reading": "むす",
     "meaning": "hấp",
     "example": "まんじゅうを蒸す。",
-    "exampleVi": "Hấp bánh bao."
+    "exampleVi": "Hấp bánh bao.",
+    "image": "/illust/3eac2b41a72f.png"
    },
    {
     "id": "N3-v603",
@@ -6579,7 +6632,8 @@
       "までに",
       "最中で"
      ]
-    }
+    },
+    "image": "/illust/8cff67869987.png"
    },
    {
     "id": "N3-g4",
@@ -6732,7 +6786,8 @@
       "ために",
       "くせに"
      ]
-    }
+    },
+    "image": "/illust/4fd078e9e475.jpg"
    },
    {
     "id": "N3-g13",
@@ -7191,7 +7246,8 @@
       "ついでに",
       "とおりに"
      ]
-    }
+    },
+    "image": "/illust/fb4ebf5f9192.png"
    },
    {
     "id": "N3-g40",
@@ -7565,7 +7621,8 @@
       "わけだ",
       "はずだ"
      ]
-    }
+    },
+    "image": "/illust/4fd078e9e475.jpg"
    },
    {
     "id": "N3-g62",
@@ -7769,7 +7826,8 @@
       "ところ",
       "まま"
      ]
-    }
+    },
+    "image": "/illust/71057ac5d8e7.png"
    },
    {
     "id": "N3-g74",
@@ -7973,7 +8031,8 @@
       "もしも",
       "いくら"
      ]
-    }
+    },
+    "image": "/illust/49be16ea6f92.jpg"
    },
    {
     "id": "N3-g86",
@@ -8007,7 +8066,8 @@
       "だけ",
       "しか"
      ]
-    }
+    },
+    "image": "/illust/4fd078e9e475.jpg"
    },
    {
     "id": "N3-g88",
@@ -8166,7 +8226,8 @@
     "reading": "しんせき",
     "meaning": "họ hàng",
     "example": "お正月に親戚が集まる。",
-    "exampleVi": "Tết họ hàng tụ họp."
+    "exampleVi": "Tết họ hàng tụ họp.",
+    "image": "/illust/6ddf9ba73f94.png"
    },
    {
     "id": "N2-v2",
@@ -8294,7 +8355,8 @@
     "reading": "しょくよく",
     "meaning": "cảm giác thèm ăn",
     "example": "食欲がない。",
-    "exampleVi": "Không thấy thèm ăn."
+    "exampleVi": "Không thấy thèm ăn.",
+    "image": "/illust/209a60bbe5d3.png"
    },
    {
     "id": "N2-v18",
@@ -8302,7 +8364,8 @@
     "reading": "がいしょく",
     "meaning": "ăn ngoài",
     "example": "週に一度外食する。",
-    "exampleVi": "Mỗi tuần ăn ngoài một lần."
+    "exampleVi": "Mỗi tuần ăn ngoài một lần.",
+    "image": "/illust/7ebfc70f4b0e.png"
    },
    {
     "id": "N2-v19",
@@ -8566,7 +8629,8 @@
     "reading": "とほ",
     "meaning": "đi bộ",
     "example": "駅から徒歩5分。",
-    "exampleVi": "Đi bộ 5 phút từ ga."
+    "exampleVi": "Đi bộ 5 phút từ ga.",
+    "image": "/illust/1dd7e4d13a18.png"
    },
    {
     "id": "N2-v52",
@@ -8582,7 +8646,8 @@
     "reading": "ひづけ",
     "meaning": "ngày tháng",
     "example": "書類に日付を入れる。",
-    "exampleVi": "Điền ngày vào giấy tờ."
+    "exampleVi": "Điền ngày vào giấy tờ.",
+    "image": "/illust/d2aee2e6d770.jpg"
    },
    {
     "id": "N2-v54",
@@ -9854,7 +9919,8 @@
     "reading": "いしき",
     "meaning": "ý thức",
     "example": "意識を失う。",
-    "exampleVi": "Mất ý thức."
+    "exampleVi": "Mất ý thức.",
+    "image": "/illust/4bcc50d5e875.png"
    },
    {
     "id": "N2-v213",
@@ -9958,7 +10024,8 @@
     "reading": "そうなん",
     "meaning": "gặp nạn",
     "example": "山で遭難する。",
-    "exampleVi": "Gặp nạn trên núi."
+    "exampleVi": "Gặp nạn trên núi.",
+    "image": "/illust/32dc8f12912e.png"
    },
    {
     "id": "N2-v226",
@@ -10222,7 +10289,8 @@
     "reading": "とうひょう",
     "meaning": "bỏ phiếu",
     "example": "選挙で投票する。",
-    "exampleVi": "Bỏ phiếu bầu cử."
+    "exampleVi": "Bỏ phiếu bầu cử.",
+    "image": "/illust/ad7aca1a4d7c.png"
    },
    {
     "id": "N2-v259",
@@ -10230,7 +10298,8 @@
     "reading": "とうせん",
     "meaning": "trúng cử, trúng giải",
     "example": "宝くじに当選した。",
-    "exampleVi": "Trúng xổ số."
+    "exampleVi": "Trúng xổ số.",
+    "image": "/illust/090d531d30d4.png"
    },
    {
     "id": "N2-v260",
@@ -10326,7 +10395,8 @@
     "reading": "しゅうごう",
     "meaning": "tập hợp",
     "example": "駅に9時集合。",
-    "exampleVi": "Tập trung ở ga lúc 9 giờ."
+    "exampleVi": "Tập trung ở ga lúc 9 giờ.",
+    "image": "/illust/f8dd3e84b8c3.png"
    },
    {
     "id": "N2-v272",
@@ -10342,7 +10412,8 @@
     "reading": "かんかく",
     "meaning": "khoảng cách",
     "example": "間隔をあける。",
-    "exampleVi": "Giãn khoảng cách."
+    "exampleVi": "Giãn khoảng cách.",
+    "image": "/illust/c7f2b1e003c1.jpg"
    },
    {
     "id": "N2-v274",
@@ -10742,7 +10813,8 @@
     "reading": "にこむ",
     "meaning": "hầm",
     "example": "肉を煮込む。",
-    "exampleVi": "Hầm thịt."
+    "exampleVi": "Hầm thịt.",
+    "image": "/illust/749f8256f4d4.png"
    },
    {
     "id": "N2-v324",
@@ -10966,7 +11038,8 @@
     "reading": "ペア",
     "meaning": "cặp",
     "example": "ペアで練習する。",
-    "exampleVi": "Luyện tập theo cặp."
+    "exampleVi": "Luyện tập theo cặp.",
+    "image": "/illust/161e0299786a.png"
    },
    {
     "id": "N2-v352",
@@ -11078,7 +11151,8 @@
     "reading": "パス",
     "meaning": "chuyền, vượt qua",
     "example": "試験にパスする。",
-    "exampleVi": "Vượt qua kỳ thi."
+    "exampleVi": "Vượt qua kỳ thi.",
+    "image": "/illust/3b14402093fc.png"
    },
    {
     "id": "N2-v366",
@@ -11086,7 +11160,8 @@
     "reading": "コーチ",
     "meaning": "huấn luyện viên",
     "example": "テニスのコーチ。",
-    "exampleVi": "Huấn luyện viên quần vợt."
+    "exampleVi": "Huấn luyện viên quần vợt.",
+    "image": "/illust/735d3457d461.png"
    },
    {
     "id": "N2-v367",
@@ -11102,7 +11177,8 @@
     "reading": "プログラム",
     "meaning": "chương trình",
     "example": "研修プログラム。",
-    "exampleVi": "Chương trình đào tạo."
+    "exampleVi": "Chương trình đào tạo.",
+    "image": "/illust/7d0d433e795f.png"
    },
    {
     "id": "N2-v369",
@@ -11374,7 +11450,8 @@
     "reading": "しきゅう",
     "meaning": "khẩn cấp",
     "example": "至急連絡ください。",
-    "exampleVi": "Hãy liên lạc gấp."
+    "exampleVi": "Hãy liên lạc gấp.",
+    "image": "/illust/b744a529d4f5.png"
    },
    {
     "id": "N2-v403",
@@ -11630,7 +11707,8 @@
     "reading": "とち",
     "meaning": "đất đai",
     "example": "土地を買う。",
-    "exampleVi": "Mua đất."
+    "exampleVi": "Mua đất.",
+    "image": "/illust/010108fbb92b.png"
    },
    {
     "id": "N2-v435",
@@ -11638,7 +11716,8 @@
     "reading": "そうこ",
     "meaning": "nhà kho",
     "example": "倉庫に保管する。",
-    "exampleVi": "Cất trong kho."
+    "exampleVi": "Cất trong kho.",
+    "image": "/illust/db8a5a29ab51.png"
    },
    {
     "id": "N2-v436",
@@ -11838,7 +11917,8 @@
     "reading": "ぎもん",
     "meaning": "nghi vấn",
     "example": "疑問に思う。",
-    "exampleVi": "Thấy nghi ngờ."
+    "exampleVi": "Thấy nghi ngờ.",
+    "image": "/illust/8d3c1cd950c2.jpg"
    },
    {
     "id": "N2-v461",
@@ -11966,7 +12046,8 @@
     "reading": "こんらん",
     "meaning": "hỗn loạn",
     "example": "情報が混乱している。",
-    "exampleVi": "Thông tin hỗn loạn."
+    "exampleVi": "Thông tin hỗn loạn.",
+    "image": "/illust/3216abca99d9.png"
    },
    {
     "id": "N2-v477",
@@ -11974,7 +12055,8 @@
     "reading": "じょうしょう",
     "meaning": "tăng lên",
     "example": "気温が上昇する。",
-    "exampleVi": "Nhiệt độ tăng."
+    "exampleVi": "Nhiệt độ tăng.",
+    "image": "/illust/5681ddcd7d16.png"
    },
    {
     "id": "N2-v478",
@@ -12054,7 +12136,8 @@
     "reading": "ぞうぜい",
     "meaning": "tăng thuế",
     "example": "増税に反対する。",
-    "exampleVi": "Phản đối tăng thuế."
+    "exampleVi": "Phản đối tăng thuế.",
+    "image": "/illust/83b73c62d124.png"
    },
    {
     "id": "N2-v488",
@@ -12926,7 +13009,8 @@
     "reading": "エラー",
     "meaning": "lỗi",
     "example": "エラーが出る。",
-    "exampleVi": "Báo lỗi."
+    "exampleVi": "Báo lỗi.",
+    "image": "/illust/ec6399d678a4.png"
    },
    {
     "id": "N2-v597",
@@ -12950,7 +13034,8 @@
     "reading": "ストップ",
     "meaning": "dừng",
     "example": "作業がストップする。",
-    "exampleVi": "Công việc dừng lại."
+    "exampleVi": "Công việc dừng lại.",
+    "image": "/illust/06dcba5f1d9f.png"
    },
    {
     "id": "N2-v600",
@@ -12982,7 +13067,8 @@
     "reading": "カウンセリング",
     "meaning": "tư vấn tâm lý",
     "example": "カウンセリングを受ける。",
-    "exampleVi": "Được tư vấn tâm lý."
+    "exampleVi": "Được tư vấn tâm lý.",
+    "image": "/illust/06d7b442ab26.png"
    },
    {
     "id": "N2-v604",
@@ -13006,7 +13092,8 @@
     "reading": "ダム",
     "meaning": "đập nước",
     "example": "ダムを造る。",
-    "exampleVi": "Xây đập."
+    "exampleVi": "Xây đập.",
+    "image": "/illust/7271fdbbc397.png"
    },
    {
     "id": "N2-v607",
@@ -13286,7 +13373,8 @@
     "reading": "きぶん",
     "meaning": "tâm trạng",
     "example": "気分が悪い。",
-    "exampleVi": "Thấy khó chịu."
+    "exampleVi": "Thấy khó chịu.",
+    "image": "/illust/7c87d5ed72f7.png"
    },
    {
     "id": "N2-v642",
@@ -13734,7 +13822,8 @@
     "reading": "ぶっし",
     "meaning": "vật tư",
     "example": "救援物資。",
-    "exampleVi": "Hàng cứu trợ."
+    "exampleVi": "Hàng cứu trợ.",
+    "image": "/illust/4b6622a8df3e.png"
    },
    {
     "id": "N2-v698",
@@ -14414,7 +14503,8 @@
     "reading": "すっきり",
     "meaning": "sảng khoái, gọn gàng",
     "example": "部屋がすっきりした。",
-    "exampleVi": "Căn phòng gọn gàng."
+    "exampleVi": "Căn phòng gọn gàng.",
+    "image": "/illust/0e948e8adc7b.png"
    },
    {
     "id": "N2-v783",
@@ -16596,7 +16686,8 @@
       "にすぎない",
       "にしかない"
      ]
-    }
+    },
+    "image": "/illust/51991a5d111a.png"
    },
    {
     "id": "N2-g39",
@@ -16613,7 +16704,8 @@
       "に限る",
       "に違いない"
      ]
-    }
+    },
+    "image": "/illust/15eaec69384e.png"
    },
    {
     "id": "N2-g40",
@@ -16783,7 +16875,8 @@
       "ことだ",
       "ものだ"
      ]
-    }
+    },
+    "image": "/illust/51991a5d111a.png"
    },
    {
     "id": "N2-g50",
@@ -16970,7 +17063,8 @@
       "として",
       "とすれば"
      ]
-    }
+    },
+    "image": "/illust/a7becfde947d.png"
    },
    {
     "id": "N2-g61",
@@ -17310,7 +17404,8 @@
       "ように",
       "ようなら"
      ]
-    }
+    },
+    "image": "/illust/4fd078e9e475.jpg"
    },
    {
     "id": "N2-g81",
@@ -17546,7 +17641,8 @@
     "reading": "せいしゅん",
     "meaning": "tuổi xuân, thanh xuân",
     "example": "青春時代の思い出を大切にしている。",
-    "exampleVi": "Tôi trân trọng kỷ niệm thời thanh xuân."
+    "exampleVi": "Tôi trân trọng kỷ niệm thời thanh xuân.",
+    "image": "/illust/288ad7813d7a.png"
    },
    {
     "id": "N1-v1",
@@ -17586,7 +17682,8 @@
     "reading": "よふかし",
     "meaning": "thức khuya",
     "example": "夜更かしして、朝起きられなかった。",
-    "exampleVi": "Thức khuya nên sáng không dậy nổi."
+    "exampleVi": "Thức khuya nên sáng không dậy nổi.",
+    "image": "/illust/fc430e967545.png"
    },
    {
     "id": "N1-v6",
@@ -17706,7 +17803,8 @@
     "reading": "つかいすて",
     "meaning": "dùng một lần rồi bỏ",
     "example": "使い捨ての容器を減らそう。",
-    "exampleVi": "Hãy giảm hộp đựng dùng một lần."
+    "exampleVi": "Hãy giảm hộp đựng dùng một lần.",
+    "image": "/illust/d4209e86bf92.png"
    },
    {
     "id": "N1-v21",
@@ -17850,7 +17948,8 @@
     "reading": "とげ",
     "meaning": "gai; dằm",
     "example": "指にとげが刺さった。",
-    "exampleVi": "Bị dằm đâm vào ngón tay."
+    "exampleVi": "Bị dằm đâm vào ngón tay.",
+    "image": "/illust/c892339ebc46.png"
    },
    {
     "id": "N1-v39",
@@ -18154,7 +18253,8 @@
     "reading": "こうぎ",
     "meaning": "kháng nghị, phản đối",
     "example": "住民は工場の建設に抗議した。",
-    "exampleVi": "Cư dân phản đối việc xây nhà máy."
+    "exampleVi": "Cư dân phản đối việc xây nhà máy.",
+    "image": "/illust/ba2fa54b8d16.png"
    },
    {
     "id": "N1-v77",
@@ -19098,7 +19198,8 @@
     "reading": "ようきな",
     "meaning": "vui vẻ, hoạt bát",
     "example": "彼女は陽気な人だ。",
-    "exampleVi": "Cô ấy là người vui tính."
+    "exampleVi": "Cô ấy là người vui tính.",
+    "image": "/illust/b47978f78784.png"
    },
    {
     "id": "N1-v195",
@@ -19146,7 +19247,8 @@
     "reading": "おくびょうな",
     "meaning": "nhút nhát",
     "example": "臆病な犬で、すぐ隠れる。",
-    "exampleVi": "Con chó nhát gan, hay trốn."
+    "exampleVi": "Con chó nhát gan, hay trốn.",
+    "image": "/illust/9c0bbf70a00b.png"
    },
    {
     "id": "N1-v201",
@@ -19178,7 +19280,8 @@
     "reading": "らんぼうな",
     "meaning": "thô bạo",
     "example": "物を乱暴に扱わないで。",
-    "exampleVi": "Đừng đối xử thô bạo với đồ đạc."
+    "exampleVi": "Đừng đối xử thô bạo với đồ đạc.",
+    "image": "/illust/e999f1435c1d.png"
    },
    {
     "id": "N1-v205",
@@ -19362,7 +19465,8 @@
     "reading": "しっと",
     "meaning": "ghen tị",
     "example": "友人の成功に嫉妬した。",
-    "exampleVi": "Ghen tị với thành công của bạn."
+    "exampleVi": "Ghen tị với thành công của bạn.",
+    "image": "/illust/46ec8d57ac28.png"
    },
    {
     "id": "N1-v228",
@@ -19370,7 +19474,8 @@
     "reading": "ぜつぼう",
     "meaning": "tuyệt vọng",
     "example": "彼は人生に絶望していた。",
-    "exampleVi": "Anh ấy tuyệt vọng với cuộc đời."
+    "exampleVi": "Anh ấy tuyệt vọng với cuộc đời.",
+    "image": "/illust/a63b716df436.png"
    },
    {
     "id": "N1-v229",
@@ -20650,7 +20755,8 @@
     "reading": "パネル",
     "meaning": "tấm panel; bảng",
     "example": "太陽光パネルを屋根に設置した。",
-    "exampleVi": "Lắp tấm pin mặt trời trên mái."
+    "exampleVi": "Lắp tấm pin mặt trời trên mái.",
+    "image": "/illust/e19da77d02e0.png"
    },
    {
     "id": "N1-v389",
@@ -20698,7 +20804,8 @@
     "reading": "カタログ",
     "meaning": "catalogue",
     "example": "カタログを見て注文した。",
-    "exampleVi": "Xem catalogue rồi đặt hàng."
+    "exampleVi": "Xem catalogue rồi đặt hàng.",
+    "image": "/illust/eabd37725597.png"
    },
    {
     "id": "N1-v395",
@@ -20834,7 +20941,8 @@
     "reading": "レシピ",
     "meaning": "công thức nấu ăn",
     "example": "ネットのレシピを見て作った。",
-    "exampleVi": "Nấu theo công thức trên mạng."
+    "exampleVi": "Nấu theo công thức trên mạng.",
+    "image": "/illust/1575a2ee5f1d.png"
    },
    {
     "id": "N1-v412",
@@ -20842,7 +20950,8 @@
     "reading": "スパイス",
     "meaning": "gia vị",
     "example": "カレーにスパイスを加える。",
-    "exampleVi": "Thêm gia vị vào cà ri."
+    "exampleVi": "Thêm gia vị vào cà ri.",
+    "image": "/illust/8f984f4047d1.png"
    },
    {
     "id": "N1-v413",
@@ -20890,7 +20999,8 @@
     "reading": "セミナー",
     "meaning": "hội thảo",
     "example": "就職セミナーに参加した。",
-    "exampleVi": "Tham gia hội thảo việc làm."
+    "exampleVi": "Tham gia hội thảo việc làm.",
+    "image": "/illust/ef0d57f26a39.png"
    },
    {
     "id": "N1-v419",
@@ -20914,7 +21024,8 @@
     "reading": "リスト",
     "meaning": "danh sách",
     "example": "買い物リストを作る。",
-    "exampleVi": "Lập danh sách mua sắm."
+    "exampleVi": "Lập danh sách mua sắm.",
+    "image": "/illust/b096d1406175.png"
    },
    {
     "id": "N1-v422",
@@ -21370,7 +21481,8 @@
     "reading": "とち",
     "meaning": "đất đai; vùng đất",
     "example": "この土地の人は親切だ。",
-    "exampleVi": "Người vùng này tốt bụng."
+    "exampleVi": "Người vùng này tốt bụng.",
+    "image": "/illust/010108fbb92b.png"
    },
    {
     "id": "N1-v479",
@@ -21442,7 +21554,8 @@
     "reading": "ほうようりょく",
     "meaning": "sự bao dung",
     "example": "包容力のある人に惹かれる。",
-    "exampleVi": "Bị thu hút bởi người bao dung."
+    "exampleVi": "Bị thu hút bởi người bao dung.",
+    "image": "/illust/eadcdcc32b65.png"
    },
    {
     "id": "N1-v488",
@@ -21474,7 +21587,8 @@
     "reading": "せのび",
     "meaning": "kiễng chân; cố tỏ ra hơn mình",
     "example": "背伸びしないで自然体でいい。",
-    "exampleVi": "Không cần gồng mình, cứ tự nhiên là được."
+    "exampleVi": "Không cần gồng mình, cứ tự nhiên là được.",
+    "image": "/illust/7ab557a17354.png"
    },
    {
     "id": "N1-v492",
@@ -21602,7 +21716,8 @@
     "reading": "せいぎ",
     "meaning": "chính nghĩa",
     "example": "正義のために戦う。",
-    "exampleVi": "Chiến đấu vì chính nghĩa."
+    "exampleVi": "Chiến đấu vì chính nghĩa.",
+    "image": "/illust/28df5015c968.png"
    },
    {
     "id": "N1-v508",
@@ -21642,7 +21757,8 @@
     "reading": "はんらん",
     "meaning": "lũ tràn; tràn lan",
     "example": "大雨で川が氾濫した。",
-    "exampleVi": "Mưa lớn làm sông tràn bờ."
+    "exampleVi": "Mưa lớn làm sông tràn bờ.",
+    "image": "/illust/1cf2afe57b93.png"
    },
    {
     "id": "N1-v513",
@@ -21746,7 +21862,8 @@
     "reading": "じんざい",
     "meaning": "nhân tài",
     "example": "優秀な人材を育てる。",
-    "exampleVi": "Đào tạo nhân tài ưu tú."
+    "exampleVi": "Đào tạo nhân tài ưu tú.",
+    "image": "/illust/152087278de8.png"
    },
    {
     "id": "N1-v526",
@@ -22922,7 +23039,8 @@
     "reading": "サイクル",
     "meaning": "chu kỳ",
     "example": "生活のサイクルが乱れた。",
-    "exampleVi": "Nhịp sinh hoạt bị đảo lộn."
+    "exampleVi": "Nhịp sinh hoạt bị đảo lộn.",
+    "image": "/illust/420745a07890.jpg"
    },
    {
     "id": "N1-v673",
@@ -24754,7 +24872,8 @@
     "reading": "うんざり",
     "meaning": "ngán ngẩm",
     "example": "長い会議にうんざりした。",
-    "exampleVi": "Ngán ngẩm vì cuộc họp dài."
+    "exampleVi": "Ngán ngẩm vì cuộc họp dài.",
+    "image": "/illust/e26df564f8f6.png"
    },
    {
     "id": "N1-v902",
@@ -26559,7 +26678,8 @@
       "をめぐって",
       "を踏まえて"
      ]
-    }
+    },
+    "image": "/illust/bddd669565e7.png"
    },
    {
     "id": "N1-g7",
@@ -26984,7 +27104,8 @@
       "ともなると",
       "ときたら"
      ]
-    }
+    },
+    "image": "/illust/91ab7202ce7b.png"
    },
    {
     "id": "N1-g32",
@@ -27069,7 +27190,8 @@
       "ならでは",
       "ぬきで"
      ]
-    }
+    },
+    "image": "/illust/51991a5d111a.png"
    },
    {
     "id": "N1-g37",
@@ -27443,7 +27565,8 @@
       "ずにはいられない",
       "ずともよい"
      ]
-    }
+    },
+    "image": "/illust/2c7613a60515.png"
    },
    {
     "id": "N1-g59",
@@ -27477,7 +27600,8 @@
       "であって",
       "でなかろう"
      ]
-    }
+    },
+    "image": "/illust/6fc1284a2453.png"
    },
    {
     "id": "N1-g61",
@@ -27817,7 +27941,8 @@
       "ことだし",
       "ことなく"
      ]
-    }
+    },
+    "image": "/illust/2c7613a60515.png"
    },
    {
     "id": "N1-g81",
