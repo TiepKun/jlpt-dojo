@@ -5042,52 +5042,1474 @@
     "on": "ケン",
     "kun": "—",
     "meaning": "thử, kiểm nghiệm",
-    "words": "経験・試験"
+    "words": "経験・試験・実験"
    },
    {
     "id": "N3-k1",
-    "char": "確",
-    "hanViet": "XÁC",
-    "on": "カク",
-    "kun": "たし-か",
-    "meaning": "chắc chắn",
-    "words": "確認・正確"
+    "char": "政",
+    "hanViet": "CHÍNH",
+    "on": "セイ",
+    "kun": "まつりごと",
+    "meaning": "chính trị",
+    "words": "政治・政府・行政"
    },
    {
     "id": "N3-k2",
-    "char": "準",
-    "hanViet": "CHUẨN",
-    "on": "ジュン",
-    "kun": "—",
-    "meaning": "tiêu chuẩn",
-    "words": "準備・基準"
+    "char": "治",
+    "hanViet": "TRỊ",
+    "on": "ジ・チ",
+    "kun": "おさ(める)・なお(る)",
+    "meaning": "cai trị; chữa",
+    "words": "政治・治療・治す"
    },
    {
     "id": "N3-k3",
-    "char": "割",
-    "hanViet": "CÁT",
-    "on": "カツ",
-    "kun": "わ-る・わり",
-    "meaning": "chia, cắt, tỉ lệ",
-    "words": "割合・割引"
+    "char": "経",
+    "hanViet": "KINH",
+    "on": "ケイ",
+    "kun": "へ(る)",
+    "meaning": "trải qua; kinh tế",
+    "words": "経済・経験・経営"
    },
    {
     "id": "N3-k4",
-    "char": "慌",
-    "hanViet": "HOẢNG",
-    "on": "コウ",
-    "kun": "あわ-てる",
-    "meaning": "hoảng hốt",
-    "words": "慌てる"
+    "char": "済",
+    "hanViet": "TẾ",
+    "on": "サイ",
+    "kun": "す(む)",
+    "meaning": "xong; cứu tế",
+    "words": "経済・返済・済む"
    },
    {
     "id": "N3-k5",
-    "char": "偶",
-    "hanViet": "NGẪU",
-    "on": "グウ",
+    "char": "議",
+    "hanViet": "NGHỊ",
+    "on": "ギ",
     "kun": "—",
-    "meaning": "ngẫu nhiên, số chẵn",
-    "words": "偶然・偶数"
+    "meaning": "bàn bạc",
+    "words": "会議・議論・議員"
+   },
+   {
+    "id": "N3-k6",
+    "char": "論",
+    "hanViet": "LUẬN",
+    "on": "ロン",
+    "kun": "—",
+    "meaning": "luận, bàn luận",
+    "words": "議論・結論・理論"
+   },
+   {
+    "id": "N3-k7",
+    "char": "争",
+    "hanViet": "TRANH",
+    "on": "ソウ",
+    "kun": "あらそ(う)",
+    "meaning": "tranh giành",
+    "words": "戦争・競争・争う"
+   },
+   {
+    "id": "N3-k8",
+    "char": "戦",
+    "hanViet": "CHIẾN",
+    "on": "セン",
+    "kun": "たたか(う)",
+    "meaning": "chiến đấu",
+    "words": "戦争・作戦・戦う"
+   },
+   {
+    "id": "N3-k9",
+    "char": "軍",
+    "hanViet": "QUÂN",
+    "on": "グン",
+    "kun": "—",
+    "meaning": "quân đội",
+    "words": "軍隊・軍人"
+   },
+   {
+    "id": "N3-k10",
+    "char": "際",
+    "hanViet": "TẾ",
+    "on": "サイ",
+    "kun": "きわ",
+    "meaning": "giao tế; bờ, mép",
+    "words": "国際・実際・交際"
+   },
+   {
+    "id": "N3-k11",
+    "char": "関",
+    "hanViet": "QUAN",
+    "on": "カン",
+    "kun": "せき・かか(わる)",
+    "meaning": "cửa ải; liên quan",
+    "words": "関係・関心・玄関"
+   },
+   {
+    "id": "N3-k12",
+    "char": "係",
+    "hanViet": "HỆ",
+    "on": "ケイ",
+    "kun": "かかり・かか(る)",
+    "meaning": "liên hệ; phụ trách",
+    "words": "関係・係員"
+   },
+   {
+    "id": "N3-k13",
+    "char": "連",
+    "hanViet": "LIÊN",
+    "on": "レン",
+    "kun": "つ(れる)・つら(なる)",
+    "meaning": "liên tục; dẫn theo",
+    "words": "連絡・連続・連れる"
+   },
+   {
+    "id": "N3-k14",
+    "char": "絡",
+    "hanViet": "LẠC",
+    "on": "ラク",
+    "kun": "から(む)",
+    "meaning": "liên lạc; quấn",
+    "words": "連絡"
+   },
+   {
+    "id": "N3-k15",
+    "char": "報",
+    "hanViet": "BÁO",
+    "on": "ホウ",
+    "kun": "むく(いる)",
+    "meaning": "báo tin",
+    "words": "情報・報告・予報"
+   },
+   {
+    "id": "N3-k16",
+    "char": "告",
+    "hanViet": "CÁO",
+    "on": "コク",
+    "kun": "つ(げる)",
+    "meaning": "thông báo",
+    "words": "報告・広告・告白"
+   },
+   {
+    "id": "N3-k17",
+    "char": "情",
+    "hanViet": "TÌNH",
+    "on": "ジョウ",
+    "kun": "なさ(け)",
+    "meaning": "tình cảm; tình hình",
+    "words": "情報・事情・感情"
+   },
+   {
+    "id": "N3-k18",
+    "char": "感",
+    "hanViet": "CẢM",
+    "on": "カン",
+    "kun": "—",
+    "meaning": "cảm giác",
+    "words": "感じる・感動・感謝"
+   },
+   {
+    "id": "N3-k19",
+    "char": "覚",
+    "hanViet": "GIÁC",
+    "on": "カク",
+    "kun": "おぼ(える)・さ(める)",
+    "meaning": "nhớ; tỉnh",
+    "words": "覚える・感覚・目覚め"
+   },
+   {
+    "id": "N3-k20",
+    "char": "想",
+    "hanViet": "TƯỞNG",
+    "on": "ソウ・ソ",
+    "kun": "—",
+    "meaning": "tưởng tượng",
+    "words": "予想・感想・理想"
+   },
+   {
+    "id": "N3-k21",
+    "char": "望",
+    "hanViet": "VỌNG",
+    "on": "ボウ・モウ",
+    "kun": "のぞ(む)",
+    "meaning": "mong ước",
+    "words": "希望・望む・失望"
+   },
+   {
+    "id": "N3-k22",
+    "char": "希",
+    "hanViet": "HY",
+    "on": "キ",
+    "kun": "—",
+    "meaning": "hy vọng; hiếm",
+    "words": "希望・希少"
+   },
+   {
+    "id": "N3-k23",
+    "char": "留",
+    "hanViet": "LƯU",
+    "on": "リュウ・ル",
+    "kun": "と(める)",
+    "meaning": "lưu lại",
+    "words": "留学・留守・留める"
+   },
+   {
+    "id": "N3-k24",
+    "char": "守",
+    "hanViet": "THỦ",
+    "on": "シュ・ス",
+    "kun": "まも(る)",
+    "meaning": "bảo vệ, giữ",
+    "words": "留守・守る・保守"
+   },
+   {
+    "id": "N3-k25",
+    "char": "宅",
+    "hanViet": "TRẠCH",
+    "on": "タク",
+    "kun": "—",
+    "meaning": "nhà ở",
+    "words": "住宅・自宅・帰宅"
+   },
+   {
+    "id": "N3-k26",
+    "char": "退",
+    "hanViet": "THOÁI",
+    "on": "タイ",
+    "kun": "しりぞ(く)",
+    "meaning": "rút lui",
+    "words": "退院・引退・退屈"
+   },
+   {
+    "id": "N3-k27",
+    "char": "院",
+    "hanViet": "VIỆN",
+    "on": "イン",
+    "kun": "—",
+    "meaning": "viện",
+    "words": "病院・入院・大学院"
+   },
+   {
+    "id": "N3-k28",
+    "char": "医",
+    "hanViet": "Y",
+    "on": "イ",
+    "kun": "—",
+    "meaning": "y học",
+    "words": "医者・医学"
+   },
+   {
+    "id": "N3-k29",
+    "char": "療",
+    "hanViet": "LIỆU",
+    "on": "リョウ",
+    "kun": "—",
+    "meaning": "trị liệu",
+    "words": "治療・医療"
+   },
+   {
+    "id": "N3-k30",
+    "char": "薬",
+    "hanViet": "DƯỢC",
+    "on": "ヤク",
+    "kun": "くすり",
+    "meaning": "thuốc",
+    "words": "薬局・薬"
+   },
+   {
+    "id": "N3-k31",
+    "char": "痛",
+    "hanViet": "THỐNG",
+    "on": "ツウ",
+    "kun": "いた(い)",
+    "meaning": "đau",
+    "words": "頭痛・痛い・苦痛"
+   },
+   {
+    "id": "N3-k32",
+    "char": "症",
+    "hanViet": "CHỨNG",
+    "on": "ショウ",
+    "kun": "—",
+    "meaning": "triệu chứng",
+    "words": "症状・感染症"
+   },
+   {
+    "id": "N3-k33",
+    "char": "状",
+    "hanViet": "TRẠNG",
+    "on": "ジョウ",
+    "kun": "—",
+    "meaning": "tình trạng",
+    "words": "状態・症状・招待状"
+   },
+   {
+    "id": "N3-k34",
+    "char": "態",
+    "hanViet": "THÁI",
+    "on": "タイ",
+    "kun": "—",
+    "meaning": "trạng thái",
+    "words": "状態・態度"
+   },
+   {
+    "id": "N3-k35",
+    "char": "度",
+    "hanViet": "ĐỘ",
+    "on": "ド・ト",
+    "kun": "たび",
+    "meaning": "lần; mức độ",
+    "words": "態度・温度・今度"
+   },
+   {
+    "id": "N3-k36",
+    "char": "温",
+    "hanViet": "ÔN",
+    "on": "オン",
+    "kun": "あたた(かい)",
+    "meaning": "ấm",
+    "words": "温度・気温・温泉"
+   },
+   {
+    "id": "N3-k37",
+    "char": "暖",
+    "hanViet": "NOÃN",
+    "on": "ダン",
+    "kun": "あたた(かい)",
+    "meaning": "ấm áp",
+    "words": "暖房・温暖"
+   },
+   {
+    "id": "N3-k38",
+    "char": "冷",
+    "hanViet": "LÃNH",
+    "on": "レイ",
+    "kun": "つめ(たい)・ひ(える)",
+    "meaning": "lạnh",
+    "words": "冷蔵庫・冷房・冷たい"
+   },
+   {
+    "id": "N3-k39",
+    "char": "燃",
+    "hanViet": "NHIÊN",
+    "on": "ネン",
+    "kun": "も(える)",
+    "meaning": "cháy",
+    "words": "燃料・燃える"
+   },
+   {
+    "id": "N3-k40",
+    "char": "焼",
+    "hanViet": "THIÊU",
+    "on": "ショウ",
+    "kun": "や(く)",
+    "meaning": "nướng, đốt",
+    "words": "焼く・燃焼・夕焼け"
+   },
+   {
+    "id": "N3-k41",
+    "char": "消",
+    "hanViet": "TIÊU",
+    "on": "ショウ",
+    "kun": "き(える)・け(す)",
+    "meaning": "tắt; tiêu",
+    "words": "消す・消費・消防"
+   },
+   {
+    "id": "N3-k42",
+    "char": "費",
+    "hanViet": "PHÍ",
+    "on": "ヒ",
+    "kun": "つい(やす)",
+    "meaning": "chi phí",
+    "words": "消費・費用・会費"
+   },
+   {
+    "id": "N3-k43",
+    "char": "税",
+    "hanViet": "THUẾ",
+    "on": "ゼイ",
+    "kun": "—",
+    "meaning": "thuế",
+    "words": "税金・消費税"
+   },
+   {
+    "id": "N3-k44",
+    "char": "払",
+    "hanViet": "PHẤT",
+    "on": "フツ",
+    "kun": "はら(う)",
+    "meaning": "trả tiền",
+    "words": "払う・支払い"
+   },
+   {
+    "id": "N3-k45",
+    "char": "支",
+    "hanViet": "CHI",
+    "on": "シ",
+    "kun": "ささ(える)",
+    "meaning": "chống đỡ; chi",
+    "words": "支払い・支える・支店"
+   },
+   {
+    "id": "N3-k46",
+    "char": "給",
+    "hanViet": "CẤP",
+    "on": "キュウ",
+    "kun": "—",
+    "meaning": "cung cấp; lương",
+    "words": "給料・供給"
+   },
+   {
+    "id": "N3-k47",
+    "char": "貸",
+    "hanViet": "THẢI",
+    "on": "タイ",
+    "kun": "か(す)",
+    "meaning": "cho mượn",
+    "words": "貸す・賃貸"
+   },
+   {
+    "id": "N3-k48",
+    "char": "借",
+    "hanViet": "TÁ",
+    "on": "シャク",
+    "kun": "か(りる)",
+    "meaning": "mượn",
+    "words": "借りる・借金"
+   },
+   {
+    "id": "N3-k49",
+    "char": "預",
+    "hanViet": "DỰ",
+    "on": "ヨ",
+    "kun": "あず(ける)",
+    "meaning": "gửi",
+    "words": "預ける・預金"
+   },
+   {
+    "id": "N3-k50",
+    "char": "収",
+    "hanViet": "THU",
+    "on": "シュウ",
+    "kun": "おさ(める)",
+    "meaning": "thu",
+    "words": "収入・回収"
+   },
+   {
+    "id": "N3-k51",
+    "char": "入",
+    "hanViet": "NHẬP",
+    "on": "ニュウ",
+    "kun": "い(る)・はい(る)",
+    "meaning": "vào",
+    "words": "収入・入学"
+   },
+   {
+    "id": "N3-k52",
+    "char": "資",
+    "hanViet": "TƯ",
+    "on": "シ",
+    "kun": "—",
+    "meaning": "tư bản, vốn",
+    "words": "資料・資源・投資"
+   },
+   {
+    "id": "N3-k53",
+    "char": "源",
+    "hanViet": "NGUYÊN",
+    "on": "ゲン",
+    "kun": "みなもと",
+    "meaning": "nguồn",
+    "words": "資源・電源"
+   },
+   {
+    "id": "N3-k54",
+    "char": "産",
+    "hanViet": "SẢN",
+    "on": "サン",
+    "kun": "う(む)",
+    "meaning": "sản xuất; sinh",
+    "words": "生産・産業・お土産"
+   },
+   {
+    "id": "N3-k55",
+    "char": "業",
+    "hanViet": "NGHIỆP",
+    "on": "ギョウ・ゴウ",
+    "kun": "わざ",
+    "meaning": "nghề nghiệp",
+    "words": "産業・授業・営業"
+   },
+   {
+    "id": "N3-k56",
+    "char": "営",
+    "hanViet": "DOANH",
+    "on": "エイ",
+    "kun": "いとな(む)",
+    "meaning": "kinh doanh",
+    "words": "営業・経営"
+   },
+   {
+    "id": "N3-k57",
+    "char": "商",
+    "hanViet": "THƯƠNG",
+    "on": "ショウ",
+    "kun": "あきな(う)",
+    "meaning": "buôn bán",
+    "words": "商品・商店"
+   },
+   {
+    "id": "N3-k58",
+    "char": "品",
+    "hanViet": "PHẨM",
+    "on": "ヒン",
+    "kun": "しな",
+    "meaning": "hàng hóa",
+    "words": "商品・作品・品物"
+   },
+   {
+    "id": "N3-k59",
+    "char": "製",
+    "hanViet": "CHẾ",
+    "on": "セイ",
+    "kun": "—",
+    "meaning": "chế tạo",
+    "words": "製品・製造"
+   },
+   {
+    "id": "N3-k60",
+    "char": "造",
+    "hanViet": "TẠO",
+    "on": "ゾウ",
+    "kun": "つく(る)",
+    "meaning": "tạo ra",
+    "words": "製造・構造"
+   },
+   {
+    "id": "N3-k61",
+    "char": "技",
+    "hanViet": "KỸ",
+    "on": "ギ",
+    "kun": "わざ",
+    "meaning": "kỹ thuật",
+    "words": "技術・競技"
+   },
+   {
+    "id": "N3-k62",
+    "char": "術",
+    "hanViet": "THUẬT",
+    "on": "ジュツ",
+    "kun": "—",
+    "meaning": "thuật, kỹ năng",
+    "words": "技術・手術・美術"
+   },
+   {
+    "id": "N3-k63",
+    "char": "械",
+    "hanViet": "GIỚI",
+    "on": "カイ",
+    "kun": "—",
+    "meaning": "máy móc",
+    "words": "機械"
+   },
+   {
+    "id": "N3-k64",
+    "char": "機",
+    "hanViet": "CƠ",
+    "on": "キ",
+    "kun": "はた",
+    "meaning": "máy; cơ hội",
+    "words": "機械・飛行機・機会"
+   },
+   {
+    "id": "N3-k65",
+    "char": "確",
+    "hanViet": "XÁC",
+    "on": "カク",
+    "kun": "たし(か)",
+    "meaning": "chắc chắn",
+    "words": "確認・正確・確か"
+   },
+   {
+    "id": "N3-k66",
+    "char": "認",
+    "hanViet": "NHẬN",
+    "on": "ニン",
+    "kun": "みと(める)",
+    "meaning": "công nhận",
+    "words": "確認・認める"
+   },
+   {
+    "id": "N3-k67",
+    "char": "許",
+    "hanViet": "HỨA",
+    "on": "キョ",
+    "kun": "ゆる(す)",
+    "meaning": "cho phép",
+    "words": "許可・免許・許す"
+   },
+   {
+    "id": "N3-k68",
+    "char": "可",
+    "hanViet": "KHẢ",
+    "on": "カ",
+    "kun": "—",
+    "meaning": "có thể",
+    "words": "許可・可能"
+   },
+   {
+    "id": "N3-k69",
+    "char": "能",
+    "hanViet": "NĂNG",
+    "on": "ノウ",
+    "kun": "—",
+    "meaning": "năng lực",
+    "words": "可能・能力・才能"
+   },
+   {
+    "id": "N3-k70",
+    "char": "件",
+    "hanViet": "KIỆN",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "vụ việc",
+    "words": "事件・条件・用件"
+   },
+   {
+    "id": "N3-k71",
+    "char": "条",
+    "hanViet": "ĐIỀU",
+    "on": "ジョウ",
+    "kun": "—",
+    "meaning": "điều khoản",
+    "words": "条件・条約"
+   },
+   {
+    "id": "N3-k72",
+    "char": "約",
+    "hanViet": "ƯỚC",
+    "on": "ヤク",
+    "kun": "—",
+    "meaning": "hẹn; khoảng",
+    "words": "約束・予約・約"
+   },
+   {
+    "id": "N3-k73",
+    "char": "束",
+    "hanViet": "THÚC",
+    "on": "ソク",
+    "kun": "たば",
+    "meaning": "bó; hẹn",
+    "words": "約束・花束"
+   },
+   {
+    "id": "N3-k74",
+    "char": "判",
+    "hanViet": "PHÁN",
+    "on": "ハン・バン",
+    "kun": "—",
+    "meaning": "phán đoán",
+    "words": "判断・評判・裁判"
+   },
+   {
+    "id": "N3-k75",
+    "char": "断",
+    "hanViet": "ĐOẠN",
+    "on": "ダン",
+    "kun": "ことわ(る)・た(つ)",
+    "meaning": "quyết; từ chối",
+    "words": "判断・断る・横断"
+   },
+   {
+    "id": "N3-k76",
+    "char": "決",
+    "hanViet": "QUYẾT",
+    "on": "ケツ",
+    "kun": "き(める)",
+    "meaning": "quyết định",
+    "words": "決定・解決・決める"
+   },
+   {
+    "id": "N3-k77",
+    "char": "解",
+    "hanViet": "GIẢI",
+    "on": "カイ",
+    "kun": "と(く)",
+    "meaning": "giải",
+    "words": "解決・理解・解く"
+   },
+   {
+    "id": "N3-k78",
+    "char": "答",
+    "hanViet": "ĐÁP",
+    "on": "トウ",
+    "kun": "こた(える)",
+    "meaning": "trả lời",
+    "words": "回答・答える"
+   },
+   {
+    "id": "N3-k79",
+    "char": "例",
+    "hanViet": "LỆ",
+    "on": "レイ",
+    "kun": "たと(える)",
+    "meaning": "ví dụ",
+    "words": "例えば・例外"
+   },
+   {
+    "id": "N3-k80",
+    "char": "類",
+    "hanViet": "LOẠI",
+    "on": "ルイ",
+    "kun": "—",
+    "meaning": "loại",
+    "words": "種類・書類・人類"
+   },
+   {
+    "id": "N3-k81",
+    "char": "種",
+    "hanViet": "CHỦNG",
+    "on": "シュ",
+    "kun": "たね",
+    "meaning": "loại; hạt giống",
+    "words": "種類・人種・種"
+   },
+   {
+    "id": "N3-k82",
+    "char": "得",
+    "hanViet": "ĐẮC",
+    "on": "トク",
+    "kun": "え(る)",
+    "meaning": "được",
+    "words": "得意・説得・得る"
+   },
+   {
+    "id": "N3-k83",
+    "char": "失",
+    "hanViet": "THẤT",
+    "on": "シツ",
+    "kun": "うしな(う)",
+    "meaning": "mất",
+    "words": "失敗・失礼・失う"
+   },
+   {
+    "id": "N3-k84",
+    "char": "敗",
+    "hanViet": "BẠI",
+    "on": "ハイ",
+    "kun": "やぶ(れる)",
+    "meaning": "thất bại",
+    "words": "失敗・勝敗"
+   },
+   {
+    "id": "N3-k85",
+    "char": "勝",
+    "hanViet": "THẮNG",
+    "on": "ショウ",
+    "kun": "か(つ)",
+    "meaning": "thắng",
+    "words": "勝利・勝つ"
+   },
+   {
+    "id": "N3-k86",
+    "char": "負",
+    "hanViet": "PHỤ",
+    "on": "フ",
+    "kun": "ま(ける)・お(う)",
+    "meaning": "thua; gánh",
+    "words": "勝負・負ける・負担"
+   },
+   {
+    "id": "N3-k87",
+    "char": "投",
+    "hanViet": "ĐẦU",
+    "on": "トウ",
+    "kun": "な(げる)",
+    "meaning": "ném",
+    "words": "投げる・投票"
+   },
+   {
+    "id": "N3-k88",
+    "char": "打",
+    "hanViet": "ĐẢ",
+    "on": "ダ",
+    "kun": "う(つ)",
+    "meaning": "đánh",
+    "words": "打つ・打者"
+   },
+   {
+    "id": "N3-k89",
+    "char": "球",
+    "hanViet": "CẦU",
+    "on": "キュウ",
+    "kun": "たま",
+    "meaning": "quả cầu",
+    "words": "野球・地球・電球"
+   },
+   {
+    "id": "N3-k90",
+    "char": "選",
+    "hanViet": "TUYỂN",
+    "on": "セン",
+    "kun": "えら(ぶ)",
+    "meaning": "chọn",
+    "words": "選ぶ・選挙・選手"
+   },
+   {
+    "id": "N3-k91",
+    "char": "挙",
+    "hanViet": "CỬ",
+    "on": "キョ",
+    "kun": "あ(げる)",
+    "meaning": "cử, nêu",
+    "words": "選挙・挙げる"
+   },
+   {
+    "id": "N3-k92",
+    "char": "課",
+    "hanViet": "KHÓA",
+    "on": "カ",
+    "kun": "—",
+    "meaning": "bài; ban",
+    "words": "課長・課題"
+   },
+   {
+    "id": "N3-k93",
+    "char": "題",
+    "hanViet": "ĐỀ",
+    "on": "ダイ",
+    "kun": "—",
+    "meaning": "đề tài",
+    "words": "問題・話題・宿題"
+   },
+   {
+    "id": "N3-k94",
+    "char": "宿",
+    "hanViet": "TÚC",
+    "on": "シュク",
+    "kun": "やど",
+    "meaning": "trọ",
+    "words": "宿題・下宿"
+   },
+   {
+    "id": "N3-k95",
+    "char": "越",
+    "hanViet": "VIỆT",
+    "on": "エツ",
+    "kun": "こ(す)",
+    "meaning": "vượt qua",
+    "words": "引っ越し・越える"
+   },
+   {
+    "id": "N3-k96",
+    "char": "複",
+    "hanViet": "PHỨC",
+    "on": "フク",
+    "kun": "—",
+    "meaning": "phức",
+    "words": "複雑・複数"
+   },
+   {
+    "id": "N3-k97",
+    "char": "雑",
+    "hanViet": "TẠP",
+    "on": "ザツ・ゾウ",
+    "kun": "—",
+    "meaning": "tạp",
+    "words": "複雑・雑誌・雑音"
+   },
+   {
+    "id": "N3-k98",
+    "char": "誌",
+    "hanViet": "CHÍ",
+    "on": "シ",
+    "kun": "—",
+    "meaning": "tạp chí",
+    "words": "雑誌"
+   },
+   {
+    "id": "N3-k99",
+    "char": "記",
+    "hanViet": "KÝ",
+    "on": "キ",
+    "kun": "しる(す)",
+    "meaning": "ghi chép",
+    "words": "記事・日記・記録"
+   },
+   {
+    "id": "N3-k100",
+    "char": "録",
+    "hanViet": "LỤC",
+    "on": "ロク",
+    "kun": "—",
+    "meaning": "ghi lại",
+    "words": "記録・録音"
+   },
+   {
+    "id": "N3-k101",
+    "char": "放",
+    "hanViet": "PHÓNG",
+    "on": "ホウ",
+    "kun": "はな(す)",
+    "meaning": "thả, phóng",
+    "words": "放送・放す"
+   },
+   {
+    "id": "N3-k102",
+    "char": "送",
+    "hanViet": "TỐNG",
+    "on": "ソウ",
+    "kun": "おく(る)",
+    "meaning": "gửi, tiễn",
+    "words": "放送・送る"
+   },
+   {
+    "id": "N3-k103",
+    "char": "届",
+    "hanViet": "GIỚI",
+    "on": "—",
+    "kun": "とど(ける)",
+    "meaning": "gửi đến",
+    "words": "届ける・届く"
+   },
+   {
+    "id": "N3-k104",
+    "char": "配",
+    "hanViet": "PHỐI",
+    "on": "ハイ",
+    "kun": "くば(る)",
+    "meaning": "phân phối",
+    "words": "心配・配達・配る"
+   },
+   {
+    "id": "N3-k105",
+    "char": "達",
+    "hanViet": "ĐẠT",
+    "on": "タツ",
+    "kun": "—",
+    "meaning": "đạt",
+    "words": "配達・友達・発達"
+   },
+   {
+    "id": "N3-k106",
+    "char": "険",
+    "hanViet": "HIỂM",
+    "on": "ケン",
+    "kun": "けわ(しい)",
+    "meaning": "hiểm",
+    "words": "危険・保険・険しい"
+   },
+   {
+    "id": "N3-k107",
+    "char": "危",
+    "hanViet": "NGUY",
+    "on": "キ",
+    "kun": "あぶ(ない)",
+    "meaning": "nguy hiểm",
+    "words": "危険・危ない"
+   },
+   {
+    "id": "N3-k108",
+    "char": "保",
+    "hanViet": "BẢO",
+    "on": "ホ",
+    "kun": "たも(つ)",
+    "meaning": "giữ gìn",
+    "words": "保険・保存・保護"
+   },
+   {
+    "id": "N3-k109",
+    "char": "存",
+    "hanViet": "TỒN",
+    "on": "ソン・ゾン",
+    "kun": "—",
+    "meaning": "tồn tại",
+    "words": "保存・存在・ご存じ"
+   },
+   {
+    "id": "N3-k110",
+    "char": "在",
+    "hanViet": "TẠI",
+    "on": "ザイ",
+    "kun": "あ(る)",
+    "meaning": "ở, tồn tại",
+    "words": "存在・現在・滞在"
+   },
+   {
+    "id": "N3-k111",
+    "char": "現",
+    "hanViet": "HIỆN",
+    "on": "ゲン",
+    "kun": "あらわ(れる)",
+    "meaning": "hiện",
+    "words": "現在・表現・現れる"
+   },
+   {
+    "id": "N3-k112",
+    "char": "表",
+    "hanViet": "BIỂU",
+    "on": "ヒョウ",
+    "kun": "おもて・あらわ(す)",
+    "meaning": "bề mặt; biểu",
+    "words": "表現・発表・表"
+   },
+   {
+    "id": "N3-k113",
+    "char": "面",
+    "hanViet": "DIỆN",
+    "on": "メン",
+    "kun": "おもて・つら",
+    "meaning": "mặt",
+    "words": "表面・場面・面白い"
+   },
+   {
+    "id": "N3-k114",
+    "char": "接",
+    "hanViet": "TIẾP",
+    "on": "セツ",
+    "kun": "つ(ぐ)",
+    "meaning": "tiếp xúc",
+    "words": "面接・直接"
+   },
+   {
+    "id": "N3-k115",
+    "char": "直",
+    "hanViet": "TRỰC",
+    "on": "チョク・ジキ",
+    "kun": "なお(す)・ただ(ちに)",
+    "meaning": "thẳng; sửa",
+    "words": "直接・正直・直す"
+   },
+   {
+    "id": "N3-k116",
+    "char": "置",
+    "hanViet": "TRÍ",
+    "on": "チ",
+    "kun": "お(く)",
+    "meaning": "đặt",
+    "words": "位置・置く"
+   },
+   {
+    "id": "N3-k117",
+    "char": "位",
+    "hanViet": "VỊ",
+    "on": "イ",
+    "kun": "くらい",
+    "meaning": "vị trí",
+    "words": "位置・地位・単位"
+   },
+   {
+    "id": "N3-k118",
+    "char": "単",
+    "hanViet": "ĐƠN",
+    "on": "タン",
+    "kun": "—",
+    "meaning": "đơn",
+    "words": "単語・簡単・単位"
+   },
+   {
+    "id": "N3-k119",
+    "char": "簡",
+    "hanViet": "GIẢN",
+    "on": "カン",
+    "kun": "—",
+    "meaning": "đơn giản",
+    "words": "簡単・簡潔"
+   },
+   {
+    "id": "N3-k120",
+    "char": "易",
+    "hanViet": "DỊ/DỊCH",
+    "on": "イ・エキ",
+    "kun": "やさ(しい)",
+    "meaning": "dễ; trao đổi",
+    "words": "容易・貿易・易しい"
+   },
+   {
+    "id": "N3-k121",
+    "char": "容",
+    "hanViet": "DUNG",
+    "on": "ヨウ",
+    "kun": "—",
+    "meaning": "dung chứa",
+    "words": "内容・容易・美容"
+   },
+   {
+    "id": "N3-k122",
+    "char": "迷",
+    "hanViet": "MÊ",
+    "on": "メイ",
+    "kun": "まよ(う)",
+    "meaning": "lạc; phân vân",
+    "words": "迷う・迷惑"
+   },
+   {
+    "id": "N3-k123",
+    "char": "惑",
+    "hanViet": "HOẶC",
+    "on": "ワク",
+    "kun": "まど(う)",
+    "meaning": "mê hoặc",
+    "words": "迷惑・戸惑う"
+   },
+   {
+    "id": "N3-k124",
+    "char": "怒",
+    "hanViet": "NỘ",
+    "on": "ド",
+    "kun": "おこ(る)・いか(る)",
+    "meaning": "giận",
+    "words": "怒る"
+   },
+   {
+    "id": "N3-k125",
+    "char": "泣",
+    "hanViet": "KHẤP",
+    "on": "キュウ",
+    "kun": "な(く)",
+    "meaning": "khóc",
+    "words": "泣く"
+   },
+   {
+    "id": "N3-k126",
+    "char": "笑",
+    "hanViet": "TIẾU",
+    "on": "ショウ",
+    "kun": "わら(う)・え(む)",
+    "meaning": "cười",
+    "words": "笑う・笑顔"
+   },
+   {
+    "id": "N3-k127",
+    "char": "喜",
+    "hanViet": "HỈ",
+    "on": "キ",
+    "kun": "よろこ(ぶ)",
+    "meaning": "vui mừng",
+    "words": "喜ぶ・歓喜"
+   },
+   {
+    "id": "N3-k128",
+    "char": "悲",
+    "hanViet": "BI",
+    "on": "ヒ",
+    "kun": "かな(しい)",
+    "meaning": "buồn",
+    "words": "悲しい・悲劇"
+   },
+   {
+    "id": "N3-k129",
+    "char": "恋",
+    "hanViet": "LUYẾN",
+    "on": "レン",
+    "kun": "こい",
+    "meaning": "tình yêu",
+    "words": "恋人・恋愛"
+   },
+   {
+    "id": "N3-k130",
+    "char": "愛",
+    "hanViet": "ÁI",
+    "on": "アイ",
+    "kun": "—",
+    "meaning": "yêu",
+    "words": "愛情・恋愛"
+   },
+   {
+    "id": "N3-k131",
+    "char": "婚",
+    "hanViet": "HÔN",
+    "on": "コン",
+    "kun": "—",
+    "meaning": "hôn nhân",
+    "words": "結婚・離婚"
+   },
+   {
+    "id": "N3-k132",
+    "char": "離",
+    "hanViet": "LY",
+    "on": "リ",
+    "kun": "はな(れる)",
+    "meaning": "rời xa",
+    "words": "離婚・距離・離れる"
+   },
+   {
+    "id": "N3-k133",
+    "char": "齢",
+    "hanViet": "LINH",
+    "on": "レイ",
+    "kun": "—",
+    "meaning": "tuổi",
+    "words": "年齢・高齢"
+   },
+   {
+    "id": "N3-k134",
+    "char": "若",
+    "hanViet": "NHƯỢC",
+    "on": "ジャク",
+    "kun": "わか(い)",
+    "meaning": "trẻ",
+    "words": "若い・若者"
+   },
+   {
+    "id": "N3-k135",
+    "char": "老",
+    "hanViet": "LÃO",
+    "on": "ロウ",
+    "kun": "お(いる)・ふ(ける)",
+    "meaning": "già",
+    "words": "老人・老後"
+   },
+   {
+    "id": "N3-k136",
+    "char": "娘",
+    "hanViet": "NƯƠNG",
+    "on": "—",
+    "kun": "むすめ",
+    "meaning": "con gái",
+    "words": "娘"
+   },
+   {
+    "id": "N3-k137",
+    "char": "息",
+    "hanViet": "TỨC",
+    "on": "ソク",
+    "kun": "いき",
+    "meaning": "hơi thở; con trai",
+    "words": "息子・休息・ため息"
+   },
+   {
+    "id": "N3-k138",
+    "char": "孫",
+    "hanViet": "TÔN",
+    "on": "ソン",
+    "kun": "まご",
+    "meaning": "cháu",
+    "words": "孫・子孫"
+   },
+   {
+    "id": "N3-k139",
+    "char": "祖",
+    "hanViet": "TỔ",
+    "on": "ソ",
+    "kun": "—",
+    "meaning": "tổ tiên",
+    "words": "祖父・祖母・先祖"
+   },
+   {
+    "id": "N3-k140",
+    "char": "夫",
+    "hanViet": "PHU",
+    "on": "フ・フウ",
+    "kun": "おっと",
+    "meaning": "chồng",
+    "words": "夫・夫婦・工夫"
+   },
+   {
+    "id": "N3-k141",
+    "char": "妻",
+    "hanViet": "THÊ",
+    "on": "サイ",
+    "kun": "つま",
+    "meaning": "vợ",
+    "words": "妻・夫妻"
+   },
+   {
+    "id": "N3-k142",
+    "char": "婦",
+    "hanViet": "PHỤ",
+    "on": "フ",
+    "kun": "—",
+    "meaning": "phụ nữ",
+    "words": "主婦・夫婦"
+   },
+   {
+    "id": "N3-k143",
+    "char": "般",
+    "hanViet": "BAN",
+    "on": "ハン",
+    "kun": "—",
+    "meaning": "thông thường",
+    "words": "一般・全般"
+   },
+   {
+    "id": "N3-k144",
+    "char": "未",
+    "hanViet": "VỊ",
+    "on": "ミ",
+    "kun": "—",
+    "meaning": "chưa",
+    "words": "未来・未満"
+   },
+   {
+    "id": "N3-k145",
+    "char": "満",
+    "hanViet": "MÃN",
+    "on": "マン",
+    "kun": "み(ちる)",
+    "meaning": "đầy",
+    "words": "満足・未満・満員"
+   },
+   {
+    "id": "N3-k146",
+    "char": "足",
+    "hanViet": "TÚC",
+    "on": "ソク",
+    "kun": "あし・た(りる)",
+    "meaning": "chân; đủ",
+    "words": "満足・不足・足"
+   },
+   {
+    "id": "N3-k147",
+    "char": "観",
+    "hanViet": "QUAN",
+    "on": "カン",
+    "kun": "—",
+    "meaning": "quan sát",
+    "words": "観光・観客"
+   },
+   {
+    "id": "N3-k148",
+    "char": "光",
+    "hanViet": "QUANG",
+    "on": "コウ",
+    "kun": "ひかり・ひか(る)",
+    "meaning": "ánh sáng",
+    "words": "観光・日光・光"
+   },
+   {
+    "id": "N3-k149",
+    "char": "景",
+    "hanViet": "CẢNH",
+    "on": "ケイ",
+    "kun": "—",
+    "meaning": "cảnh",
+    "words": "景色・風景・景気"
+   },
+   {
+    "id": "N3-k150",
+    "char": "港",
+    "hanViet": "CẢNG",
+    "on": "コウ",
+    "kun": "みなと",
+    "meaning": "cảng",
+    "words": "空港・港"
+   },
+   {
+    "id": "N3-k151",
+    "char": "橋",
+    "hanViet": "KIỀU",
+    "on": "キョウ",
+    "kun": "はし",
+    "meaning": "cây cầu",
+    "words": "橋・歩道橋"
+   },
+   {
+    "id": "N3-k152",
+    "char": "路",
+    "hanViet": "LỘ",
+    "on": "ロ",
+    "kun": "じ",
+    "meaning": "đường",
+    "words": "道路・線路"
+   },
+   {
+    "id": "N3-k153",
+    "char": "線",
+    "hanViet": "TUYẾN",
+    "on": "セン",
+    "kun": "—",
+    "meaning": "đường kẻ",
+    "words": "線路・新幹線"
+   },
+   {
+    "id": "N3-k154",
+    "char": "号",
+    "hanViet": "HIỆU",
+    "on": "ゴウ",
+    "kun": "—",
+    "meaning": "số hiệu",
+    "words": "番号・信号・記号"
+   },
+   {
+    "id": "N3-k155",
+    "char": "信",
+    "hanViet": "TÍN",
+    "on": "シン",
+    "kun": "—",
+    "meaning": "tin",
+    "words": "信号・信じる・自信"
+   },
+   {
+    "id": "N3-k156",
+    "char": "帯",
+    "hanViet": "ĐỚI",
+    "on": "タイ",
+    "kun": "おび",
+    "meaning": "đai; vùng",
+    "words": "携帯・時間帯"
+   },
+   {
+    "id": "N3-k157",
+    "char": "募",
+    "hanViet": "MỘ",
+    "on": "ボ",
+    "kun": "つの(る)",
+    "meaning": "chiêu mộ",
+    "words": "募集・応募"
+   },
+   {
+    "id": "N3-k158",
+    "char": "集",
+    "hanViet": "TẬP",
+    "on": "シュウ",
+    "kun": "あつ(める)",
+    "meaning": "tập hợp",
+    "words": "募集・集める"
+   },
+   {
+    "id": "N3-k159",
+    "char": "応",
+    "hanViet": "ỨNG",
+    "on": "オウ",
+    "kun": "こた(える)",
+    "meaning": "ứng đáp",
+    "words": "応募・反応・対応"
+   },
+   {
+    "id": "N3-k160",
+    "char": "対",
+    "hanViet": "ĐỐI",
+    "on": "タイ・ツイ",
+    "kun": "—",
+    "meaning": "đối",
+    "words": "反対・対応"
+   },
+   {
+    "id": "N3-k161",
+    "char": "反",
+    "hanViet": "PHẢN",
+    "on": "ハン",
+    "kun": "そ(る)",
+    "meaning": "phản",
+    "words": "反対・反省"
+   },
+   {
+    "id": "N3-k162",
+    "char": "省",
+    "hanViet": "TỈNH",
+    "on": "セイ・ショウ",
+    "kun": "はぶ(く)・かえり(みる)",
+    "meaning": "tỉnh; bộ; lược",
+    "words": "反省・省略・外務省"
+   },
+   {
+    "id": "N3-k163",
+    "char": "略",
+    "hanViet": "LƯỢC",
+    "on": "リャク",
+    "kun": "—",
+    "meaning": "lược bớt",
+    "words": "省略・戦略"
    }
   ],
   "grammar": [
@@ -5110,52 +6532,1565 @@
    },
    {
     "id": "N3-g1",
-    "pattern": "〜わけがない",
-    "structure": "普通形 ＋ わけがない",
-    "meaning": "không đời nào, không thể nào",
-    "example": "彼がそんなことを言うわけがない。",
-    "exampleVi": "Không đời nào anh ấy nói điều đó.",
+    "pattern": "〜ところだ",
+    "structure": "Vる/Vている/Vた ＋ ところだ",
+    "meaning": "sắp / đang / vừa mới (thời điểm)",
+    "example": "今から出かけるところです。",
+    "exampleVi": "Tôi đang định ra ngoài.",
     "quiz": {
-     "stem": "あんなに練習したのだから、負ける（　）。",
+     "stem": "ちょうど今、駅に着いた（　）です。",
      "options": [
-      "わけがない",
-      "わけだ",
-      "はずだ",
-      "ことだ"
+      "ところ",
+      "ばかり",
+      "ため",
+      "はず"
      ]
     }
    },
    {
     "id": "N3-g2",
-    "pattern": "〜ことにする",
-    "structure": "Vる/Vない ＋ ことにする",
-    "meaning": "quyết định (tự mình)",
-    "example": "来年から日本で働くことにした。",
-    "exampleVi": "Tôi quyết định từ năm sau làm việc ở Nhật.",
+    "pattern": "〜うちに",
+    "structure": "Vる/Vない/Aい/Naな/Nの ＋ うちに",
+    "meaning": "trong lúc còn ~ (tranh thủ)",
+    "example": "若いうちにいろいろな経験をしたい。",
+    "exampleVi": "Muốn trải nghiệm nhiều khi còn trẻ.",
     "quiz": {
-     "stem": "健康のために、自分で毎朝走る（　）。",
+     "stem": "温かい（　）食べてください。",
      "options": [
-      "ことにした",
-      "ようになった",
-      "ことがある",
-      "ところだ"
+      "うちに",
+      "あいだ",
+      "まえに",
+      "とたん"
      ]
     }
    },
    {
     "id": "N3-g3",
+    "pattern": "〜間／〜間に",
+    "structure": "Vる/Nの ＋ 間(に)",
+    "meaning": "trong suốt ~ / trong khoảng ~",
+    "example": "夏休みの間に運転免許を取った。",
+    "exampleVi": "Tôi lấy bằng lái trong kỳ nghỉ hè.",
+    "quiz": {
+     "stem": "母が買い物をしている（　）、私は掃除をした。",
+     "options": [
+      "間に",
+      "うちで",
+      "までに",
+      "最中で"
+     ]
+    }
+   },
+   {
+    "id": "N3-g4",
+    "pattern": "〜最中に",
+    "structure": "Vている/Nの ＋ 最中に",
+    "meaning": "đúng lúc đang ~ (thì bị gián đoạn)",
+    "example": "会議の最中に電話が鳴った。",
+    "exampleVi": "Điện thoại reo ngay giữa cuộc họp.",
+    "quiz": {
+     "stem": "食事の（　）に地震が起きた。",
+     "options": [
+      "最中",
+      "うち",
+      "ところ",
+      "途中で"
+     ]
+    }
+   },
+   {
+    "id": "N3-g5",
+    "pattern": "〜とたん(に)",
+    "structure": "Vた ＋ とたん(に)",
+    "meaning": "vừa ~ thì ngay lập tức",
+    "example": "立ち上がったとたん、めまいがした。",
+    "exampleVi": "Vừa đứng dậy thì chóng mặt.",
+    "quiz": {
+     "stem": "ドアを開けた（　）、猫が飛び出した。",
+     "options": [
+      "とたん",
+      "うちに",
+      "ばかりに",
+      "あいだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g6",
+    "pattern": "〜ようにする",
+    "structure": "Vる/Vない ＋ ようにする",
+    "meaning": "cố gắng (tạo thói quen)",
+    "example": "毎日野菜を食べるようにしている。",
+    "exampleVi": "Tôi cố gắng ăn rau mỗi ngày.",
+    "quiz": {
+     "stem": "健康のために、夜遅く食べない（　）しています。",
+     "options": [
+      "ように",
+      "ことに",
+      "ために",
+      "そうに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g7",
+    "pattern": "〜ようになる",
+    "structure": "Vる/Vれる ＋ ようになる",
+    "meaning": "trở nên (có thể) ~",
+    "example": "日本語が話せるようになった。",
+    "exampleVi": "Tôi đã nói được tiếng Nhật.",
+    "quiz": {
+     "stem": "練習して、泳げる（　）なりました。",
+     "options": [
+      "ように",
+      "ことに",
+      "ために",
+      "そうに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g8",
+    "pattern": "〜ことにする",
+    "structure": "Vる/Vない ＋ ことにする",
+    "meaning": "quyết định (tự mình)",
+    "example": "来年留学することにした。",
+    "exampleVi": "Tôi quyết định năm sau đi du học.",
+    "quiz": {
+     "stem": "健康のため、タバコをやめる（　）した。",
+     "options": [
+      "ことに",
+      "ように",
+      "ために",
+      "ものに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g9",
+    "pattern": "〜ことになる",
+    "structure": "Vる/Vない ＋ ことになる",
+    "meaning": "được quyết định là (khách quan)",
+    "example": "来月大阪に転勤することになった。",
+    "exampleVi": "Tháng sau tôi sẽ chuyển công tác tới Osaka.",
+    "quiz": {
+     "stem": "会社の都合で、出張する（　）なった。",
+     "options": [
+      "ことに",
+      "ように",
+      "ものに",
+      "はずに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g10",
+    "pattern": "〜ために",
+    "structure": "Vる/Nの ＋ ために",
+    "meaning": "để ~ (mục đích); vì ~ (nguyên nhân)",
+    "example": "家を買うために貯金している。",
+    "exampleVi": "Tôi tiết kiệm để mua nhà.",
+    "quiz": {
+     "stem": "大学に入る（　）、毎日勉強している。",
+     "options": [
+      "ために",
+      "ように",
+      "せいで",
+      "おかげで"
+     ]
+    }
+   },
+   {
+    "id": "N3-g11",
+    "pattern": "〜ように（目的）",
+    "structure": "Vる(khả năng)/Vない ＋ ように",
+    "meaning": "để có thể ~ / để không ~",
+    "example": "忘れないようにメモした。",
+    "exampleVi": "Ghi chú để không quên.",
+    "quiz": {
+     "stem": "後ろの人にも聞こえる（　）、大きな声で話した。",
+     "options": [
+      "ように",
+      "ために",
+      "ことに",
+      "ほど"
+     ]
+    }
+   },
+   {
+    "id": "N3-g12",
     "pattern": "〜おかげで",
-    "structure": "N の/普通形 ＋ おかげで",
-    "meaning": "nhờ có (kết quả tốt)",
-    "example": "先生のおかげで合格できました。",
-    "exampleVi": "Nhờ thầy mà tôi đã đỗ.",
+    "structure": "普通形/Nの ＋ おかげで",
+    "meaning": "nhờ ~ (kết quả tốt)",
+    "example": "先生のおかげで合格できた。",
+    "exampleVi": "Nhờ thầy mà tôi đỗ.",
     "quiz": {
      "stem": "友達が手伝ってくれた（　）、早く終わった。",
      "options": [
       "おかげで",
       "せいで",
+      "ために",
+      "くせに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g13",
+    "pattern": "〜せいで",
+    "structure": "普通形/Nの ＋ せいで",
+    "meaning": "tại vì ~ (kết quả xấu)",
+    "example": "雨のせいで試合が中止になった。",
+    "exampleVi": "Vì mưa mà trận đấu bị hủy.",
+    "quiz": {
+     "stem": "寝坊した（　）、電車に乗り遅れた。",
+     "options": [
+      "せいで",
+      "おかげで",
+      "ように",
+      "ばかりで"
+     ]
+    }
+   },
+   {
+    "id": "N3-g14",
+    "pattern": "〜ば〜ほど",
+    "structure": "Vば Vる ＋ ほど",
+    "meaning": "càng ~ càng ~",
+    "example": "練習すればするほど上手になる。",
+    "exampleVi": "Càng luyện càng giỏi.",
+    "quiz": {
+     "stem": "この本は読めば読む（　）面白くなる。",
+     "options": [
+      "ほど",
+      "まで",
+      "だけ",
+      "ばかり"
+     ]
+    }
+   },
+   {
+    "id": "N3-g15",
+    "pattern": "〜ほど",
+    "structure": "Vる/N ＋ ほど",
+    "meaning": "đến mức ~",
+    "example": "泣きたいほど疲れた。",
+    "exampleVi": "Mệt đến mức muốn khóc.",
+    "quiz": {
+     "stem": "涙が出る（　）笑った。",
+     "options": [
+      "ほど",
+      "ばかり",
+      "しか",
+      "など"
+     ]
+    }
+   },
+   {
+    "id": "N3-g16",
+    "pattern": "〜くらい／〜ぐらい",
+    "structure": "普通形/N ＋ くらい",
+    "meaning": "khoảng; đến mức; ít nhất",
+    "example": "歩けないくらい足が痛い。",
+    "exampleVi": "Chân đau đến mức không đi nổi.",
+    "quiz": {
+     "stem": "自分の部屋（　）自分で掃除しなさい。",
+     "options": [
+      "くらい",
+      "ほど",
+      "だけで",
+      "まで"
+     ]
+    }
+   },
+   {
+    "id": "N3-g17",
+    "pattern": "〜ばかり",
+    "structure": "Vて/N ＋ ばかり",
+    "meaning": "toàn là, chỉ toàn",
+    "example": "弟はゲームばかりしている。",
+    "exampleVi": "Em trai toàn chơi game.",
+    "quiz": {
+     "stem": "彼は文句（　）言っている。",
+     "options": [
+      "ばかり",
+      "ほど",
+      "くらい",
+      "ずつ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g18",
+    "pattern": "〜ばかりか",
+    "structure": "普通形 ＋ ばかりか",
+    "meaning": "không những ~ mà còn",
+    "example": "彼は英語ばかりか中国語も話せる。",
+    "exampleVi": "Anh ấy không chỉ nói tiếng Anh mà cả tiếng Trung.",
+    "quiz": {
+     "stem": "この店は安い（　）、味もいい。",
+     "options": [
+      "ばかりか",
+      "だけで",
+      "ばかりに",
+      "ほどか"
+     ]
+    }
+   },
+   {
+    "id": "N3-g19",
+    "pattern": "〜だけでなく",
+    "structure": "普通形/N ＋ だけでなく",
+    "meaning": "không chỉ ~ mà còn",
+    "example": "彼女は歌だけでなくダンスも上手だ。",
+    "exampleVi": "Cô ấy không chỉ hát mà nhảy cũng giỏi.",
+    "quiz": {
+     "stem": "肉（　）野菜も食べなさい。",
+     "options": [
+      "だけでなく",
+      "しかなく",
+      "ばかりで",
+      "ほどでなく"
+     ]
+    }
+   },
+   {
+    "id": "N3-g20",
+    "pattern": "〜しかない",
+    "structure": "Vる ＋ しかない",
+    "meaning": "chỉ còn cách ~",
+    "example": "バスがないので歩くしかない。",
+    "exampleVi": "Không có xe buýt nên chỉ còn cách đi bộ.",
+    "quiz": {
+     "stem": "誰も手伝ってくれないなら、一人でやる（　）。",
+     "options": [
+      "しかない",
+      "ほかない",
+      "ことだ",
+      "わけだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g21",
+    "pattern": "〜ことはない",
+    "structure": "Vる ＋ ことはない",
+    "meaning": "không cần phải ~",
+    "example": "心配することはないよ。",
+    "exampleVi": "Không cần lo đâu.",
+    "quiz": {
+     "stem": "簡単な試験だから、そんなに緊張する（　）。",
+     "options": [
+      "ことはない",
+      "わけではない",
+      "ものではない",
+      "はずがない"
+     ]
+    }
+   },
+   {
+    "id": "N3-g22",
+    "pattern": "〜わけだ",
+    "structure": "普通形 ＋ わけだ",
+    "meaning": "thảo nào, hèn chi",
+    "example": "十年住んでいたなら、日本語が上手なわけだ。",
+    "exampleVi": "Sống 10 năm thì giỏi tiếng Nhật là phải.",
+    "quiz": {
+     "stem": "毎日練習しているのだから、上手な（　）。",
+     "options": [
+      "わけだ",
+      "はずがない",
+      "ことだ",
+      "ものか"
+     ]
+    }
+   },
+   {
+    "id": "N3-g23",
+    "pattern": "〜わけではない",
+    "structure": "普通形 ＋ わけではない",
+    "meaning": "không hẳn là ~",
+    "example": "嫌いなわけではないが、あまり食べない。",
+    "exampleVi": "Không hẳn là ghét nhưng ít ăn.",
+    "quiz": {
+     "stem": "お金持ちだからといって、幸せな（　）。",
+     "options": [
+      "わけではない",
+      "ことはない",
+      "はずだ",
+      "ものだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g24",
+    "pattern": "〜わけがない",
+    "structure": "普通形 ＋ わけがない",
+    "meaning": "không đời nào ~",
+    "example": "あの真面目な彼がうそをつくわけがない。",
+    "exampleVi": "Người nghiêm túc như anh ấy không đời nào nói dối.",
+    "quiz": {
+     "stem": "一日でこの量を覚えられる（　）。",
+     "options": [
+      "わけがない",
+      "わけだ",
+      "ことだ",
+      "ものだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g25",
+    "pattern": "〜はずだ",
+    "structure": "普通形 ＋ はずだ",
+    "meaning": "chắc chắn là ~ (suy đoán có căn cứ)",
+    "example": "もう出発したから、そろそろ着くはずだ。",
+    "exampleVi": "Đã xuất phát rồi nên chắc sắp tới.",
+    "quiz": {
+     "stem": "彼は日本に十年いたから、日本語が話せる（　）。",
+     "options": [
+      "はずだ",
+      "わけがない",
+      "ことだ",
+      "ものか"
+     ]
+    }
+   },
+   {
+    "id": "N3-g26",
+    "pattern": "〜はずがない",
+    "structure": "普通形 ＋ はずがない",
+    "meaning": "không thể nào ~",
+    "example": "鍵をかけたから、開いているはずがない。",
+    "exampleVi": "Đã khóa rồi nên không thể nào mở.",
+    "quiz": {
+     "stem": "あんなに練習したのだから、負ける（　）。",
+     "options": [
+      "はずがない",
+      "はずだ",
+      "わけだ",
+      "ことになる"
+     ]
+    }
+   },
+   {
+    "id": "N3-g27",
+    "pattern": "〜べきだ",
+    "structure": "Vる ＋ べきだ",
+    "meaning": "nên, phải (đạo lý)",
+    "example": "約束は守るべきだ。",
+    "exampleVi": "Lời hứa thì phải giữ.",
+    "quiz": {
+     "stem": "学生はもっと本を読む（　）だ。",
+     "options": [
+      "べき",
+      "はず",
+      "わけ",
+      "こと"
+     ]
+    }
+   },
+   {
+    "id": "N3-g28",
+    "pattern": "〜ようだ",
+    "structure": "普通形(Naな/Nの) ＋ ようだ",
+    "meaning": "hình như, có vẻ",
+    "example": "誰か来たようだ。",
+    "exampleVi": "Hình như có ai đến.",
+    "quiz": {
+     "stem": "電気が消えている。誰もいない（　）だ。",
+     "options": [
+      "よう",
+      "そう",
+      "らしい",
+      "はず"
+     ]
+    }
+   },
+   {
+    "id": "N3-g29",
+    "pattern": "〜らしい",
+    "structure": "普通形 ＋ らしい",
+    "meaning": "nghe nói; đúng chất ~",
+    "example": "彼は来月結婚するらしい。",
+    "exampleVi": "Nghe nói tháng sau anh ấy cưới.",
+    "quiz": {
+     "stem": "今日は春（　）暖かい日だ。",
+     "options": [
+      "らしい",
+      "ような",
+      "みたいに",
+      "そうな"
+     ]
+    }
+   },
+   {
+    "id": "N3-g30",
+    "pattern": "〜みたいだ",
+    "structure": "普通形/N ＋ みたいだ",
+    "meaning": "giống như, hình như (văn nói)",
+    "example": "夢みたいな話だ。",
+    "exampleVi": "Chuyện như mơ.",
+    "quiz": {
+     "stem": "あの雲は綿（　）だね。",
+     "options": [
+      "みたい",
+      "らしい",
+      "そう",
+      "べき"
+     ]
+    }
+   },
+   {
+    "id": "N3-g31",
+    "pattern": "〜っぽい",
+    "structure": "Vます/N/Aい ＋ っぽい",
+    "meaning": "có vẻ, hay ~",
+    "example": "最近忘れっぽくなった。",
+    "exampleVi": "Dạo này hay quên.",
+    "quiz": {
+     "stem": "この服は子ども（　）から着たくない。",
+     "options": [
+      "っぽい",
+      "らしい",
+      "みたい",
+      "ような"
+     ]
+    }
+   },
+   {
+    "id": "N3-g32",
+    "pattern": "〜がちだ",
+    "structure": "Vます/N ＋ がちだ",
+    "meaning": "hay, dễ bị (xấu)",
+    "example": "冬は風邪をひきがちだ。",
+    "exampleVi": "Mùa đông hay bị cảm.",
+    "quiz": {
+     "stem": "最近、仕事が忙しくて寝不足になり（　）だ。",
+     "options": [
+      "がち",
+      "ぎみ",
+      "っぽい",
+      "ばかり"
+     ]
+    }
+   },
+   {
+    "id": "N3-g33",
+    "pattern": "〜気味",
+    "structure": "Vます/N ＋ 気味",
+    "meaning": "hơi có vẻ ~",
+    "example": "風邪気味なので早く寝ます。",
+    "exampleVi": "Hơi cảm nên đi ngủ sớm.",
+    "quiz": {
+     "stem": "最近太り（　）なので、運動を始めた。",
+     "options": [
+      "気味",
+      "がち",
+      "っぽい",
+      "だらけ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g34",
+    "pattern": "〜だらけ",
+    "structure": "N ＋ だらけ",
+    "meaning": "đầy ~ (tiêu cực)",
+    "example": "部屋がほこりだらけだ。",
+    "exampleVi": "Phòng đầy bụi.",
+    "quiz": {
+     "stem": "このレポートは間違い（　）だ。",
+     "options": [
+      "だらけ",
+      "ばかり",
+      "がち",
+      "っぽい"
+     ]
+    }
+   },
+   {
+    "id": "N3-g35",
+    "pattern": "〜ながら",
+    "structure": "Vます ＋ ながら",
+    "meaning": "vừa ~ vừa ~",
+    "example": "音楽を聞きながら勉強する。",
+    "exampleVi": "Vừa nghe nhạc vừa học.",
+    "quiz": {
+     "stem": "テレビを見（　）ご飯を食べる。",
+     "options": [
+      "ながら",
+      "ついでに",
+      "うちに",
+      "まま"
+     ]
+    }
+   },
+   {
+    "id": "N3-g36",
+    "pattern": "〜ついでに",
+    "structure": "Vる/Vた/Nの ＋ ついでに",
+    "meaning": "nhân tiện ~",
+    "example": "買い物のついでに銀行に寄った。",
+    "exampleVi": "Nhân tiện đi chợ ghé ngân hàng.",
+    "quiz": {
+     "stem": "散歩の（　）、手紙を出してきた。",
+     "options": [
+      "ついでに",
+      "ながら",
+      "うちに",
+      "とたん"
+     ]
+    }
+   },
+   {
+    "id": "N3-g37",
+    "pattern": "〜まま",
+    "structure": "Vた/Vない/Nの ＋ まま",
+    "meaning": "giữ nguyên trạng thái",
+    "example": "靴を履いたまま家に入らないで。",
+    "exampleVi": "Đừng đi nguyên giày vào nhà.",
+    "quiz": {
+     "stem": "電気をつけた（　）寝てしまった。",
+     "options": [
+      "まま",
+      "ながら",
+      "うちに",
+      "ばかり"
+     ]
+    }
+   },
+   {
+    "id": "N3-g38",
+    "pattern": "〜っぱなし",
+    "structure": "Vます ＋ っぱなし",
+    "meaning": "để nguyên (không xử lý)",
+    "example": "水を出しっぱなしにしないで。",
+    "exampleVi": "Đừng để nước chảy hoài.",
+    "quiz": {
+     "stem": "窓を開け（　）で出かけてしまった。",
+     "options": [
+      "っぱなし",
+      "ながら",
+      "ついで",
+      "がち"
+     ]
+    }
+   },
+   {
+    "id": "N3-g39",
+    "pattern": "〜たびに",
+    "structure": "Vる/Nの ＋ たびに",
+    "meaning": "mỗi lần ~",
+    "example": "この歌を聞くたびに故郷を思い出す。",
+    "exampleVi": "Mỗi lần nghe bài này lại nhớ quê.",
+    "quiz": {
+     "stem": "旅行の（　）、お土産を買う。",
+     "options": [
+      "たびに",
+      "うちに",
+      "ついでに",
+      "とおりに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g40",
+    "pattern": "〜とおり(に)",
+    "structure": "Vる/Vた/Nの ＋ とおり",
+    "meaning": "đúng như ~",
+    "example": "説明書のとおりに組み立てた。",
+    "exampleVi": "Lắp ráp đúng như sách hướng dẫn.",
+    "quiz": {
+     "stem": "先生が言った（　）にやってみた。",
+     "options": [
+      "とおり",
+      "ほど",
+      "まま",
+      "うち"
+     ]
+    }
+   },
+   {
+    "id": "N3-g41",
+    "pattern": "〜によって",
+    "structure": "N ＋ によって",
+    "meaning": "tùy theo; bởi; bằng",
+    "example": "国によって習慣が違う。",
+    "exampleVi": "Tùy nước mà phong tục khác nhau.",
+    "quiz": {
+     "stem": "この小説は有名な作家（　）書かれた。",
+     "options": [
+      "によって",
+      "について",
+      "にとって",
+      "に対して"
+     ]
+    }
+   },
+   {
+    "id": "N3-g42",
+    "pattern": "〜について",
+    "structure": "N ＋ について",
+    "meaning": "về ~",
+    "example": "日本の文化について調べる。",
+    "exampleVi": "Tìm hiểu về văn hóa Nhật.",
+    "quiz": {
+     "stem": "環境問題（　）レポートを書く。",
+     "options": [
+      "について",
+      "にとって",
+      "によって",
+      "に比べて"
+     ]
+    }
+   },
+   {
+    "id": "N3-g43",
+    "pattern": "〜にとって",
+    "structure": "N ＋ にとって",
+    "meaning": "đối với ~ (lập trường)",
+    "example": "私にとって家族が一番大切だ。",
+    "exampleVi": "Đối với tôi gia đình là quan trọng nhất.",
+    "quiz": {
+     "stem": "この写真は私（　）宝物だ。",
+     "options": [
+      "にとって",
+      "に対して",
+      "について",
+      "によって"
+     ]
+    }
+   },
+   {
+    "id": "N3-g44",
+    "pattern": "〜に対して",
+    "structure": "N ＋ に対して",
+    "meaning": "đối với; trái lại",
+    "example": "お客様に対して失礼な態度をとるな。",
+    "exampleVi": "Đừng có thái độ thất lễ với khách.",
+    "quiz": {
+     "stem": "兄は活発なの（　）、弟はおとなしい。",
+     "options": [
+      "に対して",
+      "にとって",
+      "について",
+      "によって"
+     ]
+    }
+   },
+   {
+    "id": "N3-g45",
+    "pattern": "〜に比べて",
+    "structure": "N ＋ に比べて",
+    "meaning": "so với ~",
+    "example": "去年に比べて今年は雪が多い。",
+    "exampleVi": "So với năm ngoái năm nay tuyết nhiều.",
+    "quiz": {
+     "stem": "東京（　）、大阪は物価が安い。",
+     "options": [
+      "に比べて",
+      "に対して",
+      "によって",
+      "について"
+     ]
+    }
+   },
+   {
+    "id": "N3-g46",
+    "pattern": "〜にしては",
+    "structure": "普通形/N ＋ にしては",
+    "meaning": "so với ~ thì (trái kỳ vọng)",
+    "example": "初めてにしては上手だね。",
+    "exampleVi": "So với lần đầu thì giỏi đấy.",
+    "quiz": {
+     "stem": "十二月（　）暖かい日だ。",
+     "options": [
+      "にしては",
+      "にとって",
+      "として",
+      "につれて"
+     ]
+    }
+   },
+   {
+    "id": "N3-g47",
+    "pattern": "〜として",
+    "structure": "N ＋ として",
+    "meaning": "với tư cách ~",
+    "example": "留学生として日本に来た。",
+    "exampleVi": "Đến Nhật với tư cách du học sinh.",
+    "quiz": {
+     "stem": "彼は通訳（　）働いている。",
+     "options": [
+      "として",
+      "にとって",
+      "にしては",
+      "について"
+     ]
+    }
+   },
+   {
+    "id": "N3-g48",
+    "pattern": "〜につれて",
+    "structure": "Vる/N ＋ につれて",
+    "meaning": "cùng với ~ (thay đổi theo)",
+    "example": "年をとるにつれて体力が落ちる。",
+    "exampleVi": "Càng có tuổi thể lực càng giảm.",
+    "quiz": {
+     "stem": "時間がたつ（　）、悲しみも薄れた。",
+     "options": [
+      "につれて",
+      "に対して",
+      "によって",
+      "として"
+     ]
+    }
+   },
+   {
+    "id": "N3-g49",
+    "pattern": "〜とともに",
+    "structure": "Vる/N ＋ とともに",
+    "meaning": "cùng với ~",
+    "example": "家族とともに暮らす。",
+    "exampleVi": "Sống cùng gia đình.",
+    "quiz": {
+     "stem": "経済の発展（　）、生活も便利になった。",
+     "options": [
+      "とともに",
+      "にとって",
+      "として",
+      "に対して"
+     ]
+    }
+   },
+   {
+    "id": "N3-g50",
+    "pattern": "〜をはじめ",
+    "structure": "N ＋ をはじめ",
+    "meaning": "tiêu biểu là ~, trước hết là ~",
+    "example": "東京をはじめ、大都市は家賃が高い。",
+    "exampleVi": "Tiêu biểu là Tokyo, các thành phố lớn đều tiền nhà đắt.",
+    "quiz": {
+     "stem": "校長先生（　）、多くの先生が参加した。",
+     "options": [
+      "をはじめ",
+      "をもとに",
+      "を中心に",
+      "をこめて"
+     ]
+    }
+   },
+   {
+    "id": "N3-g51",
+    "pattern": "〜を中心に",
+    "structure": "N ＋ を中心に",
+    "meaning": "lấy ~ làm trung tâm",
+    "example": "駅を中心に町が広がっている。",
+    "exampleVi": "Thị trấn mở rộng lấy nhà ga làm trung tâm.",
+    "quiz": {
+     "stem": "若者（　）人気がある。",
+     "options": [
+      "を中心に",
+      "をはじめ",
+      "をもとに",
+      "をこめて"
+     ]
+    }
+   },
+   {
+    "id": "N3-g52",
+    "pattern": "〜をもとに",
+    "structure": "N ＋ をもとに",
+    "meaning": "dựa trên ~",
+    "example": "実話をもとに映画を作った。",
+    "exampleVi": "Làm phim dựa trên chuyện có thật.",
+    "quiz": {
+     "stem": "アンケートの結果（　）報告書を書いた。",
+     "options": [
+      "をもとに",
+      "をこめて",
+      "を中心に",
+      "をはじめ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g53",
+    "pattern": "〜をこめて",
+    "structure": "N ＋ をこめて",
+    "meaning": "gửi gắm, chứa chan ~",
+    "example": "心をこめて手紙を書いた。",
+    "exampleVi": "Viết thư bằng cả tấm lòng.",
+    "quiz": {
+     "stem": "感謝の気持ち（　）花を贈った。",
+     "options": [
+      "をこめて",
+      "をもとに",
+      "をはじめ",
+      "を通じて"
+     ]
+    }
+   },
+   {
+    "id": "N3-g54",
+    "pattern": "〜を通じて／〜を通して",
+    "structure": "N ＋ を通じて",
+    "meaning": "thông qua; suốt ~",
+    "example": "友人を通じて彼と知り合った。",
+    "exampleVi": "Quen anh ấy thông qua bạn.",
+    "quiz": {
+     "stem": "インターネット（　）世界中の人とつながる。",
+     "options": [
+      "を通じて",
+      "をこめて",
+      "をもとに",
+      "をはじめ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g55",
+    "pattern": "〜たとたん",
+    "structure": "Vた ＋ とたん",
+    "meaning": "vừa ~ thì",
+    "example": "家を出たとたん、雨が降り出した。",
+    "exampleVi": "Vừa ra khỏi nhà thì trời mưa.",
+    "quiz": {
+     "stem": "ベッドに入った（　）、眠ってしまった。",
+     "options": [
+      "とたん",
+      "ばかり",
+      "うち",
+      "まま"
+     ]
+    }
+   },
+   {
+    "id": "N3-g56",
+    "pattern": "〜てからでないと",
+    "structure": "Vて ＋ からでないと",
+    "meaning": "nếu chưa ~ thì không thể",
+    "example": "親と相談してからでないと決められない。",
+    "exampleVi": "Chưa bàn với bố mẹ thì không quyết được.",
+    "quiz": {
+     "stem": "料金を払って（　）、入場できません。",
+     "options": [
+      "からでないと",
+      "からこそ",
+      "からには",
+      "からといって"
+     ]
+    }
+   },
+   {
+    "id": "N3-g57",
+    "pattern": "〜からといって",
+    "structure": "普通形 ＋ からといって",
+    "meaning": "không phải cứ vì ~ mà",
+    "example": "高いからといって良いとは限らない。",
+    "exampleVi": "Không phải cứ đắt là tốt.",
+    "quiz": {
+     "stem": "日本人だ（　）、敬語が完璧なわけではない。",
+     "options": [
+      "からといって",
+      "からこそ",
+      "からには",
+      "からでないと"
+     ]
+    }
+   },
+   {
+    "id": "N3-g58",
+    "pattern": "〜とは限らない",
+    "structure": "普通形 ＋ とは限らない",
+    "meaning": "chưa chắc đã ~",
+    "example": "有名な店がおいしいとは限らない。",
+    "exampleVi": "Quán nổi tiếng chưa chắc đã ngon.",
+    "quiz": {
+     "stem": "高い薬がよく効く（　）。",
+     "options": [
+      "とは限らない",
+      "に違いない",
+      "わけだ",
+      "はずだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g59",
+    "pattern": "〜に違いない",
+    "structure": "普通形 ＋ に違いない",
+    "meaning": "chắc chắn là ~",
+    "example": "あの人は犯人に違いない。",
+    "exampleVi": "Người đó chắc chắn là thủ phạm.",
+    "quiz": {
+     "stem": "電気がついているから、彼は家にいる（　）。",
+     "options": [
+      "に違いない",
+      "とは限らない",
+      "わけがない",
+      "ことはない"
+     ]
+    }
+   },
+   {
+    "id": "N3-g60",
+    "pattern": "〜かもしれない",
+    "structure": "普通形 ＋ かもしれない",
+    "meaning": "có lẽ ~",
+    "example": "明日は雨が降るかもしれない。",
+    "exampleVi": "Có lẽ mai trời mưa.",
+    "quiz": {
+     "stem": "もしかしたら、彼は来ない（　）。",
+     "options": [
+      "かもしれない",
+      "に違いない",
+      "わけだ",
+      "べきだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g61",
+    "pattern": "〜ことだ",
+    "structure": "Vる/Vない ＋ ことだ",
+    "meaning": "nên ~ (lời khuyên)",
+    "example": "合格したければ、毎日勉強することだ。",
+    "exampleVi": "Muốn đỗ thì nên học mỗi ngày.",
+    "quiz": {
+     "stem": "風邪を治したいなら、よく寝る（　）。",
+     "options": [
+      "ことだ",
+      "ものだ",
+      "わけだ",
+      "はずだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g62",
+    "pattern": "〜ものだ",
+    "structure": "Vる/Vた ＋ ものだ",
+    "meaning": "lẽ thường; hồi đó hay ~",
+    "example": "子どものころはよく川で遊んだものだ。",
+    "exampleVi": "Hồi bé tôi hay chơi ở sông.",
+    "quiz": {
+     "stem": "人の話は最後まで聞く（　）。",
+     "options": [
+      "ものだ",
+      "ことだ",
+      "わけだ",
+      "はずだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g63",
+    "pattern": "〜ものの",
+    "structure": "普通形 ＋ ものの",
+    "meaning": "mặc dù ~ nhưng",
+    "example": "買ったものの、一度も使っていない。",
+    "exampleVi": "Mua rồi nhưng chưa dùng lần nào.",
+    "quiz": {
+     "stem": "免許は取った（　）、運転に自信がない。",
+     "options": [
+      "ものの",
+      "ものだ",
+      "ものか",
+      "ことに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g64",
+    "pattern": "〜くせに",
+    "structure": "普通形/Nの ＋ くせに",
+    "meaning": "thế mà, vậy mà (trách móc)",
+    "example": "知っているくせに教えてくれない。",
+    "exampleVi": "Biết mà chẳng chịu chỉ.",
+    "quiz": {
+     "stem": "自分ではできない（　）、文句ばかり言う。",
+     "options": [
+      "くせに",
+      "ものの",
+      "おかげで",
+      "ために"
+     ]
+    }
+   },
+   {
+    "id": "N3-g65",
+    "pattern": "〜のに",
+    "structure": "普通形 ＋ のに",
+    "meaning": "vậy mà; để",
+    "example": "せっかく作ったのに、誰も食べない。",
+    "exampleVi": "Mất công nấu vậy mà chẳng ai ăn.",
+    "quiz": {
+     "stem": "何度も言った（　）、まだわからないの？",
+     "options": [
+      "のに",
+      "ので",
+      "から",
+      "ため"
+     ]
+    }
+   },
+   {
+    "id": "N3-g66",
+    "pattern": "〜ように言う",
+    "structure": "Vる/Vない ＋ ように言う",
+    "meaning": "bảo (ai) làm/không làm ~",
+    "example": "医者にお酒を飲まないように言われた。",
+    "exampleVi": "Bị bác sĩ dặn không uống rượu.",
+    "quiz": {
+     "stem": "先生に宿題を出す（　）言われた。",
+     "options": [
+      "ように",
+      "ことに",
+      "ために",
+      "ほどに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g67",
+    "pattern": "〜させてください",
+    "structure": "Vさせて ＋ ください",
+    "meaning": "xin cho phép tôi ~",
+    "example": "今日は早く帰らせてください。",
+    "exampleVi": "Hôm nay cho phép tôi về sớm.",
+    "quiz": {
+     "stem": "その仕事、ぜひ私に（　）ください。",
+     "options": [
+      "やらせて",
+      "やらされて",
+      "やられて",
+      "やって"
+     ]
+    }
+   },
+   {
+    "id": "N3-g68",
+    "pattern": "〜てもらいたい",
+    "structure": "Vて ＋ もらいたい／ほしい",
+    "meaning": "muốn (ai) làm ~ cho mình",
+    "example": "もう少し静かにしてもらいたい。",
+    "exampleVi": "Mong anh trật tự hơn một chút.",
+    "quiz": {
+     "stem": "このことは誰にも言わないで（　）。",
+     "options": [
+      "ほしい",
+      "あげたい",
+      "くれたい",
+      "やりたい"
+     ]
+    }
+   },
+   {
+    "id": "N3-g69",
+    "pattern": "〜ことから",
+    "structure": "普通形 ＋ ことから",
+    "meaning": "từ việc ~ (căn cứ, nguồn gốc)",
+    "example": "富士山が見えることから、この町は富士見町と呼ばれる。",
+    "exampleVi": "Vì nhìn thấy núi Phú Sĩ nên thị trấn được gọi là Fujimi.",
+    "quiz": {
+     "stem": "形が似ている（　）、この名前がついた。",
+     "options": [
+      "ことから",
+      "ことに",
+      "ものの",
+      "ことだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g70",
+    "pattern": "〜ことに",
+    "structure": "Aい/Naな/Vた ＋ ことに",
+    "meaning": "thật là ~ (cảm xúc)",
+    "example": "残念なことに、試合は中止になった。",
+    "exampleVi": "Thật đáng tiếc, trận đấu bị hủy.",
+    "quiz": {
+     "stem": "うれしい（　）、第一志望に合格した。",
+     "options": [
+      "ことに",
+      "ことから",
+      "ものの",
+      "くせに"
+     ]
+    }
+   },
+   {
+    "id": "N3-g71",
+    "pattern": "〜に関して",
+    "structure": "N ＋ に関して",
+    "meaning": "liên quan đến ~",
+    "example": "この件に関して質問はありますか。",
+    "exampleVi": "Có câu hỏi nào liên quan vấn đề này không?",
+    "quiz": {
+     "stem": "事故の原因（　）、調査が行われている。",
+     "options": [
+      "に関して",
+      "にとって",
+      "に比べて",
+      "として"
+     ]
+    }
+   },
+   {
+    "id": "N3-g72",
+    "pattern": "〜にかわって",
+    "structure": "N ＋ にかわって",
+    "meaning": "thay cho ~",
+    "example": "社長にかわって部長が挨拶した。",
+    "exampleVi": "Trưởng phòng phát biểu thay giám đốc.",
+    "quiz": {
+     "stem": "病気の母（　）、私が料理を作った。",
+     "options": [
+      "にかわって",
+      "にとって",
+      "に対して",
+      "について"
+     ]
+    }
+   },
+   {
+    "id": "N3-g73",
+    "pattern": "〜一方だ",
+    "structure": "Vる ＋ 一方だ",
+    "meaning": "ngày càng ~ (một chiều)",
+    "example": "物価は上がる一方だ。",
+    "exampleVi": "Giá cả cứ tăng mãi.",
+    "quiz": {
+     "stem": "この町の人口は減る（　）だ。",
+     "options": [
+      "一方",
+      "ばかり",
+      "ところ",
+      "まま"
+     ]
+    }
+   },
+   {
+    "id": "N3-g74",
+    "pattern": "〜おそれがある",
+    "structure": "Vる/Nの ＋ おそれがある",
+    "meaning": "có nguy cơ ~",
+    "example": "台風が上陸するおそれがある。",
+    "exampleVi": "Có nguy cơ bão đổ bộ.",
+    "quiz": {
+     "stem": "このままでは、川があふれる（　）。",
+     "options": [
+      "おそれがある",
+      "はずがない",
+      "ことはない",
+      "わけだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g75",
+    "pattern": "〜わりに",
+    "structure": "普通形/Nの ＋ わりに",
+    "meaning": "so với ~ thì (không tương xứng)",
+    "example": "この店は値段のわりにおいしい。",
+    "exampleVi": "Quán này ngon so với giá.",
+    "quiz": {
+     "stem": "彼は年の（　）若く見える。",
+     "options": [
+      "わりに",
+      "せいで",
       "くせに",
       "ために"
+     ]
+    }
+   },
+   {
+    "id": "N3-g76",
+    "pattern": "〜てしかたがない",
+    "structure": "Vて/Aくて ＋ しかたがない",
+    "meaning": "~ không chịu nổi",
+    "example": "試験の結果が気になってしかたがない。",
+    "exampleVi": "Lo về kết quả thi không chịu nổi.",
+    "quiz": {
+     "stem": "一人暮らしは寂しくて（　）。",
+     "options": [
+      "しかたがない",
+      "はずがない",
+      "ことはない",
+      "わけがない"
+     ]
+    }
+   },
+   {
+    "id": "N3-g77",
+    "pattern": "〜てたまらない",
+    "structure": "Vて/Aくて ＋ たまらない",
+    "meaning": "~ không chịu được",
+    "example": "暑くてたまらない。",
+    "exampleVi": "Nóng không chịu nổi.",
+    "quiz": {
+     "stem": "国の家族に会いたくて（　）。",
+     "options": [
+      "たまらない",
+      "ならない",
+      "いけない",
+      "いられない"
+     ]
+    }
+   },
+   {
+    "id": "N3-g78",
+    "pattern": "〜ずに",
+    "structure": "Vない(bỏ ない) ＋ ずに",
+    "meaning": "mà không ~",
+    "example": "朝ご飯を食べずに学校へ行った。",
+    "exampleVi": "Đi học mà không ăn sáng.",
+    "quiz": {
+     "stem": "辞書を使わ（　）この文章を読んだ。",
+     "options": [
+      "ずに",
+      "なくて",
+      "ないで",
+      "ないと"
+     ]
+    }
+   },
+   {
+    "id": "N3-g79",
+    "pattern": "〜ないで済む",
+    "structure": "Vない ＋ で済む",
+    "meaning": "không cần ~ cũng xong",
+    "example": "友達が貸してくれたので、買わないで済んだ。",
+    "exampleVi": "Bạn cho mượn nên không cần mua.",
+    "quiz": {
+     "stem": "早く気づいたので、大きな問題にならない（　）。",
+     "options": [
+      "で済んだ",
+      "ではいけない",
+      "でもいい",
+      "ようにした"
+     ]
+    }
+   },
+   {
+    "id": "N3-g80",
+    "pattern": "〜ようとする",
+    "structure": "Vよう ＋ とする",
+    "meaning": "định ~, cố ~",
+    "example": "出かけようとしたら、雨が降ってきた。",
+    "exampleVi": "Định ra ngoài thì trời mưa.",
+    "quiz": {
+     "stem": "寝（　）としたとき、電話が鳴った。",
+     "options": [
+      "よう",
+      "ため",
+      "まま",
+      "そう"
+     ]
+    }
+   },
+   {
+    "id": "N3-g81",
+    "pattern": "〜つもりで",
+    "structure": "Vた/Vる ＋ つもりで",
+    "meaning": "coi như ~, với ý định ~",
+    "example": "旅行したつもりで貯金する。",
+    "exampleVi": "Coi như đã đi du lịch để để dành tiền.",
+    "quiz": {
+     "stem": "死んだ（　）頑張る。",
+     "options": [
+      "つもりで",
+      "ように",
+      "ために",
+      "はずで"
+     ]
+    }
+   },
+   {
+    "id": "N3-g82",
+    "pattern": "〜たらいい／〜ばいい",
+    "structure": "Vたら ＋ いい",
+    "meaning": "nên làm ~ thì tốt",
+    "example": "どうしたらいいですか。",
+    "exampleVi": "Tôi nên làm thế nào?",
+    "quiz": {
+     "stem": "わからないときは、先生に聞け（　）。",
+     "options": [
+      "ばいい",
+      "てもいい",
+      "たらだめ",
+      "ならない"
+     ]
+    }
+   },
+   {
+    "id": "N3-g83",
+    "pattern": "〜ば〜のに",
+    "structure": "Vば ＋ 〜のに",
+    "meaning": "giá mà ~ (tiếc nuối)",
+    "example": "もっと早く来ればよかったのに。",
+    "exampleVi": "Giá mà đến sớm hơn thì tốt.",
+    "quiz": {
+     "stem": "傘を持ってくれ（　）よかった。",
+     "options": [
+      "ば",
+      "と",
+      "たら",
+      "なら"
+     ]
+    }
+   },
+   {
+    "id": "N3-g84",
+    "pattern": "〜としたら／〜とすれば",
+    "structure": "普通形 ＋ としたら",
+    "meaning": "nếu giả sử ~",
+    "example": "宝くじが当たったとしたら、何をしますか。",
+    "exampleVi": "Giả sử trúng xổ số thì bạn làm gì?",
+    "quiz": {
+     "stem": "もし生まれ変われる（　）、鳥になりたい。",
+     "options": [
+      "としたら",
+      "としても",
+      "として",
+      "とすると"
+     ]
+    }
+   },
+   {
+    "id": "N3-g85",
+    "pattern": "〜ても／〜たとえ〜ても",
+    "structure": "たとえ ＋ Vて ＋ も",
+    "meaning": "cho dù ~ cũng",
+    "example": "たとえ反対されても、留学する。",
+    "exampleVi": "Dù bị phản đối tôi vẫn đi du học.",
+    "quiz": {
+     "stem": "（　）雨が降っても、試合は行う。",
+     "options": [
+      "たとえ",
+      "もし",
+      "もしも",
+      "いくら"
+     ]
+    }
+   },
+   {
+    "id": "N3-g86",
+    "pattern": "〜さえ〜ば",
+    "structure": "Nさえ ＋ Vば",
+    "meaning": "chỉ cần ~ là",
+    "example": "時間さえあれば、旅行に行きたい。",
+    "exampleVi": "Chỉ cần có thời gian là muốn đi du lịch.",
+    "quiz": {
+     "stem": "この薬を飲み（　）すれば、治りますよ。",
+     "options": [
+      "さえ",
+      "すら",
+      "だけ",
+      "こそ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g87",
+    "pattern": "〜こそ",
+    "structure": "N ＋ こそ",
+    "meaning": "chính ~",
+    "example": "今年こそ合格したい。",
+    "exampleVi": "Chính năm nay phải đỗ.",
+    "quiz": {
+     "stem": "こちら（　）よろしくお願いします。",
+     "options": [
+      "こそ",
+      "さえ",
+      "だけ",
+      "しか"
+     ]
+    }
+   },
+   {
+    "id": "N3-g88",
+    "pattern": "〜なんか／〜なんて",
+    "structure": "N ＋ なんか",
+    "meaning": "như là ~ (coi nhẹ)",
+    "example": "お化けなんかいるわけがない。",
+    "exampleVi": "Ma quỷ gì đâu mà có.",
+    "quiz": {
+     "stem": "あんな人の言うこと（　）信じない。",
+     "options": [
+      "なんか",
+      "こそ",
+      "さえ",
+      "だけ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g89",
+    "pattern": "〜向け",
+    "structure": "N ＋ 向け",
+    "meaning": "dành cho ~",
+    "example": "子ども向けの本。",
+    "exampleVi": "Sách dành cho trẻ em.",
+    "quiz": {
+     "stem": "これは外国人（　）の日本語教材だ。",
+     "options": [
+      "向け",
+      "向き",
+      "用意",
+      "向かい"
+     ]
+    }
+   },
+   {
+    "id": "N3-g90",
+    "pattern": "〜向き",
+    "structure": "N ＋ 向き",
+    "meaning": "phù hợp với ~",
+    "example": "この料理は初心者向きだ。",
+    "exampleVi": "Món này hợp với người mới.",
+    "quiz": {
+     "stem": "この服は夏（　）だ。",
+     "options": [
+      "向き",
+      "向け",
+      "だらけ",
+      "がち"
+     ]
+    }
+   },
+   {
+    "id": "N3-g91",
+    "pattern": "〜っけ",
+    "structure": "普通形 ＋ っけ",
+    "meaning": "nhỉ (hỏi lại điều quên)",
+    "example": "会議は何時からだっけ？",
+    "exampleVi": "Họp từ mấy giờ nhỉ?",
+    "quiz": {
+     "stem": "あの人の名前、何だった（　）？",
+     "options": [
+      "っけ",
+      "っぽい",
+      "って",
+      "こそ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g92",
+    "pattern": "〜って",
+    "structure": "普通形/N ＋ って",
+    "meaning": "nghe nói; cái gọi là",
+    "example": "明日は休みだって。",
+    "exampleVi": "Nghe nói mai nghỉ.",
+    "quiz": {
+     "stem": "田中さん、来られない（　）。",
+     "options": [
+      "って",
+      "っけ",
+      "っぽい",
+      "なんか"
      ]
     }
    }
@@ -11821,125 +14756,2729 @@
   "kanji": [
    {
     "id": "N2-k0",
-    "char": "把",
-    "hanViet": "BẢ",
-    "on": "ハ",
+    "char": "域",
+    "hanViet": "VỰC",
+    "on": "イキ",
     "kun": "—",
-    "meaning": "nắm, cầm",
-    "words": "把握"
+    "meaning": "khu vực",
+    "words": "地域・領域"
    },
    {
     "id": "N2-k1",
-    "char": "妥",
-    "hanViet": "THỎA",
-    "on": "ダ",
-    "kun": "—",
-    "meaning": "thỏa đáng",
-    "words": "妥協・妥当"
+    "char": "境",
+    "hanViet": "CẢNH",
+    "on": "キョウ",
+    "kun": "さかい",
+    "meaning": "biên giới",
+    "words": "環境・国境・境"
    },
    {
     "id": "N2-k2",
-    "char": "措",
-    "hanViet": "THỐ",
-    "on": "ソ",
+    "char": "環",
+    "hanViet": "HOÀN",
+    "on": "カン",
     "kun": "—",
-    "meaning": "đặt, xử lý",
-    "words": "措置"
+    "meaning": "vòng; môi trường",
+    "words": "環境・循環"
    },
    {
     "id": "N2-k3",
-    "char": "著",
-    "hanViet": "TRỨ",
-    "on": "チョ",
-    "kun": "あらわ-す・いちじる-しい",
-    "meaning": "nổi bật, sáng tác",
-    "words": "著しい・著者"
+    "char": "獲",
+    "hanViet": "HOẠCH",
+    "on": "カク",
+    "kun": "え(る)",
+    "meaning": "thu được",
+    "words": "獲得・漁獲"
    },
    {
     "id": "N2-k4",
-    "char": "怠",
-    "hanViet": "ĐÃI",
-    "on": "タイ",
-    "kun": "おこた-る・なま-ける",
-    "meaning": "lười, lơ là",
-    "words": "怠る・怠慢"
+    "char": "績",
+    "hanViet": "TÍCH",
+    "on": "セキ",
+    "kun": "—",
+    "meaning": "thành tích",
+    "words": "成績・業績"
    },
    {
     "id": "N2-k5",
-    "char": "依",
-    "hanViet": "Y",
-    "on": "イ・エ",
+    "char": "般",
+    "hanViet": "BAN",
+    "on": "ハン",
     "kun": "—",
-    "meaning": "dựa vào",
-    "words": "依頼・依存"
+    "meaning": "thông thường",
+    "words": "一般"
+   },
+   {
+    "id": "N2-k6",
+    "char": "総",
+    "hanViet": "TỔNG",
+    "on": "ソウ",
+    "kun": "—",
+    "meaning": "tổng",
+    "words": "総合・総理"
+   },
+   {
+    "id": "N2-k7",
+    "char": "略",
+    "hanViet": "LƯỢC",
+    "on": "リャク",
+    "kun": "—",
+    "meaning": "lược",
+    "words": "省略・戦略"
+   },
+   {
+    "id": "N2-k8",
+    "char": "策",
+    "hanViet": "SÁCH",
+    "on": "サク",
+    "kun": "—",
+    "meaning": "sách lược",
+    "words": "政策・対策"
+   },
+   {
+    "id": "N2-k9",
+    "char": "示",
+    "hanViet": "THỊ",
+    "on": "ジ・シ",
+    "kun": "しめ(す)",
+    "meaning": "chỉ ra",
+    "words": "指示・表示・示す"
+   },
+   {
+    "id": "N2-k10",
+    "char": "導",
+    "hanViet": "ĐẠO",
+    "on": "ドウ",
+    "kun": "みちび(く)",
+    "meaning": "dẫn dắt",
+    "words": "指導・導入・導く"
+   },
+   {
+    "id": "N2-k11",
+    "char": "準",
+    "hanViet": "CHUẨN",
+    "on": "ジュン",
+    "kun": "—",
+    "meaning": "chuẩn",
+    "words": "基準・準備・水準"
+   },
+   {
+    "id": "N2-k12",
+    "char": "基",
+    "hanViet": "CƠ",
+    "on": "キ",
+    "kun": "もと",
+    "meaning": "nền tảng",
+    "words": "基準・基本・基礎"
+   },
+   {
+    "id": "N2-k13",
+    "char": "礎",
+    "hanViet": "SỞ",
+    "on": "ソ",
+    "kun": "いしずえ",
+    "meaning": "nền móng",
+    "words": "基礎"
+   },
+   {
+    "id": "N2-k14",
+    "char": "築",
+    "hanViet": "TRÚC",
+    "on": "チク",
+    "kun": "きず(く)",
+    "meaning": "xây",
+    "words": "建築・築く"
+   },
+   {
+    "id": "N2-k15",
+    "char": "構",
+    "hanViet": "CẤU",
+    "on": "コウ",
+    "kun": "かま(える)",
+    "meaning": "cấu trúc",
+    "words": "構造・結構・構成"
+   },
+   {
+    "id": "N2-k16",
+    "char": "造",
+    "hanViet": "TẠO",
+    "on": "ゾウ",
+    "kun": "つく(る)",
+    "meaning": "chế tạo",
+    "words": "構造・製造"
+   },
+   {
+    "id": "N2-k17",
+    "char": "組",
+    "hanViet": "TỔ",
+    "on": "ソ",
+    "kun": "く(む)・くみ",
+    "meaning": "tổ chức; nhóm",
+    "words": "組織・番組・組む"
+   },
+   {
+    "id": "N2-k18",
+    "char": "織",
+    "hanViet": "CHỨC",
+    "on": "ショク・シキ",
+    "kun": "お(る)",
+    "meaning": "dệt; tổ chức",
+    "words": "組織・織物"
+   },
+   {
+    "id": "N2-k19",
+    "char": "制",
+    "hanViet": "CHẾ",
+    "on": "セイ",
+    "kun": "—",
+    "meaning": "chế độ",
+    "words": "制度・制限・体制"
+   },
+   {
+    "id": "N2-k20",
+    "char": "限",
+    "hanViet": "HẠN",
+    "on": "ゲン",
+    "kun": "かぎ(る)",
+    "meaning": "giới hạn",
+    "words": "制限・限界・限る"
+   },
+   {
+    "id": "N2-k21",
+    "char": "界",
+    "hanViet": "GIỚI",
+    "on": "カイ",
+    "kun": "—",
+    "meaning": "giới",
+    "words": "世界・限界・業界"
+   },
+   {
+    "id": "N2-k22",
+    "char": "規",
+    "hanViet": "QUY",
+    "on": "キ",
+    "kun": "—",
+    "meaning": "quy tắc",
+    "words": "規則・規模・規制"
+   },
+   {
+    "id": "N2-k23",
+    "char": "則",
+    "hanViet": "TẮC",
+    "on": "ソク",
+    "kun": "—",
+    "meaning": "quy tắc",
+    "words": "規則・原則"
+   },
+   {
+    "id": "N2-k24",
+    "char": "律",
+    "hanViet": "LUẬT",
+    "on": "リツ",
+    "kun": "—",
+    "meaning": "luật",
+    "words": "法律・規律"
+   },
+   {
+    "id": "N2-k25",
+    "char": "法",
+    "hanViet": "PHÁP",
+    "on": "ホウ",
+    "kun": "—",
+    "meaning": "phép, luật",
+    "words": "法律・方法"
+   },
+   {
+    "id": "N2-k26",
+    "char": "罪",
+    "hanViet": "TỘI",
+    "on": "ザイ",
+    "kun": "つみ",
+    "meaning": "tội",
+    "words": "犯罪・罪"
+   },
+   {
+    "id": "N2-k27",
+    "char": "犯",
+    "hanViet": "PHẠM",
+    "on": "ハン",
+    "kun": "おか(す)",
+    "meaning": "phạm",
+    "words": "犯罪・犯人"
+   },
+   {
+    "id": "N2-k28",
+    "char": "罰",
+    "hanViet": "PHẠT",
+    "on": "バツ",
+    "kun": "—",
+    "meaning": "phạt",
+    "words": "罰金・処罰"
+   },
+   {
+    "id": "N2-k29",
+    "char": "訴",
+    "hanViet": "TỐ",
+    "on": "ソ",
+    "kun": "うった(える)",
+    "meaning": "kiện",
+    "words": "訴える・訴訟"
+   },
+   {
+    "id": "N2-k30",
+    "char": "裁",
+    "hanViet": "TÀI",
+    "on": "サイ",
+    "kun": "さば(く)",
+    "meaning": "xét xử; cắt",
+    "words": "裁判・裁く"
+   },
+   {
+    "id": "N2-k31",
+    "char": "判",
+    "hanViet": "PHÁN",
+    "on": "ハン",
+    "kun": "—",
+    "meaning": "phán xét",
+    "words": "裁判・判断"
+   },
+   {
+    "id": "N2-k32",
+    "char": "証",
+    "hanViet": "CHỨNG",
+    "on": "ショウ",
+    "kun": "—",
+    "meaning": "chứng cứ",
+    "words": "証拠・証明・保証"
+   },
+   {
+    "id": "N2-k33",
+    "char": "拠",
+    "hanViet": "CỨ",
+    "on": "キョ・コ",
+    "kun": "—",
+    "meaning": "căn cứ",
+    "words": "証拠・根拠"
+   },
+   {
+    "id": "N2-k34",
+    "char": "援",
+    "hanViet": "VIỆN",
+    "on": "エン",
+    "kun": "—",
+    "meaning": "cứu viện",
+    "words": "応援・支援"
+   },
+   {
+    "id": "N2-k35",
+    "char": "護",
+    "hanViet": "HỘ",
+    "on": "ゴ",
+    "kun": "—",
+    "meaning": "bảo hộ",
+    "words": "看護・保護・介護"
+   },
+   {
+    "id": "N2-k36",
+    "char": "介",
+    "hanViet": "GIỚI",
+    "on": "カイ",
+    "kun": "—",
+    "meaning": "trung gian",
+    "words": "紹介・介護"
+   },
+   {
+    "id": "N2-k37",
+    "char": "看",
+    "hanViet": "KHÁN",
+    "on": "カン",
+    "kun": "—",
+    "meaning": "trông nom",
+    "words": "看護・看板"
+   },
+   {
+    "id": "N2-k38",
+    "char": "患",
+    "hanViet": "HOẠN",
+    "on": "カン",
+    "kun": "わずら(う)",
+    "meaning": "bệnh",
+    "words": "患者"
+   },
+   {
+    "id": "N2-k39",
+    "char": "療",
+    "hanViet": "LIỆU",
+    "on": "リョウ",
+    "kun": "—",
+    "meaning": "chữa trị",
+    "words": "治療・医療"
+   },
+   {
+    "id": "N2-k40",
+    "char": "血",
+    "hanViet": "HUYẾT",
+    "on": "ケツ",
+    "kun": "ち",
+    "meaning": "máu",
+    "words": "血液・血"
+   },
+   {
+    "id": "N2-k41",
+    "char": "液",
+    "hanViet": "DỊCH",
+    "on": "エキ",
+    "kun": "—",
+    "meaning": "chất lỏng",
+    "words": "血液・液体"
+   },
+   {
+    "id": "N2-k42",
+    "char": "胃",
+    "hanViet": "VỊ",
+    "on": "イ",
+    "kun": "—",
+    "meaning": "dạ dày",
+    "words": "胃"
+   },
+   {
+    "id": "N2-k43",
+    "char": "臓",
+    "hanViet": "TẠNG",
+    "on": "ゾウ",
+    "kun": "—",
+    "meaning": "nội tạng",
+    "words": "心臓・内臓"
+   },
+   {
+    "id": "N2-k44",
+    "char": "脳",
+    "hanViet": "NÃO",
+    "on": "ノウ",
+    "kun": "—",
+    "meaning": "não",
+    "words": "頭脳・脳"
+   },
+   {
+    "id": "N2-k45",
+    "char": "骨",
+    "hanViet": "CỐT",
+    "on": "コツ",
+    "kun": "ほね",
+    "meaning": "xương",
+    "words": "骨折・骨"
+   },
+   {
+    "id": "N2-k46",
+    "char": "筋",
+    "hanViet": "CÂN",
+    "on": "キン",
+    "kun": "すじ",
+    "meaning": "cơ; gân",
+    "words": "筋肉・筋"
+   },
+   {
+    "id": "N2-k47",
+    "char": "肉",
+    "hanViet": "NHỤC",
+    "on": "ニク",
+    "kun": "—",
+    "meaning": "thịt",
+    "words": "筋肉・牛肉"
+   },
+   {
+    "id": "N2-k48",
+    "char": "康",
+    "hanViet": "KHANG",
+    "on": "コウ",
+    "kun": "—",
+    "meaning": "khỏe mạnh",
+    "words": "健康"
+   },
+   {
+    "id": "N2-k49",
+    "char": "健",
+    "hanViet": "KIỆN",
+    "on": "ケン",
+    "kun": "すこ(やか)",
+    "meaning": "khỏe",
+    "words": "健康・健全"
+   },
+   {
+    "id": "N2-k50",
+    "char": "預",
+    "hanViet": "DỰ",
+    "on": "ヨ",
+    "kun": "あず(ける)",
+    "meaning": "gửi",
+    "words": "預金"
+   },
+   {
+    "id": "N2-k51",
+    "char": "貯",
+    "hanViet": "TRỮ",
+    "on": "チョ",
+    "kun": "—",
+    "meaning": "tích trữ",
+    "words": "貯金・貯蓄"
+   },
+   {
+    "id": "N2-k52",
+    "char": "蓄",
+    "hanViet": "SÚC",
+    "on": "チク",
+    "kun": "たくわ(える)",
+    "meaning": "tích lũy",
+    "words": "貯蓄・蓄える"
+   },
+   {
+    "id": "N2-k53",
+    "char": "貿",
+    "hanViet": "MẬU",
+    "on": "ボウ",
+    "kun": "—",
+    "meaning": "mậu dịch",
+    "words": "貿易"
+   },
+   {
+    "id": "N2-k54",
+    "char": "易",
+    "hanViet": "DỊCH",
+    "on": "エキ・イ",
+    "kun": "やさ(しい)",
+    "meaning": "trao đổi; dễ",
+    "words": "貿易・容易"
+   },
+   {
+    "id": "N2-k55",
+    "char": "輸",
+    "hanViet": "THÂU",
+    "on": "ユ",
+    "kun": "—",
+    "meaning": "vận chuyển",
+    "words": "輸入・輸出"
+   },
+   {
+    "id": "N2-k56",
+    "char": "株",
+    "hanViet": "CHU",
+    "on": "—",
+    "kun": "かぶ",
+    "meaning": "cổ phiếu; gốc cây",
+    "words": "株式・株"
+   },
+   {
+    "id": "N2-k57",
+    "char": "価",
+    "hanViet": "GIÁ",
+    "on": "カ",
+    "kun": "あたい",
+    "meaning": "giá trị",
+    "words": "物価・価値・価格"
+   },
+   {
+    "id": "N2-k58",
+    "char": "値",
+    "hanViet": "TRỊ",
+    "on": "チ",
+    "kun": "ね・あたい",
+    "meaning": "giá",
+    "words": "価値・値段"
+   },
+   {
+    "id": "N2-k59",
+    "char": "格",
+    "hanViet": "CÁCH",
+    "on": "カク",
+    "kun": "—",
+    "meaning": "cách; tư cách",
+    "words": "価格・合格・資格"
+   },
+   {
+    "id": "N2-k60",
+    "char": "損",
+    "hanViet": "TỔN",
+    "on": "ソン",
+    "kun": "そこ(なう)",
+    "meaning": "tổn thất",
+    "words": "損害・損"
+   },
+   {
+    "id": "N2-k61",
+    "char": "益",
+    "hanViet": "ÍCH",
+    "on": "エキ",
+    "kun": "—",
+    "meaning": "lợi ích",
+    "words": "利益・有益"
+   },
+   {
+    "id": "N2-k62",
+    "char": "利",
+    "hanViet": "LỢI",
+    "on": "リ",
+    "kun": "き(く)",
+    "meaning": "lợi",
+    "words": "利益・便利"
+   },
+   {
+    "id": "N2-k63",
+    "char": "権",
+    "hanViet": "QUYỀN",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "quyền",
+    "words": "権利・人権"
+   },
+   {
+    "id": "N2-k64",
+    "char": "義",
+    "hanViet": "NGHĨA",
+    "on": "ギ",
+    "kun": "—",
+    "meaning": "nghĩa",
+    "words": "義務・正義・意義"
+   },
+   {
+    "id": "N2-k65",
+    "char": "務",
+    "hanViet": "VỤ",
+    "on": "ム",
+    "kun": "つと(める)",
+    "meaning": "nhiệm vụ",
+    "words": "義務・事務・勤務"
+   },
+   {
+    "id": "N2-k66",
+    "char": "勤",
+    "hanViet": "CẦN",
+    "on": "キン",
+    "kun": "つと(める)",
+    "meaning": "làm việc",
+    "words": "勤務・通勤・勤める"
+   },
+   {
+    "id": "N2-k67",
+    "char": "職",
+    "hanViet": "CHỨC",
+    "on": "ショク",
+    "kun": "—",
+    "meaning": "chức vụ",
+    "words": "職業・就職"
+   },
+   {
+    "id": "N2-k68",
+    "char": "就",
+    "hanViet": "TỰU",
+    "on": "シュウ",
+    "kun": "つ(く)",
+    "meaning": "nhậm",
+    "words": "就職・就く"
+   },
+   {
+    "id": "N2-k69",
+    "char": "退",
+    "hanViet": "THOÁI",
+    "on": "タイ",
+    "kun": "しりぞ(く)",
+    "meaning": "rút lui",
+    "words": "退職・引退"
+   },
+   {
+    "id": "N2-k70",
+    "char": "採",
+    "hanViet": "THÁI",
+    "on": "サイ",
+    "kun": "と(る)",
+    "meaning": "hái; tuyển",
+    "words": "採用・採点"
+   },
+   {
+    "id": "N2-k71",
+    "char": "雇",
+    "hanViet": "CỐ",
+    "on": "コ",
+    "kun": "やと(う)",
+    "meaning": "thuê",
+    "words": "雇用・雇う"
+   },
+   {
+    "id": "N2-k72",
+    "char": "賃",
+    "hanViet": "NHẪM",
+    "on": "チン",
+    "kun": "—",
+    "meaning": "tiền thuê",
+    "words": "賃金・家賃"
+   },
+   {
+    "id": "N2-k73",
+    "char": "募",
+    "hanViet": "MỘ",
+    "on": "ボ",
+    "kun": "つの(る)",
+    "meaning": "chiêu mộ",
+    "words": "募集"
+   },
+   {
+    "id": "N2-k74",
+    "char": "討",
+    "hanViet": "THẢO",
+    "on": "トウ",
+    "kun": "う(つ)",
+    "meaning": "thảo luận; đánh",
+    "words": "検討・討論"
+   },
+   {
+    "id": "N2-k75",
+    "char": "検",
+    "hanViet": "KIỂM",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "kiểm tra",
+    "words": "検査・検討"
+   },
+   {
+    "id": "N2-k76",
+    "char": "査",
+    "hanViet": "TRA",
+    "on": "サ",
+    "kun": "—",
+    "meaning": "điều tra",
+    "words": "調査・検査"
+   },
+   {
+    "id": "N2-k77",
+    "char": "審",
+    "hanViet": "THẨM",
+    "on": "シン",
+    "kun": "—",
+    "meaning": "thẩm",
+    "words": "審査・不審"
+   },
+   {
+    "id": "N2-k78",
+    "char": "評",
+    "hanViet": "BÌNH",
+    "on": "ヒョウ",
+    "kun": "—",
+    "meaning": "bình luận",
+    "words": "評価・評判"
+   },
+   {
+    "id": "N2-k79",
+    "char": "批",
+    "hanViet": "PHÊ",
+    "on": "ヒ",
+    "kun": "—",
+    "meaning": "phê phán",
+    "words": "批判・批評"
+   },
+   {
+    "id": "N2-k80",
+    "char": "秘",
+    "hanViet": "BÍ",
+    "on": "ヒ",
+    "kun": "ひ(める)",
+    "meaning": "bí mật",
+    "words": "秘密・秘書"
+   },
+   {
+    "id": "N2-k81",
+    "char": "密",
+    "hanViet": "MẬT",
+    "on": "ミツ",
+    "kun": "—",
+    "meaning": "kín; dày",
+    "words": "秘密・密接"
+   },
+   {
+    "id": "N2-k82",
+    "char": "隠",
+    "hanViet": "ẨN",
+    "on": "イン",
+    "kun": "かく(す)",
+    "meaning": "che giấu",
+    "words": "隠す・隠れる"
+   },
+   {
+    "id": "N2-k83",
+    "char": "被",
+    "hanViet": "BỊ",
+    "on": "ヒ",
+    "kun": "こうむ(る)",
+    "meaning": "chịu",
+    "words": "被害・被災"
+   },
+   {
+    "id": "N2-k84",
+    "char": "害",
+    "hanViet": "HẠI",
+    "on": "ガイ",
+    "kun": "—",
+    "meaning": "hại",
+    "words": "被害・災害・害"
+   },
+   {
+    "id": "N2-k85",
+    "char": "災",
+    "hanViet": "TAI",
+    "on": "サイ",
+    "kun": "わざわ(い)",
+    "meaning": "tai họa",
+    "words": "災害・火災"
+   },
+   {
+    "id": "N2-k86",
+    "char": "震",
+    "hanViet": "CHẤN",
+    "on": "シン",
+    "kun": "ふる(える)",
+    "meaning": "rung",
+    "words": "地震・震える"
+   },
+   {
+    "id": "N2-k87",
+    "char": "激",
+    "hanViet": "KÍCH",
+    "on": "ゲキ",
+    "kun": "はげ(しい)",
+    "meaning": "mãnh liệt",
+    "words": "激しい・感激"
+   },
+   {
+    "id": "N2-k88",
+    "char": "烈",
+    "hanViet": "LIỆT",
+    "on": "レツ",
+    "kun": "—",
+    "meaning": "mãnh liệt",
+    "words": "強烈・熱烈"
+   },
+   {
+    "id": "N2-k89",
+    "char": "倒",
+    "hanViet": "ĐẢO",
+    "on": "トウ",
+    "kun": "たお(れる)",
+    "meaning": "đổ",
+    "words": "倒れる・倒産・面倒"
+   },
+   {
+    "id": "N2-k90",
+    "char": "壊",
+    "hanViet": "HOẠI",
+    "on": "カイ",
+    "kun": "こわ(す)",
+    "meaning": "phá hỏng",
+    "words": "破壊・壊す"
+   },
+   {
+    "id": "N2-k91",
+    "char": "破",
+    "hanViet": "PHÁ",
+    "on": "ハ",
+    "kun": "やぶ(る)",
+    "meaning": "phá",
+    "words": "破る・破壊"
+   },
+   {
+    "id": "N2-k92",
+    "char": "片",
+    "hanViet": "PHIẾN",
+    "on": "ヘン",
+    "kun": "かた",
+    "meaning": "mảnh; một bên",
+    "words": "片付ける・破片"
+   },
+   {
+    "id": "N2-k93",
+    "char": "荷",
+    "hanViet": "HÀ",
+    "on": "カ",
+    "kun": "に",
+    "meaning": "hành lý",
+    "words": "荷物・出荷"
+   },
+   {
+    "id": "N2-k94",
+    "char": "貨",
+    "hanViet": "HÓA",
+    "on": "カ",
+    "kun": "—",
+    "meaning": "hàng hóa",
+    "words": "貨物・通貨"
+   },
+   {
+    "id": "N2-k95",
+    "char": "燃",
+    "hanViet": "NHIÊN",
+    "on": "ネン",
+    "kun": "も(える)",
+    "meaning": "cháy",
+    "words": "燃料・燃える"
+   },
+   {
+    "id": "N2-k96",
+    "char": "炭",
+    "hanViet": "THÁN",
+    "on": "タン",
+    "kun": "すみ",
+    "meaning": "than",
+    "words": "石炭・炭"
+   },
+   {
+    "id": "N2-k97",
+    "char": "鉱",
+    "hanViet": "KHOÁNG",
+    "on": "コウ",
+    "kun": "—",
+    "meaning": "khoáng sản",
+    "words": "鉱山・鉱物"
+   },
+   {
+    "id": "N2-k98",
+    "char": "鉄",
+    "hanViet": "THIẾT",
+    "on": "テツ",
+    "kun": "—",
+    "meaning": "sắt",
+    "words": "鉄道・地下鉄"
+   },
+   {
+    "id": "N2-k99",
+    "char": "鋼",
+    "hanViet": "CƯƠNG",
+    "on": "コウ",
+    "kun": "はがね",
+    "meaning": "thép",
+    "words": "鉄鋼"
+   },
+   {
+    "id": "N2-k100",
+    "char": "針",
+    "hanViet": "CHÂM",
+    "on": "シン",
+    "kun": "はり",
+    "meaning": "kim",
+    "words": "方針・針"
+   },
+   {
+    "id": "N2-k101",
+    "char": "訓",
+    "hanViet": "HUẤN",
+    "on": "クン",
+    "kun": "—",
+    "meaning": "huấn luyện; âm Kun",
+    "words": "訓練・教訓"
+   },
+   {
+    "id": "N2-k102",
+    "char": "練",
+    "hanViet": "LUYỆN",
+    "on": "レン",
+    "kun": "ね(る)",
+    "meaning": "luyện",
+    "words": "練習・訓練"
+   },
+   {
+    "id": "N2-k103",
+    "char": "恵",
+    "hanViet": "HUỆ",
+    "on": "ケイ・エ",
+    "kun": "めぐ(む)",
+    "meaning": "ân huệ",
+    "words": "恵まれる・知恵"
+   },
+   {
+    "id": "N2-k104",
+    "char": "恩",
+    "hanViet": "ÂN",
+    "on": "オン",
+    "kun": "—",
+    "meaning": "ân",
+    "words": "恩人・恩返し"
+   },
+   {
+    "id": "N2-k105",
+    "char": "謝",
+    "hanViet": "TẠ",
+    "on": "シャ",
+    "kun": "あやま(る)",
+    "meaning": "cảm tạ; xin lỗi",
+    "words": "感謝・謝る"
+   },
+   {
+    "id": "N2-k106",
+    "char": "誤",
+    "hanViet": "NGỘ",
+    "on": "ゴ",
+    "kun": "あやま(る)",
+    "meaning": "sai lầm",
+    "words": "誤解・誤り"
+   },
+   {
+    "id": "N2-k107",
+    "char": "解",
+    "hanViet": "GIẢI",
+    "on": "カイ",
+    "kun": "と(く)",
+    "meaning": "giải",
+    "words": "誤解・解決"
+   },
+   {
+    "id": "N2-k108",
+    "char": "疑",
+    "hanViet": "NGHI",
+    "on": "ギ",
+    "kun": "うたが(う)",
+    "meaning": "nghi ngờ",
+    "words": "疑問・疑う"
+   },
+   {
+    "id": "N2-k109",
+    "char": "怪",
+    "hanViet": "QUÁI",
+    "on": "カイ",
+    "kun": "あや(しい)",
+    "meaning": "kỳ quái",
+    "words": "怪しい・怪我"
+   },
+   {
+    "id": "N2-k110",
+    "char": "込",
+    "hanViet": "—",
+    "on": "—",
+    "kun": "こ(む)",
+    "meaning": "đông",
+    "words": "申し込む"
+   },
+   {
+    "id": "N2-k111",
+    "char": "抜",
+    "hanViet": "BẠT",
+    "on": "バツ",
+    "kun": "ぬ(く)",
+    "meaning": "rút ra",
+    "words": "抜く・選抜"
+   },
+   {
+    "id": "N2-k112",
+    "char": "掛",
+    "hanViet": "QUẢI",
+    "on": "—",
+    "kun": "か(ける)",
+    "meaning": "treo",
+    "words": "掛ける"
+   },
+   {
+    "id": "N2-k113",
+    "char": "捨",
+    "hanViet": "XẢ",
+    "on": "シャ",
+    "kun": "す(てる)",
+    "meaning": "vứt",
+    "words": "捨てる"
+   },
+   {
+    "id": "N2-k114",
+    "char": "拾",
+    "hanViet": "THẬP",
+    "on": "シュウ",
+    "kun": "ひろ(う)",
+    "meaning": "nhặt",
+    "words": "拾う"
+   },
+   {
+    "id": "N2-k115",
+    "char": "握",
+    "hanViet": "ÁC",
+    "on": "アク",
+    "kun": "にぎ(る)",
+    "meaning": "nắm",
+    "words": "握手・把握"
+   },
+   {
+    "id": "N2-k116",
+    "char": "押",
+    "hanViet": "ÁP",
+    "on": "オウ",
+    "kun": "お(す)",
+    "meaning": "ấn, đẩy",
+    "words": "押す"
+   },
+   {
+    "id": "N2-k117",
+    "char": "引",
+    "hanViet": "DẪN",
+    "on": "イン",
+    "kun": "ひ(く)",
+    "meaning": "kéo",
+    "words": "引く・割引"
+   },
+   {
+    "id": "N2-k118",
+    "char": "割",
+    "hanViet": "CÁT",
+    "on": "カツ",
+    "kun": "わ(る)",
+    "meaning": "chia; tỷ lệ",
+    "words": "割引・割合・割る"
+   },
+   {
+    "id": "N2-k119",
+    "char": "勧",
+    "hanViet": "KHUYẾN",
+    "on": "カン",
+    "kun": "すす(める)",
+    "meaning": "khuyên",
+    "words": "勧める"
+   },
+   {
+    "id": "N2-k120",
+    "char": "迎",
+    "hanViet": "NGHÊNH",
+    "on": "ゲイ",
+    "kun": "むか(える)",
+    "meaning": "đón",
+    "words": "歓迎・迎える"
+   },
+   {
+    "id": "N2-k121",
+    "char": "招",
+    "hanViet": "CHIÊU",
+    "on": "ショウ",
+    "kun": "まね(く)",
+    "meaning": "mời",
+    "words": "招待・招く"
+   },
+   {
+    "id": "N2-k122",
+    "char": "贈",
+    "hanViet": "TẶNG",
+    "on": "ゾウ",
+    "kun": "おく(る)",
+    "meaning": "tặng",
+    "words": "贈る・寄贈"
+   },
+   {
+    "id": "N2-k123",
+    "char": "祝",
+    "hanViet": "CHÚC",
+    "on": "シュク",
+    "kun": "いわ(う)",
+    "meaning": "chúc mừng",
+    "words": "祝う・祝日"
+   },
+   {
+    "id": "N2-k124",
+    "char": "祭",
+    "hanViet": "TẾ",
+    "on": "サイ",
+    "kun": "まつ(り)",
+    "meaning": "lễ hội",
+    "words": "祭り・文化祭"
+   },
+   {
+    "id": "N2-k125",
+    "char": "伝",
+    "hanViet": "TRUYỀN",
+    "on": "デン",
+    "kun": "つた(える)",
+    "meaning": "truyền",
+    "words": "伝統・伝える"
+   },
+   {
+    "id": "N2-k126",
+    "char": "統",
+    "hanViet": "THỐNG",
+    "on": "トウ",
+    "kun": "す(べる)",
+    "meaning": "thống nhất",
+    "words": "伝統・統一"
+   },
+   {
+    "id": "N2-k127",
+    "char": "徴",
+    "hanViet": "TRƯNG",
+    "on": "チョウ",
+    "kun": "—",
+    "meaning": "đặc trưng",
+    "words": "特徴・象徴"
+   },
+   {
+    "id": "N2-k128",
+    "char": "象",
+    "hanViet": "TƯỢNG",
+    "on": "ショウ・ゾウ",
+    "kun": "—",
+    "meaning": "hình tượng; con voi",
+    "words": "印象・現象・象"
+   },
+   {
+    "id": "N2-k129",
+    "char": "印",
+    "hanViet": "ẤN",
+    "on": "イン",
+    "kun": "しるし",
+    "meaning": "dấu",
+    "words": "印象・印刷"
+   },
+   {
+    "id": "N2-k130",
+    "char": "刷",
+    "hanViet": "LOÁT",
+    "on": "サツ",
+    "kun": "す(る)",
+    "meaning": "in",
+    "words": "印刷"
    }
   ],
   "grammar": [
    {
     "id": "N2-g0",
-    "pattern": "〜にもかかわらず",
-    "structure": "普通形/N ＋ にもかかわらず",
-    "meaning": "mặc dù, bất chấp",
-    "example": "雨にもかかわらず、多くの人が集まった。",
-    "exampleVi": "Mặc dù mưa, nhiều người vẫn tập trung.",
+    "pattern": "〜あげく",
+    "structure": "Vた/Nの ＋ あげく",
+    "meaning": "rốt cuộc sau khi ~ (kết quả xấu)",
+    "example": "さんざん迷ったあげく、何も買わなかった。",
+    "exampleVi": "Phân vân mãi rốt cuộc chẳng mua gì.",
     "quiz": {
-     "stem": "雨（　）、試合は予定通り行われた。",
+     "stem": "長時間議論した（　）、結論は出なかった。",
      "options": [
-      "にもかかわらず",
-      "をきっかけに",
-      "に限らず",
-      "に沿って"
+      "あげく",
+      "うえで",
+      "すえに",
+      "ところ"
      ]
     }
    },
    {
     "id": "N2-g1",
-    "pattern": "〜ざるを得ない",
-    "structure": "Vない(bỏ ない) ＋ ざるを得ない",
-    "meaning": "buộc phải, đành phải",
-    "example": "上司の命令なので、行かざるを得ない。",
-    "exampleVi": "Vì là lệnh cấp trên nên đành phải đi.",
+    "pattern": "〜末(に)",
+    "structure": "Vた/Nの ＋ 末に",
+    "meaning": "sau khi ~ mãi thì (kết quả)",
+    "example": "悩んだ末に、会社を辞めることにした。",
+    "exampleVi": "Trăn trở mãi cuối cùng quyết định nghỉ việc.",
     "quiz": {
-     "stem": "上司の命令なので、やら（　）。",
+     "stem": "何度も話し合った（　）、やっと合意した。",
      "options": [
-      "ざるを得ない",
-      "ずにはいられない",
-      "ないことはない",
-      "かねない"
+      "末に",
+      "あげく",
+      "ばかりに",
+      "うちに"
      ]
     }
    },
    {
     "id": "N2-g2",
-    "pattern": "〜をきっかけに",
-    "structure": "N ＋ をきっかけに",
-    "meaning": "nhân dịp, nhờ cơ duyên",
-    "example": "留学をきっかけに、料理を始めた。",
-    "exampleVi": "Nhân dịp du học, tôi bắt đầu nấu ăn.",
+    "pattern": "〜上で",
+    "structure": "Vた/Nの ＋ 上で",
+    "meaning": "sau khi ~ rồi mới",
+    "example": "よく考えた上で決めてください。",
+    "exampleVi": "Hãy suy nghĩ kỹ rồi hãy quyết định.",
     "quiz": {
-     "stem": "留学（　）、日本の文化に興味を持った。",
+     "stem": "両親と相談した（　）、お返事します。",
      "options": [
-      "をきっかけに",
-      "にもかかわらず",
-      "に限らず",
-      "をめぐって"
+      "上で",
+      "末に",
+      "あげく",
+      "以上"
      ]
     }
    },
    {
     "id": "N2-g3",
+    "pattern": "〜上は／〜以上(は)",
+    "structure": "普通形 ＋ 以上は",
+    "meaning": "một khi đã ~ thì",
+    "example": "約束した以上、守らなければならない。",
+    "exampleVi": "Đã hứa thì phải giữ.",
+    "quiz": {
+     "stem": "引き受けた（　）、最後まで責任を持つ。",
+     "options": [
+      "以上",
+      "上で",
+      "あげく",
+      "末に"
+     ]
+    }
+   },
+   {
+    "id": "N2-g4",
+    "pattern": "〜からには",
+    "structure": "普通形 ＋ からには",
+    "meaning": "đã ~ thì nhất định",
+    "example": "やるからには、一番を目指す。",
+    "exampleVi": "Đã làm thì nhắm hạng nhất.",
+    "quiz": {
+     "stem": "留学する（　）、言葉をしっかり身につけたい。",
+     "options": [
+      "からには",
+      "からといって",
+      "からして",
+      "からこそ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g5",
+    "pattern": "〜からこそ",
+    "structure": "普通形 ＋ からこそ",
+    "meaning": "chính vì ~",
+    "example": "あなたのことを思うからこそ、厳しく言うのだ。",
+    "exampleVi": "Chính vì nghĩ cho em nên mới nói nặng.",
+    "quiz": {
+     "stem": "努力した（　）成功したのだ。",
+     "options": [
+      "からこそ",
+      "からには",
+      "からといって",
+      "からして"
+     ]
+    }
+   },
+   {
+    "id": "N2-g6",
+    "pattern": "〜からして",
+    "structure": "N ＋ からして",
+    "meaning": "ngay từ ~ (đã thấy)",
+    "example": "あの人は話し方からして偉そうだ。",
+    "exampleVi": "Người đó ngay từ cách nói đã ra vẻ.",
+    "quiz": {
+     "stem": "この映画はタイトル（　）怖そうだ。",
+     "options": [
+      "からして",
+      "からには",
+      "からこそ",
+      "からすると"
+     ]
+    }
+   },
+   {
+    "id": "N2-g7",
+    "pattern": "〜からすると／〜からすれば",
+    "structure": "N ＋ からすると",
+    "meaning": "nhìn từ ~, xét theo ~",
+    "example": "親の立場からすると、心配するのは当然だ。",
+    "exampleVi": "Xét từ lập trường cha mẹ, lo là đương nhiên.",
+    "quiz": {
+     "stem": "あの話し方（　）、関西の人だろう。",
+     "options": [
+      "からすると",
+      "からして",
+      "からには",
+      "からこそ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g8",
+    "pattern": "〜かねない",
+    "structure": "Vます ＋ かねない",
+    "meaning": "có thể (xảy ra điều xấu)",
+    "example": "そんな運転では事故を起こしかねない。",
+    "exampleVi": "Lái kiểu đó có thể gây tai nạn.",
+    "quiz": {
+     "stem": "寝不足が続くと、病気になり（　）。",
+     "options": [
+      "かねない",
+      "かねる",
+      "がたい",
+      "えない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g9",
+    "pattern": "〜かねる",
+    "structure": "Vます ＋ かねる",
+    "meaning": "khó mà ~ (từ chối lịch sự)",
+    "example": "その要求にはお応えしかねます。",
+    "exampleVi": "Chúng tôi khó đáp ứng yêu cầu đó.",
+    "quiz": {
+     "stem": "申し訳ありませんが、そのご質問にはお答えし（　）。",
+     "options": [
+      "かねます",
+      "かねません",
+      "えます",
+      "がちです"
+     ]
+    }
+   },
+   {
+    "id": "N2-g10",
+    "pattern": "〜がたい",
+    "structure": "Vます ＋ がたい",
+    "meaning": "khó mà ~ (tâm lý)",
+    "example": "彼の話は信じがたい。",
+    "exampleVi": "Câu chuyện của anh ấy khó tin.",
+    "quiz": {
+     "stem": "あの優しい人が犯人だとは信じ（　）。",
+     "options": [
+      "がたい",
+      "かねない",
+      "やすい",
+      "づらい"
+     ]
+    }
+   },
+   {
+    "id": "N2-g11",
+    "pattern": "〜得る／〜得ない",
+    "structure": "Vます ＋ 得る／得ない",
+    "meaning": "có thể / không thể",
+    "example": "それは誰にでも起こり得ることだ。",
+    "exampleVi": "Đó là điều có thể xảy ra với bất kỳ ai.",
+    "quiz": {
+     "stem": "こんなミスはあり（　）。",
+     "options": [
+      "得ない",
+      "かねない",
+      "がたい",
+      "っこない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g12",
+    "pattern": "〜っこない",
+    "structure": "Vます ＋ っこない",
+    "meaning": "tuyệt đối không thể (văn nói)",
+    "example": "こんな難しい問題、解けっこない。",
+    "exampleVi": "Bài khó thế này giải sao nổi.",
+    "quiz": {
+     "stem": "一日で全部覚えられ（　）よ。",
+     "options": [
+      "っこない",
+      "かねない",
+      "がたい",
+      "うる"
+     ]
+    }
+   },
+   {
+    "id": "N2-g13",
+    "pattern": "〜ざるを得ない",
+    "structure": "Vない(bỏ ない) ＋ ざるを得ない",
+    "meaning": "buộc phải ~",
+    "example": "雨なので、中止せざるを得ない。",
+    "exampleVi": "Mưa nên buộc phải hủy.",
+    "quiz": {
+     "stem": "上司の命令なら、従わ（　）。",
+     "options": [
+      "ざるを得ない",
+      "ずにはいられない",
+      "ないではない",
+      "わけがない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g14",
+    "pattern": "〜ずにはいられない",
+    "structure": "Vない(bỏ ない) ＋ ずにはいられない",
+    "meaning": "không thể không ~ (cảm xúc)",
+    "example": "その映画を見て、泣かずにはいられなかった。",
+    "exampleVi": "Xem phim đó không thể không khóc.",
+    "quiz": {
+     "stem": "あまりにおかしくて、笑わ（　）。",
+     "options": [
+      "ずにはいられない",
+      "ざるを得ない",
+      "ないで済む",
+      "ずに済む"
+     ]
+    }
+   },
+   {
+    "id": "N2-g15",
+    "pattern": "〜ないことはない",
+    "structure": "Vない ＋ ことはない",
+    "meaning": "không phải là không ~",
+    "example": "行けないことはないが、少し遠い。",
+    "exampleVi": "Không phải là không đi được, chỉ hơi xa.",
+    "quiz": {
+     "stem": "辛い料理も食べられない（　）。",
+     "options": [
+      "ことはない",
+      "ものはない",
+      "わけがない",
+      "はずだ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g16",
+    "pattern": "〜ないことには",
+    "structure": "Vない ＋ ことには",
+    "meaning": "nếu không ~ thì không",
+    "example": "実際に見ないことには、何とも言えない。",
+    "exampleVi": "Không xem tận mắt thì không nói được gì.",
+    "quiz": {
+     "stem": "本人に聞いてみない（　）、わからない。",
+     "options": [
+      "ことには",
+      "ことから",
+      "ものの",
+      "ことに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g17",
+    "pattern": "〜ものなら",
+    "structure": "Vれる ＋ ものなら",
+    "meaning": "nếu có thể ~ thì",
+    "example": "できるものなら、もう一度やり直したい。",
+    "exampleVi": "Nếu được thì muốn làm lại lần nữa.",
+    "quiz": {
+     "stem": "行ける（　）、今すぐ行きたい。",
+     "options": [
+      "ものなら",
+      "ものの",
+      "ものか",
+      "ものだから"
+     ]
+    }
+   },
+   {
+    "id": "N2-g18",
+    "pattern": "〜ものか／〜もんか",
+    "structure": "普通形 ＋ ものか",
+    "meaning": "nhất định không ~",
+    "example": "あんな店、二度と行くものか。",
+    "exampleVi": "Cái quán đó, không bao giờ đến nữa.",
+    "quiz": {
+     "stem": "こんなまずい料理、食べる（　）。",
+     "options": [
+      "ものか",
+      "ものの",
+      "ものだ",
+      "ものなら"
+     ]
+    }
+   },
+   {
+    "id": "N2-g19",
+    "pattern": "〜ものだから",
+    "structure": "普通形 ＋ ものだから",
+    "meaning": "vì ~ (biện minh)",
+    "example": "道が混んでいたものだから、遅れてしまった。",
+    "exampleVi": "Vì đường đông nên tôi đến muộn.",
+    "quiz": {
+     "stem": "あまりに安かった（　）、二つも買ってしまった。",
+     "options": [
+      "ものだから",
+      "ものなら",
+      "ものの",
+      "もので"
+     ]
+    }
+   },
+   {
+    "id": "N2-g20",
+    "pattern": "〜わけにはいかない",
+    "structure": "Vる ＋ わけにはいかない",
+    "meaning": "không thể ~ (vì lý do)",
+    "example": "明日試験だから、遊ぶわけにはいかない。",
+    "exampleVi": "Mai thi nên không thể đi chơi.",
+    "quiz": {
+     "stem": "大事な会議なので、休む（　）。",
+     "options": [
+      "わけにはいかない",
+      "わけがない",
+      "わけではない",
+      "わけだ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g21",
+    "pattern": "〜どころか",
+    "structure": "普通形/N ＋ どころか",
+    "meaning": "đã không ~ mà còn",
+    "example": "貯金どころか借金がある。",
+    "exampleVi": "Tiết kiệm đâu chẳng thấy, còn có nợ.",
+    "quiz": {
+     "stem": "薬を飲んだが、治る（　）悪化した。",
+     "options": [
+      "どころか",
+      "どころではない",
+      "ばかりか",
+      "ばかりに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g22",
+    "pattern": "〜どころではない",
+    "structure": "Vる/N ＋ どころではない",
+    "meaning": "không phải lúc ~",
+    "example": "忙しくて旅行どころではない。",
+    "exampleVi": "Bận đến mức không phải lúc đi du lịch.",
+    "quiz": {
+     "stem": "試験前で、遊ぶ（　）。",
+     "options": [
+      "どころではない",
+      "どころか",
+      "ばかりではない",
+      "しかない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g23",
+    "pattern": "〜ばかりに",
+    "structure": "普通形 ＋ ばかりに",
+    "meaning": "chỉ vì ~ (mà hậu quả xấu)",
+    "example": "うそをついたばかりに、信用を失った。",
+    "exampleVi": "Chỉ vì nói dối mà mất lòng tin.",
+    "quiz": {
+     "stem": "お金がない（　）、進学をあきらめた。",
+     "options": [
+      "ばかりに",
+      "ばかりか",
+      "どころか",
+      "だけに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g24",
+    "pattern": "〜だけに",
+    "structure": "普通形 ＋ だけに",
+    "meaning": "chính vì ~ nên càng",
+    "example": "期待していただけに、がっかりした。",
+    "exampleVi": "Chính vì đã kỳ vọng nên càng thất vọng.",
+    "quiz": {
+     "stem": "一生懸命練習した（　）、負けて悔しい。",
+     "options": [
+      "だけに",
+      "ばかりに",
+      "ものの",
+      "くせに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g25",
+    "pattern": "〜だけあって",
+    "structure": "普通形 ＋ だけあって",
+    "meaning": "quả không hổ danh ~",
+    "example": "プロだけあって、さすがに上手だ。",
+    "exampleVi": "Đúng là dân chuyên nghiệp, giỏi thật.",
+    "quiz": {
+     "stem": "有名な店（　）、とてもおいしい。",
+     "options": [
+      "だけあって",
+      "だけに",
+      "ばかりに",
+      "からといって"
+     ]
+    }
+   },
+   {
+    "id": "N2-g26",
+    "pattern": "〜に限って",
+    "structure": "N ＋ に限って",
+    "meaning": "riêng ~ thì (trái lẽ thường)",
+    "example": "急いでいる時に限って、電車が遅れる。",
+    "exampleVi": "Đúng lúc vội thì tàu lại trễ.",
+    "quiz": {
+     "stem": "うちの子（　）、そんなことをするはずがない。",
+     "options": [
+      "に限って",
+      "に限らず",
+      "にしては",
+      "に際して"
+     ]
+    }
+   },
+   {
+    "id": "N2-g27",
     "pattern": "〜に限らず",
     "structure": "N ＋ に限らず",
-    "meaning": "không chỉ … mà cả",
-    "example": "この店は週末に限らず、平日も混んでいる。",
-    "exampleVi": "Quán này không chỉ cuối tuần mà ngày thường cũng đông.",
+    "meaning": "không chỉ ~",
+    "example": "この歌は若者に限らず、大人にも人気だ。",
+    "exampleVi": "Bài hát này không chỉ giới trẻ mà người lớn cũng thích.",
     "quiz": {
-     "stem": "この映画は子ども（　）、大人にも人気がある。",
+     "stem": "日曜日（　）、平日も混んでいる。",
      "options": [
       "に限らず",
-      "をきっかけに",
-      "にもかかわらず",
+      "に限って",
+      "に際して",
+      "に応じて"
+     ]
+    }
+   },
+   {
+    "id": "N2-g28",
+    "pattern": "〜に際して",
+    "structure": "Vる/N ＋ に際して",
+    "meaning": "nhân dịp, khi ~ (trang trọng)",
+    "example": "入学に際して、注意事項を説明する。",
+    "exampleVi": "Nhân dịp nhập học, giải thích các điểm lưu ý.",
+    "quiz": {
+     "stem": "出国（　）、パスポートが必要です。",
+     "options": [
+      "に際して",
+      "に限って",
+      "に応じて",
+      "に沿って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g29",
+    "pattern": "〜に応じて",
+    "structure": "N ＋ に応じて",
+    "meaning": "tùy theo, đáp ứng ~",
+    "example": "能力に応じて給料が決まる。",
+    "exampleVi": "Lương được quyết định theo năng lực.",
+    "quiz": {
+     "stem": "お客様の希望（　）、プランを作ります。",
+     "options": [
+      "に応じて",
+      "に際して",
+      "に沿って",
+      "に先立って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g30",
+    "pattern": "〜に沿って",
+    "structure": "N ＋ に沿って",
+    "meaning": "dọc theo; theo đúng ~",
+    "example": "川に沿って歩く。",
+    "exampleVi": "Đi bộ dọc bờ sông.",
+    "quiz": {
+     "stem": "マニュアル（　）作業を進める。",
+     "options": [
+      "に沿って",
+      "に応じて",
+      "に先立って",
       "に反して"
+     ]
+    }
+   },
+   {
+    "id": "N2-g31",
+    "pattern": "〜に反して",
+    "structure": "N ＋ に反して",
+    "meaning": "trái với ~",
+    "example": "予想に反して、試験は簡単だった。",
+    "exampleVi": "Trái với dự đoán, bài thi dễ.",
+    "quiz": {
+     "stem": "親の期待（　）、彼は大学をやめた。",
+     "options": [
+      "に反して",
+      "に沿って",
+      "に応じて",
+      "に基づいて"
+     ]
+    }
+   },
+   {
+    "id": "N2-g32",
+    "pattern": "〜に基づいて",
+    "structure": "N ＋ に基づいて",
+    "meaning": "dựa trên ~",
+    "example": "データに基づいて判断する。",
+    "exampleVi": "Phán đoán dựa trên dữ liệu.",
+    "quiz": {
+     "stem": "法律（　）処分する。",
+     "options": [
+      "に基づいて",
+      "に反して",
+      "に沿って",
+      "に際して"
+     ]
+    }
+   },
+   {
+    "id": "N2-g33",
+    "pattern": "〜に先立って",
+    "structure": "N ＋ に先立って",
+    "meaning": "trước khi ~ (sự kiện)",
+    "example": "試合に先立って、開会式が行われた。",
+    "exampleVi": "Trước trận đấu, lễ khai mạc được tổ chức.",
+    "quiz": {
+     "stem": "新製品の発売（　）、説明会を開く。",
+     "options": [
+      "に先立って",
+      "に際して",
+      "に応じて",
+      "に伴って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g34",
+    "pattern": "〜に伴って",
+    "structure": "N/Vる ＋ に伴って",
+    "meaning": "cùng với ~ (biến đổi kéo theo)",
+    "example": "人口の増加に伴って、問題も増えた。",
+    "exampleVi": "Cùng với dân số tăng, vấn đề cũng tăng.",
+    "quiz": {
+     "stem": "技術の進歩（　）、生活が便利になった。",
+     "options": [
+      "に伴って",
+      "に先立って",
+      "に反して",
+      "に沿って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g35",
+    "pattern": "〜にわたって",
+    "structure": "N ＋ にわたって",
+    "meaning": "suốt, trải dài ~",
+    "example": "三日間にわたって会議が行われた。",
+    "exampleVi": "Hội nghị diễn ra suốt ba ngày.",
+    "quiz": {
+     "stem": "広い範囲（　）被害が出た。",
+     "options": [
+      "にわたって",
+      "にかけて",
+      "において",
+      "に応じて"
+     ]
+    }
+   },
+   {
+    "id": "N2-g36",
+    "pattern": "〜から〜にかけて",
+    "structure": "N から N ＋ にかけて",
+    "meaning": "từ ~ đến ~ (khoảng)",
+    "example": "今夜から明日にかけて雨が降るでしょう。",
+    "exampleVi": "Từ tối nay đến mai có thể mưa.",
+    "quiz": {
+     "stem": "九州から四国（　）、大雨になった。",
+     "options": [
+      "にかけて",
+      "にわたって",
+      "において",
+      "までに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g37",
+    "pattern": "〜において",
+    "structure": "N ＋ において",
+    "meaning": "tại, trong ~ (trang trọng)",
+    "example": "会議は第一会議室において行われる。",
+    "exampleVi": "Cuộc họp được tổ chức tại phòng họp số 1.",
+    "quiz": {
+     "stem": "現代社会（　）、情報は重要だ。",
+     "options": [
+      "において",
+      "にかけて",
+      "に際して",
+      "に沿って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g38",
+    "pattern": "〜にほかならない",
+    "structure": "N ＋ にほかならない",
+    "meaning": "chính là, không gì khác ngoài ~",
+    "example": "成功は努力の結果にほかならない。",
+    "exampleVi": "Thành công chính là kết quả của nỗ lực.",
+    "quiz": {
+     "stem": "この結果は皆さんの協力（　）。",
+     "options": [
+      "にほかならない",
+      "に限らない",
+      "にすぎない",
+      "にしかない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g39",
+    "pattern": "〜にすぎない",
+    "structure": "普通形/N ＋ にすぎない",
+    "meaning": "chỉ là ~ mà thôi",
+    "example": "それはうわさにすぎない。",
+    "exampleVi": "Đó chỉ là tin đồn.",
+    "quiz": {
+     "stem": "私は一社員（　）ので、決定権はない。",
+     "options": [
+      "にすぎない",
+      "にほかならない",
+      "に限る",
+      "に違いない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g40",
+    "pattern": "〜に越したことはない",
+    "structure": "Vる/N ＋ に越したことはない",
+    "meaning": "tốt nhất là ~",
+    "example": "安全に越したことはない。",
+    "exampleVi": "An toàn là tốt nhất.",
+    "quiz": {
+     "stem": "お金はある（　）。",
+     "options": [
+      "に越したことはない",
+      "にすぎない",
+      "にほかならない",
+      "に限らない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g41",
+    "pattern": "〜に限る",
+    "structure": "Vる/N ＋ に限る",
+    "meaning": "~ là nhất",
+    "example": "疲れたときは寝るに限る。",
+    "exampleVi": "Mệt thì ngủ là nhất.",
+    "quiz": {
+     "stem": "夏はビール（　）。",
+     "options": [
+      "に限る",
+      "に限って",
+      "に限らず",
+      "に越す"
+     ]
+    }
+   },
+   {
+    "id": "N2-g42",
+    "pattern": "〜はもとより",
+    "structure": "N ＋ はもとより",
+    "meaning": "~ thì đương nhiên, ngay cả ~",
+    "example": "彼は英語はもとより、フランス語も話せる。",
+    "exampleVi": "Tiếng Anh thì đương nhiên, anh ấy còn nói được tiếng Pháp.",
+    "quiz": {
+     "stem": "子ども（　）、大人も楽しめる。",
+     "options": [
+      "はもとより",
+      "はともかく",
+      "にしても",
+      "に限って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g43",
+    "pattern": "〜はともかく",
+    "structure": "N ＋ はともかく",
+    "meaning": "~ thì tạm gác lại",
+    "example": "味はともかく、量は多い。",
+    "exampleVi": "Vị thì không bàn, lượng thì nhiều.",
+    "quiz": {
+     "stem": "デザイン（　）、値段が高すぎる。",
+     "options": [
+      "はともかく",
+      "はもとより",
+      "ばかりか",
+      "に限らず"
+     ]
+    }
+   },
+   {
+    "id": "N2-g44",
+    "pattern": "〜を問わず",
+    "structure": "N ＋ を問わず",
+    "meaning": "bất kể ~",
+    "example": "年齢を問わず、誰でも参加できる。",
+    "exampleVi": "Bất kể tuổi tác, ai cũng tham gia được.",
+    "quiz": {
+     "stem": "経験の有無（　）、募集しています。",
+     "options": [
+      "を問わず",
+      "をもとに",
+      "を通じて",
+      "を中心に"
+     ]
+    }
+   },
+   {
+    "id": "N2-g45",
+    "pattern": "〜をめぐって",
+    "structure": "N ＋ をめぐって",
+    "meaning": "xoay quanh ~ (tranh cãi)",
+    "example": "遺産をめぐって兄弟が争った。",
+    "exampleVi": "Anh em tranh chấp xoay quanh tài sản thừa kế.",
+    "quiz": {
+     "stem": "新しい空港の建設（　）、議論が続いている。",
+     "options": [
+      "をめぐって",
+      "をもとに",
+      "を問わず",
+      "をこめて"
+     ]
+    }
+   },
+   {
+    "id": "N2-g46",
+    "pattern": "〜を契機に／〜をきっかけに",
+    "structure": "N ＋ をきっかけに",
+    "meaning": "nhân ~, nhờ ~ mà bắt đầu",
+    "example": "留学をきっかけに、料理を始めた。",
+    "exampleVi": "Nhân dịp du học mà bắt đầu nấu ăn.",
+    "quiz": {
+     "stem": "病気（　）、タバコをやめた。",
+     "options": [
+      "をきっかけに",
+      "をめぐって",
+      "を問わず",
+      "をもとに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g47",
+    "pattern": "〜抜きで／〜抜きに",
+    "structure": "N ＋ 抜きで",
+    "meaning": "không có ~, bỏ qua ~",
+    "example": "冗談抜きで、本当に困っている。",
+    "exampleVi": "Không đùa đâu, tôi thực sự gặp khó.",
+    "quiz": {
+     "stem": "朝ご飯（　）で出かけた。",
+     "options": [
+      "抜き",
+      "ぬけ",
+      "だらけ",
+      "ずくめ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g48",
+    "pattern": "〜次第",
+    "structure": "Vます/N ＋ 次第",
+    "meaning": "ngay sau khi ~; tùy vào ~",
+    "example": "準備ができ次第、出発します。",
+    "exampleVi": "Chuẩn bị xong là xuất phát ngay.",
+    "quiz": {
+     "stem": "結果がわかり（　）、お知らせします。",
+     "options": [
+      "次第",
+      "とたん",
+      "うちに",
+      "以来"
+     ]
+    }
+   },
+   {
+    "id": "N2-g49",
+    "pattern": "〜次第だ",
+    "structure": "N ＋ 次第だ",
+    "meaning": "tùy thuộc vào ~",
+    "example": "成功するかどうかは努力次第だ。",
+    "exampleVi": "Thành công hay không tùy vào nỗ lực.",
+    "quiz": {
+     "stem": "行くか行かないかは天気（　）。",
+     "options": [
+      "次第だ",
+      "ばかりだ",
+      "ことだ",
+      "ものだ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g50",
+    "pattern": "〜とおりに／〜どおり",
+    "structure": "N ＋ どおり",
+    "meaning": "đúng như ~",
+    "example": "予定どおりに進んでいる。",
+    "exampleVi": "Đang tiến triển đúng kế hoạch.",
+    "quiz": {
+     "stem": "計画（　）に工事が終わった。",
+     "options": [
+      "どおり",
+      "次第",
+      "うえ",
+      "しだい"
+     ]
+    }
+   },
+   {
+    "id": "N2-g51",
+    "pattern": "〜一方で",
+    "structure": "普通形 ＋ 一方で",
+    "meaning": "mặt khác, trong khi đó",
+    "example": "便利になった一方で、問題も増えた。",
+    "exampleVi": "Tiện lợi hơn nhưng mặt khác vấn đề cũng tăng.",
+    "quiz": {
+     "stem": "彼は仕事に厳しい（　）、家では優しい父親だ。",
+     "options": [
+      "一方で",
+      "あげく",
+      "からには",
+      "上で"
+     ]
+    }
+   },
+   {
+    "id": "N2-g52",
+    "pattern": "〜反面",
+    "structure": "普通形 ＋ 反面",
+    "meaning": "mặt trái là ~",
+    "example": "この薬はよく効く反面、副作用もある。",
+    "exampleVi": "Thuốc này hiệu quả nhưng mặt trái là có tác dụng phụ.",
+    "quiz": {
+     "stem": "都会の生活は便利な（　）、ストレスも多い。",
+     "options": [
+      "反面",
+      "ばかりか",
+      "あげく",
+      "うえに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g53",
+    "pattern": "〜うえ(に)",
+    "structure": "普通形 ＋ うえに",
+    "meaning": "hơn nữa, thêm vào đó",
+    "example": "この店は安いうえに、おいしい。",
+    "exampleVi": "Quán này đã rẻ lại còn ngon.",
+    "quiz": {
+     "stem": "道に迷った（　）、雨まで降ってきた。",
+     "options": [
+      "うえに",
+      "反面",
+      "一方で",
+      "あげく"
+     ]
+    }
+   },
+   {
+    "id": "N2-g54",
+    "pattern": "〜つつ",
+    "structure": "Vます ＋ つつ",
+    "meaning": "vừa ~; mặc dù ~",
+    "example": "悪いと知りつつ、うそをついた。",
+    "exampleVi": "Biết là xấu nhưng vẫn nói dối.",
+    "quiz": {
+     "stem": "体に悪いと思い（　）、タバコがやめられない。",
+     "options": [
+      "つつ",
+      "ながら",
+      "うちに",
+      "あげく"
+     ]
+    }
+   },
+   {
+    "id": "N2-g55",
+    "pattern": "〜つつある",
+    "structure": "Vます ＋ つつある",
+    "meaning": "đang dần ~",
+    "example": "景気は回復しつつある。",
+    "exampleVi": "Kinh tế đang dần phục hồi.",
+    "quiz": {
+     "stem": "地球の温度は上がり（　）。",
+     "options": [
+      "つつある",
+      "つつ",
+      "かねない",
+      "がちだ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g56",
+    "pattern": "〜ようがない",
+    "structure": "Vます ＋ ようがない",
+    "meaning": "không có cách nào ~",
+    "example": "連絡先がわからないので、連絡しようがない。",
+    "exampleVi": "Không biết địa chỉ liên lạc nên chẳng có cách nào liên lạc.",
+    "quiz": {
+     "stem": "こんなに壊れていては、直し（　）。",
+     "options": [
+      "ようがない",
+      "がたい",
+      "かねる",
+      "っこない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g57",
+    "pattern": "〜しかない／〜ほかない",
+    "structure": "Vる ＋ ほかない",
+    "meaning": "đành phải ~",
+    "example": "誰も手伝ってくれないなら、自分でやるほかない。",
+    "exampleVi": "Không ai giúp thì đành tự làm.",
+    "quiz": {
+     "stem": "終電を逃したので、歩いて帰る（　）。",
+     "options": [
+      "ほかない",
+      "ようがない",
+      "かねない",
+      "ものか"
+     ]
+    }
+   },
+   {
+    "id": "N2-g58",
+    "pattern": "〜て以来",
+    "structure": "Vて ＋ 以来",
+    "meaning": "kể từ khi ~",
+    "example": "日本に来て以来、一度も国に帰っていない。",
+    "exampleVi": "Từ khi đến Nhật chưa về nước lần nào.",
+    "quiz": {
+     "stem": "大学を卒業し（　）、彼に会っていない。",
+     "options": [
+      "て以来",
+      "てから",
+      "たとたん",
+      "次第"
+     ]
+    }
+   },
+   {
+    "id": "N2-g59",
+    "pattern": "〜たところで",
+    "structure": "Vた ＋ ところで",
+    "meaning": "dù có ~ cũng vô ích",
+    "example": "今から急いだところで、間に合わない。",
+    "exampleVi": "Giờ có vội cũng không kịp.",
+    "quiz": {
+     "stem": "謝った（　）、許してもらえないだろう。",
+     "options": [
+      "ところで",
+      "ところに",
+      "ところを",
+      "ところへ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g60",
+    "pattern": "〜たとえ〜としても",
+    "structure": "普通形 ＋ としても",
+    "meaning": "cho dù ~ đi nữa",
+    "example": "たとえ失敗したとしても、後悔しない。",
+    "exampleVi": "Dù thất bại cũng không hối hận.",
+    "quiz": {
+     "stem": "どんなに高い（　）、絶対に買う。",
+     "options": [
+      "としても",
+      "としたら",
+      "として",
+      "とすれば"
+     ]
+    }
+   },
+   {
+    "id": "N2-g61",
+    "pattern": "〜にしても",
+    "structure": "普通形/N ＋ にしても",
+    "meaning": "dù là ~ thì cũng",
+    "example": "冗談にしても言いすぎだ。",
+    "exampleVi": "Dù là đùa thì cũng quá lời.",
+    "quiz": {
+     "stem": "忙しい（　）、電話くらいできるでしょう。",
+     "options": [
+      "にしても",
+      "にしては",
+      "として",
+      "にとって"
+     ]
+    }
+   },
+   {
+    "id": "N2-g62",
+    "pattern": "〜にしろ〜にしろ",
+    "structure": "N/普通形 ＋ にしろ",
+    "meaning": "dù ~ hay ~",
+    "example": "行くにしろ行かないにしろ、連絡して。",
+    "exampleVi": "Dù đi hay không cũng báo nhé.",
+    "quiz": {
+     "stem": "賛成（　）反対にしろ、意見を言ってください。",
+     "options": [
+      "にしろ",
+      "にしては",
+      "として",
+      "にしたら"
+     ]
+    }
+   },
+   {
+    "id": "N2-g63",
+    "pattern": "〜にかかわらず",
+    "structure": "N ＋ にかかわらず",
+    "meaning": "bất kể ~",
+    "example": "天候にかかわらず、試合は行われる。",
+    "exampleVi": "Bất kể thời tiết, trận đấu vẫn diễn ra.",
+    "quiz": {
+     "stem": "経験の有無（　）、応募できる。",
+     "options": [
+      "にかかわらず",
+      "にかかわって",
+      "に限らず",
+      "に先立って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g64",
+    "pattern": "〜もかまわず",
+    "structure": "N ＋ もかまわず",
+    "meaning": "bất chấp ~",
+    "example": "人目もかまわず泣いた。",
+    "exampleVi": "Khóc bất chấp ánh nhìn người khác.",
+    "quiz": {
+     "stem": "雨（　）、子どもたちは外で遊んでいる。",
+     "options": [
+      "もかまわず",
+      "を問わず",
+      "にかかわらず",
+      "はともかく"
+     ]
+    }
+   },
+   {
+    "id": "N2-g65",
+    "pattern": "〜をよそに",
+    "structure": "N ＋ をよそに",
+    "meaning": "mặc kệ, phớt lờ ~",
+    "example": "親の心配をよそに、彼は旅に出た。",
+    "exampleVi": "Mặc kệ bố mẹ lo lắng, anh ấy lên đường.",
+    "quiz": {
+     "stem": "周りの反対（　）、計画を進めた。",
+     "options": [
+      "をよそに",
+      "をめぐって",
+      "をもとに",
+      "を問わず"
+     ]
+    }
+   },
+   {
+    "id": "N2-g66",
+    "pattern": "〜ことだから",
+    "structure": "Nの ＋ ことだから",
+    "meaning": "vì là ~ (tính cách) nên",
+    "example": "まじめな彼のことだから、きっと来る。",
+    "exampleVi": "Anh ấy nghiêm túc nên chắc chắn sẽ đến.",
+    "quiz": {
+     "stem": "いつも遅れる彼の（　）、今日も遅刻だろう。",
+     "options": [
+      "ことだから",
+      "ことに",
+      "ことか",
+      "ことで"
+     ]
+    }
+   },
+   {
+    "id": "N2-g67",
+    "pattern": "〜ことか",
+    "structure": "疑問詞〜 ＋ ことか",
+    "meaning": "biết bao ~",
+    "example": "どんなにうれしかったことか。",
+    "exampleVi": "Đã vui biết bao.",
+    "quiz": {
+     "stem": "子どもの元気な顔を見て、どれほど安心した（　）。",
+     "options": [
+      "ことか",
+      "ことだ",
+      "ものか",
+      "ことに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g68",
+    "pattern": "〜ことなく",
+    "structure": "Vる ＋ ことなく",
+    "meaning": "mà không ~",
+    "example": "彼は休むことなく働き続けた。",
+    "exampleVi": "Anh ấy làm việc liên tục không nghỉ.",
+    "quiz": {
+     "stem": "誰にも気づかれる（　）、部屋を出た。",
+     "options": [
+      "ことなく",
+      "ことには",
+      "ことから",
+      "ことだ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g69",
+    "pattern": "〜ことにはならない",
+    "structure": "普通形 ＋ ことにはならない",
+    "meaning": "không có nghĩa là ~",
+    "example": "謝ったからといって、許されたことにはならない。",
+    "exampleVi": "Xin lỗi không có nghĩa là được tha thứ.",
+    "quiz": {
+     "stem": "本を買っただけでは、勉強した（　）。",
+     "options": [
+      "ことにはならない",
+      "ことはない",
+      "わけがない",
+      "ものではない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g70",
+    "pattern": "〜というものだ",
+    "structure": "普通形 ＋ というものだ",
+    "meaning": "đó chính là ~ (nhận định)",
+    "example": "それが人生というものだ。",
+    "exampleVi": "Đó chính là cuộc đời.",
+    "quiz": {
+     "stem": "何でも人のせいにするのは、わがまま（　）。",
+     "options": [
+      "というものだ",
+      "というものではない",
+      "ということだ",
+      "というわけだ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g71",
+    "pattern": "〜というものではない",
+    "structure": "普通形 ＋ というものではない",
+    "meaning": "không hẳn cứ ~ là",
+    "example": "お金があれば幸せというものではない。",
+    "exampleVi": "Không phải cứ có tiền là hạnh phúc.",
+    "quiz": {
+     "stem": "練習すればいい（　）。方法も大事だ。",
+     "options": [
+      "というものではない",
+      "というものだ",
+      "ということだ",
+      "というより"
+     ]
+    }
+   },
+   {
+    "id": "N2-g72",
+    "pattern": "〜というより",
+    "structure": "普通形 ＋ というより",
+    "meaning": "nói là ~ thì đúng hơn là",
+    "example": "彼は友達というより家族だ。",
+    "exampleVi": "Anh ấy nói là bạn thì đúng hơn là người nhà.",
+    "quiz": {
+     "stem": "今日は涼しい（　）、寒いくらいだ。",
+     "options": [
+      "というより",
+      "というものだ",
+      "というと",
+      "といえば"
+     ]
+    }
+   },
+   {
+    "id": "N2-g73",
+    "pattern": "〜といっても",
+    "structure": "普通形 ＋ といっても",
+    "meaning": "tuy nói là ~ nhưng",
+    "example": "料理ができるといっても、簡単なものだけだ。",
+    "exampleVi": "Tuy nói là biết nấu nhưng chỉ món đơn giản.",
+    "quiz": {
+     "stem": "旅行した（　）、近くの温泉に行っただけだ。",
+     "options": [
+      "といっても",
+      "というより",
+      "といえば",
+      "とすると"
+     ]
+    }
+   },
+   {
+    "id": "N2-g74",
+    "pattern": "〜といえば",
+    "structure": "N ＋ といえば",
+    "meaning": "nói đến ~ thì",
+    "example": "日本といえば、富士山だ。",
+    "exampleVi": "Nói đến Nhật Bản thì là núi Phú Sĩ.",
+    "quiz": {
+     "stem": "夏（　）、やっぱり花火だね。",
+     "options": [
+      "といえば",
+      "といっても",
+      "というより",
+      "としても"
+     ]
+    }
+   },
+   {
+    "id": "N2-g75",
+    "pattern": "〜とともに",
+    "structure": "Vる/N ＋ とともに",
+    "meaning": "đồng thời, cùng với",
+    "example": "卒業するとともに、結婚した。",
+    "exampleVi": "Tốt nghiệp đồng thời kết hôn.",
+    "quiz": {
+     "stem": "年齢（　）、考え方も変わる。",
+     "options": [
+      "とともに",
+      "にわたって",
+      "において",
+      "を通じて"
+     ]
+    }
+   },
+   {
+    "id": "N2-g76",
+    "pattern": "〜っぽい／〜げ",
+    "structure": "Aい(bỏ い) ＋ げ",
+    "meaning": "có vẻ ~",
+    "example": "彼女は寂しげな顔をしていた。",
+    "exampleVi": "Cô ấy có vẻ mặt buồn bã.",
+    "quiz": {
+     "stem": "子どもは得意（　）に話した。",
+     "options": [
+      "げ",
+      "っぽい",
+      "らしい",
+      "ふう"
+     ]
+    }
+   },
+   {
+    "id": "N2-g77",
+    "pattern": "〜がちだ／〜気味",
+    "structure": "Vます ＋ 気味",
+    "meaning": "hơi ~",
+    "example": "最近疲れ気味だ。",
+    "exampleVi": "Dạo này hơi mệt.",
+    "quiz": {
+     "stem": "風邪（　）なので、早く帰ります。",
+     "options": [
+      "気味",
+      "がち",
+      "っぽい",
+      "だらけ"
+     ]
+    }
+   },
+   {
+    "id": "N2-g78",
+    "pattern": "〜かのようだ",
+    "structure": "普通形 ＋ かのようだ",
+    "meaning": "cứ như thể ~",
+    "example": "彼は何も知らないかのように振る舞った。",
+    "exampleVi": "Anh ta cư xử như thể không biết gì.",
+    "quiz": {
+     "stem": "まるで夢を見ている（　）だ。",
+     "options": [
+      "かのよう",
+      "らしい",
+      "みたい",
+      "そう"
+     ]
+    }
+   },
+   {
+    "id": "N2-g79",
+    "pattern": "〜まい",
+    "structure": "Vる ＋ まい",
+    "meaning": "quyết không ~; chắc không ~",
+    "example": "もう二度と遅刻するまいと決心した。",
+    "exampleVi": "Quyết tâm không bao giờ đi muộn nữa.",
+    "quiz": {
+     "stem": "あんな店には二度と行く（　）。",
+     "options": [
+      "まい",
+      "ものか",
+      "べき",
+      "らしい"
+     ]
+    }
+   },
+   {
+    "id": "N2-g80",
+    "pattern": "〜ようでは",
+    "structure": "Vる/Vない ＋ ようでは",
+    "meaning": "nếu cứ ~ thế này thì",
+    "example": "こんな問題もできないようでは、合格は無理だ。",
+    "exampleVi": "Bài này mà cũng không làm được thì đỗ sao nổi.",
+    "quiz": {
+     "stem": "毎朝遅刻する（　）、信用されない。",
+     "options": [
+      "ようでは",
+      "ようにも",
+      "ように",
+      "ようなら"
+     ]
+    }
+   },
+   {
+    "id": "N2-g81",
+    "pattern": "〜ようにも〜ない",
+    "structure": "Vよう ＋ にも Vれない",
+    "meaning": "muốn ~ cũng không được",
+    "example": "熱があって、起きようにも起きられない。",
+    "exampleVi": "Bị sốt, muốn dậy cũng không dậy được.",
+    "quiz": {
+     "stem": "お金がなくて、買お（　）買えない。",
+     "options": [
+      "うにも",
+      "うとも",
+      "うが",
+      "うとして"
+     ]
+    }
+   },
+   {
+    "id": "N2-g82",
+    "pattern": "〜べきではない",
+    "structure": "Vる ＋ べきではない",
+    "meaning": "không nên ~",
+    "example": "人の悪口を言うべきではない。",
+    "exampleVi": "Không nên nói xấu người khác.",
+    "quiz": {
+     "stem": "子どもの前でタバコを吸う（　）。",
+     "options": [
+      "べきではない",
+      "わけではない",
+      "ことはない",
+      "ものではない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g83",
+    "pattern": "〜もの／〜もん",
+    "structure": "普通形 ＋ もん",
+    "meaning": "vì mà (biện minh, văn nói)",
+    "example": "だって、知らなかったんだもん。",
+    "exampleVi": "Tại vì tôi không biết mà.",
+    "quiz": {
+     "stem": "「どうして食べないの？」「だって、まずい（　）。」",
+     "options": [
+      "もん",
+      "こと",
+      "わけ",
+      "はず"
+     ]
+    }
+   },
+   {
+    "id": "N2-g84",
+    "pattern": "〜ことになっている",
+    "structure": "Vる ＋ ことになっている",
+    "meaning": "theo quy định là ~",
+    "example": "ここでは靴を脱ぐことになっている。",
+    "exampleVi": "Ở đây quy định phải cởi giày.",
+    "quiz": {
+     "stem": "会社では、遅刻したら報告する（　）。",
+     "options": [
+      "ことになっている",
+      "ようにしている",
+      "ことにしている",
+      "ようになっている"
+     ]
+    }
+   },
+   {
+    "id": "N2-g85",
+    "pattern": "〜ことにしている",
+    "structure": "Vる ＋ ことにしている",
+    "meaning": "có thói quen (tự quyết) ~",
+    "example": "毎朝ジョギングすることにしている。",
+    "exampleVi": "Tôi đặt thói quen chạy bộ mỗi sáng.",
+    "quiz": {
+     "stem": "寝る前にスマホを見ない（　）。",
+     "options": [
+      "ことにしている",
+      "ことになっている",
+      "ようになる",
+      "ことになる"
+     ]
+    }
+   },
+   {
+    "id": "N2-g86",
+    "pattern": "〜に決まっている",
+    "structure": "普通形 ＋ に決まっている",
+    "meaning": "nhất định là ~",
+    "example": "そんなの、うそに決まっている。",
+    "exampleVi": "Cái đó chắc chắn là nói dối.",
+    "quiz": {
+     "stem": "一人で全部やるなんて、無理（　）。",
+     "options": [
+      "に決まっている",
+      "に違いない",
+      "にすぎない",
+      "に限る"
+     ]
+    }
+   },
+   {
+    "id": "N2-g87",
+    "pattern": "〜を除いて",
+    "structure": "N ＋ を除いて",
+    "meaning": "ngoại trừ ~",
+    "example": "日曜日を除いて、毎日営業している。",
+    "exampleVi": "Mở cửa hằng ngày trừ Chủ nhật.",
+    "quiz": {
+     "stem": "彼（　）、全員が賛成した。",
+     "options": [
+      "を除いて",
+      "を問わず",
+      "をはじめ",
+      "をもとに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g88",
+    "pattern": "〜を込めて",
+    "structure": "N ＋ を込めて",
+    "meaning": "gửi gắm ~",
+    "example": "愛を込めてプレゼントを選んだ。",
+    "exampleVi": "Chọn quà bằng cả tình yêu.",
+    "quiz": {
+     "stem": "祈り（　）千羽鶴を折った。",
+     "options": [
+      "を込めて",
+      "を通じて",
+      "をもとに",
+      "を除いて"
+     ]
+    }
+   },
+   {
+    "id": "N2-g89",
+    "pattern": "〜てでも",
+    "structure": "Vて ＋ でも",
+    "meaning": "dù phải ~ cũng",
+    "example": "借金してでも、この家を買いたい。",
+    "exampleVi": "Dù phải vay nợ cũng muốn mua căn nhà này.",
+    "quiz": {
+     "stem": "徹夜し（　）、締め切りに間に合わせる。",
+     "options": [
+      "てでも",
+      "ても",
+      "たら",
+      "ずに"
+     ]
+    }
+   },
+   {
+    "id": "N2-g90",
+    "pattern": "〜たて",
+    "structure": "Vます ＋ たて",
+    "meaning": "vừa mới ~ (tươi)",
+    "example": "焼きたてのパンはおいしい。",
+    "exampleVi": "Bánh mì mới nướng rất ngon.",
+    "quiz": {
+     "stem": "とれ（　）の野菜をもらった。",
+     "options": [
+      "たて",
+      "ばかり",
+      "ところ",
+      "しだい"
      ]
     }
    }
@@ -19517,105 +25056,1913 @@
   "kanji": [
    {
     "id": "N1-k0",
-    "char": "懸",
-    "hanViet": "HUYỀN",
-    "on": "ケン・ケ",
-    "kun": "か-ける",
-    "meaning": "treo, lo lắng",
-    "words": "懸念・懸命"
+    "char": "擁",
+    "hanViet": "ỦNG",
+    "on": "ヨウ",
+    "kun": "—",
+    "meaning": "ôm; ủng hộ",
+    "words": "擁護・抱擁"
    },
    {
     "id": "N1-k1",
-    "char": "襲",
-    "hanViet": "TẬP",
-    "on": "シュウ",
-    "kun": "おそ-う",
-    "meaning": "tấn công, kế tục",
-    "words": "踏襲・襲撃"
+    "char": "護",
+    "hanViet": "HỘ",
+    "on": "ゴ",
+    "kun": "—",
+    "meaning": "bảo vệ",
+    "words": "擁護・弁護"
    },
    {
     "id": "N1-k2",
+    "char": "弁",
+    "hanViet": "BIỆN",
+    "on": "ベン",
+    "kun": "—",
+    "meaning": "biện; hộp cơm",
+    "words": "弁護士・弁解・弁当"
+   },
+   {
+    "id": "N1-k3",
+    "char": "措",
+    "hanViet": "THỐ",
+    "on": "ソ",
+    "kun": "—",
+    "meaning": "sắp đặt",
+    "words": "措置"
+   },
+   {
+    "id": "N1-k4",
+    "char": "置",
+    "hanViet": "TRÍ",
+    "on": "チ",
+    "kun": "お(く)",
+    "meaning": "đặt",
+    "words": "措置・放置"
+   },
+   {
+    "id": "N1-k5",
     "char": "是",
     "hanViet": "THỊ",
     "on": "ゼ",
     "kun": "—",
-    "meaning": "đúng, phải",
+    "meaning": "đúng",
     "words": "是正・是非"
    },
    {
-    "id": "N1-k3",
+    "id": "N1-k6",
+    "char": "緩",
+    "hanViet": "HOÃN",
+    "on": "カン",
+    "kun": "ゆる(い)",
+    "meaning": "chậm, lỏng",
+    "words": "緩和・緩やか"
+   },
+   {
+    "id": "N1-k7",
+    "char": "和",
+    "hanViet": "HÒA",
+    "on": "ワ",
+    "kun": "やわ(らぐ)・なご(やか)",
+    "meaning": "hòa",
+    "words": "緩和・平和"
+   },
+   {
+    "id": "N1-k8",
+    "char": "監",
+    "hanViet": "GIÁM",
+    "on": "カン",
+    "kun": "—",
+    "meaning": "giám sát",
+    "words": "監視・監督"
+   },
+   {
+    "id": "N1-k9",
+    "char": "督",
+    "hanViet": "ĐỐC",
+    "on": "トク",
+    "kun": "—",
+    "meaning": "đốc thúc",
+    "words": "監督"
+   },
+   {
+    "id": "N1-k10",
+    "char": "粛",
+    "hanViet": "TÚC",
+    "on": "シュク",
+    "kun": "—",
+    "meaning": "nghiêm túc",
+    "words": "自粛・厳粛"
+   },
+   {
+    "id": "N1-k11",
+    "char": "惑",
+    "hanViet": "HOẶC",
+    "on": "ワク",
+    "kun": "まど(う)",
+    "meaning": "mê hoặc",
+    "words": "疑惑・誘惑"
+   },
+   {
+    "id": "N1-k12",
+    "char": "誘",
+    "hanViet": "DỤ",
+    "on": "ユウ",
+    "kun": "さそ(う)",
+    "meaning": "rủ, dụ",
+    "words": "誘惑・誘う"
+   },
+   {
+    "id": "N1-k13",
+    "char": "概",
+    "hanViet": "KHÁI",
+    "on": "ガイ",
+    "kun": "—",
+    "meaning": "khái quát",
+    "words": "概念・一概に"
+   },
+   {
+    "id": "N1-k14",
+    "char": "架",
+    "hanViet": "GIÁ",
+    "on": "カ",
+    "kun": "か(ける)",
+    "meaning": "gác, giá",
+    "words": "架空・架ける"
+   },
+   {
+    "id": "N1-k15",
+    "char": "秘",
+    "hanViet": "BÍ",
+    "on": "ヒ",
+    "kun": "—",
+    "meaning": "bí",
+    "words": "神秘"
+   },
+   {
+    "id": "N1-k16",
+    "char": "驚",
+    "hanViet": "KINH",
+    "on": "キョウ",
+    "kun": "おどろ(く)",
+    "meaning": "kinh ngạc",
+    "words": "驚異・驚く"
+   },
+   {
+    "id": "N1-k17",
+    "char": "異",
+    "hanViet": "DỊ",
+    "on": "イ",
+    "kun": "こと",
+    "meaning": "khác",
+    "words": "驚異・異なる"
+   },
+   {
+    "id": "N1-k18",
+    "char": "兆",
+    "hanViet": "TRIỆU",
+    "on": "チョウ",
+    "kun": "きざ(し)",
+    "meaning": "điềm báo; nghìn tỷ",
+    "words": "兆し・一兆"
+   },
+   {
+    "id": "N1-k19",
+    "char": "勢",
+    "hanViet": "THẾ",
+    "on": "セイ",
+    "kun": "いきお(い)",
+    "meaning": "thế lực",
+    "words": "勢力・形勢・勢い"
+   },
+   {
+    "id": "N1-k20",
+    "char": "頭",
+    "hanViet": "ĐẦU",
+    "on": "トウ",
+    "kun": "あたま",
+    "meaning": "đầu",
+    "words": "台頭・頭"
+   },
+   {
+    "id": "N1-k21",
+    "char": "拓",
+    "hanViet": "THÁC",
+    "on": "タク",
+    "kun": "—",
+    "meaning": "khai thác",
+    "words": "開拓"
+   },
+   {
+    "id": "N1-k22",
+    "char": "拡",
+    "hanViet": "KHUẾCH",
+    "on": "カク",
+    "kun": "—",
+    "meaning": "mở rộng",
+    "words": "拡散・拡大"
+   },
+   {
+    "id": "N1-k23",
+    "char": "膨",
+    "hanViet": "BÀNH",
+    "on": "ボウ",
+    "kun": "ふく(らむ)",
+    "meaning": "phình",
+    "words": "膨張・膨大"
+   },
+   {
+    "id": "N1-k24",
+    "char": "阻",
+    "hanViet": "TRỞ",
+    "on": "ソ",
+    "kun": "はば(む)",
+    "meaning": "ngăn cản",
+    "words": "阻害・阻む"
+   },
+   {
+    "id": "N1-k25",
+    "char": "障",
+    "hanViet": "CHƯỚNG",
+    "on": "ショウ",
+    "kun": "さわ(る)",
+    "meaning": "chướng ngại",
+    "words": "保障・障害"
+   },
+   {
+    "id": "N1-k26",
+    "char": "償",
+    "hanViet": "THƯỜNG",
+    "on": "ショウ",
+    "kun": "つぐな(う)",
+    "meaning": "đền bù",
+    "words": "補償・償う"
+   },
+   {
+    "id": "N1-k27",
+    "char": "補",
+    "hanViet": "BỔ",
+    "on": "ホ",
+    "kun": "おぎな(う)",
+    "meaning": "bổ sung",
+    "words": "補足・補給"
+   },
+   {
+    "id": "N1-k28",
+    "char": "添",
+    "hanViet": "THIÊM",
+    "on": "テン",
+    "kun": "そ(える)",
+    "meaning": "thêm vào",
+    "words": "添加・添付"
+   },
+   {
+    "id": "N1-k29",
+    "char": "還",
+    "hanViet": "HOÀN",
+    "on": "カン",
+    "kun": "—",
+    "meaning": "trả về",
+    "words": "還元・返還"
+   },
+   {
+    "id": "N1-k30",
+    "char": "奨",
+    "hanViet": "TƯỞNG",
+    "on": "ショウ",
+    "kun": "—",
+    "meaning": "khuyến khích",
+    "words": "奨励・奨学金"
+   },
+   {
+    "id": "N1-k31",
+    "char": "励",
+    "hanViet": "LỆ",
+    "on": "レイ",
+    "kun": "はげ(む)",
+    "meaning": "khích lệ",
+    "words": "奨励・激励・励む"
+   },
+   {
+    "id": "N1-k32",
+    "char": "酬",
+    "hanViet": "THÙ",
+    "on": "シュウ",
+    "kun": "—",
+    "meaning": "đáp lại",
+    "words": "報酬"
+   },
+   {
+    "id": "N1-k33",
+    "char": "緒",
+    "hanViet": "TỰ",
+    "on": "ショ・チョ",
+    "kun": "お",
+    "meaning": "đầu mối; cảm xúc",
+    "words": "情緒・一緒"
+   },
+   {
+    "id": "N1-k34",
+    "char": "潮",
+    "hanViet": "TRIỀU",
+    "on": "チョウ",
+    "kun": "しお",
+    "meaning": "thủy triều",
+    "words": "風潮・潮"
+   },
+   {
+    "id": "N1-k35",
+    "char": "暴",
+    "hanViet": "BẠO",
+    "on": "ボウ・バク",
+    "kun": "あば(れる)",
+    "meaning": "bạo",
+    "words": "暴露・乱暴"
+   },
+   {
+    "id": "N1-k36",
+    "char": "露",
+    "hanViet": "LỘ",
+    "on": "ロ",
+    "kun": "つゆ",
+    "meaning": "sương; lộ ra",
+    "words": "暴露・露骨"
+   },
+   {
+    "id": "N1-k37",
+    "char": "逃",
+    "hanViet": "ĐÀO",
+    "on": "トウ",
+    "kun": "に(げる)・のが(れる)",
+    "meaning": "trốn",
+    "words": "逃亡・逃避"
+   },
+   {
+    "id": "N1-k38",
+    "char": "避",
+    "hanViet": "TỴ",
+    "on": "ヒ",
+    "kun": "さ(ける)",
+    "meaning": "tránh",
+    "words": "逃避・避難"
+   },
+   {
+    "id": "N1-k39",
+    "char": "倣",
+    "hanViet": "PHỎNG",
+    "on": "ホウ",
+    "kun": "なら(う)",
+    "meaning": "bắt chước",
+    "words": "模倣"
+   },
+   {
+    "id": "N1-k40",
+    "char": "模",
+    "hanViet": "MÔ",
+    "on": "モ・ボ",
+    "kun": "—",
+    "meaning": "mô phỏng",
+    "words": "模倣・模索・規模"
+   },
+   {
+    "id": "N1-k41",
+    "char": "索",
+    "hanViet": "SÁCH",
+    "on": "サク",
+    "kun": "—",
+    "meaning": "tìm kiếm",
+    "words": "模索・検索"
+   },
+   {
+    "id": "N1-k42",
+    "char": "衷",
+    "hanViet": "TRUNG",
+    "on": "チュウ",
+    "kun": "—",
+    "meaning": "trung, giữa",
+    "words": "折衷"
+   },
+   {
+    "id": "N1-k43",
+    "char": "渦",
+    "hanViet": "OA",
+    "on": "カ",
+    "kun": "うず",
+    "meaning": "xoáy",
+    "words": "渦"
+   },
+   {
+    "id": "N1-k44",
+    "char": "溝",
+    "hanViet": "CÂU",
+    "on": "コウ",
+    "kun": "みぞ",
+    "meaning": "rãnh",
+    "words": "溝"
+   },
+   {
+    "id": "N1-k45",
+    "char": "研",
+    "hanViet": "NGHIÊN",
+    "on": "ケン",
+    "kun": "と(ぐ)",
+    "meaning": "mài; nghiên cứu",
+    "words": "研究・研ぐ"
+   },
+   {
+    "id": "N1-k46",
+    "char": "揺",
+    "hanViet": "DAO",
+    "on": "ヨウ",
+    "kun": "ゆ(れる)",
+    "meaning": "rung lắc",
+    "words": "動揺・揺さぶる"
+   },
+   {
+    "id": "N1-k47",
+    "char": "脅",
+    "hanViet": "HIẾP",
+    "on": "キョウ",
+    "kun": "おど(す)・おびや(かす)",
+    "meaning": "đe dọa",
+    "words": "脅迫・脅す"
+   },
+   {
+    "id": "N1-k48",
+    "char": "慎",
+    "hanViet": "THẬN",
+    "on": "シン",
+    "kun": "つつし(む)",
+    "meaning": "thận trọng",
+    "words": "慎重・慎む"
+   },
+   {
+    "id": "N1-k49",
+    "char": "懲",
+    "hanViet": "TRỪNG",
+    "on": "チョウ",
+    "kun": "こ(りる)",
+    "meaning": "trừng phạt",
+    "words": "懲役・懲りる"
+   },
+   {
+    "id": "N1-k50",
+    "char": "凝",
+    "hanViet": "NGƯNG",
+    "on": "ギョウ",
+    "kun": "こ(る)",
+    "meaning": "đông đặc; chăm chút",
+    "words": "凝縮・凝る"
+   },
+   {
+    "id": "N1-k51",
+    "char": "遂",
+    "hanViet": "TOẠI",
+    "on": "スイ",
+    "kun": "と(げる)",
+    "meaning": "hoàn thành",
+    "words": "遂行・遂げる"
+   },
+   {
+    "id": "N1-k52",
+    "char": "掲",
+    "hanViet": "YẾT",
+    "on": "ケイ",
+    "kun": "かか(げる)",
+    "meaning": "giương lên",
+    "words": "掲示・掲げる"
+   },
+   {
+    "id": "N1-k53",
+    "char": "操",
+    "hanViet": "THAO",
+    "on": "ソウ",
+    "kun": "あやつ(る)",
+    "meaning": "điều khiển",
+    "words": "操作・体操・操る"
+   },
+   {
+    "id": "N1-k54",
+    "char": "施",
+    "hanViet": "THI",
+    "on": "シ・セ",
+    "kun": "ほどこ(す)",
+    "meaning": "thi hành",
+    "words": "施設・実施・施す"
+   },
+   {
+    "id": "N1-k55",
+    "char": "徹",
+    "hanViet": "TRIỆT",
+    "on": "テツ",
+    "kun": "—",
+    "meaning": "triệt để",
+    "words": "徹底・徹夜"
+   },
+   {
+    "id": "N1-k56",
+    "char": "滞",
+    "hanViet": "TRỆ",
+    "on": "タイ",
+    "kun": "とどこお(る)",
+    "meaning": "đình trệ",
+    "words": "滞在・停滞・滞る"
+   },
+   {
+    "id": "N1-k57",
+    "char": "据",
+    "hanViet": "CỨ",
+    "on": "—",
+    "kun": "す(える)",
+    "meaning": "đặt, lắp",
+    "words": "据え置く"
+   },
+   {
+    "id": "N1-k58",
+    "char": "携",
+    "hanViet": "HUỀ",
+    "on": "ケイ",
+    "kun": "たずさ(わる)",
+    "meaning": "mang theo",
+    "words": "携帯・提携"
+   },
+   {
+    "id": "N1-k59",
+    "char": "探",
+    "hanViet": "THÁM",
+    "on": "タン",
+    "kun": "さぐ(る)・さが(す)",
+    "meaning": "tìm",
+    "words": "探検・探る"
+   },
+   {
+    "id": "N1-k60",
+    "char": "裏",
+    "hanViet": "LÝ",
+    "on": "リ",
+    "kun": "うら",
+    "meaning": "mặt sau",
+    "words": "裏付け・裏"
+   },
+   {
+    "id": "N1-k61",
+    "char": "謀",
+    "hanViet": "MƯU",
+    "on": "ボウ・ム",
+    "kun": "はか(る)",
+    "meaning": "mưu",
+    "words": "陰謀・謀る"
+   },
+   {
+    "id": "N1-k62",
+    "char": "欺",
+    "hanViet": "KHI",
+    "on": "ギ",
+    "kun": "あざむ(く)",
+    "meaning": "lừa dối",
+    "words": "詐欺・欺く"
+   },
+   {
+    "id": "N1-k63",
+    "char": "遮",
+    "hanViet": "GIÀ",
+    "on": "シャ",
+    "kun": "さえぎ(る)",
+    "meaning": "che chắn",
+    "words": "遮断・遮る"
+   },
+   {
+    "id": "N1-k64",
+    "char": "潜",
+    "hanViet": "TIỀM",
+    "on": "セン",
+    "kun": "ひそ(む)・もぐ(る)",
+    "meaning": "lặn; ẩn",
+    "words": "潜在・潜む"
+   },
+   {
+    "id": "N1-k65",
+    "char": "翻",
+    "hanViet": "PHIÊN",
+    "on": "ホン",
+    "kun": "ひるがえ(す)",
+    "meaning": "lật; dịch",
+    "words": "翻訳・翻す"
+   },
+   {
+    "id": "N1-k66",
+    "char": "歪",
+    "hanViet": "OAI",
+    "on": "ワイ",
+    "kun": "ゆが(む)",
+    "meaning": "méo",
+    "words": "歪曲・歪む"
+   },
+   {
+    "id": "N1-k67",
+    "char": "隔",
+    "hanViet": "CÁCH",
+    "on": "カク",
+    "kun": "へだ(てる)",
+    "meaning": "ngăn cách",
+    "words": "間隔・隔てる"
+   },
+   {
+    "id": "N1-k68",
+    "char": "絡",
+    "hanViet": "LẠC",
+    "on": "ラク",
+    "kun": "から(む)",
+    "meaning": "quấn",
+    "words": "連絡・絡む"
+   },
+   {
+    "id": "N1-k69",
+    "char": "紛",
+    "hanViet": "PHÂN",
+    "on": "フン",
+    "kun": "まぎ(れる)",
+    "meaning": "lẫn lộn",
+    "words": "紛争・紛らわしい"
+   },
+   {
+    "id": "N1-k70",
+    "char": "廃",
+    "hanViet": "PHẾ",
+    "on": "ハイ",
+    "kun": "すた(れる)",
+    "meaning": "bỏ, phế",
+    "words": "廃止・廃れる"
+   },
+   {
+    "id": "N1-k71",
+    "char": "潤",
+    "hanViet": "NHUẬN",
+    "on": "ジュン",
+    "kun": "うるお(う)",
+    "meaning": "ẩm, nhuận",
+    "words": "潤滑・潤う"
+   },
+   {
+    "id": "N1-k72",
+    "char": "貢",
+    "hanViet": "CỐNG",
+    "on": "コウ",
+    "kun": "みつ(ぐ)",
+    "meaning": "cống hiến",
+    "words": "貢献"
+   },
+   {
+    "id": "N1-k73",
+    "char": "献",
+    "hanViet": "HIẾN",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "hiến dâng",
+    "words": "貢献・献身"
+   },
+   {
+    "id": "N1-k74",
+    "char": "推",
+    "hanViet": "THÔI",
+    "on": "スイ",
+    "kun": "お(す)",
+    "meaning": "đẩy; suy",
+    "words": "推進・推理"
+   },
+   {
+    "id": "N1-k75",
+    "char": "整",
+    "hanViet": "CHỈNH",
+    "on": "セイ",
+    "kun": "ととの(える)",
+    "meaning": "chỉnh",
+    "words": "整備・調整"
+   },
+   {
+    "id": "N1-k76",
+    "char": "秩",
+    "hanViet": "TRẬT",
+    "on": "チツ",
+    "kun": "—",
+    "meaning": "trật tự",
+    "words": "秩序"
+   },
+   {
+    "id": "N1-k77",
+    "char": "序",
+    "hanViet": "TỰ",
+    "on": "ジョ",
+    "kun": "—",
+    "meaning": "thứ tự",
+    "words": "秩序・順序"
+   },
+   {
+    "id": "N1-k78",
+    "char": "犠",
+    "hanViet": "HY",
+    "on": "ギ",
+    "kun": "—",
+    "meaning": "hy sinh",
+    "words": "犠牲"
+   },
+   {
+    "id": "N1-k79",
+    "char": "牲",
+    "hanViet": "SINH",
+    "on": "セイ",
+    "kun": "—",
+    "meaning": "vật tế",
+    "words": "犠牲"
+   },
+   {
+    "id": "N1-k80",
+    "char": "氾",
+    "hanViet": "PHIẾM",
+    "on": "ハン",
+    "kun": "—",
+    "meaning": "tràn",
+    "words": "氾濫"
+   },
+   {
+    "id": "N1-k81",
+    "char": "濫",
+    "hanViet": "LẠM",
+    "on": "ラン",
+    "kun": "—",
+    "meaning": "tràn lan",
+    "words": "氾濫・濫用"
+   },
+   {
+    "id": "N1-k82",
+    "char": "繁",
+    "hanViet": "PHỒN",
+    "on": "ハン",
+    "kun": "—",
+    "meaning": "phồn thịnh",
+    "words": "繁栄・頻繁"
+   },
+   {
+    "id": "N1-k83",
+    "char": "栄",
+    "hanViet": "VINH",
+    "on": "エイ",
+    "kun": "さか(える)",
+    "meaning": "vinh quang",
+    "words": "繁栄・栄養"
+   },
+   {
+    "id": "N1-k84",
+    "char": "躍",
+    "hanViet": "DƯỢC",
+    "on": "ヤク",
+    "kun": "おど(る)",
+    "meaning": "nhảy",
+    "words": "飛躍・活躍"
+   },
+   {
+    "id": "N1-k85",
+    "char": "均",
+    "hanViet": "QUÂN",
+    "on": "キン",
+    "kun": "—",
+    "meaning": "đều",
+    "words": "均衡・平均"
+   },
+   {
+    "id": "N1-k86",
+    "char": "衡",
+    "hanViet": "HÀNH",
+    "on": "コウ",
+    "kun": "—",
+    "meaning": "cân",
+    "words": "均衡"
+   },
+   {
+    "id": "N1-k87",
+    "char": "蓄",
+    "hanViet": "SÚC",
+    "on": "チク",
+    "kun": "たくわ(える)",
+    "meaning": "tích trữ",
+    "words": "蓄積・貯蓄"
+   },
+   {
+    "id": "N1-k88",
+    "char": "把",
+    "hanViet": "BẢ",
+    "on": "ハ",
+    "kun": "—",
+    "meaning": "nắm",
+    "words": "把握"
+   },
+   {
+    "id": "N1-k89",
+    "char": "握",
+    "hanViet": "ÁC",
+    "on": "アク",
+    "kun": "にぎ(る)",
+    "meaning": "nắm",
+    "words": "把握・握る"
+   },
+   {
+    "id": "N1-k90",
+    "char": "描",
+    "hanViet": "MIÊU",
+    "on": "ビョウ",
+    "kun": "えが(く)",
+    "meaning": "vẽ, miêu tả",
+    "words": "描写・描く"
+   },
+   {
+    "id": "N1-k91",
+    "char": "端",
+    "hanViet": "ĐOAN",
+    "on": "タン",
+    "kun": "はし・はた",
+    "meaning": "đầu mút",
+    "words": "先端・極端"
+   },
+   {
+    "id": "N1-k92",
+    "char": "唯",
+    "hanViet": "DUY",
+    "on": "ユイ",
+    "kun": "—",
+    "meaning": "duy nhất",
+    "words": "唯一"
+   },
+   {
+    "id": "N1-k93",
+    "char": "恒",
+    "hanViet": "HẰNG",
+    "on": "コウ",
+    "kun": "—",
+    "meaning": "thường xuyên",
+    "words": "恒例・恒久"
+   },
+   {
+    "id": "N1-k94",
+    "char": "群",
+    "hanViet": "QUẦN",
+    "on": "グン",
+    "kun": "む(れ)",
+    "meaning": "bầy",
+    "words": "群れ・抜群"
+   },
+   {
+    "id": "N1-k95",
+    "char": "柄",
+    "hanViet": "BÍNH",
+    "on": "ヘイ",
+    "kun": "がら・え",
+    "meaning": "cán; hoa văn",
+    "words": "人柄・柄"
+   },
+   {
+    "id": "N1-k96",
+    "char": "晩",
+    "hanViet": "VÃN",
+    "on": "バン",
+    "kun": "—",
+    "meaning": "tối; muộn",
+    "words": "晩年・今晩"
+   },
+   {
+    "id": "N1-k97",
+    "char": "葬",
+    "hanViet": "TÁNG",
+    "on": "ソウ",
+    "kun": "ほうむ(る)",
+    "meaning": "chôn",
+    "words": "葬式・葬る"
+   },
+   {
+    "id": "N1-k98",
+    "char": "庶",
+    "hanViet": "THỨ",
+    "on": "ショ",
+    "kun": "—",
+    "meaning": "thứ dân",
+    "words": "庶民"
+   },
+   {
+    "id": "N1-k99",
+    "char": "迷",
+    "hanViet": "MÊ",
+    "on": "メイ",
+    "kun": "まよ(う)",
+    "meaning": "mê",
+    "words": "迷信"
+   },
+   {
+    "id": "N1-k100",
+    "char": "縁",
+    "hanViet": "DUYÊN",
+    "on": "エン",
+    "kun": "ふち",
+    "meaning": "duyên; mép",
+    "words": "縁・縁側"
+   },
+   {
+    "id": "N1-k101",
+    "char": "倹",
+    "hanViet": "KIỆM",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "tiết kiệm",
+    "words": "倹約"
+   },
+   {
+    "id": "N1-k102",
+    "char": "遇",
+    "hanViet": "NGỘ",
+    "on": "グウ",
+    "kun": "—",
+    "meaning": "đối đãi; gặp",
+    "words": "待遇・遭遇"
+   },
+   {
+    "id": "N1-k103",
+    "char": "遣",
+    "hanViet": "KHIỂN",
+    "on": "ケン",
+    "kun": "つか(う)",
+    "meaning": "phái đi",
+    "words": "派遣・小遣い"
+   },
+   {
+    "id": "N1-k104",
+    "char": "縦",
+    "hanViet": "TUNG",
+    "on": "ジュウ",
+    "kun": "たて",
+    "meaning": "dọc",
+    "words": "操縦・縦"
+   },
+   {
+    "id": "N1-k105",
+    "char": "穀",
+    "hanViet": "CỐC",
+    "on": "コク",
+    "kun": "—",
+    "meaning": "ngũ cốc",
+    "words": "穀物"
+   },
+   {
+    "id": "N1-k106",
+    "char": "豊",
+    "hanViet": "PHONG",
+    "on": "ホウ",
+    "kun": "ゆた(か)",
+    "meaning": "phong phú",
+    "words": "豊作・豊か"
+   },
+   {
+    "id": "N1-k107",
+    "char": "桁",
+    "hanViet": "HÀNH",
+    "on": "—",
+    "kun": "けた",
+    "meaning": "hàng số",
+    "words": "桁"
+   },
+   {
+    "id": "N1-k108",
+    "char": "括",
+    "hanViet": "QUÁT",
+    "on": "カツ",
+    "kun": "—",
+    "meaning": "gói gọn",
+    "words": "一括・総括"
+   },
+   {
+    "id": "N1-k109",
+    "char": "塊",
+    "hanViet": "KHỐI",
+    "on": "カイ",
+    "kun": "かたまり",
+    "meaning": "khối",
+    "words": "塊"
+   },
+   {
+    "id": "N1-k110",
+    "char": "隅",
+    "hanViet": "NGUNG",
+    "on": "グウ",
+    "kun": "すみ",
+    "meaning": "góc",
+    "words": "隅"
+   },
+   {
+    "id": "N1-k111",
+    "char": "裂",
+    "hanViet": "LIỆT",
+    "on": "レツ",
+    "kun": "さ(ける)",
+    "meaning": "rách",
+    "words": "分裂・裂ける"
+   },
+   {
+    "id": "N1-k112",
+    "char": "沸",
+    "hanViet": "PHÍ",
+    "on": "フツ",
+    "kun": "わ(く)",
+    "meaning": "sôi",
+    "words": "沸騰・沸く"
+   },
+   {
+    "id": "N1-k113",
+    "char": "騰",
+    "hanViet": "ĐẰNG",
+    "on": "トウ",
+    "kun": "—",
+    "meaning": "tăng vọt",
+    "words": "沸騰・高騰"
+   },
+   {
+    "id": "N1-k114",
+    "char": "循",
+    "hanViet": "TUẦN",
+    "on": "ジュン",
+    "kun": "—",
+    "meaning": "tuần hoàn",
+    "words": "循環"
+   },
+   {
+    "id": "N1-k115",
+    "char": "却",
+    "hanViet": "KHƯỚC",
+    "on": "キャク",
+    "kun": "—",
+    "meaning": "trả lại; từ chối",
+    "words": "返却・却下"
+   },
+   {
+    "id": "N1-k116",
+    "char": "傷",
+    "hanViet": "THƯƠNG",
+    "on": "ショウ",
+    "kun": "きず",
+    "meaning": "vết thương",
+    "words": "負傷・傷"
+   },
+   {
+    "id": "N1-k117",
+    "char": "依",
+    "hanViet": "Y",
+    "on": "イ・エ",
+    "kun": "—",
+    "meaning": "dựa vào",
+    "words": "依存・依頼"
+   },
+   {
+    "id": "N1-k118",
+    "char": "促",
+    "hanViet": "XÚC",
+    "on": "ソク",
+    "kun": "うなが(す)",
+    "meaning": "thúc giục",
+    "words": "促進・促す"
+   },
+   {
+    "id": "N1-k119",
+    "char": "迫",
+    "hanViet": "BÁCH",
+    "on": "ハク",
+    "kun": "せま(る)",
+    "meaning": "ép, gần kề",
+    "words": "迫力・圧迫・迫る"
+   },
+   {
+    "id": "N1-k120",
+    "char": "威",
+    "hanViet": "UY",
+    "on": "イ",
+    "kun": "—",
+    "meaning": "uy",
+    "words": "権威・威力"
+   },
+   {
+    "id": "N1-k121",
+    "char": "拒",
+    "hanViet": "CỰ",
+    "on": "キョ",
+    "kun": "こば(む)",
+    "meaning": "cự tuyệt",
+    "words": "拒否・拒む"
+   },
+   {
+    "id": "N1-k122",
+    "char": "抗",
+    "hanViet": "KHÁNG",
+    "on": "コウ",
+    "kun": "—",
+    "meaning": "chống lại",
+    "words": "抗議・抵抗"
+   },
+   {
+    "id": "N1-k123",
+    "char": "革",
+    "hanViet": "CÁCH",
+    "on": "カク",
+    "kun": "かわ",
+    "meaning": "da thuộc; cải cách",
+    "words": "革新・改革"
+   },
+   {
+    "id": "N1-k124",
+    "char": "継",
+    "hanViet": "KẾ",
+    "on": "ケイ",
+    "kun": "つ(ぐ)",
+    "meaning": "kế tục",
+    "words": "中継・継続・継ぐ"
+   },
+   {
+    "id": "N1-k125",
+    "char": "摘",
+    "hanViet": "TRÍCH",
+    "on": "テキ",
+    "kun": "つ(む)",
+    "meaning": "hái; chỉ ra",
+    "words": "指摘・摘む"
+   },
+   {
+    "id": "N1-k126",
+    "char": "扇",
+    "hanViet": "PHIẾN",
+    "on": "セン",
+    "kun": "おうぎ",
+    "meaning": "quạt",
+    "words": "扇風機・扇ぐ"
+   },
+   {
+    "id": "N1-k127",
+    "char": "築",
+    "hanViet": "TRÚC",
+    "on": "チク",
+    "kun": "きず(く)",
+    "meaning": "xây",
+    "words": "建築・築く"
+   },
+   {
+    "id": "N1-k128",
+    "char": "耕",
+    "hanViet": "CANH",
+    "on": "コウ",
+    "kun": "たがや(す)",
+    "meaning": "cày",
+    "words": "耕作・耕す"
+   },
+   {
+    "id": "N1-k129",
+    "char": "茂",
+    "hanViet": "MẬU",
+    "on": "モ",
+    "kun": "しげ(る)",
+    "meaning": "um tùm",
+    "words": "茂る"
+   },
+   {
+    "id": "N1-k130",
+    "char": "襲",
+    "hanViet": "TẬP",
+    "on": "シュウ",
+    "kun": "おそ(う)",
+    "meaning": "tấn công",
+    "words": "襲撃・襲う"
+   },
+   {
+    "id": "N1-k131",
+    "char": "雇",
+    "hanViet": "CỐ",
+    "on": "コ",
+    "kun": "やと(う)",
+    "meaning": "thuê",
+    "words": "雇用・雇う"
+   },
+   {
+    "id": "N1-k132",
+    "char": "顧",
+    "hanViet": "CỐ",
+    "on": "コ",
+    "kun": "かえり(みる)",
+    "meaning": "ngoái lại",
+    "words": "顧客・回顧・顧みる"
+   },
+   {
+    "id": "N1-k133",
+    "char": "凍",
+    "hanViet": "ĐÔNG",
+    "on": "トウ",
+    "kun": "こお(る)・こご(える)",
+    "meaning": "đóng băng",
+    "words": "冷凍・凍る"
+   },
+   {
+    "id": "N1-k134",
+    "char": "賭",
+    "hanViet": "ĐỔ",
+    "on": "ト",
+    "kun": "か(ける)",
+    "meaning": "cá cược",
+    "words": "賭博・賭ける"
+   },
+   {
+    "id": "N1-k135",
     "char": "頑",
     "hanViet": "NGOAN",
     "on": "ガン",
     "kun": "—",
     "meaning": "cứng đầu",
-    "words": "頑固・頑な"
+    "words": "頑丈・頑張る"
    },
    {
-    "id": "N1-k4",
-    "char": "赴",
-    "hanViet": "PHÓ",
-    "on": "フ",
-    "kun": "おもむ-く",
-    "meaning": "đi đến",
-    "words": "赴任・赴く"
+    "id": "N1-k136",
+    "char": "柔",
+    "hanViet": "NHU",
+    "on": "ジュウ",
+    "kun": "やわ(らかい)",
+    "meaning": "mềm",
+    "words": "柔軟・柔道"
    },
    {
-    "id": "N1-k5",
-    "char": "斡",
-    "hanViet": "OÁT",
-    "on": "アツ",
+    "id": "N1-k137",
+    "char": "軟",
+    "hanViet": "NHUYỄN",
+    "on": "ナン",
+    "kun": "やわ(らかい)",
+    "meaning": "mềm",
+    "words": "柔軟"
+   },
+   {
+    "id": "N1-k138",
+    "char": "鮮",
+    "hanViet": "TIÊN",
+    "on": "セン",
+    "kun": "あざ(やか)",
+    "meaning": "tươi",
+    "words": "新鮮・鮮やか"
+   },
+   {
+    "id": "N1-k139",
+    "char": "凡",
+    "hanViet": "PHÀM",
+    "on": "ボン・ハン",
     "kun": "—",
-    "meaning": "xoay chuyển",
-    "words": "斡旋"
+    "meaning": "tầm thường",
+    "words": "平凡・非凡"
+   },
+   {
+    "id": "N1-k140",
+    "char": "朴",
+    "hanViet": "PHÁC",
+    "on": "ボク",
+    "kun": "—",
+    "meaning": "mộc mạc",
+    "words": "素朴"
+   },
+   {
+    "id": "N1-k141",
+    "char": "璧",
+    "hanViet": "BÍCH",
+    "on": "ヘキ",
+    "kun": "—",
+    "meaning": "ngọc bích",
+    "words": "完璧"
+   },
+   {
+    "id": "N1-k142",
+    "char": "潔",
+    "hanViet": "KHIẾT",
+    "on": "ケツ",
+    "kun": "いさぎよ(い)",
+    "meaning": "trong sạch",
+    "words": "簡潔・清潔"
+   },
+   {
+    "id": "N1-k143",
+    "char": "勤",
+    "hanViet": "CẦN",
+    "on": "キン",
+    "kun": "つと(める)",
+    "meaning": "chăm",
+    "words": "勤勉"
+   },
+   {
+    "id": "N1-k144",
+    "char": "賢",
+    "hanViet": "HIỀN",
+    "on": "ケン",
+    "kun": "かしこ(い)",
+    "meaning": "khôn ngoan",
+    "words": "賢明・賢い"
+   },
+   {
+    "id": "N1-k145",
+    "char": "敏",
+    "hanViet": "MẪN",
+    "on": "ビン",
+    "kun": "—",
+    "meaning": "nhanh nhạy",
+    "words": "敏感・機敏"
+   },
+   {
+    "id": "N1-k146",
+    "char": "愚",
+    "hanViet": "NGU",
+    "on": "グ",
+    "kun": "おろ(か)",
+    "meaning": "ngu",
+    "words": "愚か・愚痴"
+   },
+   {
+    "id": "N1-k147",
+    "char": "臆",
+    "hanViet": "ỨC",
+    "on": "オク",
+    "kun": "—",
+    "meaning": "nhút nhát",
+    "words": "臆病"
+   },
+   {
+    "id": "N1-k148",
+    "char": "傲",
+    "hanViet": "NGẠO",
+    "on": "ゴウ",
+    "kun": "—",
+    "meaning": "kiêu ngạo",
+    "words": "傲慢"
+   },
+   {
+    "id": "N1-k149",
+    "char": "卑",
+    "hanViet": "TI",
+    "on": "ヒ",
+    "kun": "いや(しい)",
+    "meaning": "hèn",
+    "words": "卑怯"
+   },
+   {
+    "id": "N1-k150",
+    "char": "酷",
+    "hanViet": "KHỐC",
+    "on": "コク",
+    "kun": "—",
+    "meaning": "tàn khốc",
+    "words": "残酷・過酷"
+   },
+   {
+    "id": "N1-k151",
+    "char": "惨",
+    "hanViet": "THẢM",
+    "on": "サン",
+    "kun": "みじ(め)",
+    "meaning": "thảm",
+    "words": "悲惨・惨め"
+   },
+   {
+    "id": "N1-k152",
+    "char": "嫉",
+    "hanViet": "TẬT",
+    "on": "シツ",
+    "kun": "—",
+    "meaning": "ghen",
+    "words": "嫉妬"
+   },
+   {
+    "id": "N1-k153",
+    "char": "妬",
+    "hanViet": "ĐỐ",
+    "on": "ト",
+    "kun": "ねた(む)",
+    "meaning": "đố kỵ",
+    "words": "嫉妬"
    }
   ],
   "grammar": [
    {
     "id": "N1-g0",
-    "pattern": "〜をものともせず",
-    "structure": "N ＋ をものともせず",
-    "meaning": "bất chấp (khó khăn), không hề nao núng",
-    "example": "彼は嵐をものともせず出発した。",
-    "exampleVi": "Anh ấy lên đường bất chấp bão.",
+    "pattern": "〜が早いか",
+    "structure": "Vる/Vた ＋ が早いか",
+    "meaning": "vừa ~ là lập tức",
+    "example": "ベルが鳴るが早いか、生徒たちは教室を飛び出した。",
+    "exampleVi": "Chuông vừa reo, học sinh đã lao ra khỏi lớp.",
     "quiz": {
-     "stem": "彼は怪我（　）、最後まで走り抜いた。",
+     "stem": "彼は家に帰る（　）、パソコンに向かった。",
      "options": [
-      "をものともせず",
-      "にかかわらず",
-      "にひきかえ",
-      "をもって"
+      "が早いか",
+      "や否や",
+      "なり",
+      "そばから"
      ]
     }
    },
    {
     "id": "N1-g1",
-    "pattern": "〜にかたくない",
-    "structure": "Vる/N ＋ にかたくない",
-    "meaning": "không khó để (tưởng tượng…)",
-    "example": "親の悲しみは想像にかたくない。",
-    "exampleVi": "Không khó để hình dung nỗi buồn của cha mẹ.",
+    "pattern": "〜や否や",
+    "structure": "Vる ＋ や否や",
+    "meaning": "ngay khi ~",
+    "example": "ドアが開くや否や、客が店に押し寄せた。",
+    "exampleVi": "Cửa vừa mở, khách đã ùa vào.",
     "quiz": {
-     "stem": "彼の努力を思えば、合格した時の喜びは想像（　）。",
+     "stem": "その知らせを聞く（　）、彼女は泣き出した。",
      "options": [
-      "にかたくない",
-      "に足りない",
-      "ずにはおかない",
-      "までもない"
+      "や否や",
+      "なり",
+      "が早いか",
+      "そばから"
      ]
     }
    },
    {
     "id": "N1-g2",
-    "pattern": "〜といえども",
-    "structure": "N/普通形 ＋ といえども",
-    "meaning": "dù là … đi nữa",
-    "example": "子どもといえども、ルールは守るべきだ。",
-    "exampleVi": "Dù là trẻ con cũng phải giữ luật.",
+    "pattern": "〜なり",
+    "structure": "Vる ＋ なり",
+    "meaning": "vừa ~ thì liền (hành động bất ngờ)",
+    "example": "彼は部屋に入るなり、ソファに倒れ込んだ。",
+    "exampleVi": "Anh vừa vào phòng liền ngã xuống sofa.",
     "quiz": {
-     "stem": "専門家（　）、すべてを知っているわけではない。",
+     "stem": "父は私の顔を見る（　）、怒り出した。",
      "options": [
-      "といえども",
+      "なり",
+      "そばから",
+      "が早いか",
+      "や否や"
+     ]
+    }
+   },
+   {
+    "id": "N1-g3",
+    "pattern": "〜そばから",
+    "structure": "Vる/Vた ＋ そばから",
+    "meaning": "vừa ~ xong thì lại",
+    "example": "覚えるそばから忘れてしまう。",
+    "exampleVi": "Vừa nhớ xong lại quên.",
+    "quiz": {
+     "stem": "片付ける（　）、子どもが散らかす。",
+     "options": [
+      "そばから",
+      "なり",
+      "や否や",
+      "が早いか"
+     ]
+    }
+   },
+   {
+    "id": "N1-g4",
+    "pattern": "〜を皮切りに",
+    "structure": "N ＋ を皮切りに",
+    "meaning": "bắt đầu từ ~",
+    "example": "東京を皮切りに、全国でコンサートを行う。",
+    "exampleVi": "Bắt đầu từ Tokyo, tổ chức hòa nhạc khắp cả nước.",
+    "quiz": {
+     "stem": "彼の発言（　）、次々と反対意見が出た。",
+     "options": [
+      "を皮切りに",
+      "を限りに",
+      "をもって",
+      "を経て"
+     ]
+    }
+   },
+   {
+    "id": "N1-g5",
+    "pattern": "〜を限りに",
+    "structure": "N ＋ を限りに",
+    "meaning": "đến hết ~ (là chấm dứt)",
+    "example": "今日を限りに、タバコをやめる。",
+    "exampleVi": "Hết hôm nay là bỏ thuốc.",
+    "quiz": {
+     "stem": "今月（　）、この店は閉店します。",
+     "options": [
+      "を限りに",
+      "を皮切りに",
+      "を経て",
+      "をよそに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g6",
+    "pattern": "〜をもって",
+    "structure": "N ＋ をもって",
+    "meaning": "bằng ~; vào thời điểm ~ (trang trọng)",
+    "example": "本日をもって退職いたします。",
+    "exampleVi": "Hôm nay tôi chính thức nghỉ việc.",
+    "quiz": {
+     "stem": "これ（　）会議を終わります。",
+     "options": [
+      "をもって",
+      "を限りに",
+      "をめぐって",
+      "を踏まえて"
+     ]
+    }
+   },
+   {
+    "id": "N1-g7",
+    "pattern": "〜に至るまで",
+    "structure": "N ＋ に至るまで",
+    "meaning": "cho đến tận ~",
+    "example": "子どもから老人に至るまで、皆が楽しめる。",
+    "exampleVi": "Từ trẻ em đến người già đều có thể vui.",
+    "quiz": {
+     "stem": "服装から言葉遣い（　）、厳しく注意された。",
+     "options": [
+      "に至るまで",
+      "にわたって",
+      "に先立って",
+      "に至って"
+     ]
+    }
+   },
+   {
+    "id": "N1-g8",
+    "pattern": "〜に至って(は)",
+    "structure": "N/Vる ＋ に至って",
+    "meaning": "đến mức ~ thì mới",
+    "example": "大事故が起きるに至って、ようやく対策がとられた。",
+    "exampleVi": "Đến khi xảy ra tai nạn lớn mới có biện pháp.",
+    "quiz": {
+     "stem": "倒産する（　）、社長は責任を認めた。",
+     "options": [
+      "に至って",
+      "に至るまで",
+      "にあって",
+      "に即して"
+     ]
+    }
+   },
+   {
+    "id": "N1-g9",
+    "pattern": "〜にあって",
+    "structure": "N ＋ にあって",
+    "meaning": "ở trong (hoàn cảnh) ~",
+    "example": "困難な状況にあっても、彼は希望を失わなかった。",
+    "exampleVi": "Dù ở hoàn cảnh khó khăn, anh không mất hy vọng.",
+    "quiz": {
+     "stem": "この不景気（　）、売り上げを伸ばしている。",
+     "options": [
+      "にあって",
+      "に至って",
+      "をもって",
+      "を限りに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g10",
+    "pattern": "〜に即して",
+    "structure": "N ＋ に即して",
+    "meaning": "theo đúng, căn cứ vào (thực tế, luật)",
+    "example": "事実に即して報告する。",
+    "exampleVi": "Báo cáo theo đúng sự thật.",
+    "quiz": {
+     "stem": "法律（　）処理する。",
+     "options": [
+      "に即して",
+      "にあって",
+      "に至って",
+      "をよそに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g11",
+    "pattern": "〜を踏まえて",
+    "structure": "N ＋ を踏まえて",
+    "meaning": "dựa trên, có tính đến ~",
+    "example": "調査結果を踏まえて、計画を立てる。",
+    "exampleVi": "Lập kế hoạch dựa trên kết quả khảo sát.",
+    "quiz": {
+     "stem": "前回の反省（　）、改善策を考えた。",
+     "options": [
+      "を踏まえて",
+      "をもって",
+      "を皮切りに",
+      "を限りに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g12",
+    "pattern": "〜を経て",
+    "structure": "N ＋ を経て",
+    "meaning": "trải qua ~",
+    "example": "厳しい審査を経て、選ばれた。",
+    "exampleVi": "Được chọn sau khi trải qua xét duyệt khắt khe.",
+    "quiz": {
+     "stem": "三年の交際（　）、二人は結婚した。",
+     "options": [
+      "を経て",
+      "をもって",
+      "を限りに",
+      "を踏まえて"
+     ]
+    }
+   },
+   {
+    "id": "N1-g13",
+    "pattern": "〜をものともせず",
+    "structure": "N ＋ をものともせず",
+    "meaning": "bất chấp, không nao núng trước ~",
+    "example": "彼は怪我をものともせず、試合に出た。",
+    "exampleVi": "Anh ấy bất chấp chấn thương vẫn ra sân.",
+    "quiz": {
+     "stem": "強い風（　）、登山を続けた。",
+     "options": [
+      "をものともせず",
+      "をよそに",
+      "を問わず",
+      "をおいて"
+     ]
+    }
+   },
+   {
+    "id": "N1-g14",
+    "pattern": "〜をおいて",
+    "structure": "N ＋ をおいて",
+    "meaning": "ngoài ~ ra thì không ai",
+    "example": "この仕事を任せられるのは、彼をおいてほかにいない。",
+    "exampleVi": "Ngoài anh ấy không ai có thể giao việc này.",
+    "quiz": {
+     "stem": "リーダーにふさわしい人は、田中さん（　）いない。",
+     "options": [
+      "をおいて",
+      "をよそに",
+      "をもって",
+      "を除いて"
+     ]
+    }
+   },
+   {
+    "id": "N1-g15",
+    "pattern": "〜を余儀なくされる",
+    "structure": "N ＋ を余儀なくされる",
+    "meaning": "buộc phải ~",
+    "example": "台風で、旅行は中止を余儀なくされた。",
+    "exampleVi": "Vì bão, chuyến đi buộc phải hủy.",
+    "quiz": {
+     "stem": "不況で、工場は閉鎖（　）。",
+     "options": [
+      "を余儀なくされた",
+      "を禁じ得なかった",
+      "を余儀なくさせた",
+      "をものともしなかった"
+     ]
+    }
+   },
+   {
+    "id": "N1-g16",
+    "pattern": "〜を禁じ得ない",
+    "structure": "N ＋ を禁じ得ない",
+    "meaning": "không kìm được ~ (cảm xúc)",
+    "example": "その話を聞いて、涙を禁じ得なかった。",
+    "exampleVi": "Nghe chuyện ấy không cầm được nước mắt.",
+    "quiz": {
+     "stem": "被害者の話に、同情（　）。",
+     "options": [
+      "を禁じ得ない",
+      "を余儀なくされる",
+      "にたえない",
+      "に足りない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g17",
+    "pattern": "〜てやまない",
+    "structure": "Vて ＋ やまない",
+    "meaning": "luôn luôn (mong, yêu) ~",
+    "example": "皆様のご健康を願ってやみません。",
+    "exampleVi": "Luôn cầu mong sức khỏe của quý vị.",
+    "quiz": {
+     "stem": "彼の成功を祈って（　）。",
+     "options": [
+      "やまない",
+      "たまらない",
+      "ならない",
+      "しかたない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g18",
+    "pattern": "〜てはばからない",
+    "structure": "Vて ＋ はばからない",
+    "meaning": "không ngần ngại ~",
+    "example": "彼は自分が天才だと言ってはばからない。",
+    "exampleVi": "Anh ta không ngần ngại nói mình là thiên tài.",
+    "quiz": {
+     "stem": "彼女は社長に反対意見を言って（　）。",
+     "options": [
+      "はばからない",
+      "やまない",
+      "たまらない",
+      "かなわない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g19",
+    "pattern": "〜てかなわない",
+    "structure": "Vて ＋ かなわない",
+    "meaning": "~ không chịu nổi",
+    "example": "隣の工事がうるさくてかなわない。",
+    "exampleVi": "Công trình bên cạnh ồn không chịu nổi.",
+    "quiz": {
+     "stem": "毎日暑くて（　）。",
+     "options": [
+      "かなわない",
+      "やまない",
+      "はばからない",
+      "ならない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g20",
+    "pattern": "〜にたえない",
+    "structure": "Vる ＋ にたえない",
+    "meaning": "không đáng để ~ (xem, nghe)",
+    "example": "彼の発言は聞くにたえない。",
+    "exampleVi": "Phát ngôn của hắn nghe không nổi.",
+    "quiz": {
+     "stem": "その番組はひどくて、見る（　）。",
+     "options": [
+      "にたえない",
+      "にたえる",
+      "に足る",
+      "に至る"
+     ]
+    }
+   },
+   {
+    "id": "N1-g21",
+    "pattern": "〜に足る",
+    "structure": "Vる/N ＋ に足る",
+    "meaning": "đáng để ~",
+    "example": "彼は信頼するに足る人物だ。",
+    "exampleVi": "Anh ấy là người đáng tin cậy.",
+    "quiz": {
+     "stem": "彼の研究は評価する（　）ものだ。",
+     "options": [
+      "に足る",
+      "にたえない",
+      "に至る",
+      "に即した"
+     ]
+    }
+   },
+   {
+    "id": "N1-g22",
+    "pattern": "〜に足りない",
+    "structure": "Vる ＋ に足りない",
+    "meaning": "không đáng ~",
+    "example": "それは取るに足りない問題だ。",
+    "exampleVi": "Đó là vấn đề không đáng kể.",
+    "quiz": {
+     "stem": "そんなうわさは気にする（　）。",
+     "options": [
+      "に足りない",
+      "に足る",
+      "にたえる",
+      "に限る"
+     ]
+    }
+   },
+   {
+    "id": "N1-g23",
+    "pattern": "〜まじき",
+    "structure": "Vる ＋ まじき N",
+    "meaning": "không được phép (với tư cách)",
+    "example": "教師にあるまじき行為だ。",
+    "exampleVi": "Hành vi không thể chấp nhận ở một giáo viên.",
+    "quiz": {
+     "stem": "うそをつくのは、政治家にある（　）ことだ。",
+     "options": [
+      "まじき",
+      "べき",
+      "まい",
+      "ならぬ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g24",
+    "pattern": "〜べからず",
+    "structure": "Vる ＋ べからず",
+    "meaning": "cấm ~ (biển báo)",
+    "example": "芝生に入るべからず。",
+    "exampleVi": "Cấm vào bãi cỏ.",
+    "quiz": {
+     "stem": "ここにゴミを捨てる（　）。",
+     "options": [
+      "べからず",
+      "べからざる",
+      "まじき",
+      "べく"
+     ]
+    }
+   },
+   {
+    "id": "N1-g25",
+    "pattern": "〜べく",
+    "structure": "Vる ＋ べく",
+    "meaning": "để ~ (trang trọng)",
+    "example": "夢を実現すべく、毎日努力している。",
+    "exampleVi": "Để thực hiện ước mơ, ngày nào cũng nỗ lực.",
+    "quiz": {
+     "stem": "試験に合格す（　）、毎晩遅くまで勉強した。",
+     "options": [
+      "べく",
+      "べからず",
+      "まじく",
+      "べき"
+     ]
+    }
+   },
+   {
+    "id": "N1-g26",
+    "pattern": "〜んがため(に)",
+    "structure": "Vない(bỏ ない) ＋ んがため",
+    "meaning": "để ~ (mục đích mạnh)",
+    "example": "勝たんがために、彼は厳しい練習に耐えた。",
+    "exampleVi": "Để chiến thắng, anh ấy chịu đựng tập luyện khắc nghiệt.",
+    "quiz": {
+     "stem": "生き（　）、彼らは何でもした。",
+     "options": [
+      "んがため",
+      "べく",
+      "まじく",
+      "んばかり"
+     ]
+    }
+   },
+   {
+    "id": "N1-g27",
+    "pattern": "〜んばかりに",
+    "structure": "Vない(bỏ ない) ＋ んばかりに",
+    "meaning": "như thể sắp ~",
+    "example": "彼女は泣き出さんばかりの顔をしていた。",
+    "exampleVi": "Cô ấy với khuôn mặt như sắp khóc.",
+    "quiz": {
+     "stem": "彼は「出て行け」と言わ（　）、ドアを開けた。",
+     "options": [
+      "んばかりに",
+      "んがため",
+      "べく",
+      "まじく"
+     ]
+    }
+   },
+   {
+    "id": "N1-g28",
+    "pattern": "〜とばかりに",
+    "structure": "普通形 ＋ とばかりに",
+    "meaning": "như muốn nói ~",
+    "example": "彼は「待ってました」とばかりに立ち上がった。",
+    "exampleVi": "Anh ấy đứng dậy như muốn nói \"chờ mãi\".",
+    "quiz": {
+     "stem": "今がチャンスだ（　）、彼は攻撃した。",
+     "options": [
+      "とばかりに",
+      "んばかりに",
+      "ばかりか",
+      "ばかりに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g29",
+    "pattern": "〜ともなると／〜ともなれば",
+    "structure": "N ＋ ともなると",
+    "meaning": "một khi đã là ~ thì",
+    "example": "社長ともなると、責任も重い。",
+    "exampleVi": "Đã là giám đốc thì trách nhiệm cũng nặng.",
+    "quiz": {
+     "stem": "大学生（　）、自分のことは自分でするべきだ。",
+     "options": [
+      "ともなると",
+      "ともあろう",
+      "とあって",
+      "とあれば"
+     ]
+    }
+   },
+   {
+    "id": "N1-g30",
+    "pattern": "〜ともあろう",
+    "structure": "N ＋ ともあろう N",
+    "meaning": "là người ~ mà lại",
+    "example": "教師ともあろう者が、そんなことをするとは。",
+    "exampleVi": "Là giáo viên mà lại làm chuyện đó.",
+    "quiz": {
+     "stem": "大臣（　）人が、うそをつくとは。",
+     "options": [
+      "ともあろう",
       "ともなると",
       "とあって",
       "ならでは"
@@ -19623,19 +26970,937 @@
     }
    },
    {
-    "id": "N1-g3",
-    "pattern": "〜ずにはおかない",
-    "structure": "Vない(bỏ ない) ＋ ずにはおかない",
-    "meaning": "nhất định khiến, không thể không",
-    "example": "その映画は観る人を感動させずにはおかない。",
-    "exampleVi": "Bộ phim ấy chắc chắn làm người xem xúc động.",
+    "id": "N1-g31",
+    "pattern": "〜とあって",
+    "structure": "N/普通形 ＋ とあって",
+    "meaning": "vì là ~ (tình huống đặc biệt)",
+    "example": "連休とあって、観光地は混雑している。",
+    "exampleVi": "Vì là kỳ nghỉ dài, các điểm du lịch đông nghịt.",
     "quiz": {
-     "stem": "彼の演説は聞く人の心を動かさ（　）。",
+     "stem": "人気歌手が来る（　）、会場は満員だった。",
      "options": [
+      "とあって",
+      "とあれば",
+      "ともなると",
+      "ときたら"
+     ]
+    }
+   },
+   {
+    "id": "N1-g32",
+    "pattern": "〜とあれば",
+    "structure": "N/普通形 ＋ とあれば",
+    "meaning": "nếu là vì ~ thì",
+    "example": "子どものためとあれば、何でもする。",
+    "exampleVi": "Nếu là vì con thì làm gì cũng được.",
+    "quiz": {
+     "stem": "社長の命令（　）、従うしかない。",
+     "options": [
+      "とあれば",
+      "とあって",
+      "ときたら",
+      "としたところで"
+     ]
+    }
+   },
+   {
+    "id": "N1-g33",
+    "pattern": "〜ときたら",
+    "structure": "N ＋ ときたら",
+    "meaning": "nói đến ~ thì (phàn nàn)",
+    "example": "うちの息子ときたら、ゲームばかりしている。",
+    "exampleVi": "Nói đến con trai tôi thì chỉ toàn chơi game.",
+    "quiz": {
+     "stem": "最近の電車（　）、遅れてばかりだ。",
+     "options": [
+      "ときたら",
+      "とあって",
+      "とあれば",
+      "ともなると"
+     ]
+    }
+   },
+   {
+    "id": "N1-g34",
+    "pattern": "〜ならでは",
+    "structure": "N ＋ ならでは",
+    "meaning": "chỉ có ở ~",
+    "example": "これは京都ならではの景色だ。",
+    "exampleVi": "Đây là cảnh chỉ có ở Kyoto.",
+    "quiz": {
+     "stem": "手作り（　）の温かさがある。",
+     "options": [
+      "ならでは",
+      "ならず",
+      "ならぬ",
+      "なりに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g35",
+    "pattern": "〜なりに",
+    "structure": "N/普通形 ＋ なりに",
+    "meaning": "theo cách của ~",
+    "example": "子どもなりに考えて行動した。",
+    "exampleVi": "Trẻ con cũng suy nghĩ theo cách của mình.",
+    "quiz": {
+     "stem": "私は私（　）頑張っている。",
+     "options": [
+      "なりに",
+      "ならでは",
+      "なりとも",
+      "なしに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g36",
+    "pattern": "〜なしに(は)",
+    "structure": "N ＋ なしに",
+    "meaning": "không có ~ thì",
+    "example": "努力なしには成功できない。",
+    "exampleVi": "Không nỗ lực thì không thể thành công.",
+    "quiz": {
+     "stem": "許可（　）、この部屋に入ってはいけない。",
+     "options": [
+      "なしに",
+      "なりに",
+      "ならでは",
+      "ぬきで"
+     ]
+    }
+   },
+   {
+    "id": "N1-g37",
+    "pattern": "〜ずくめ",
+    "structure": "N ＋ ずくめ",
+    "meaning": "toàn là ~",
+    "example": "今年はいいことずくめだった。",
+    "exampleVi": "Năm nay toàn chuyện tốt.",
+    "quiz": {
+     "stem": "彼女は黒（　）の服を着ていた。",
+     "options": [
+      "ずくめ",
+      "まみれ",
+      "だらけ",
+      "めく"
+     ]
+    }
+   },
+   {
+    "id": "N1-g38",
+    "pattern": "〜まみれ",
+    "structure": "N ＋ まみれ",
+    "meaning": "bê bết ~",
+    "example": "子どもたちは泥まみれになって遊んだ。",
+    "exampleVi": "Lũ trẻ chơi đến người lấm lem bùn đất.",
+    "quiz": {
+     "stem": "作業員は汗（　）で働いている。",
+     "options": [
+      "まみれ",
+      "ずくめ",
+      "めく",
+      "ぐるみ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g39",
+    "pattern": "〜めく",
+    "structure": "N ＋ めく",
+    "meaning": "mang vẻ ~",
+    "example": "日差しが春めいてきた。",
+    "exampleVi": "Nắng bắt đầu mang hơi xuân.",
+    "quiz": {
+     "stem": "彼は皮肉（　）言い方をした。",
+     "options": [
+      "めいた",
+      "ずくめ",
+      "まみれ",
+      "ぶった"
+     ]
+    }
+   },
+   {
+    "id": "N1-g40",
+    "pattern": "〜ぶる",
+    "structure": "N/Aい(bỏ い) ＋ ぶる",
+    "meaning": "ra vẻ ~",
+    "example": "彼はいつも偉ぶっている。",
+    "exampleVi": "Hắn lúc nào cũng ra vẻ ta đây.",
+    "quiz": {
+     "stem": "知らないのに、知った（　）のはやめなさい。",
+     "options": [
+      "かぶる",
+      "めく",
+      "ずくめ",
+      "まみれ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g41",
+    "pattern": "〜極まりない",
+    "structure": "Naな ＋ 極まりない",
+    "meaning": "vô cùng ~ (tiêu cực)",
+    "example": "彼の態度は失礼極まりない。",
+    "exampleVi": "Thái độ hắn cực kỳ vô lễ.",
+    "quiz": {
+     "stem": "そんな運転は危険（　）。",
+     "options": [
+      "極まりない",
+      "の至り",
+      "の極み",
+      "にたえない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g42",
+    "pattern": "〜の至り",
+    "structure": "N ＋ の至り",
+    "meaning": "~ hết mức",
+    "example": "このような賞をいただき、光栄の至りです。",
+    "exampleVi": "Nhận giải thưởng này là vinh dự tột cùng.",
+    "quiz": {
+     "stem": "若気（　）で、ばかなことをした。",
+     "options": [
+      "の至り",
+      "極まりない",
+      "の極み",
+      "ずくめ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g43",
+    "pattern": "〜の極み",
+    "structure": "N ＋ の極み",
+    "meaning": "tột đỉnh ~",
+    "example": "贅沢の極みとも言える料理だ。",
+    "exampleVi": "Có thể nói là món ăn xa xỉ tột bậc.",
+    "quiz": {
+     "stem": "こんな失敗をするとは、遺憾（　）だ。",
+     "options": [
+      "の極み",
+      "の至り",
+      "極まる",
+      "ずくめ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g44",
+    "pattern": "〜といったらない",
+    "structure": "N/Aい ＋ といったらない",
+    "meaning": "~ không gì sánh bằng",
+    "example": "あの時の恥ずかしさといったらなかった。",
+    "exampleVi": "Lúc đó xấu hổ không gì tả nổi.",
+    "quiz": {
+     "stem": "富士山から見た日の出の美しさ（　）。",
+     "options": [
+      "といったらない",
+      "といったところだ",
+      "というものだ",
+      "といえども"
+     ]
+    }
+   },
+   {
+    "id": "N1-g45",
+    "pattern": "〜といったところだ",
+    "structure": "N ＋ といったところだ",
+    "meaning": "cũng chỉ khoảng ~",
+    "example": "参加者は五十人といったところだ。",
+    "exampleVi": "Người tham gia cũng chỉ khoảng 50.",
+    "quiz": {
+     "stem": "睡眠時間は毎日五時間（　）。",
+     "options": [
+      "といったところだ",
+      "といったらない",
+      "にすぎない",
+      "に越したことはない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g46",
+    "pattern": "〜といえども",
+    "structure": "N/普通形 ＋ といえども",
+    "meaning": "dù là ~ đi nữa",
+    "example": "子どもといえども、ルールは守るべきだ。",
+    "exampleVi": "Dù là trẻ con cũng phải giữ luật.",
+    "quiz": {
+     "stem": "専門家（　）、間違えることはある。",
+     "options": [
+      "といえども",
+      "といったら",
+      "とあって",
+      "ともなると"
+     ]
+    }
+   },
+   {
+    "id": "N1-g47",
+    "pattern": "〜とはいえ",
+    "structure": "普通形 ＋ とはいえ",
+    "meaning": "tuy nói là ~ nhưng",
+    "example": "春とはいえ、まだ寒い。",
+    "exampleVi": "Tuy là mùa xuân nhưng vẫn lạnh.",
+    "quiz": {
+     "stem": "安い（　）、こんなに買う必要はない。",
+     "options": [
+      "とはいえ",
+      "といえども",
+      "とあれば",
+      "ときたら"
+     ]
+    }
+   },
+   {
+    "id": "N1-g48",
+    "pattern": "〜ものを",
+    "structure": "普通形 ＋ ものを",
+    "meaning": "giá mà ~ (thì đã), vậy mà",
+    "example": "言ってくれれば手伝ったものを。",
+    "exampleVi": "Giá nói ra thì tôi đã giúp.",
+    "quiz": {
+     "stem": "早く病院に行けば治った（　）。",
+     "options": [
+      "ものを",
+      "ものの",
+      "ものか",
+      "もので"
+     ]
+    }
+   },
+   {
+    "id": "N1-g49",
+    "pattern": "〜であれ〜であれ",
+    "structure": "N ＋ であれ",
+    "meaning": "dù là ~ hay ~",
+    "example": "大人であれ子どもであれ、ルールは同じだ。",
+    "exampleVi": "Dù người lớn hay trẻ em luật lệ đều như nhau.",
+    "quiz": {
+     "stem": "理由が何（　）、暴力は許されない。",
+     "options": [
+      "であれ",
+      "でなくて",
+      "であって",
+      "でも"
+     ]
+    }
+   },
+   {
+    "id": "N1-g50",
+    "pattern": "〜たりとも",
+    "structure": "一＋助数詞 ＋ たりとも",
+    "meaning": "dù chỉ một ~ cũng không",
+    "example": "一円たりとも無駄にできない。",
+    "exampleVi": "Không thể lãng phí dù một yên.",
+    "quiz": {
+     "stem": "試験まで一日（　）休めない。",
+     "options": [
+      "たりとも",
+      "なりとも",
+      "ばかりも",
+      "すら"
+     ]
+    }
+   },
+   {
+    "id": "N1-g51",
+    "pattern": "〜なりとも",
+    "structure": "N ＋ なりとも",
+    "meaning": "dù chỉ ~ thôi",
+    "example": "少しなりともお役に立てれば幸いです。",
+    "exampleVi": "Nếu giúp được dù chỉ chút ít thì tôi rất vui.",
+    "quiz": {
+     "stem": "一目（　）会いたい。",
+     "options": [
+      "なりとも",
+      "たりとも",
+      "ならでは",
+      "なりに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g52",
+    "pattern": "〜すら",
+    "structure": "N ＋ すら",
+    "meaning": "ngay cả ~",
+    "example": "忙しくて、食事をする時間すらない。",
+    "exampleVi": "Bận đến mức thời gian ăn cũng không có.",
+    "quiz": {
+     "stem": "そんな簡単なこと（　）わからないのか。",
+     "options": [
+      "すら",
+      "こそ",
+      "だに",
+      "ほど"
+     ]
+    }
+   },
+   {
+    "id": "N1-g53",
+    "pattern": "〜だに",
+    "structure": "Vる/N ＋ だに",
+    "meaning": "chỉ ~ thôi cũng",
+    "example": "想像するだに恐ろしい。",
+    "exampleVi": "Chỉ tưởng tượng thôi đã thấy sợ.",
+    "quiz": {
+     "stem": "そんなことは夢に（　）思わなかった。",
+     "options": [
+      "だに",
+      "すら",
+      "こそ",
+      "さえも"
+     ]
+    }
+   },
+   {
+    "id": "N1-g54",
+    "pattern": "〜ないまでも",
+    "structure": "Vない ＋ までも",
+    "meaning": "tuy không đến mức ~ nhưng",
+    "example": "毎日とは言わないまでも、週に一度は運動したい。",
+    "exampleVi": "Không đến mức mỗi ngày nhưng muốn vận động ít nhất tuần một lần.",
+    "quiz": {
+     "stem": "満点とは言わない（　）、合格点は取りたい。",
+     "options": [
+      "までも",
+      "まで",
+      "までに",
+      "までもない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g55",
+    "pattern": "〜までもない",
+    "structure": "Vる ＋ までもない",
+    "meaning": "không cần phải ~",
+    "example": "言うまでもなく、健康は大切だ。",
+    "exampleVi": "Không cần phải nói, sức khỏe là quan trọng.",
+    "quiz": {
+     "stem": "そんな簡単なことは、説明する（　）。",
+     "options": [
+      "までもない",
+      "までも",
+      "に足る",
+      "ことはない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g56",
+    "pattern": "〜までだ／〜までのことだ",
+    "structure": "Vる ＋ までだ",
+    "meaning": "chỉ việc ~ là xong",
+    "example": "だめなら、もう一度やるまでだ。",
+    "exampleVi": "Không được thì chỉ việc làm lại.",
+    "quiz": {
+     "stem": "バスがなければ、歩いて帰る（　）。",
+     "options": [
+      "までだ",
+      "までもない",
+      "ほかない",
+      "に越したことはない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g57",
+    "pattern": "〜ないではおかない",
+    "structure": "Vない ＋ ではおかない",
+    "meaning": "nhất định sẽ ~ (gây ra)",
+    "example": "彼の演説は聴衆を感動させないではおかない。",
+    "exampleVi": "Bài diễn văn ấy nhất định làm khán giả cảm động.",
+    "quiz": {
+     "stem": "この映画は見る人を泣かせ（　）。",
+     "options": [
+      "ないではおかない",
+      "ずにはすまない",
+      "ないではいられない",
+      "ずともよい"
+     ]
+    }
+   },
+   {
+    "id": "N1-g58",
+    "pattern": "〜ずにはすまない",
+    "structure": "Vない(bỏ ない) ＋ ずにはすまない",
+    "meaning": "không thể không ~ (bổn phận)",
+    "example": "迷惑をかけたのだから、謝らずにはすまない。",
+    "exampleVi": "Đã gây phiền thì không thể không xin lỗi.",
+    "quiz": {
+     "stem": "壊したのだから、弁償せ（　）。",
+     "options": [
+      "ずにはすまない",
+      "ないではおかない",
+      "ずにはいられない",
+      "ずともよい"
+     ]
+    }
+   },
+   {
+    "id": "N1-g59",
+    "pattern": "〜ずとも",
+    "structure": "Vない(bỏ ない) ＋ ずとも",
+    "meaning": "dù không ~",
+    "example": "言わずともわかる。",
+    "exampleVi": "Dù không nói cũng hiểu.",
+    "quiz": {
+     "stem": "急が（　）間に合うよ。",
+     "options": [
+      "ずとも",
+      "ずに",
       "ずにはおかない",
-      "ざるを得ない",
-      "ないではすまない",
-      "かねない"
+      "ないまでも"
+     ]
+    }
+   },
+   {
+    "id": "N1-g60",
+    "pattern": "〜であろうと／〜であろうが",
+    "structure": "N ＋ であろうと",
+    "meaning": "cho dù là ~",
+    "example": "相手が誰であろうと、遠慮しない。",
+    "exampleVi": "Đối phương là ai cũng không khách khí.",
+    "quiz": {
+     "stem": "どんな理由（　）、遅刻は遅刻だ。",
+     "options": [
+      "であろうと",
+      "であれば",
+      "であって",
+      "でなかろう"
+     ]
+    }
+   },
+   {
+    "id": "N1-g61",
+    "pattern": "〜(よ)うが〜まいが",
+    "structure": "Vよう ＋ が Vる ＋ まいが",
+    "meaning": "dù có ~ hay không",
+    "example": "雨が降ろうが降るまいが、出かける。",
+    "exampleVi": "Mưa hay không thì vẫn đi.",
+    "quiz": {
+     "stem": "君が来よう（　）来まいが、私は行く。",
+     "options": [
+      "が",
+      "と",
+      "に",
+      "も"
+     ]
+    }
+   },
+   {
+    "id": "N1-g62",
+    "pattern": "〜にせよ",
+    "structure": "N ＋ にせよ",
+    "meaning": "dù là ~",
+    "example": "いずれにせよ、明日返事をください。",
+    "exampleVi": "Dù thế nào thì mai hãy trả lời nhé.",
+    "quiz": {
+     "stem": "冗談（　）、言っていいことと悪いことがある。",
+     "options": [
+      "にせよ",
+      "にして",
+      "にあって",
+      "にたる"
+     ]
+    }
+   },
+   {
+    "id": "N1-g63",
+    "pattern": "〜にして",
+    "structure": "N ＋ にして",
+    "meaning": "ngay cả ~ / đến ~ mới",
+    "example": "四十歳にして初めて結婚した。",
+    "exampleVi": "Đến 40 tuổi mới kết hôn lần đầu.",
+    "quiz": {
+     "stem": "あの名人（　）この失敗だ。",
+     "options": [
+      "にして",
+      "にせよ",
+      "にあって",
+      "に即して"
+     ]
+    }
+   },
+   {
+    "id": "N1-g64",
+    "pattern": "〜に先駆けて",
+    "structure": "N ＋ に先駆けて",
+    "meaning": "đi trước ~, tiên phong",
+    "example": "他社に先駆けて新製品を発売した。",
+    "exampleVi": "Ra mắt sản phẩm mới trước các công ty khác.",
+    "quiz": {
+     "stem": "全国（　）、この町で新しい制度が始まった。",
+     "options": [
+      "に先駆けて",
+      "に至って",
+      "にあって",
+      "に即して"
+     ]
+    }
+   },
+   {
+    "id": "N1-g65",
+    "pattern": "〜に照らして",
+    "structure": "N ＋ に照らして",
+    "meaning": "đối chiếu với ~",
+    "example": "法律に照らして判断する。",
+    "exampleVi": "Phán xét đối chiếu với luật.",
+    "quiz": {
+     "stem": "規則（　）、処分が決まった。",
+     "options": [
+      "に照らして",
+      "に先駆けて",
+      "をおいて",
+      "を経て"
+     ]
+    }
+   },
+   {
+    "id": "N1-g66",
+    "pattern": "〜にかこつけて",
+    "structure": "N ＋ にかこつけて",
+    "meaning": "lấy cớ ~",
+    "example": "病気にかこつけて、会社を休んだ。",
+    "exampleVi": "Lấy cớ ốm để nghỉ làm.",
+    "quiz": {
+     "stem": "出張（　）、観光を楽しんだ。",
+     "options": [
+      "にかこつけて",
+      "に照らして",
+      "を踏まえて",
+      "に即して"
+     ]
+    }
+   },
+   {
+    "id": "N1-g67",
+    "pattern": "〜はおろか",
+    "structure": "N ＋ はおろか",
+    "meaning": "đừng nói ~, ngay cả",
+    "example": "漢字はおろか、ひらがなも書けない。",
+    "exampleVi": "Kanji thì khỏi nói, hiragana cũng không viết được.",
+    "quiz": {
+     "stem": "旅行（　）、外食する余裕もない。",
+     "options": [
+      "はおろか",
+      "はもとより",
+      "はさておき",
+      "ならでは"
+     ]
+    }
+   },
+   {
+    "id": "N1-g68",
+    "pattern": "〜もさることながら",
+    "structure": "N ＋ もさることながら",
+    "meaning": "~ đã đành, nhưng còn",
+    "example": "味もさることながら、見た目も美しい。",
+    "exampleVi": "Vị ngon đã đành, hình thức cũng đẹp.",
+    "quiz": {
+     "stem": "内容（　）、表現力が素晴らしい。",
+     "options": [
+      "もさることながら",
+      "はおろか",
+      "はさておき",
+      "ならでは"
+     ]
+    }
+   },
+   {
+    "id": "N1-g69",
+    "pattern": "〜いかんによって／〜いかんでは",
+    "structure": "Nの ＋ いかんによって",
+    "meaning": "tùy thuộc vào ~",
+    "example": "結果のいかんによっては、計画を変更する。",
+    "exampleVi": "Tùy kết quả có thể thay đổi kế hoạch.",
+    "quiz": {
+     "stem": "試験の成績（　）、進学できないこともある。",
+     "options": [
+      "いかんでは",
+      "いかんにかかわらず",
+      "を問わず",
+      "に即して"
+     ]
+    }
+   },
+   {
+    "id": "N1-g70",
+    "pattern": "〜いかんにかかわらず",
+    "structure": "Nの ＋ いかんにかかわらず",
+    "meaning": "bất kể ~",
+    "example": "理由のいかんにかかわらず、遅刻は認めない。",
+    "exampleVi": "Bất kể lý do gì, không chấp nhận đi muộn.",
+    "quiz": {
+     "stem": "天候の（　）、試合は行われる。",
+     "options": [
+      "いかんにかかわらず",
+      "いかんでは",
+      "いかんによって",
+      "ならでは"
+     ]
+    }
+   },
+   {
+    "id": "N1-g71",
+    "pattern": "〜ながらに",
+    "structure": "N/Vます ＋ ながらに",
+    "meaning": "trong khi vẫn ~, từ khi ~",
+    "example": "彼は涙ながらに事情を語った。",
+    "exampleVi": "Anh ấy vừa khóc vừa kể lại sự tình.",
+    "quiz": {
+     "stem": "この子は生まれ（　）才能を持っている。",
+     "options": [
+      "ながらに",
+      "ながらも",
+      "つつ",
+      "なりに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g72",
+    "pattern": "〜ながらも",
+    "structure": "Vます/Aい/N ＋ ながらも",
+    "meaning": "tuy ~ nhưng",
+    "example": "狭いながらも楽しい我が家。",
+    "exampleVi": "Nhà tuy chật nhưng vui.",
+    "quiz": {
+     "stem": "彼は文句を言い（　）、手伝ってくれた。",
+     "options": [
+      "ながらも",
+      "ながらに",
+      "つつも",
+      "ものを"
+     ]
+    }
+   },
+   {
+    "id": "N1-g73",
+    "pattern": "〜とみえる",
+    "structure": "普通形 ＋ とみえる",
+    "meaning": "có vẻ là ~",
+    "example": "彼は疲れているとみえて、すぐ寝た。",
+    "exampleVi": "Có vẻ mệt nên anh ấy ngủ ngay.",
+    "quiz": {
+     "stem": "誰もいない（　）、電気が消えている。",
+     "options": [
+      "とみえて",
+      "とあって",
+      "とばかりに",
+      "といえども"
+     ]
+    }
+   },
+   {
+    "id": "N1-g74",
+    "pattern": "〜きらいがある",
+    "structure": "Vる/Nの ＋ きらいがある",
+    "meaning": "có khuynh hướng (xấu)",
+    "example": "彼は物事を大げさに言うきらいがある。",
+    "exampleVi": "Anh ta có khuynh hướng nói quá mọi chuyện.",
+    "quiz": {
+     "stem": "最近の若者は、すぐあきらめる（　）。",
+     "options": [
+      "きらいがある",
+      "おそれがある",
+      "しまつだ",
+      "かぎりだ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g75",
+    "pattern": "〜始末だ",
+    "structure": "Vる ＋ 始末だ",
+    "meaning": "rốt cuộc đến nỗi ~ (xấu)",
+    "example": "遊んでばかりで、ついには退学する始末だ。",
+    "exampleVi": "Chỉ toàn chơi, cuối cùng đến nỗi bị đuổi học.",
+    "quiz": {
+     "stem": "息子は勉強せず、とうとう家出する（　）。",
+     "options": [
+      "始末だ",
+      "かぎりだ",
+      "きらいがある",
+      "までだ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g76",
+    "pattern": "〜限りだ",
+    "structure": "Aい/Naな ＋ 限りだ",
+    "meaning": "~ vô cùng (cảm xúc)",
+    "example": "友達がみんな帰国して寂しい限りだ。",
+    "exampleVi": "Bạn bè về nước hết, buồn vô cùng.",
+    "quiz": {
+     "stem": "優勝できて、うれしい（　）。",
+     "options": [
+      "限りだ",
+      "始末だ",
+      "までだ",
+      "ものだ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g77",
+    "pattern": "〜に越したことはない",
+    "structure": "Vる/N ＋ に越したことはない",
+    "meaning": "tốt nhất là ~",
+    "example": "用心するに越したことはない。",
+    "exampleVi": "Cẩn thận vẫn là tốt nhất.",
+    "quiz": {
+     "stem": "早く着く（　）。",
+     "options": [
+      "に越したことはない",
+      "に足りない",
+      "にたえない",
+      "には及ばない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g78",
+    "pattern": "〜には及ばない",
+    "structure": "Vる/N ＋ には及ばない",
+    "meaning": "không cần ~; không bằng ~",
+    "example": "わざわざ来るには及びません。",
+    "exampleVi": "Không cần phải mất công đến.",
+    "quiz": {
+     "stem": "ご心配（　）。",
+     "options": [
+      "には及びません",
+      "に越したことはありません",
+      "に足りません",
+      "にたえません"
+     ]
+    }
+   },
+   {
+    "id": "N1-g79",
+    "pattern": "〜てからというもの",
+    "structure": "Vて ＋ からというもの",
+    "meaning": "từ khi ~ thì (thay đổi hẳn)",
+    "example": "子どもが生まれてからというもの、生活が一変した。",
+    "exampleVi": "Từ khi con chào đời, cuộc sống thay đổi hẳn.",
+    "quiz": {
+     "stem": "彼女と別れて（　）、彼は元気がない。",
+     "options": [
+      "からというもの",
+      "以来",
+      "からには",
+      "からこそ"
+     ]
+    }
+   },
+   {
+    "id": "N1-g80",
+    "pattern": "〜こととて",
+    "structure": "普通形/Nの ＋ こととて",
+    "meaning": "vì ~ (xin lỗi, trang trọng)",
+    "example": "慣れぬこととて、ご迷惑をおかけしました。",
+    "exampleVi": "Vì chưa quen nên đã làm phiền quý vị.",
+    "quiz": {
+     "stem": "子どものした（　）、お許しください。",
+     "options": [
+      "こととて",
+      "ことから",
+      "ことだし",
+      "ことなく"
+     ]
+    }
+   },
+   {
+    "id": "N1-g81",
+    "pattern": "〜ゆえ(に)",
+    "structure": "普通形/N ＋ ゆえに",
+    "meaning": "vì ~ (văn viết)",
+    "example": "貧しさゆえに、学校に行けなかった。",
+    "exampleVi": "Vì nghèo mà không thể đi học.",
+    "quiz": {
+     "stem": "若さ（　）の失敗だ。",
+     "options": [
+      "ゆえ",
+      "ため",
+      "ので",
+      "もの"
+     ]
+    }
+   },
+   {
+    "id": "N1-g82",
+    "pattern": "〜をもってすれば",
+    "structure": "N ＋ をもってすれば",
+    "meaning": "nếu dùng ~ thì",
+    "example": "彼の実力をもってすれば、優勝も夢ではない。",
+    "exampleVi": "Với thực lực của anh ấy, vô địch không phải mơ.",
+    "quiz": {
+     "stem": "最新の技術（　）、解決できるだろう。",
+     "options": [
+      "をもってすれば",
+      "をもって",
+      "を経て",
+      "をおいて"
+     ]
+    }
+   },
+   {
+    "id": "N1-g83",
+    "pattern": "〜にひきかえ",
+    "structure": "N ＋ にひきかえ",
+    "meaning": "trái ngược với ~",
+    "example": "兄にひきかえ、弟は勉強好きだ。",
+    "exampleVi": "Trái với anh, em trai thích học.",
+    "quiz": {
+     "stem": "去年（　）、今年は雨が少ない。",
+     "options": [
+      "にひきかえ",
+      "に照らして",
+      "をよそに",
+      "に先駆けて"
+     ]
+    }
+   },
+   {
+    "id": "N1-g84",
+    "pattern": "〜をよそに",
+    "structure": "N ＋ をよそに",
+    "meaning": "mặc kệ ~",
+    "example": "周囲の心配をよそに、彼は一人で山に登った。",
+    "exampleVi": "Mặc kệ mọi người lo lắng, anh một mình leo núi.",
+    "quiz": {
+     "stem": "家族の反対（　）、彼女は留学した。",
+     "options": [
+      "をよそに",
+      "をものともせず",
+      "をおいて",
+      "を皮切りに"
+     ]
+    }
+   },
+   {
+    "id": "N1-g85",
+    "pattern": "〜べくもない",
+    "structure": "Vる ＋ べくもない",
+    "meaning": "không thể nào ~",
+    "example": "素人の私には、プロの技術など知るべくもない。",
+    "exampleVi": "Kẻ nghiệp dư như tôi không thể nào biết được kỹ thuật dân chuyên.",
+    "quiz": {
+     "stem": "こんな高い家は、買う（　）。",
+     "options": [
+      "べくもない",
+      "べからず",
+      "べく",
+      "まじき"
      ]
     }
    }

@@ -26,4 +26,31 @@ for (const level of ['N3', 'N2', 'N1']) {
   content[level].vocab = vocab;
   console.log(level, 'vocab', vocab.length);
 }
+// grammar TSV: pattern, structure, meaning, example, exampleVi, quizStem, đúng, sai1, sai2, sai3[, giải thích]
+// kanji TSV: char, hanViet, on, kun, meaning, words
+const readTsv = prefix =>
+  fs.readdirSync(src).filter(f => f.startsWith(prefix)).sort()
+    .flatMap(f => fs.readFileSync(path.join(src, f), 'utf8').split('\n'))
+    .map(l => l.split('\t')).filter(r => r.length > 1 && r[0]);
+
+for (const level of ['N3', 'N2', 'N1']) {
+  const lv = level.toLowerCase();
+  const g = readTsv(lv + '-grammar');
+  if (g.length) {
+    const seen = new Set();
+    content[level].grammar = g.filter(r => !seen.has(r[0]) && seen.add(r[0])).map((r, i) => ({
+      id: `${level}-g${i}`, pattern: r[0], structure: r[1], meaning: r[2], example: r[3], exampleVi: r[4],
+      quiz: {stem: r[5], options: r.slice(6, 10), ...(r[10] ? {explanation: r[10]} : {})},
+    }));
+    console.log(level, 'grammar', content[level].grammar.length);
+  }
+  const k = readTsv(lv + '-kanji');
+  if (k.length) {
+    const seen = new Set();
+    content[level].kanji = k.filter(r => !seen.has(r[0]) && seen.add(r[0])).map((r, i) => ({
+      id: `${level}-k${i}`, char: r[0], hanViet: r[1], on: r[2], kun: r[3], meaning: r[4], words: r[5],
+    }));
+    console.log(level, 'kanji', content[level].kanji.length);
+  }
+}
 fs.writeFileSync(file, JSON.stringify(content, null, 1));
