@@ -1,0 +1,397 @@
+食料	しょくりょう	lương thực	食料を買い込む。	Mua tích trữ đồ ăn.
+粒	つぶ	hạt	米の粒。	Hạt gạo.
+くず	くず	vụn, rác	紙くず。	Giấy vụn.
+栽培	さいばい	trồng trọt	野菜を栽培する。	Trồng rau.
+収穫	しゅうかく	thu hoạch	米を収穫する。	Thu hoạch lúa.
+産地	さんち	nơi sản xuất	りんごの産地。	Vùng trồng táo.
+土地	とち	đất đai	土地を買う。	Mua đất.
+倉庫	そうこ	nhà kho	倉庫に保管する。	Cất trong kho.
+収集	しゅうしゅう	thu thập, sưu tầm	切手を収集する。	Sưu tầm tem.
+便	びん	chuyến (bay, xe)	午後の便で行く。	Đi chuyến chiều.
+設備	せつび	thiết bị	設備が整っている。	Trang thiết bị đầy đủ.
+設計	せっけい	thiết kế	家を設計する。	Thiết kế nhà.
+製作	せいさく	chế tác, sản xuất	番組を制作する。	Sản xuất chương trình.
+製造	せいぞう	chế tạo	部品を製造する。	Chế tạo linh kiện.
+建築	けんちく	kiến trúc	建築を学ぶ。	Học kiến trúc.
+圧力	あつりょく	áp lực	圧力をかける。	Gây áp lực.
+刺激	しげき	kích thích	刺激を受ける。	Được kích thích, truyền cảm hứng.
+摩擦	まさつ	ma sát, va chạm	貿易摩擦。	Xung đột thương mại.
+立場	たちば	lập trường, vị trí	相手の立場で考える。	Suy nghĩ từ góc độ của đối phương.
+役割	やくわり	vai trò	大切な役割を果たす。	Đóng vai trò quan trọng.
+分担	ぶんたん	phân công	仕事を分担する。	Phân chia công việc.
+担当	たんとう	phụ trách	営業を担当する。	Phụ trách kinh doanh.
+交代	こうたい	thay phiên	交代で運転する。	Thay phiên lái xe.
+審判	しんぱん	trọng tài	サッカーの審判。	Trọng tài bóng đá.
+監督	かんとく	đạo diễn, HLV	映画監督。	Đạo diễn phim.
+判断	はんだん	phán đoán	正しい判断をする。	Phán đoán đúng.
+評価	ひょうか	đánh giá	高く評価される。	Được đánh giá cao.
+指示	しじ	chỉ thị	上司の指示に従う。	Làm theo chỉ thị cấp trên.
+無視	むし	phớt lờ	信号を無視する。	Vượt đèn đỏ.
+無断	むだん	tự ý	無断で休む。	Tự ý nghỉ.
+承知	しょうち	hiểu, đồng ý	承知しました。	Tôi đã rõ.
+納得	なっとく	thấu hiểu, chấp nhận	説明に納得した。	Đã hiểu và chấp nhận lời giải thích.
+疑問	ぎもん	nghi vấn	疑問に思う。	Thấy nghi ngờ.
+信用	しんよう	tín nhiệm	彼を信用する。	Tin anh ấy.
+信頼	しんらい	tin cậy	信頼関係。	Quan hệ tin cậy.
+尊重	そんちょう	tôn trọng	意見を尊重する。	Tôn trọng ý kiến.
+作業	さぎょう	công việc, thao tác	作業を進める。	Tiến hành công việc.
+工夫	くふう	cách làm sáng tạo	工夫して料理する。	Nấu ăn có sáng tạo.
+消化	しょうか	tiêu hóa	消化にいい食べ物。	Thức ăn dễ tiêu.
+吸収	きゅうしゅう	hấp thụ	知識を吸収する。	Hấp thụ kiến thức.
+設置	せっち	lắp đặt	防犯カメラを設置する。	Lắp camera an ninh.
+調節	ちょうせつ	điều chỉnh	温度を調節する。	Điều chỉnh nhiệt độ.
+調整	ちょうせい	điều phối	日程を調整する。	Điều chỉnh lịch.
+総合	そうごう	tổng hợp	総合的に判断する。	Phán đoán tổng thể.
+連続	れんぞく	liên tục	3日連続で雨だ。	Mưa liên tục 3 ngày.
+持続	じぞく	duy trì	効果が持続する。	Hiệu quả kéo dài.
+中断	ちゅうだん	gián đoạn	試合が中断した。	Trận đấu bị gián đoạn.
+安定	あんてい	ổn định	生活が安定する。	Cuộc sống ổn định.
+混乱	こんらん	hỗn loạn	情報が混乱している。	Thông tin hỗn loạn.
+上昇	じょうしょう	tăng lên	気温が上昇する。	Nhiệt độ tăng.
+達成	たっせい	đạt được	目標を達成する。	Đạt mục tiêu.
+事情	じじょう	hoàn cảnh, lý do	家庭の事情。	Hoàn cảnh gia đình.
+障害	しょうがい	trở ngại, khuyết tật	通信障害。	Sự cố liên lạc.
+社会	しゃかい	xã hội	社会に出る。	Bước vào đời.
+都会	とかい	thành thị	都会の生活。	Cuộc sống thành thị.
+世論	よろん	dư luận	世論調査。	Thăm dò dư luận.
+民族	みんぞく	dân tộc	少数民族。	Dân tộc thiểu số.
+増大	ぞうだい	gia tăng	負担が増大する。	Gánh nặng tăng lên.
+増加	ぞうか	tăng thêm	人口が増加する。	Dân số tăng.
+増税	ぞうぜい	tăng thuế	増税に反対する。	Phản đối tăng thuế.
+減点	げんてん	trừ điểm	ミスで減点された。	Bị trừ điểm vì lỗi.
+減退	げんたい	suy giảm	食欲が減退する。	Giảm cảm giác thèm ăn.
+減少	げんしょう	giảm	人口が減少する。	Dân số giảm.
+開発	かいはつ	phát triển, khai phá	新製品を開発する。	Phát triển sản phẩm mới.
+開店	かいてん	khai trương	10時に開店する。	Mở cửa lúc 10 giờ.
+開業	かいぎょう	mở doanh nghiệp	病院を開業する。	Mở phòng khám.
+開催	かいさい	tổ chức	大会を開催する。	Tổ chức đại hội.
+開放	かいほう	mở cửa (cho công chúng)	校庭を開放する。	Mở cửa sân trường.
+閉鎖	へいさ	đóng cửa	工場を閉鎖する。	Đóng cửa nhà máy.
+改善	かいぜん	cải thiện	生活を改善する。	Cải thiện đời sống.
+なぜなら	なぜなら	bởi vì	なぜなら時間がないからだ。	Bởi vì không có thời gian.
+改革	かいかく	cải cách	制度を改革する。	Cải cách chế độ.
+改正	かいせい	sửa đổi (luật)	法律を改正する。	Sửa đổi luật.
+改定	かいてい	điều chỉnh (giá, quy định)	料金を改定する。	Điều chỉnh mức phí.
+改修	かいしゅう	tu sửa	道路を改修する。	Tu sửa đường.
+一方	いっぽう	một mặt, mặt khác	一方で問題もある。	Mặt khác cũng có vấn đề.
+一定	いってい	nhất định	一定の条件。	Điều kiện nhất định.
+一人前	いちにんまえ	trưởng thành, một suất	一人前の大人。	Người lớn đủ trưởng thành.
+映る	うつる	phản chiếu, hiện lên	鏡に顔が映る。	Khuôn mặt hiện trong gương.
+映す	うつす	chiếu	画面に映す。	Chiếu lên màn hình.
+浸かる	つかる	ngâm	お風呂に浸かる。	Ngâm bồn.
+浸ける	つける	ngâm vào	豆を水に浸ける。	Ngâm đậu vào nước.
+浮かぶ	うかぶ	nổi lên	いい考えが浮かぶ。	Nảy ra ý hay.
+浮かべる	うかべる	thả nổi, hiện ra	涙を浮かべる。	Rưng rưng nước mắt.
+潜る	もぐる	lặn, chui	海に潜る。	Lặn xuống biển.
+背負う	せおう	cõng, gánh	リュックを背負う。	Đeo ba lô.
+追い越す	おいこす	vượt qua	前の車を追い越す。	Vượt xe phía trước.
+振り向く	ふりむく	ngoảnh lại	名前を呼ばれて振り向く。	Bị gọi tên nên ngoảnh lại.
+取り上げる	とりあげる	nhắc đến, tịch thu	ニュースで取り上げる。	Đưa lên bản tin.
+削る	けずる	gọt, cắt giảm	鉛筆を削る。	Gọt bút chì.
+縛る	しばる	trói, ràng buộc	ひもで縛る。	Trói bằng dây.
+絞る	しぼる	vắt, thu hẹp	タオルを絞る。	Vắt khăn.
+回る	まわる	quay, đi vòng	地球は回っている。	Trái đất quay.
+回す	まわす	xoay	ハンドルを回す。	Xoay tay lái.
+区切る	くぎる	ngắt, chia	文を区切る。	Ngắt câu.
+組み立てる	くみたてる	lắp ráp	家具を組み立てる。	Lắp ráp đồ nội thất.
+加わる	くわわる	gia nhập	チームに加わる。	Gia nhập đội.
+加える	くわえる	thêm vào	塩を加える。	Thêm muối.
+仕上がる	しあがる	hoàn thành	作品が仕上がった。	Tác phẩm đã hoàn thiện.
+仕上げる	しあげる	hoàn thiện	レポートを仕上げる。	Hoàn thiện báo cáo.
+通りかかる	とおりかかる	tình cờ đi qua	店の前を通りかかる。	Tình cờ đi ngang qua cửa hàng.
+飛び回る	とびまわる	bay lượn, chạy khắp	世界中を飛び回る。	Đi khắp thế giới.
+巡る	めぐる	đi vòng quanh	名所を巡る。	Tham quan các danh thắng.
+防ぐ	ふせぐ	phòng chống	事故を防ぐ。	Phòng tránh tai nạn.
+省く	はぶく	lược bỏ	無駄を省く。	Cắt bỏ lãng phí.
+誤る	あやまる	sai, nhầm	判断を誤る。	Phán đoán sai.
+怠ける	なまける	lười biếng	勉強を怠ける。	Lười học.
+攻める	せめる	tấn công	敵を攻める。	Tấn công địch.
+責める	せめる	trách móc	自分を責める。	Tự trách mình.
+裏切る	うらぎる	phản bội	友達を裏切る。	Phản bội bạn.
+引っ掛ける	ひっかける	móc, mắc	コートを釘に引っ掛ける。	Móc áo khoác lên đinh.
+ひっくり返す	ひっくりかえす	lật ngược	コップをひっくり返す。	Làm đổ cốc.
+荒らす	あらす	phá hoại	畑を荒らす。	Phá hoại ruộng.
+認める	みとめる	thừa nhận	失敗を認める。	Thừa nhận thất bại.
+見直す	みなおす	xem lại, đánh giá lại	計画を見直す。	Xem xét lại kế hoạch.
+見慣れる	みなれる	quen mắt	見慣れた景色。	Cảnh quen thuộc.
+求める	もとめる	yêu cầu, tìm kiếm	助けを求める。	Cầu cứu.
+漏らす	もらす	để lộ, rò rỉ	秘密を漏らす。	Tiết lộ bí mật.
+膨らむ	ふくらむ	phồng lên	風船が膨らむ。	Bóng bay phồng lên.
+膨らます	ふくらます	thổi phồng	風船を膨らます。	Thổi bóng bay.
+尖る	とがる	nhọn	先が尖っている。	Đầu nhọn.
+当てはまる	あてはまる	phù hợp, đúng với	条件に当てはまる。	Phù hợp điều kiện.
+従う	したがう	tuân theo	ルールに従う。	Tuân theo quy tắc.
+つぶやく	つぶやく	lẩm bẩm	独り言をつぶやく。	Lẩm bẩm một mình.
+述べる	のべる	trình bày	意見を述べる。	Trình bày ý kiến.
+目覚める	めざめる	thức giấc	朝早く目覚める。	Thức dậy sớm.
+透き通る	すきとおる	trong suốt	透き通った水。	Nước trong vắt.
+静まる	しずまる	lắng xuống	会場が静まった。	Hội trường lặng đi.
+静める	しずめる	làm dịu	気持ちを静める。	Làm dịu cảm xúc.
+落ち着く	おちつく	bình tĩnh, ổn định	落ち着いて話す。	Nói chuyện bình tĩnh.
+長引く	ながびく	kéo dài	会議が長引く。	Cuộc họp kéo dài.
+衰える	おとろえる	suy yếu	体力が衰える。	Thể lực suy giảm.
+備わる	そなわる	được trang bị	才能が備わっている。	Có sẵn tài năng.
+備える	そなえる	chuẩn bị, phòng bị	地震に備える。	Phòng bị động đất.
+蓄える	たくわえる	tích trữ	食料を蓄える。	Tích trữ lương thực.
+整う	ととのう	được chuẩn bị đủ	準備が整った。	Đã chuẩn bị xong.
+整える	ととのえる	sắp xếp	髪を整える。	Chỉnh tóc.
+覆う	おおう	che phủ	雪が山を覆う。	Tuyết phủ núi.
+照らす	てらす	chiếu sáng	月が道を照らす。	Trăng soi đường.
+染まる	そまる	nhuộm màu	空が赤く染まる。	Bầu trời nhuộm đỏ.
+染める	そめる	nhuộm	髪を茶色に染める。	Nhuộm tóc nâu.
+ダブる	ダブる	trùng lặp	予定がダブる。	Trùng lịch.
+憧れる	あこがれる	ngưỡng mộ, khao khát	都会の生活に憧れる。	Khao khát cuộc sống thành thị.
+羨む	うらやむ	ghen tị	人の成功を羨む。	Ghen tị thành công của người khác.
+諦める	あきらめる	từ bỏ	夢を諦めない。	Không từ bỏ ước mơ.
+呆れる	あきれる	sửng sốt, chán ngán	彼の態度に呆れた。	Chán ngán thái độ của anh ta.
+恐れる	おそれる	sợ	失敗を恐れる。	Sợ thất bại.
+恨む	うらむ	oán hận	人を恨む。	Oán hận người khác.
+慰める	なぐさめる	an ủi	友達を慰める。	An ủi bạn.
+コーナー	コーナー	góc, khu	食品コーナー。	Khu thực phẩm.
+カウンター	カウンター	quầy	カウンター席。	Ghế quầy.
+スペース	スペース	không gian	駐車スペース。	Chỗ đỗ xe.
+オープン	オープン	mở cửa	新しい店がオープンした。	Cửa hàng mới khai trương.
+センター	センター	trung tâm	市民センター。	Trung tâm cộng đồng.
+カルチャー	カルチャー	văn hóa	カルチャーショック。	Sốc văn hóa.
+キャッチ	キャッチ	bắt, nắm bắt	情報をキャッチする。	Nắm bắt thông tin.
+アリバイ	アリバイ	bằng chứng ngoại phạm	アリバイがある。	Có chứng cứ ngoại phạm.
+シリーズ	シリーズ	loạt, bộ	人気シリーズ。	Series nổi tiếng.
+ポイント	ポイント	điểm, ý chính	ポイントをまとめる。	Tóm tắt ý chính.
+マスター	マスター	thành thạo, chủ quán	日本語をマスターする。	Thành thạo tiếng Nhật.
+キャッシュ	キャッシュ	tiền mặt	キャッシュで払う。	Trả tiền mặt.
+インフレ	インフレ	lạm phát	インフレが進む。	Lạm phát gia tăng.
+デモ	デモ	biểu tình, demo	デモに参加する。	Tham gia biểu tình.
+メーカー	メーカー	nhà sản xuất	自動車メーカー。	Hãng ô tô.
+システム	システム	hệ thống	新しいシステム。	Hệ thống mới.
+ケース	ケース	trường hợp, hộp	珍しいケース。	Trường hợp hiếm.
+プラン	プラン	kế hoạch	旅行のプラン。	Kế hoạch du lịch.
+トラブル	トラブル	rắc rối	トラブルが起きる。	Xảy ra rắc rối.
+エラー	エラー	lỗi	エラーが出る。	Báo lỗi.
+クレーム	クレーム	phàn nàn	客からクレームが来た。	Khách phàn nàn.
+キャンセル	キャンセル	hủy	予約をキャンセルする。	Hủy đặt chỗ.
+ストップ	ストップ	dừng	作業がストップする。	Công việc dừng lại.
+カット	カット	cắt	髪をカットする。	Cắt tóc.
+カバー	カバー	bọc, bù đắp	ミスをカバーする。	Bù đắp lỗi.
+プレッシャー	プレッシャー	áp lực	プレッシャーを感じる。	Cảm thấy áp lực.
+カウンセリング	カウンセリング	tư vấn tâm lý	カウンセリングを受ける。	Được tư vấn tâm lý.
+ユニークな	ユニークな	độc đáo	ユニークなアイデア。	Ý tưởng độc đáo.
+エコ	エコ	thân thiện môi trường	エコバッグ。	Túi thân thiện môi trường.
+ダム	ダム	đập nước	ダムを造る。	Xây đập.
+コンクリート	コンクリート	bê tông	コンクリートの建物。	Tòa nhà bê tông.
+単純な	たんじゅんな	đơn giản	単純な仕組み。	Cơ chế đơn giản.
+純粋な	じゅんすいな	thuần khiết	純粋な気持ち。	Tấm lòng trong sáng.
+誠実な	せいじつな	thành thật	誠実な人。	Người chân thành.
+謙虚な	けんきょな	khiêm tốn	謙虚な態度。	Thái độ khiêm tốn.
+賢い	かしこい	thông minh	賢い子ども。	Đứa trẻ thông minh.
+正式な	せいしきな	chính thức	正式な発表。	Thông báo chính thức.
+主な	おもな	chủ yếu	主な原因。	Nguyên nhân chính.
+主要な	しゅような	chủ yếu, trọng yếu	主要な都市。	Các thành phố chính.
+貴重な	きちょうな	quý giá	貴重な経験。	Kinh nghiệm quý báu.
+偉大な	いだいな	vĩ đại	偉大な人物。	Nhân vật vĩ đại.
+偉い	えらい	giỏi, có địa vị	偉い人。	Người có địa vị.
+特殊な	とくしゅな	đặc thù	特殊な技術。	Kỹ thuật đặc thù.
+怪しい	あやしい	đáng ngờ	怪しい人。	Người khả nghi.
+異常な	いじょうな	bất thường	異常な暑さ。	Nóng bất thường.
+合理的な	ごうりてきな	hợp lý	合理的な方法。	Phương pháp hợp lý.
+器用な	きような	khéo tay	手先が器用だ。	Khéo tay.
+手頃な	てごろな	vừa phải (giá)	手頃な値段。	Giá phải chăng.
+高級な	こうきゅうな	cao cấp	高級なホテル。	Khách sạn cao cấp.
+上品な	じょうひんな	thanh lịch	上品な話し方。	Cách nói chuyện thanh lịch.
+快適な	かいてきな	dễ chịu	快適な部屋。	Căn phòng dễ chịu.
+順調な	じゅんちょうな	thuận lợi	仕事は順調だ。	Công việc thuận lợi.
+活発な	かっぱつな	hoạt bát	活発な子ども。	Đứa trẻ hiếu động.
+的確な	てきかくな	chuẩn xác	的確な指示。	Chỉ thị chuẩn xác.
+確実な	かくじつな	chắc chắn	確実な方法。	Cách chắc chắn.
+明らかな	あきらかな	rõ ràng	明らかな間違い。	Lỗi rõ ràng.
+曖昧な	あいまいな	mơ hồ	曖昧な返事。	Câu trả lời mơ hồ.
+具体的な	ぐたいてきな	cụ thể	具体的な例。	Ví dụ cụ thể.
+抽象的な	ちゅうしょうてきな	trừu tượng	抽象的な話。	Câu chuyện trừu tượng.
+等しい	ひとしい	bằng nhau	長さが等しい。	Độ dài bằng nhau.
+公平な	こうへいな	công bằng	公平な判断。	Phán đoán công bằng.
+人物	じんぶつ	nhân vật	歴史上の人物。	Nhân vật lịch sử.
+者	もの	người	受付の者が案内します。	Nhân viên lễ tân sẽ hướng dẫn.
+各自	かくじ	mỗi người	弁当は各自で用意する。	Mỗi người tự chuẩn bị cơm hộp.
+気分	きぶん	tâm trạng	気分が悪い。	Thấy khó chịu.
+気配	けはい	dấu hiệu, cảm giác có	人の気配がする。	Có cảm giác có người.
+行儀	ぎょうぎ	cách cư xử	行儀が悪い。	Cư xử vô phép.
+品	ひん	phẩm cách	品のある人。	Người có phẩm cách.
+振り	ふり	giả vờ	寝たふりをする。	Giả vờ ngủ.
+苦情	くじょう	khiếu nại	苦情を言う。	Phàn nàn.
+口実	こうじつ	cớ	病気を口実に休む。	Lấy cớ ốm để nghỉ.
+動機	どうき	động cơ	犯行の動機。	Động cơ gây án.
+皮肉	ひにく	mỉa mai	皮肉を言う。	Nói mỉa.
+意義	いぎ	ý nghĩa	意義のある活動。	Hoạt động có ý nghĩa.
+主義	しゅぎ	chủ nghĩa	民主主義。	Chủ nghĩa dân chủ.
+精神	せいしん	tinh thần	精神的に疲れる。	Mệt mỏi tinh thần.
+世代	せだい	thế hệ	若い世代。	Thế hệ trẻ.
+基礎	きそ	nền tảng	基礎を固める。	Củng cố nền tảng.
+基準	きじゅん	tiêu chuẩn	判断の基準。	Tiêu chí phán đoán.
+標準	ひょうじゅん	tiêu chuẩn	標準語。	Ngôn ngữ chuẩn.
+典型	てんけい	điển hình	典型的な例。	Ví dụ điển hình.
+方言	ほうげん	tiếng địa phương	大阪の方言。	Tiếng địa phương Osaka.
+文明	ぶんめい	văn minh	古代文明。	Nền văn minh cổ đại.
+普及	ふきゅう	phổ cập	スマホが普及した。	Điện thoại thông minh đã phổ biến.
+制限	せいげん	giới hạn	年齢制限。	Giới hạn độ tuổi.
+限度	げんど	hạn độ	我慢にも限度がある。	Sự chịu đựng cũng có giới hạn.
+限界	げんかい	giới hạn, cực hạn	体力の限界。	Giới hạn thể lực.
+検討	けんとう	xem xét	提案を検討する。	Xem xét đề xuất.
+選択	せんたく	lựa chọn	正しい選択。	Lựa chọn đúng.
+考慮	こうりょ	cân nhắc	事情を考慮する。	Cân nhắc hoàn cảnh.
+重視	じゅうし	coi trọng	経験を重視する。	Coi trọng kinh nghiệm.
+見当	けんとう	phỏng đoán	見当がつかない。	Không đoán được.
+修正	しゅうせい	chỉnh sửa	誤りを修正する。	Sửa lỗi.
+反抗	はんこう	chống đối	親に反抗する。	Chống đối cha mẹ.
+抵抗	ていこう	kháng cự	抵抗を感じる。	Cảm thấy ngần ngại.
+災難	さいなん	tai họa	とんだ災難だった。	Thật là tai bay vạ gió.
+汚染	おせん	ô nhiễm	大気汚染。	Ô nhiễm không khí.
+伝染	でんせん	lây nhiễm	病気が伝染する。	Bệnh lây lan.
+対策	たいさく	đối sách	対策を立てる。	Đưa ra đối sách.
+処置	しょち	xử trí	応急処置。	Sơ cứu.
+処分	しょぶん	xử lý, vứt bỏ	古い家具を処分する。	Thanh lý đồ nội thất cũ.
+処理	しょり	xử lý	データを処理する。	Xử lý dữ liệu.
+でこぼこ	でこぼこ	gồ ghề	でこぼこの道。	Con đường gồ ghề.
+手間	てま	công sức	手間がかかる。	Tốn công.
+能率	のうりつ	năng suất	能率が上がる。	Năng suất tăng.
+性能	せいのう	tính năng	性能がいい車。	Xe tính năng tốt.
+操作	そうさ	thao tác	機械を操作する。	Vận hành máy.
+発揮	はっき	phát huy	実力を発揮する。	Phát huy thực lực.
+頂点	ちょうてん	đỉnh cao	人気の頂点。	Đỉnh cao danh tiếng.
+周辺	しゅうへん	xung quanh	駅の周辺。	Khu vực quanh ga.
+構成	こうせい	cấu thành	文章の構成。	Bố cục bài viết.
+傾向	けいこう	khuynh hướng	増加の傾向。	Xu hướng tăng.
+方針	ほうしん	phương châm	会社の方針。	Phương châm công ty.
+分析	ぶんせき	phân tích	データを分析する。	Phân tích dữ liệu.
+維持	いじ	duy trì	健康を維持する。	Giữ gìn sức khỏe.
+管理	かんり	quản lý	在庫を管理する。	Quản lý hàng tồn.
+行方	ゆくえ	tung tích	行方がわからない。	Không rõ tung tích.
+端	はし	mép, đầu	道の端を歩く。	Đi mép đường.
+需要	じゅよう	nhu cầu	需要が高まる。	Nhu cầu tăng.
+供給	きょうきゅう	cung cấp	電力を供給する。	Cung cấp điện.
+物資	ぶっし	vật tư	救援物資。	Hàng cứu trợ.
+消耗	しょうもう	hao mòn	体力を消耗する。	Hao tổn thể lực.
+欠陥	けっかん	khuyết điểm, lỗi	製品の欠陥。	Lỗi sản phẩm.
+予備	よび	dự phòng	予備の電池。	Pin dự phòng.
+付属	ふぞく	trực thuộc, kèm theo	大学付属の病院。	Bệnh viện trực thuộc đại học.
+手当	てあて	trợ cấp, chữa trị	けがの手当をする。	Chữa vết thương.
+元	もと	nguồn gốc, trước đây	元の場所に戻す。	Trả về chỗ cũ.
+負担	ふたん	gánh nặng, chịu	費用を負担する。	Chịu chi phí.
+保証	ほしょう	bảo hành, bảo đảm	1年間の保証。	Bảo hành 1 năm.
+催促	さいそく	thúc giục	返事を催促する。	Hối thúc trả lời.
+成立	せいりつ	thành lập, được thông qua	法案が成立した。	Dự luật được thông qua.
+存在	そんざい	tồn tại	神の存在。	Sự tồn tại của thần linh.
+編む	あむ	đan	セーターを編む。	Đan áo len.
+触る	さわる	chạm	作品に触らないでください。	Xin đừng chạm vào tác phẩm.
+抱える	かかえる	ôm, gánh vác	問題を抱える。	Mang nhiều vấn đề.
+担ぐ	かつぐ	vác	荷物を担ぐ。	Vác hành lý.
+剥がす	はがす	bóc	ポスターを剥がす。	Bóc áp phích.
+砕く	くだく	đập vỡ	氷を砕く。	Đập đá.
+塞がる	ふさがる	bị chặn, bận	手が塞がっている。	Đang bận tay.
+塞ぐ	ふさぐ	chặn, bịt	道を塞ぐ。	Chặn đường.
+逸らす	そらす	lảng tránh	目を逸らす。	Lảng tránh ánh mắt.
+見つめる	みつめる	nhìn chằm chằm	じっと見つめる。	Nhìn chăm chú.
+眺める	ながめる	ngắm	景色を眺める。	Ngắm cảnh.
+見合わせる	みあわせる	tạm hoãn, nhìn nhau	運転を見合わせる。	Tạm ngừng chạy tàu.
+見送る	みおくる	tiễn, bỏ qua	友達を見送る。	Tiễn bạn.
+訪れる	おとずれる	đến thăm, đến	春が訪れる。	Mùa xuân đến.
+引き返す	ひきかえす	quay lại	途中で引き返す。	Quay lại giữa chừng.
+去る	さる	rời đi	故郷を去る。	Rời quê hương.
+味わう	あじわう	thưởng thức, nếm trải	料理を味わう。	Thưởng thức món ăn.
+匂う	におう	có mùi	花が匂う。	Hoa tỏa hương.
+飢える	うえる	đói khát	愛に飢える。	Khao khát tình yêu.
+問う	とう	hỏi, chất vấn	責任を問う。	Truy cứu trách nhiệm.
+語る	かたる	kể	思い出を語る。	Kể kỷ niệm.
+誓う	ちかう	thề	愛を誓う。	Thề nguyện tình yêu.
+支える	ささえる	chống đỡ, hỗ trợ	家族を支える。	Nâng đỡ gia đình.
+費やす	ついやす	tiêu tốn	時間を費やす。	Tốn thời gian.
+用いる	もちいる	sử dụng	新しい方法を用いる。	Sử dụng phương pháp mới.
+改める	あらためる	thay đổi, sửa	規則を改める。	Sửa đổi quy định.
+収まる	おさまる	nằm gọn, lắng xuống	怒りが収まる。	Cơn giận lắng xuống.
+収める	おさめる	thu được, cất vào	成功を収める。	Gặt hái thành công.
+沿う	そう	dọc theo, theo	川に沿って歩く。	Đi dọc bờ sông.
+添える	そえる	đính kèm	手紙を添える。	Kèm theo thư.
+兼ねる	かねる	kiêm	趣味と実益を兼ねる。	Vừa là sở thích vừa có lợi.
+適する	てきする	thích hợp	子どもに適した本。	Sách phù hợp cho trẻ em.
+相当する	そうとうする	tương đương	1万円に相当する。	Tương đương 10.000 yên.
+伴う	ともなう	đi kèm	危険を伴う。	Kèm theo nguy hiểm.
+響く	ひびく	vang vọng	声が響く。	Tiếng vang vọng.
+略す	りゃくす	viết tắt	名前を略す。	Viết tắt tên.
+迫る	せまる	đến gần, ép buộc	締め切りが迫る。	Hạn chót đến gần.
+狙う	ねらう	nhắm	優勝を狙う。	Nhắm tới chức vô địch.
+犯す	おかす	phạm	罪を犯す。	Phạm tội.
+脅す	おどす	đe dọa	ナイフで脅す。	Đe dọa bằng dao.
+脅かす	おどかす	dọa, làm giật mình	後ろから脅かす。	Dọa từ phía sau.
+妨げる	さまたげる	cản trở	睡眠を妨げる。	Cản trở giấc ngủ.
+打ち消す	うちけす	phủ nhận	うわさを打ち消す。	Phủ nhận tin đồn.
+応じる	おうじる	đáp ứng	要望に応じる。	Đáp ứng yêu cầu.
+承る	うけたまわる	tiếp nhận (khiêm nhường)	ご注文を承ります。	Xin nhận đơn đặt hàng.
+頂戴する	ちょうだいする	nhận (khiêm nhường)	お手紙を頂戴しました。	Tôi đã nhận được thư.
+学ぶ	まなぶ	học	歴史から学ぶ。	Học từ lịch sử.
+練る	ねる	nhào, trau chuốt	計画を練る。	Trau chuốt kế hoạch.
+負う	おう	gánh, chịu	責任を負う。	Gánh trách nhiệm.
+果たす	はたす	hoàn thành	約束を果たす。	Thực hiện lời hứa.
+引き受ける	ひきうける	nhận lời	仕事を引き受ける。	Nhận làm việc.
+増す	ます	tăng	人気が増す。	Độ nổi tiếng tăng.
+欠ける	かける	thiếu, sứt	皿が欠けた。	Đĩa bị sứt.
+澄む	すむ	trong	空気が澄んでいる。	Không khí trong lành.
+濁る	にごる	đục	水が濁る。	Nước bị đục.
+濁す	にごす	nói lấp lửng	言葉を濁す。	Nói tránh.
+生じる	しょうじる	nảy sinh	問題が生じる。	Phát sinh vấn đề.
+及ぶ	およぶ	lan tới, đạt tới	被害が全国に及ぶ。	Thiệt hại lan khắp cả nước.
+及ぼす	およぼす	gây ra (ảnh hưởng)	影響を及ぼす。	Gây ảnh hưởng.
+至る	いたる	đạt đến, dẫn đến	結論に至る。	Đi đến kết luận.
+達する	たっする	đạt tới	目標に達する。	Đạt mục tiêu.
+実る	みのる	kết trái	努力が実る。	Nỗ lực đơm hoa kết trái.
+異なる	ことなる	khác	意見が異なる。	Ý kiến khác nhau.
+乱れる	みだれる	rối loạn	髪が乱れる。	Tóc rối.
+緩める	ゆるめる	nới lỏng	ベルトを緩める。	Nới thắt lưng.
+錆びる	さびる	gỉ sét	自転車が錆びた。	Xe đạp bị gỉ.
+属する	ぞくする	thuộc về	チームに属する。	Thuộc về đội.
+占める	しめる	chiếm	過半数を占める。	Chiếm quá bán.
+くたびれる	くたびれる	mệt lử, sờn	歩きすぎてくたびれた。	Đi bộ nhiều quá nên mệt lử.
+恵まれる	めぐまれる	được ban cho	才能に恵まれる。	Được trời phú tài năng.
+微笑む	ほほえむ	mỉm cười	優しく微笑む。	Mỉm cười dịu dàng.
+ふざける	ふざける	đùa cợt	授業中にふざける。	Đùa cợt trong giờ học.
+敬う	うやまう	kính trọng	お年寄りを敬う。	Kính trọng người già.
+すっきり	すっきり	sảng khoái, gọn gàng	部屋がすっきりした。	Căn phòng gọn gàng.
+実に	じつに	thật sự	実に見事だ。	Thật sự tuyệt vời.
+なんとなく	なんとなく	không hiểu sao	なんとなく不安だ。	Không hiểu sao thấy bất an.
+なんだか	なんだか	sao đó, hơi	なんだか眠い。	Hơi buồn ngủ.
+どうにか	どうにか	bằng cách nào đó	どうにか間に合った。	Bằng cách nào đó cũng kịp.
+わざと	わざと	cố tình	わざと負ける。	Cố tình thua.
+わざわざ	わざわざ	mất công	わざわざ来てくれた。	Mất công đến tận đây.
+せっかく	せっかく	đã cất công	せっかく作ったのに。	Đã cất công làm vậy mà.
+あいにく	あいにく	không may	あいにく留守だった。	Không may lại vắng nhà.
+案の定	あんのじょう	quả nhiên	案の定失敗した。	Quả nhiên thất bại.
+いよいよ	いよいよ	cuối cùng thì	いよいよ明日だ。	Cuối cùng là ngày mai.
+とにかく	とにかく	dù sao	とにかくやってみよう。	Dù sao cứ thử đã.
+ともかく	ともかく	dù sao, khoan nói	値段はともかく、味がいい。	Khoan nói giá, vị ngon.
+せめて	せめて	ít nhất	せめて一言言いたい。	Ít nhất cũng muốn nói một câu.
+どうせ	どうせ	đằng nào cũng	どうせ無理だ。	Đằng nào cũng không được.
+しんと	しんと	im phăng phắc	教室がしんとした。	Lớp học im phăng phắc.
+さっさと	さっさと	nhanh nhẹn	さっさと片付ける。	Dọn dẹp nhanh gọn.
+さっと	さっと	nhanh chóng, thoáng	さっと読む。	Đọc lướt.
+すっと	すっと	nhẹ nhõm, nhanh gọn	気分がすっとした。	Thấy nhẹ lòng.
+せっせと	せっせと	chăm chỉ	せっせと働く。	Làm việc chăm chỉ.
+ふと	ふと	chợt	ふと思い出した。	Chợt nhớ ra.
+じかに	じかに	trực tiếp	じかに話す。	Nói trực tiếp.
+一度に	いちどに	cùng một lúc	一度に二つのことをする。	Làm hai việc cùng lúc.
+共に	ともに	cùng nhau	家族と共に暮らす。	Sống cùng gia đình.
+一人一人	ひとりひとり	từng người	一人一人に話を聞く。	Nghe từng người một.
+いちいち	いちいち	từng cái một	いちいち文句を言う。	Cái gì cũng phàn nàn.
+所々	ところどころ	chỗ này chỗ kia	所々間違いがある。	Có lỗi lác đác.
+どうか	どうか	xin hãy	どうかよろしくお願いします。	Xin hãy giúp đỡ.
+たいして	たいして	không mấy	たいして難しくない。	Không khó lắm.
+恐らく	おそらく	có lẽ	恐らく雨だろう。	Có lẽ trời mưa.
+むしろ	むしろ	ngược lại, đúng hơn là	むしろ安いくらいだ。	Đúng hơn là còn rẻ.
+果たして	はたして	liệu có thật	果たして成功するだろうか。	Liệu có thành công không?
+かえって	かえって	trái lại	かえって迷惑だ。	Trái lại còn phiền.
+必ずしも	かならずしも	không hẳn	高い物が必ずしもいいとは限らない。	Đồ đắt chưa chắc đã tốt.
+偶然	ぐうぜん	tình cờ	偶然会った。	Tình cờ gặp.
+たまたま	たまたま	tình cờ	たまたま通りかかった。	Tình cờ đi qua.
+実際	じっさい	thực tế	実際にやってみる。	Thử làm thực tế.
+同様	どうよう	giống như	昨年同様。	Giống như năm ngoái.
+元々	もともと	vốn dĩ	元々静かな人だ。	Vốn là người trầm tính.
+ある	ある	một (nào đó)	ある日のこと。	Chuyện vào một ngày nọ.
+あらゆる	あらゆる	mọi	あらゆる方法を試す。	Thử mọi cách.
+大した	たいした	đáng kể	大したことはない。	Không có gì to tát.
+いわゆる	いわゆる	cái gọi là	いわゆる天才だ。	Đúng là cái gọi là thiên tài.
