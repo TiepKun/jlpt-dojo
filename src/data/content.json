@@ -12003,67 +12003,7515 @@
   "vocab": [
    {
     "id": "N1-v0",
-    "word": "懸念",
-    "reading": "けねん",
-    "meaning": "lo ngại",
-    "example": "景気の悪化が懸念されている。",
-    "exampleVi": "Người ta lo ngại kinh tế xấu đi."
+    "word": "青春",
+    "reading": "せいしゅん",
+    "meaning": "tuổi xuân, thanh xuân",
+    "example": "青春時代の思い出を大切にしている。",
+    "exampleVi": "Tôi trân trọng kỷ niệm thời thanh xuân."
    },
    {
     "id": "N1-v1",
-    "word": "踏襲",
-    "reading": "とうしゅう",
-    "meaning": "kế thừa, noi theo",
-    "example": "新社長は前社長の方針を踏襲した。",
-    "exampleVi": "Giám đốc mới kế thừa đường lối của giám đốc cũ."
+    "word": "晩年",
+    "reading": "ばんねん",
+    "meaning": "những năm cuối đời",
+    "example": "祖父は晩年を田舎で静かに過ごした。",
+    "exampleVi": "Ông tôi sống những năm cuối đời yên tĩnh ở quê."
    },
    {
     "id": "N1-v2",
-    "word": "是正",
-    "reading": "ぜせい",
-    "meaning": "chấn chỉnh, sửa sai",
-    "example": "男女間の賃金格差を是正する。",
-    "exampleVi": "Chấn chỉnh chênh lệch lương giữa nam và nữ."
+    "word": "葬式",
+    "reading": "そうしき",
+    "meaning": "đám tang",
+    "example": "親戚の葬式に参列した。",
+    "exampleVi": "Tôi đến dự đám tang của người họ hàng."
    },
    {
     "id": "N1-v3",
-    "word": "頑な",
-    "reading": "かたくな",
-    "meaning": "cố chấp, ngoan cố",
-    "example": "彼は頑なに意見を変えなかった。",
-    "exampleVi": "Anh ta cố chấp không đổi ý kiến."
+    "word": "世間",
+    "reading": "せけん",
+    "meaning": "xã hội, thiên hạ, người đời",
+    "example": "世間の目を気にしすぎないほうがいい。",
+    "exampleVi": "Không nên quá để ý ánh mắt người đời."
    },
    {
     "id": "N1-v4",
-    "word": "抜本的",
-    "reading": "ばっぽんてき",
-    "meaning": "triệt để, tận gốc",
-    "example": "抜本的な改革が求められている。",
-    "exampleVi": "Cần một cuộc cải cách triệt để."
+    "word": "庶民",
+    "reading": "しょみん",
+    "meaning": "thường dân, người bình dân",
+    "example": "この店は庶民的な値段で人気がある。",
+    "exampleVi": "Quán này được ưa chuộng vì giá bình dân."
    },
    {
     "id": "N1-v5",
-    "word": "赴く",
-    "reading": "おもむく",
-    "meaning": "đi đến, lên đường tới",
-    "example": "彼は単身で現地に赴いた。",
-    "exampleVi": "Anh ấy một mình lên đường tới hiện trường."
+    "word": "夜更かし",
+    "reading": "よふかし",
+    "meaning": "thức khuya",
+    "example": "夜更かしして、朝起きられなかった。",
+    "exampleVi": "Thức khuya nên sáng không dậy nổi."
    },
    {
     "id": "N1-v6",
-    "word": "秀逸",
-    "reading": "しゅういつ",
-    "meaning": "xuất sắc",
-    "example": "この作品は構成が秀逸だ。",
-    "exampleVi": "Bố cục tác phẩm này rất xuất sắc."
+    "word": "家出",
+    "reading": "いえで",
+    "meaning": "bỏ nhà đi",
+    "example": "息子が家出して、家族は心配した。",
+    "exampleVi": "Con trai bỏ nhà đi khiến gia đình lo lắng."
    },
    {
     "id": "N1-v7",
-    "word": "斡旋",
-    "reading": "あっせん",
-    "meaning": "giới thiệu, môi giới",
-    "example": "大学が就職を斡旋してくれた。",
-    "exampleVi": "Trường đại học đã giới thiệu việc làm cho tôi."
+    "word": "ずぶぬれ",
+    "reading": "ずぶぬれ",
+    "meaning": "ướt sũng",
+    "example": "急な雨でずぶぬれになった。",
+    "exampleVi": "Gặp mưa bất chợt nên ướt sũng."
+   },
+   {
+    "id": "N1-v8",
+    "word": "顔つき",
+    "reading": "かおつき",
+    "meaning": "nét mặt, vẻ mặt",
+    "example": "彼は真剣な顔つきで話を聞いていた。",
+    "exampleVi": "Anh ấy lắng nghe với vẻ mặt nghiêm túc."
+   },
+   {
+    "id": "N1-v9",
+    "word": "身なり",
+    "reading": "みなり",
+    "meaning": "cách ăn mặc, vẻ bề ngoài",
+    "example": "面接にはきちんとした身なりで行こう。",
+    "exampleVi": "Hãy ăn mặc chỉn chu khi đi phỏng vấn."
+   },
+   {
+    "id": "N1-v10",
+    "word": "身の回り",
+    "reading": "みのまわり",
+    "meaning": "đồ dùng cá nhân, việc xung quanh mình",
+    "example": "身の回りのことは自分でしなさい。",
+    "exampleVi": "Việc của bản thân thì tự làm đi."
+   },
+   {
+    "id": "N1-v11",
+    "word": "身振り",
+    "reading": "みぶり",
+    "meaning": "cử chỉ, điệu bộ",
+    "example": "言葉が通じないので身振りで伝えた。",
+    "exampleVi": "Không hiểu tiếng nên tôi diễn đạt bằng cử chỉ."
+   },
+   {
+    "id": "N1-v12",
+    "word": "素質",
+    "reading": "そしつ",
+    "meaning": "tố chất, năng khiếu",
+    "example": "彼女には音楽の素質がある。",
+    "exampleVi": "Cô ấy có năng khiếu âm nhạc."
+   },
+   {
+    "id": "N1-v13",
+    "word": "好意",
+    "reading": "こうい",
+    "meaning": "thiện ý, cảm tình",
+    "example": "彼の好意に甘えることにした。",
+    "exampleVi": "Tôi quyết định nhận lòng tốt của anh ấy."
+   },
+   {
+    "id": "N1-v14",
+    "word": "ため息",
+    "reading": "ためいき",
+    "meaning": "tiếng thở dài",
+    "example": "テストの結果を見てため息をついた。",
+    "exampleVi": "Nhìn kết quả bài thi, tôi thở dài."
+   },
+   {
+    "id": "N1-v15",
+    "word": "投書",
+    "reading": "とうしょ",
+    "meaning": "thư góp ý gửi báo/cơ quan",
+    "example": "新聞に意見を投書した。",
+    "exampleVi": "Tôi gửi thư góp ý cho tòa báo."
+   },
+   {
+    "id": "N1-v16",
+    "word": "予感",
+    "reading": "よかん",
+    "meaning": "linh cảm",
+    "example": "何か悪いことが起こる予感がする。",
+    "exampleVi": "Tôi có linh cảm chuyện chẳng lành sắp xảy ra."
+   },
+   {
+    "id": "N1-v17",
+    "word": "視線",
+    "reading": "しせん",
+    "meaning": "ánh nhìn",
+    "example": "周りの視線が気になって緊張した。",
+    "exampleVi": "Để ý ánh mắt xung quanh nên tôi căng thẳng."
+   },
+   {
+    "id": "N1-v18",
+    "word": "迷信",
+    "reading": "めいしん",
+    "meaning": "mê tín",
+    "example": "それはただの迷信にすぎない。",
+    "exampleVi": "Đó chỉ là mê tín mà thôi."
+   },
+   {
+    "id": "N1-v19",
+    "word": "縁",
+    "reading": "えん",
+    "meaning": "duyên, mối quan hệ",
+    "example": "これも何かの縁だと思います。",
+    "exampleVi": "Tôi nghĩ đây cũng là cái duyên."
+   },
+   {
+    "id": "N1-v20",
+    "word": "使い捨て",
+    "reading": "つかいすて",
+    "meaning": "dùng một lần rồi bỏ",
+    "example": "使い捨ての容器を減らそう。",
+    "exampleVi": "Hãy giảm hộp đựng dùng một lần."
+   },
+   {
+    "id": "N1-v21",
+    "word": "下取り",
+    "reading": "したどり",
+    "meaning": "đổi cũ lấy mới (thu lại đồ cũ trừ tiền)",
+    "example": "古い車を下取りに出した。",
+    "exampleVi": "Tôi đem xe cũ đi đổi bù tiền."
+   },
+   {
+    "id": "N1-v22",
+    "word": "倹約",
+    "reading": "けんやく",
+    "meaning": "tiết kiệm, cần kiệm",
+    "example": "旅行のために倹約している。",
+    "exampleVi": "Tôi đang tiết kiệm để đi du lịch."
+   },
+   {
+    "id": "N1-v23",
+    "word": "出費",
+    "reading": "しゅっぴ",
+    "meaning": "chi tiêu, khoản chi",
+    "example": "今月は出費がかさんだ。",
+    "exampleVi": "Tháng này chi tiêu tăng vọt."
+   },
+   {
+    "id": "N1-v24",
+    "word": "所得",
+    "reading": "しょとく",
+    "meaning": "thu nhập",
+    "example": "所得に応じて税金が決まる。",
+    "exampleVi": "Thuế được tính theo thu nhập."
+   },
+   {
+    "id": "N1-v25",
+    "word": "雇用",
+    "reading": "こよう",
+    "meaning": "tuyển dụng, việc làm",
+    "example": "政府は雇用を増やす政策を進めている。",
+    "exampleVi": "Chính phủ thúc đẩy chính sách tăng việc làm."
+   },
+   {
+    "id": "N1-v26",
+    "word": "所属",
+    "reading": "しょぞく",
+    "meaning": "trực thuộc, thuộc về",
+    "example": "彼はテニス部に所属している。",
+    "exampleVi": "Cậu ấy thuộc câu lạc bộ tennis."
+   },
+   {
+    "id": "N1-v27",
+    "word": "待遇",
+    "reading": "たいぐう",
+    "meaning": "đãi ngộ",
+    "example": "待遇のいい会社に転職したい。",
+    "exampleVi": "Tôi muốn chuyển sang công ty đãi ngộ tốt."
+   },
+   {
+    "id": "N1-v28",
+    "word": "派遣",
+    "reading": "はけん",
+    "meaning": "phái cử, điều động",
+    "example": "災害地に医師が派遣された。",
+    "exampleVi": "Bác sĩ được điều tới vùng thiên tai."
+   },
+   {
+    "id": "N1-v29",
+    "word": "地元",
+    "reading": "じもと",
+    "meaning": "địa phương, quê nhà",
+    "example": "地元の野菜を使った料理です。",
+    "exampleVi": "Đây là món dùng rau của địa phương."
+   },
+   {
+    "id": "N1-v30",
+    "word": "現役",
+    "reading": "げんえき",
+    "meaning": "đương nhiệm, còn đang hoạt động",
+    "example": "彼は70歳でも現役の医者だ。",
+    "exampleVi": "Ông ấy 70 tuổi vẫn còn hành nghề bác sĩ."
+   },
+   {
+    "id": "N1-v31",
+    "word": "操縦",
+    "reading": "そうじゅう",
+    "meaning": "điều khiển, lái (máy bay, máy móc)",
+    "example": "飛行機を操縦するのが夢だ。",
+    "exampleVi": "Ước mơ của tôi là lái máy bay."
+   },
+   {
+    "id": "N1-v32",
+    "word": "主食",
+    "reading": "しゅしょく",
+    "meaning": "lương thực chính",
+    "example": "日本人の主食は米だ。",
+    "exampleVi": "Lương thực chính của người Nhật là gạo."
+   },
+   {
+    "id": "N1-v33",
+    "word": "食物",
+    "reading": "しょくもつ",
+    "meaning": "thức ăn, thực phẩm",
+    "example": "食物アレルギーがありますか。",
+    "exampleVi": "Bạn có dị ứng thực phẩm không?"
+   },
+   {
+    "id": "N1-v34",
+    "word": "穀物",
+    "reading": "こくもつ",
+    "meaning": "ngũ cốc",
+    "example": "この地方では穀物がよく育つ。",
+    "exampleVi": "Vùng này ngũ cốc phát triển tốt."
+   },
+   {
+    "id": "N1-v35",
+    "word": "豊作",
+    "reading": "ほうさく",
+    "meaning": "được mùa",
+    "example": "今年は米が豊作だった。",
+    "exampleVi": "Năm nay lúa được mùa."
+   },
+   {
+    "id": "N1-v36",
+    "word": "例年",
+    "reading": "れいねん",
+    "meaning": "mọi năm, hằng năm",
+    "example": "今年の夏は例年より暑い。",
+    "exampleVi": "Mùa hè năm nay nóng hơn mọi năm."
+   },
+   {
+    "id": "N1-v37",
+    "word": "種",
+    "reading": "たね",
+    "meaning": "hạt giống; nguyên nhân, đề tài",
+    "example": "悩みの種が尽きない。",
+    "exampleVi": "Mối phiền muộn không bao giờ hết."
+   },
+   {
+    "id": "N1-v38",
+    "word": "とげ",
+    "reading": "とげ",
+    "meaning": "gai; dằm",
+    "example": "指にとげが刺さった。",
+    "exampleVi": "Bị dằm đâm vào ngón tay."
+   },
+   {
+    "id": "N1-v39",
+    "word": "桁",
+    "reading": "けた",
+    "meaning": "hàng (chữ số)",
+    "example": "桁を一つ間違えて計算した。",
+    "exampleVi": "Tôi tính nhầm một hàng chữ số."
+   },
+   {
+    "id": "N1-v40",
+    "word": "一括",
+    "reading": "いっかつ",
+    "meaning": "gộp lại một lần",
+    "example": "代金を一括で支払った。",
+    "exampleVi": "Tôi trả hết tiền một lần."
+   },
+   {
+    "id": "N1-v41",
+    "word": "塊",
+    "reading": "かたまり",
+    "meaning": "khối, cục",
+    "example": "肉の塊をゆっくり焼く。",
+    "exampleVi": "Nướng chậm một khối thịt."
+   },
+   {
+    "id": "N1-v42",
+    "word": "丈",
+    "reading": "たけ",
+    "meaning": "chiều dài, chiều cao",
+    "example": "ズボンの丈を短くしてもらった。",
+    "exampleVi": "Tôi nhờ cắt ngắn chiều dài quần."
+   },
+   {
+    "id": "N1-v43",
+    "word": "欄",
+    "reading": "らん",
+    "meaning": "cột, mục (trên giấy tờ)",
+    "example": "この欄に名前を書いてください。",
+    "exampleVi": "Hãy viết tên vào ô này."
+   },
+   {
+    "id": "N1-v44",
+    "word": "隅",
+    "reading": "すみ",
+    "meaning": "góc",
+    "example": "部屋の隅にほこりがたまっている。",
+    "exampleVi": "Bụi tích ở góc phòng."
+   },
+   {
+    "id": "N1-v45",
+    "word": "縁",
+    "reading": "ふち",
+    "meaning": "mép, viền",
+    "example": "コップの縁が欠けている。",
+    "exampleVi": "Miệng cốc bị mẻ."
+   },
+   {
+    "id": "N1-v46",
+    "word": "ひび",
+    "reading": "ひび",
+    "meaning": "vết nứt",
+    "example": "壁にひびが入った。",
+    "exampleVi": "Tường bị nứt."
+   },
+   {
+    "id": "N1-v47",
+    "word": "分裂",
+    "reading": "ぶんれつ",
+    "meaning": "phân liệt, chia rẽ",
+    "example": "党が二つに分裂した。",
+    "exampleVi": "Đảng bị chia làm hai."
+   },
+   {
+    "id": "N1-v48",
+    "word": "振動",
+    "reading": "しんどう",
+    "meaning": "rung động, chấn động",
+    "example": "電車の振動で目が覚めた。",
+    "exampleVi": "Tôi tỉnh giấc vì rung của tàu điện."
+   },
+   {
+    "id": "N1-v49",
+    "word": "沸騰",
+    "reading": "ふっとう",
+    "meaning": "sôi; sôi sục",
+    "example": "お湯が沸騰したら火を止めて。",
+    "exampleVi": "Nước sôi thì tắt bếp nhé."
+   },
+   {
+    "id": "N1-v50",
+    "word": "循環",
+    "reading": "じゅんかん",
+    "meaning": "tuần hoàn",
+    "example": "運動は血液の循環をよくする。",
+    "exampleVi": "Vận động giúp máu tuần hoàn tốt."
+   },
+   {
+    "id": "N1-v51",
+    "word": "回収",
+    "reading": "かいしゅう",
+    "meaning": "thu hồi",
+    "example": "使用済みの電池を回収している。",
+    "exampleVi": "Đang thu hồi pin đã qua sử dụng."
+   },
+   {
+    "id": "N1-v52",
+    "word": "獲得",
+    "reading": "かくとく",
+    "meaning": "giành được",
+    "example": "日本は金メダルを三つ獲得した。",
+    "exampleVi": "Nhật Bản giành được ba huy chương vàng."
+   },
+   {
+    "id": "N1-v53",
+    "word": "区間",
+    "reading": "くかん",
+    "meaning": "đoạn, khoảng (đường)",
+    "example": "この区間は工事中で通れない。",
+    "exampleVi": "Đoạn này đang thi công nên không đi được."
+   },
+   {
+    "id": "N1-v54",
+    "word": "面会",
+    "reading": "めんかい",
+    "meaning": "gặp mặt, thăm (người bệnh...)",
+    "example": "病院の面会時間は夜八時までだ。",
+    "exampleVi": "Giờ thăm bệnh viện đến 8 giờ tối."
+   },
+   {
+    "id": "N1-v55",
+    "word": "返却",
+    "reading": "へんきゃく",
+    "meaning": "trả lại",
+    "example": "本は二週間以内に返却してください。",
+    "exampleVi": "Hãy trả sách trong vòng hai tuần."
+   },
+   {
+    "id": "N1-v56",
+    "word": "検索",
+    "reading": "けんさく",
+    "meaning": "tra cứu, tìm kiếm",
+    "example": "ネットで店の場所を検索した。",
+    "exampleVi": "Tôi tìm vị trí cửa hàng trên mạng."
+   },
+   {
+    "id": "N1-v57",
+    "word": "負傷",
+    "reading": "ふしょう",
+    "meaning": "bị thương",
+    "example": "事故で三人が負傷した。",
+    "exampleVi": "Ba người bị thương trong tai nạn."
+   },
+   {
+    "id": "N1-v58",
+    "word": "作用",
+    "reading": "さよう",
+    "meaning": "tác dụng",
+    "example": "この薬には眠くなる作用がある。",
+    "exampleVi": "Thuốc này có tác dụng gây buồn ngủ."
+   },
+   {
+    "id": "N1-v59",
+    "word": "依存",
+    "reading": "いぞん",
+    "meaning": "phụ thuộc, lệ thuộc",
+    "example": "スマホに依存している若者が多い。",
+    "exampleVi": "Nhiều người trẻ lệ thuộc vào điện thoại."
+   },
+   {
+    "id": "N1-v60",
+    "word": "促進",
+    "reading": "そくしん",
+    "meaning": "xúc tiến, thúc đẩy",
+    "example": "観光を促進するキャンペーンを行う。",
+    "exampleVi": "Tổ chức chiến dịch thúc đẩy du lịch."
+   },
+   {
+    "id": "N1-v61",
+    "word": "意向",
+    "reading": "いこう",
+    "meaning": "ý định, ý hướng",
+    "example": "社長の意向を確認してから決めよう。",
+    "exampleVi": "Xác nhận ý của giám đốc rồi hãy quyết."
+   },
+   {
+    "id": "N1-v62",
+    "word": "意図",
+    "reading": "いと",
+    "meaning": "ý đồ, chủ ý",
+    "example": "質問の意図がよくわからない。",
+    "exampleVi": "Tôi không rõ ý đồ của câu hỏi."
+   },
+   {
+    "id": "N1-v63",
+    "word": "向上",
+    "reading": "こうじょう",
+    "meaning": "nâng cao, tiến bộ",
+    "example": "技術の向上に努めている。",
+    "exampleVi": "Đang nỗ lực nâng cao kỹ thuật."
+   },
+   {
+    "id": "N1-v64",
+    "word": "活気",
+    "reading": "かっき",
+    "meaning": "sức sống, sôi nổi",
+    "example": "朝の市場は活気にあふれている。",
+    "exampleVi": "Chợ buổi sáng tràn đầy sức sống."
+   },
+   {
+    "id": "N1-v65",
+    "word": "迫力",
+    "reading": "はくりょく",
+    "meaning": "sức mạnh, tính hấp dẫn mạnh mẽ",
+    "example": "この映画は迫力満点だ。",
+    "exampleVi": "Bộ phim này cực kỳ mãn nhãn."
+   },
+   {
+    "id": "N1-v66",
+    "word": "勝利",
+    "reading": "しょうり",
+    "meaning": "thắng lợi",
+    "example": "チームは見事に勝利した。",
+    "exampleVi": "Đội đã giành chiến thắng ngoạn mục."
+   },
+   {
+    "id": "N1-v67",
+    "word": "適応",
+    "reading": "てきおう",
+    "meaning": "thích nghi",
+    "example": "新しい環境に適応するのは大変だ。",
+    "exampleVi": "Thích nghi với môi trường mới thật vất vả."
+   },
+   {
+    "id": "N1-v68",
+    "word": "調和",
+    "reading": "ちょうわ",
+    "meaning": "hài hòa",
+    "example": "自然と調和した建物だ。",
+    "exampleVi": "Đó là tòa nhà hài hòa với thiên nhiên."
+   },
+   {
+    "id": "N1-v69",
+    "word": "権力",
+    "reading": "けんりょく",
+    "meaning": "quyền lực",
+    "example": "権力を持つと人は変わる。",
+    "exampleVi": "Có quyền lực thì con người thay đổi."
+   },
+   {
+    "id": "N1-v70",
+    "word": "権威",
+    "reading": "けんい",
+    "meaning": "uy quyền; người có uy tín",
+    "example": "彼はこの分野の権威だ。",
+    "exampleVi": "Ông ấy là người có uy tín trong lĩnh vực này."
+   },
+   {
+    "id": "N1-v71",
+    "word": "圧迫",
+    "reading": "あっぱく",
+    "meaning": "áp bức, chèn ép",
+    "example": "教育費が家計を圧迫している。",
+    "exampleVi": "Chi phí giáo dục đang đè nặng tài chính gia đình."
+   },
+   {
+    "id": "N1-v72",
+    "word": "強制",
+    "reading": "きょうせい",
+    "meaning": "cưỡng chế, ép buộc",
+    "example": "参加は強制ではありません。",
+    "exampleVi": "Việc tham gia không bắt buộc."
+   },
+   {
+    "id": "N1-v73",
+    "word": "規制",
+    "reading": "きせい",
+    "meaning": "quy chế, hạn chế",
+    "example": "駅前は駐車が規制されている。",
+    "exampleVi": "Trước ga bị hạn chế đỗ xe."
+   },
+   {
+    "id": "N1-v74",
+    "word": "拒否",
+    "reading": "きょひ",
+    "meaning": "từ chối, cự tuyệt",
+    "example": "彼は取材を拒否した。",
+    "exampleVi": "Anh ta từ chối phỏng vấn."
+   },
+   {
+    "id": "N1-v75",
+    "word": "対等",
+    "reading": "たいとう",
+    "meaning": "ngang hàng, bình đẳng",
+    "example": "子どもとも対等に話すようにしている。",
+    "exampleVi": "Tôi cố gắng nói chuyện bình đẳng với cả con trẻ."
+   },
+   {
+    "id": "N1-v76",
+    "word": "抗議",
+    "reading": "こうぎ",
+    "meaning": "kháng nghị, phản đối",
+    "example": "住民は工場の建設に抗議した。",
+    "exampleVi": "Cư dân phản đối việc xây nhà máy."
+   },
+   {
+    "id": "N1-v77",
+    "word": "革新",
+    "reading": "かくしん",
+    "meaning": "cách tân, đổi mới",
+    "example": "技術革新が社会を変えた。",
+    "exampleVi": "Đổi mới công nghệ đã thay đổi xã hội."
+   },
+   {
+    "id": "N1-v78",
+    "word": "原則",
+    "reading": "げんそく",
+    "meaning": "nguyên tắc",
+    "example": "原則として、遅刻は認めない。",
+    "exampleVi": "Về nguyên tắc, không chấp nhận đi muộn."
+   },
+   {
+    "id": "N1-v79",
+    "word": "経過",
+    "reading": "けいか",
+    "meaning": "trôi qua; diễn biến",
+    "example": "手術後の経過は順調だ。",
+    "exampleVi": "Diễn biến sau phẫu thuật tốt đẹp."
+   },
+   {
+    "id": "N1-v80",
+    "word": "中継",
+    "reading": "ちゅうけい",
+    "meaning": "tiếp sóng, truyền hình trực tiếp",
+    "example": "試合をテレビで生中継する。",
+    "exampleVi": "Truyền hình trực tiếp trận đấu."
+   },
+   {
+    "id": "N1-v81",
+    "word": "さする",
+    "reading": "さする",
+    "meaning": "xoa, vuốt nhẹ",
+    "example": "母が背中をさすってくれた。",
+    "exampleVi": "Mẹ xoa lưng cho tôi."
+   },
+   {
+    "id": "N1-v82",
+    "word": "なでる",
+    "reading": "なでる",
+    "meaning": "vuốt ve",
+    "example": "猫の頭をなでる。",
+    "exampleVi": "Vuốt đầu con mèo."
+   },
+   {
+    "id": "N1-v83",
+    "word": "いじる",
+    "reading": "いじる",
+    "meaning": "nghịch, mân mê; chỉnh sửa vặt",
+    "example": "髪をいじる癖がある。",
+    "exampleVi": "Tôi có tật hay mân mê tóc."
+   },
+   {
+    "id": "N1-v84",
+    "word": "かき回す",
+    "reading": "かきまわす",
+    "meaning": "khuấy; làm rối tung",
+    "example": "スープをよくかき回してください。",
+    "exampleVi": "Hãy khuấy đều súp."
+   },
+   {
+    "id": "N1-v85",
+    "word": "摘む",
+    "reading": "つむ",
+    "meaning": "hái, ngắt",
+    "example": "庭で花を摘んだ。",
+    "exampleVi": "Tôi hái hoa trong vườn."
+   },
+   {
+    "id": "N1-v86",
+    "word": "つまむ",
+    "reading": "つまむ",
+    "meaning": "nhón, cầm bằng đầu ngón tay",
+    "example": "お菓子を一つつまんだ。",
+    "exampleVi": "Tôi nhón một cái bánh."
+   },
+   {
+    "id": "N1-v87",
+    "word": "ねじる",
+    "reading": "ねじる",
+    "meaning": "vặn, xoắn",
+    "example": "ふたをねじって開ける。",
+    "exampleVi": "Vặn nắp để mở."
+   },
+   {
+    "id": "N1-v88",
+    "word": "ひねる",
+    "reading": "ひねる",
+    "meaning": "vặn; nghĩ nát óc",
+    "example": "足首をひねってしまった。",
+    "exampleVi": "Tôi bị trẹo cổ chân."
+   },
+   {
+    "id": "N1-v89",
+    "word": "ちぎれる",
+    "reading": "ちぎれる",
+    "meaning": "bị xé rách, đứt",
+    "example": "ボタンがちぎれそうだ。",
+    "exampleVi": "Cái cúc sắp đứt ra."
+   },
+   {
+    "id": "N1-v90",
+    "word": "ちぎる",
+    "reading": "ちぎる",
+    "meaning": "xé nhỏ",
+    "example": "パンをちぎって鳥にやった。",
+    "exampleVi": "Xé vụn bánh mì cho chim ăn."
+   },
+   {
+    "id": "N1-v91",
+    "word": "扇ぐ",
+    "reading": "あおぐ",
+    "meaning": "quạt",
+    "example": "うちわで顔を扇いだ。",
+    "exampleVi": "Tôi lấy quạt giấy quạt mặt."
+   },
+   {
+    "id": "N1-v92",
+    "word": "くむ",
+    "reading": "くむ",
+    "meaning": "múc (nước)",
+    "example": "井戸から水をくむ。",
+    "exampleVi": "Múc nước từ giếng."
+   },
+   {
+    "id": "N1-v93",
+    "word": "くわえる",
+    "reading": "くわえる",
+    "meaning": "ngậm (ở miệng)",
+    "example": "犬がボールをくわえて戻ってきた。",
+    "exampleVi": "Con chó ngậm quả bóng chạy về."
+   },
+   {
+    "id": "N1-v94",
+    "word": "なめる",
+    "reading": "なめる",
+    "meaning": "liếm; coi thường",
+    "example": "相手をなめると負けるよ。",
+    "exampleVi": "Coi thường đối thủ là thua đấy."
+   },
+   {
+    "id": "N1-v95",
+    "word": "はう",
+    "reading": "はう",
+    "meaning": "bò, trườn",
+    "example": "赤ちゃんが床をはっている。",
+    "exampleVi": "Em bé đang bò trên sàn."
+   },
+   {
+    "id": "N1-v96",
+    "word": "くぐる",
+    "reading": "くぐる",
+    "meaning": "chui qua, luồn qua",
+    "example": "門をくぐって中に入った。",
+    "exampleVi": "Đi qua cổng vào bên trong."
+   },
+   {
+    "id": "N1-v97",
+    "word": "ささやく",
+    "reading": "ささやく",
+    "meaning": "thì thầm",
+    "example": "彼女は耳元でささやいた。",
+    "exampleVi": "Cô ấy thì thầm bên tai."
+   },
+   {
+    "id": "N1-v98",
+    "word": "言いつける",
+    "reading": "いいつける",
+    "meaning": "sai bảo; mách",
+    "example": "先生に言いつけるぞ。",
+    "exampleVi": "Tao mách thầy giáo đấy."
+   },
+   {
+    "id": "N1-v99",
+    "word": "打ち明ける",
+    "reading": "うちあける",
+    "meaning": "thổ lộ, bộc bạch",
+    "example": "悩みを友達に打ち明けた。",
+    "exampleVi": "Tôi thổ lộ nỗi lòng với bạn."
+   },
+   {
+    "id": "N1-v100",
+    "word": "見分ける",
+    "reading": "みわける",
+    "meaning": "phân biệt (bằng mắt)",
+    "example": "双子を見分けるのは難しい。",
+    "exampleVi": "Khó phân biệt hai đứa sinh đôi."
+   },
+   {
+    "id": "N1-v101",
+    "word": "見渡す",
+    "reading": "みわたす",
+    "meaning": "nhìn bao quát",
+    "example": "山の上から町を見渡した。",
+    "exampleVi": "Từ trên núi nhìn bao quát thị trấn."
+   },
+   {
+    "id": "N1-v102",
+    "word": "見落とす",
+    "reading": "みおとす",
+    "meaning": "bỏ sót (khi xem)",
+    "example": "大事なメールを見落としていた。",
+    "exampleVi": "Tôi đã bỏ sót email quan trọng."
+   },
+   {
+    "id": "N1-v103",
+    "word": "乗り越える",
+    "reading": "のりこえる",
+    "meaning": "vượt qua",
+    "example": "困難を乗り越えて成功した。",
+    "exampleVi": "Vượt qua khó khăn và thành công."
+   },
+   {
+    "id": "N1-v104",
+    "word": "歩む",
+    "reading": "あゆむ",
+    "meaning": "bước đi (trên con đường)",
+    "example": "彼は研究者としての道を歩んだ。",
+    "exampleVi": "Ông ấy đi theo con đường nhà nghiên cứu."
+   },
+   {
+    "id": "N1-v105",
+    "word": "保つ",
+    "reading": "たもつ",
+    "meaning": "giữ, duy trì",
+    "example": "部屋の温度を一定に保つ。",
+    "exampleVi": "Giữ nhiệt độ phòng ổn định."
+   },
+   {
+    "id": "N1-v106",
+    "word": "築く",
+    "reading": "きずく",
+    "meaning": "xây dựng (quan hệ, sự nghiệp)",
+    "example": "信頼関係を築くには時間がかかる。",
+    "exampleVi": "Xây dựng lòng tin cần thời gian."
+   },
+   {
+    "id": "N1-v107",
+    "word": "絶える",
+    "reading": "たえる",
+    "meaning": "tuyệt, dứt",
+    "example": "この村では人の行き来が絶えた。",
+    "exampleVi": "Ở làng này không còn người qua lại."
+   },
+   {
+    "id": "N1-v108",
+    "word": "途切れる",
+    "reading": "とぎれる",
+    "meaning": "bị gián đoạn",
+    "example": "電話の声が途切れた。",
+    "exampleVi": "Tiếng điện thoại bị ngắt quãng."
+   },
+   {
+    "id": "N1-v109",
+    "word": "途絶える",
+    "reading": "とだえる",
+    "meaning": "đứt đoạn, mất liên lạc",
+    "example": "彼からの連絡が途絶えた。",
+    "exampleVi": "Liên lạc từ anh ấy đã đứt."
+   },
+   {
+    "id": "N1-v110",
+    "word": "下る",
+    "reading": "くだる",
+    "meaning": "đi xuống; (phán quyết) được đưa ra",
+    "example": "判決が下った。",
+    "exampleVi": "Phán quyết đã được đưa ra."
+   },
+   {
+    "id": "N1-v111",
+    "word": "下す",
+    "reading": "くだす",
+    "meaning": "đưa ra (quyết định)",
+    "example": "社長が最終的な判断を下した。",
+    "exampleVi": "Giám đốc đưa ra phán đoán cuối cùng."
+   },
+   {
+    "id": "N1-v112",
+    "word": "垂れる",
+    "reading": "たれる",
+    "meaning": "rủ xuống, nhỏ giọt",
+    "example": "天井から水が垂れている。",
+    "exampleVi": "Nước nhỏ giọt từ trần nhà."
+   },
+   {
+    "id": "N1-v113",
+    "word": "茂る",
+    "reading": "しげる",
+    "meaning": "um tùm, sum suê",
+    "example": "庭に草が茂っている。",
+    "exampleVi": "Cỏ mọc um tùm trong vườn."
+   },
+   {
+    "id": "N1-v114",
+    "word": "耕す",
+    "reading": "たがやす",
+    "meaning": "cày xới",
+    "example": "畑を耕して種をまく。",
+    "exampleVi": "Cày ruộng rồi gieo hạt."
+   },
+   {
+    "id": "N1-v115",
+    "word": "拒む",
+    "reading": "こばむ",
+    "meaning": "cự tuyệt, khước từ",
+    "example": "彼は助けを拒んだ。",
+    "exampleVi": "Anh ta khước từ sự giúp đỡ."
+   },
+   {
+    "id": "N1-v116",
+    "word": "強いる",
+    "reading": "しいる",
+    "meaning": "ép buộc",
+    "example": "部下に無理な残業を強いてはいけない。",
+    "exampleVi": "Không được ép cấp dưới làm thêm vô lý."
+   },
+   {
+    "id": "N1-v117",
+    "word": "禁じる",
+    "reading": "きんじる",
+    "meaning": "cấm",
+    "example": "館内での撮影は禁じられている。",
+    "exampleVi": "Cấm chụp ảnh trong tòa nhà."
+   },
+   {
+    "id": "N1-v118",
+    "word": "負かす",
+    "reading": "まかす",
+    "meaning": "đánh bại",
+    "example": "ついにライバルを負かした。",
+    "exampleVi": "Cuối cùng đã đánh bại đối thủ."
+   },
+   {
+    "id": "N1-v119",
+    "word": "励む",
+    "reading": "はげむ",
+    "meaning": "nỗ lực, chăm chỉ",
+    "example": "毎日練習に励んでいる。",
+    "exampleVi": "Ngày ngày chăm chỉ luyện tập."
+   },
+   {
+    "id": "N1-v120",
+    "word": "捉える",
+    "reading": "とらえる",
+    "meaning": "nắm bắt",
+    "example": "問題の本質を捉えることが大切だ。",
+    "exampleVi": "Quan trọng là nắm bắt bản chất vấn đề."
+   },
+   {
+    "id": "N1-v121",
+    "word": "かばう",
+    "reading": "かばう",
+    "meaning": "bao che, bảo vệ",
+    "example": "兄は弟をかばった。",
+    "exampleVi": "Anh trai bênh vực em."
+   },
+   {
+    "id": "N1-v122",
+    "word": "からかう",
+    "reading": "からかう",
+    "meaning": "trêu chọc",
+    "example": "友達にからかわれて顔が赤くなった。",
+    "exampleVi": "Bị bạn trêu nên mặt đỏ lên."
+   },
+   {
+    "id": "N1-v123",
+    "word": "襲う",
+    "reading": "おそう",
+    "meaning": "tấn công; ập đến",
+    "example": "台風が九州を襲った。",
+    "exampleVi": "Bão ập vào Kyushu."
+   },
+   {
+    "id": "N1-v124",
+    "word": "挙がる",
+    "reading": "あがる",
+    "meaning": "được nêu ra; (bằng chứng) được tìm ra",
+    "example": "候補に彼の名前が挙がった。",
+    "exampleVi": "Tên anh ấy được nêu làm ứng viên."
+   },
+   {
+    "id": "N1-v125",
+    "word": "雇う",
+    "reading": "やとう",
+    "meaning": "thuê (người)",
+    "example": "アルバイトを二人雇った。",
+    "exampleVi": "Thuê hai người làm thêm."
+   },
+   {
+    "id": "N1-v126",
+    "word": "交わる",
+    "reading": "まじわる",
+    "meaning": "giao nhau; giao du",
+    "example": "二本の線が交わる点を求めよ。",
+    "exampleVi": "Tìm giao điểm của hai đường thẳng."
+   },
+   {
+    "id": "N1-v127",
+    "word": "交える",
+    "reading": "まじえる",
+    "meaning": "xen lẫn, kèm theo",
+    "example": "冗談を交えて説明した。",
+    "exampleVi": "Giải thích có xen lẫn câu đùa."
+   },
+   {
+    "id": "N1-v128",
+    "word": "せかす",
+    "reading": "せかす",
+    "meaning": "hối thúc",
+    "example": "そんなにせかさないでよ。",
+    "exampleVi": "Đừng hối tôi thế chứ."
+   },
+   {
+    "id": "N1-v129",
+    "word": "耐える",
+    "reading": "たえる",
+    "meaning": "chịu đựng",
+    "example": "痛みに耐えて最後まで走った。",
+    "exampleVi": "Chịu đau chạy đến cuối."
+   },
+   {
+    "id": "N1-v130",
+    "word": "ぞっとする",
+    "reading": "ぞっとする",
+    "meaning": "rùng mình, ớn lạnh",
+    "example": "事故の話を聞いてぞっとした。",
+    "exampleVi": "Nghe chuyện tai nạn mà rùng mình."
+   },
+   {
+    "id": "N1-v131",
+    "word": "ぎょっとする",
+    "reading": "ぎょっとする",
+    "meaning": "giật mình hoảng hốt",
+    "example": "暗闇から人が出てきてぎょっとした。",
+    "exampleVi": "Giật thót khi có người bước ra từ bóng tối."
+   },
+   {
+    "id": "N1-v132",
+    "word": "狂う",
+    "reading": "くるう",
+    "meaning": "điên; trục trặc, lệch",
+    "example": "時計が狂っている。",
+    "exampleVi": "Đồng hồ bị lệch giờ."
+   },
+   {
+    "id": "N1-v133",
+    "word": "照れる",
+    "reading": "てれる",
+    "meaning": "ngượng, xấu hổ",
+    "example": "ほめられて照れてしまった。",
+    "exampleVi": "Được khen nên ngượng."
+   },
+   {
+    "id": "N1-v134",
+    "word": "顧みる",
+    "reading": "かえりみる",
+    "meaning": "nhìn lại, để ý tới",
+    "example": "家族を顧みずに働いた。",
+    "exampleVi": "Làm việc mà chẳng đoái hoài gia đình."
+   },
+   {
+    "id": "N1-v135",
+    "word": "省みる",
+    "reading": "かえりみる",
+    "meaning": "tự xét lại",
+    "example": "自分の行動を省みる。",
+    "exampleVi": "Tự xem xét lại hành động của mình."
+   },
+   {
+    "id": "N1-v136",
+    "word": "心がける",
+    "reading": "こころがける",
+    "meaning": "lưu tâm, cố gắng thực hiện",
+    "example": "早寝早起きを心がけている。",
+    "exampleVi": "Tôi cố gắng ngủ sớm dậy sớm."
+   },
+   {
+    "id": "N1-v137",
+    "word": "試みる",
+    "reading": "こころみる",
+    "meaning": "thử, cố gắng",
+    "example": "新しい方法を試みた。",
+    "exampleVi": "Đã thử phương pháp mới."
+   },
+   {
+    "id": "N1-v138",
+    "word": "案じる",
+    "reading": "あんじる",
+    "meaning": "lo lắng",
+    "example": "母は息子の将来を案じている。",
+    "exampleVi": "Mẹ lo cho tương lai con trai."
+   },
+   {
+    "id": "N1-v139",
+    "word": "にじむ",
+    "reading": "にじむ",
+    "meaning": "thấm, nhòe",
+    "example": "汗がシャツににじんでいる。",
+    "exampleVi": "Mồ hôi thấm qua áo."
+   },
+   {
+    "id": "N1-v140",
+    "word": "ぼやける",
+    "reading": "ぼやける",
+    "meaning": "mờ, nhòa",
+    "example": "涙で文字がぼやけた。",
+    "exampleVi": "Nước mắt làm chữ nhòe đi."
+   },
+   {
+    "id": "N1-v141",
+    "word": "老ける",
+    "reading": "ふける",
+    "meaning": "già đi",
+    "example": "父は最近急に老けた。",
+    "exampleVi": "Dạo này bố bỗng già hẳn đi."
+   },
+   {
+    "id": "N1-v142",
+    "word": "凍える",
+    "reading": "こごえる",
+    "meaning": "lạnh cóng",
+    "example": "寒さで手が凍えた。",
+    "exampleVi": "Tay lạnh cóng vì rét."
+   },
+   {
+    "id": "N1-v143",
+    "word": "かなう",
+    "reading": "かなう",
+    "meaning": "(ước mơ) thành hiện thực",
+    "example": "長年の夢がかなった。",
+    "exampleVi": "Ước mơ nhiều năm đã thành hiện thực."
+   },
+   {
+    "id": "N1-v144",
+    "word": "かなえる",
+    "reading": "かなえる",
+    "meaning": "đáp ứng, biến (ước mơ) thành thật",
+    "example": "子どもの願いをかなえてあげたい。",
+    "exampleVi": "Muốn đáp ứng mong ước của con."
+   },
+   {
+    "id": "N1-v145",
+    "word": "賭ける",
+    "reading": "かける",
+    "meaning": "đánh cược",
+    "example": "彼は人生をこの仕事に賭けている。",
+    "exampleVi": "Anh ấy đặt cược cả đời vào công việc này."
+   },
+   {
+    "id": "N1-v146",
+    "word": "よす",
+    "reading": "よす",
+    "meaning": "thôi, dừng",
+    "example": "冗談はよしてくれ。",
+    "exampleVi": "Thôi đùa đi."
+   },
+   {
+    "id": "N1-v147",
+    "word": "交わす",
+    "reading": "かわす",
+    "meaning": "trao đổi (lời, ánh mắt)",
+    "example": "二人は笑顔で挨拶を交わした。",
+    "exampleVi": "Hai người mỉm cười chào nhau."
+   },
+   {
+    "id": "N1-v148",
+    "word": "にぎわう",
+    "reading": "にぎわう",
+    "meaning": "náo nhiệt, đông vui",
+    "example": "週末の商店街は人でにぎわう。",
+    "exampleVi": "Phố mua sắm cuối tuần đông vui."
+   },
+   {
+    "id": "N1-v149",
+    "word": "受け入れる",
+    "reading": "うけいれる",
+    "meaning": "tiếp nhận, chấp nhận",
+    "example": "留学生を受け入れる大学が増えた。",
+    "exampleVi": "Trường đại học nhận du học sinh tăng lên."
+   },
+   {
+    "id": "N1-v150",
+    "word": "頑丈な",
+    "reading": "がんじょうな",
+    "meaning": "chắc chắn, bền",
+    "example": "頑丈な箱に入れて送った。",
+    "exampleVi": "Cho vào hộp chắc chắn rồi gửi."
+   },
+   {
+    "id": "N1-v151",
+    "word": "柔軟な",
+    "reading": "じゅうなんな",
+    "meaning": "mềm dẻo, linh hoạt",
+    "example": "柔軟な考え方が必要だ。",
+    "exampleVi": "Cần cách suy nghĩ linh hoạt."
+   },
+   {
+    "id": "N1-v152",
+    "word": "平らな",
+    "reading": "たいらな",
+    "meaning": "bằng phẳng",
+    "example": "平らな場所にテントを張った。",
+    "exampleVi": "Dựng lều ở chỗ bằng phẳng."
+   },
+   {
+    "id": "N1-v153",
+    "word": "平行な",
+    "reading": "へいこうな",
+    "meaning": "song song",
+    "example": "二本の平行な線を引く。",
+    "exampleVi": "Kẻ hai đường thẳng song song."
+   },
+   {
+    "id": "N1-v154",
+    "word": "手近な",
+    "reading": "てぢかな",
+    "meaning": "gần tay, gần gũi",
+    "example": "手近な材料で料理を作った。",
+    "exampleVi": "Nấu ăn bằng nguyên liệu có sẵn."
+   },
+   {
+    "id": "N1-v155",
+    "word": "香ばしい",
+    "reading": "こうばしい",
+    "meaning": "thơm (mùi rang, nướng)",
+    "example": "パンの香ばしいにおいがする。",
+    "exampleVi": "Có mùi bánh mì nướng thơm."
+   },
+   {
+    "id": "N1-v156",
+    "word": "鮮やかな",
+    "reading": "あざやかな",
+    "meaning": "tươi sáng; điêu luyện",
+    "example": "鮮やかな色の着物を着ている。",
+    "exampleVi": "Mặc kimono màu tươi sáng."
+   },
+   {
+    "id": "N1-v157",
+    "word": "平凡な",
+    "reading": "へいぼんな",
+    "meaning": "bình thường, tầm thường",
+    "example": "平凡な毎日にも幸せがある。",
+    "exampleVi": "Những ngày bình thường cũng có hạnh phúc."
+   },
+   {
+    "id": "N1-v158",
+    "word": "素朴な",
+    "reading": "そぼくな",
+    "meaning": "mộc mạc, chất phác",
+    "example": "素朴な疑問を持った。",
+    "exampleVi": "Tôi có một thắc mắc đơn giản."
+   },
+   {
+    "id": "N1-v159",
+    "word": "精密な",
+    "reading": "せいみつな",
+    "meaning": "tinh vi, chính xác",
+    "example": "精密な検査を受けた。",
+    "exampleVi": "Đã làm kiểm tra kỹ lưỡng."
+   },
+   {
+    "id": "N1-v160",
+    "word": "極端な",
+    "reading": "きょくたんな",
+    "meaning": "cực đoan",
+    "example": "極端なダイエットは体に悪い。",
+    "exampleVi": "Ăn kiêng cực đoan có hại cho sức khỏe."
+   },
+   {
+    "id": "N1-v161",
+    "word": "膨大な",
+    "reading": "ぼうだいな",
+    "meaning": "khổng lồ, đồ sộ",
+    "example": "膨大な資料を整理した。",
+    "exampleVi": "Sắp xếp lượng tài liệu đồ sộ."
+   },
+   {
+    "id": "N1-v162",
+    "word": "僅かな",
+    "reading": "わずかな",
+    "meaning": "ít ỏi",
+    "example": "わずかな差で負けた。",
+    "exampleVi": "Thua với cách biệt rất nhỏ."
+   },
+   {
+    "id": "N1-v163",
+    "word": "かすかな",
+    "reading": "かすかな",
+    "meaning": "mờ nhạt, yếu ớt",
+    "example": "かすかな音が聞こえた。",
+    "exampleVi": "Nghe thấy tiếng động khẽ."
+   },
+   {
+    "id": "N1-v164",
+    "word": "微妙な",
+    "reading": "びみょうな",
+    "meaning": "tế nhị; khó nói, lấp lửng",
+    "example": "その意見には微妙な違いがある。",
+    "exampleVi": "Ý kiến đó có khác biệt tinh tế."
+   },
+   {
+    "id": "N1-v165",
+    "word": "急激な",
+    "reading": "きゅうげきな",
+    "meaning": "đột ngột, dữ dội",
+    "example": "急激な変化についていけない。",
+    "exampleVi": "Không theo kịp thay đổi đột ngột."
+   },
+   {
+    "id": "N1-v166",
+    "word": "急速な",
+    "reading": "きゅうそくな",
+    "meaning": "nhanh chóng",
+    "example": "急速な経済成長を遂げた。",
+    "exampleVi": "Đạt tăng trưởng kinh tế nhanh chóng."
+   },
+   {
+    "id": "N1-v167",
+    "word": "余計な",
+    "reading": "よけいな",
+    "meaning": "thừa, không cần thiết",
+    "example": "余計なことを言わないで。",
+    "exampleVi": "Đừng nói điều thừa thãi."
+   },
+   {
+    "id": "N1-v168",
+    "word": "不審な",
+    "reading": "ふしんな",
+    "meaning": "đáng ngờ",
+    "example": "不審な人物を見かけたら連絡してください。",
+    "exampleVi": "Thấy người khả nghi xin hãy báo."
+   },
+   {
+    "id": "N1-v169",
+    "word": "公式な",
+    "reading": "こうしきな",
+    "meaning": "chính thức",
+    "example": "まだ公式な発表はない。",
+    "exampleVi": "Vẫn chưa có thông báo chính thức."
+   },
+   {
+    "id": "N1-v170",
+    "word": "正常な",
+    "reading": "せいじょうな",
+    "meaning": "bình thường (trạng thái)",
+    "example": "検査の結果は正常だった。",
+    "exampleVi": "Kết quả kiểm tra bình thường."
+   },
+   {
+    "id": "N1-v171",
+    "word": "完璧な",
+    "reading": "かんぺきな",
+    "meaning": "hoàn hảo",
+    "example": "完璧な人なんていない。",
+    "exampleVi": "Không có ai hoàn hảo cả."
+   },
+   {
+    "id": "N1-v172",
+    "word": "簡潔な",
+    "reading": "かんけつな",
+    "meaning": "ngắn gọn, súc tích",
+    "example": "簡潔に説明してください。",
+    "exampleVi": "Hãy giải thích ngắn gọn."
+   },
+   {
+    "id": "N1-v173",
+    "word": "明白な",
+    "reading": "めいはくな",
+    "meaning": "rõ ràng, hiển nhiên",
+    "example": "彼の責任は明白だ。",
+    "exampleVi": "Trách nhiệm của anh ta là rõ ràng."
+   },
+   {
+    "id": "N1-v174",
+    "word": "客観的な",
+    "reading": "きゃっかんてきな",
+    "meaning": "khách quan",
+    "example": "客観的なデータに基づいて判断する。",
+    "exampleVi": "Phán đoán dựa trên dữ liệu khách quan."
+   },
+   {
+    "id": "N1-v175",
+    "word": "婉曲な",
+    "reading": "えんきょくな",
+    "meaning": "uyển chuyển, nói tránh",
+    "example": "彼は婉曲に断った。",
+    "exampleVi": "Anh ấy từ chối khéo."
+   },
+   {
+    "id": "N1-v176",
+    "word": "不可欠な",
+    "reading": "ふかけつな",
+    "meaning": "không thể thiếu",
+    "example": "水は生命に不可欠だ。",
+    "exampleVi": "Nước không thể thiếu cho sự sống."
+   },
+   {
+    "id": "N1-v177",
+    "word": "有利な",
+    "reading": "ゆうりな",
+    "meaning": "có lợi",
+    "example": "資格があると就職に有利だ。",
+    "exampleVi": "Có chứng chỉ thì lợi khi xin việc."
+   },
+   {
+    "id": "N1-v178",
+    "word": "有望な",
+    "reading": "ゆうぼうな",
+    "meaning": "có triển vọng",
+    "example": "彼は将来有望な選手だ。",
+    "exampleVi": "Cậu ấy là tuyển thủ có triển vọng."
+   },
+   {
+    "id": "N1-v179",
+    "word": "待ち遠しい",
+    "reading": "まちどおしい",
+    "meaning": "mong đợi sốt ruột",
+    "example": "夏休みが待ち遠しい。",
+    "exampleVi": "Nóng lòng chờ kỳ nghỉ hè."
+   },
+   {
+    "id": "N1-v180",
+    "word": "喜ばしい",
+    "reading": "よろこばしい",
+    "meaning": "đáng mừng",
+    "example": "合格は誠に喜ばしいことだ。",
+    "exampleVi": "Đỗ là điều thật đáng mừng."
+   },
+   {
+    "id": "N1-v181",
+    "word": "望ましい",
+    "reading": "のぞましい",
+    "meaning": "đáng mong muốn",
+    "example": "毎日運動することが望ましい。",
+    "exampleVi": "Mong là vận động hằng ngày."
+   },
+   {
+    "id": "N1-v182",
+    "word": "楽観的な",
+    "reading": "らっかんてきな",
+    "meaning": "lạc quan",
+    "example": "彼はいつも楽観的だ。",
+    "exampleVi": "Anh ấy lúc nào cũng lạc quan."
+   },
+   {
+    "id": "N1-v183",
+    "word": "くすぐったい",
+    "reading": "くすぐったい",
+    "meaning": "nhột; ngượng ngùng",
+    "example": "足の裏がくすぐったい。",
+    "exampleVi": "Lòng bàn chân thấy nhột."
+   },
+   {
+    "id": "N1-v184",
+    "word": "だるい",
+    "reading": "だるい",
+    "meaning": "uể oải, mệt mỏi",
+    "example": "熱があって体がだるい。",
+    "exampleVi": "Bị sốt nên người uể oải."
+   },
+   {
+    "id": "N1-v185",
+    "word": "勤勉な",
+    "reading": "きんべんな",
+    "meaning": "cần cù",
+    "example": "彼は勤勉な学生だ。",
+    "exampleVi": "Cậu ấy là sinh viên chăm chỉ."
+   },
+   {
+    "id": "N1-v186",
+    "word": "冷静な",
+    "reading": "れいせいな",
+    "meaning": "bình tĩnh",
+    "example": "冷静に状況を判断した。",
+    "exampleVi": "Bình tĩnh phán đoán tình hình."
+   },
+   {
+    "id": "N1-v187",
+    "word": "賢明な",
+    "reading": "けんめいな",
+    "meaning": "sáng suốt",
+    "example": "今は待つのが賢明だ。",
+    "exampleVi": "Lúc này đợi là sáng suốt."
+   },
+   {
+    "id": "N1-v188",
+    "word": "温和な",
+    "reading": "おんわな",
+    "meaning": "ôn hòa",
+    "example": "温和な性格で誰からも好かれる。",
+    "exampleVi": "Tính ôn hòa nên ai cũng quý."
+   },
+   {
+    "id": "N1-v189",
+    "word": "大らかな",
+    "reading": "おおらかな",
+    "meaning": "rộng lượng, phóng khoáng",
+    "example": "大らかな人と一緒にいると楽だ。",
+    "exampleVi": "Ở cạnh người phóng khoáng thấy thoải mái."
+   },
+   {
+    "id": "N1-v190",
+    "word": "のんきな",
+    "reading": "のんきな",
+    "meaning": "vô tư, thong thả",
+    "example": "試験前なのにのんきだね。",
+    "exampleVi": "Sắp thi mà vẫn vô tư nhỉ."
+   },
+   {
+    "id": "N1-v191",
+    "word": "大ざっぱな",
+    "reading": "おおざっぱな",
+    "meaning": "qua loa, đại khái",
+    "example": "大ざっぱな計算でいいよ。",
+    "exampleVi": "Tính đại khái là được."
+   },
+   {
+    "id": "N1-v192",
+    "word": "大げさな",
+    "reading": "おおげさな",
+    "meaning": "cường điệu, phóng đại",
+    "example": "大げさに言わないでよ。",
+    "exampleVi": "Đừng nói quá lên thế."
+   },
+   {
+    "id": "N1-v193",
+    "word": "前向きな",
+    "reading": "まえむきな",
+    "meaning": "tích cực, hướng về phía trước",
+    "example": "前向きに考えよう。",
+    "exampleVi": "Hãy suy nghĩ tích cực."
+   },
+   {
+    "id": "N1-v194",
+    "word": "陽気な",
+    "reading": "ようきな",
+    "meaning": "vui vẻ, hoạt bát",
+    "example": "彼女は陽気な人だ。",
+    "exampleVi": "Cô ấy là người vui tính."
+   },
+   {
+    "id": "N1-v195",
+    "word": "若々しい",
+    "reading": "わかわかしい",
+    "meaning": "trẻ trung",
+    "example": "祖母はとても若々しい。",
+    "exampleVi": "Bà tôi rất trẻ trung."
+   },
+   {
+    "id": "N1-v196",
+    "word": "敏感な",
+    "reading": "びんかんな",
+    "meaning": "nhạy cảm",
+    "example": "肌が敏感なので化粧品を選ぶ。",
+    "exampleVi": "Da nhạy cảm nên phải chọn mỹ phẩm."
+   },
+   {
+    "id": "N1-v197",
+    "word": "勇敢な",
+    "reading": "ゆうかんな",
+    "meaning": "dũng cảm",
+    "example": "勇敢な行動が人を救った。",
+    "exampleVi": "Hành động dũng cảm đã cứu người."
+   },
+   {
+    "id": "N1-v198",
+    "word": "無口な",
+    "reading": "むくちな",
+    "meaning": "ít nói",
+    "example": "父は無口だが優しい。",
+    "exampleVi": "Bố ít nói nhưng hiền."
+   },
+   {
+    "id": "N1-v199",
+    "word": "愚かな",
+    "reading": "おろかな",
+    "meaning": "ngu ngốc, dại dột",
+    "example": "愚かなことをしてしまった。",
+    "exampleVi": "Tôi đã làm một việc dại dột."
+   },
+   {
+    "id": "N1-v200",
+    "word": "臆病な",
+    "reading": "おくびょうな",
+    "meaning": "nhút nhát",
+    "example": "臆病な犬で、すぐ隠れる。",
+    "exampleVi": "Con chó nhát gan, hay trốn."
+   },
+   {
+    "id": "N1-v201",
+    "word": "未熟な",
+    "reading": "みじゅくな",
+    "meaning": "non nớt, chưa thuần thục",
+    "example": "未熟な点も多いですが、頑張ります。",
+    "exampleVi": "Còn nhiều điểm non kém nhưng tôi sẽ cố gắng."
+   },
+   {
+    "id": "N1-v202",
+    "word": "貧弱な",
+    "reading": "ひんじゃくな",
+    "meaning": "nghèo nàn, yếu ớt",
+    "example": "語彙が貧弱だと言われた。",
+    "exampleVi": "Bị nói là vốn từ nghèo nàn."
+   },
+   {
+    "id": "N1-v203",
+    "word": "生意気な",
+    "reading": "なまいきな",
+    "meaning": "láo xược, hỗn",
+    "example": "生意気な口をきくな。",
+    "exampleVi": "Đừng ăn nói hỗn hào."
+   },
+   {
+    "id": "N1-v204",
+    "word": "乱暴な",
+    "reading": "らんぼうな",
+    "meaning": "thô bạo",
+    "example": "物を乱暴に扱わないで。",
+    "exampleVi": "Đừng đối xử thô bạo với đồ đạc."
+   },
+   {
+    "id": "N1-v205",
+    "word": "利己的な",
+    "reading": "りこてきな",
+    "meaning": "ích kỷ",
+    "example": "利己的な考えは嫌われる。",
+    "exampleVi": "Suy nghĩ ích kỷ thì bị ghét."
+   },
+   {
+    "id": "N1-v206",
+    "word": "傲慢な",
+    "reading": "ごうまんな",
+    "meaning": "kiêu ngạo",
+    "example": "傲慢な態度を改めるべきだ。",
+    "exampleVi": "Nên sửa thái độ kiêu ngạo."
+   },
+   {
+    "id": "N1-v207",
+    "word": "卑怯な",
+    "reading": "ひきょうな",
+    "meaning": "hèn hạ",
+    "example": "うそをつくなんて卑怯だ。",
+    "exampleVi": "Nói dối thì thật hèn."
+   },
+   {
+    "id": "N1-v208",
+    "word": "無茶な",
+    "reading": "むちゃな",
+    "meaning": "vô lý, liều lĩnh",
+    "example": "無茶な運転はやめて。",
+    "exampleVi": "Đừng lái xe liều lĩnh."
+   },
+   {
+    "id": "N1-v209",
+    "word": "めちゃくちゃな",
+    "reading": "めちゃくちゃな",
+    "meaning": "lộn xộn, tan tành",
+    "example": "台風で庭がめちゃくちゃになった。",
+    "exampleVi": "Bão làm khu vườn tan hoang."
+   },
+   {
+    "id": "N1-v210",
+    "word": "大胆な",
+    "reading": "だいたんな",
+    "meaning": "táo bạo",
+    "example": "大胆なデザインが話題になった。",
+    "exampleVi": "Thiết kế táo bạo gây chú ý."
+   },
+   {
+    "id": "N1-v211",
+    "word": "軽やかな",
+    "reading": "かろやかな",
+    "meaning": "nhẹ nhàng, thoăn thoắt",
+    "example": "軽やかな足取りで歩く。",
+    "exampleVi": "Bước đi nhẹ nhàng."
+   },
+   {
+    "id": "N1-v212",
+    "word": "忠実な",
+    "reading": "ちゅうじつな",
+    "meaning": "trung thành, trung thực",
+    "example": "原作に忠実な映画だ。",
+    "exampleVi": "Bộ phim trung thành với nguyên tác."
+   },
+   {
+    "id": "N1-v213",
+    "word": "あやふやな",
+    "reading": "あやふやな",
+    "meaning": "mập mờ, không rõ ràng",
+    "example": "あやふやな返事をしないで。",
+    "exampleVi": "Đừng trả lời mập mờ."
+   },
+   {
+    "id": "N1-v214",
+    "word": "残酷な",
+    "reading": "ざんこくな",
+    "meaning": "tàn khốc, tàn nhẫn",
+    "example": "戦争は残酷だ。",
+    "exampleVi": "Chiến tranh thật tàn khốc."
+   },
+   {
+    "id": "N1-v215",
+    "word": "悲惨な",
+    "reading": "ひさんな",
+    "meaning": "bi thảm",
+    "example": "悲惨な事故が起きた。",
+    "exampleVi": "Một vụ tai nạn thảm khốc đã xảy ra."
+   },
+   {
+    "id": "N1-v216",
+    "word": "情けない",
+    "reading": "なさけない",
+    "meaning": "đáng hổ thẹn, thảm hại",
+    "example": "こんなミスをするなんて情けない。",
+    "exampleVi": "Mắc lỗi thế này thật đáng xấu hổ."
+   },
+   {
+    "id": "N1-v217",
+    "word": "根強い",
+    "reading": "ねづよい",
+    "meaning": "ăn sâu, bám rễ",
+    "example": "その考えは今も根強く残っている。",
+    "exampleVi": "Suy nghĩ đó vẫn còn ăn sâu đến nay."
+   },
+   {
+    "id": "N1-v218",
+    "word": "密接な",
+    "reading": "みっせつな",
+    "meaning": "mật thiết",
+    "example": "食事と健康は密接な関係がある。",
+    "exampleVi": "Ăn uống và sức khỏe có quan hệ mật thiết."
+   },
+   {
+    "id": "N1-v219",
+    "word": "技",
+    "reading": "わざ",
+    "meaning": "kỹ thuật, tuyệt chiêu",
+    "example": "職人の技に感動した。",
+    "exampleVi": "Cảm phục tay nghề của người thợ."
+   },
+   {
+    "id": "N1-v220",
+    "word": "ふさわしい",
+    "reading": "ふさわしい",
+    "meaning": "phù hợp, xứng đáng",
+    "example": "彼はリーダーにふさわしい。",
+    "exampleVi": "Anh ấy xứng đáng làm trưởng nhóm."
+   },
+   {
+    "id": "N1-v221",
+    "word": "内心",
+    "reading": "ないしん",
+    "meaning": "trong lòng",
+    "example": "平気な顔をしていたが、内心は不安だった。",
+    "exampleVi": "Mặt tỏ ra bình thản nhưng trong lòng lo lắng."
+   },
+   {
+    "id": "N1-v222",
+    "word": "やる気",
+    "reading": "やるき",
+    "meaning": "động lực, hăng hái",
+    "example": "やる気が出ない日もある。",
+    "exampleVi": "Có ngày chẳng có hứng làm gì."
+   },
+   {
+    "id": "N1-v223",
+    "word": "優越感",
+    "reading": "ゆうえつかん",
+    "meaning": "cảm giác hơn người",
+    "example": "優越感に浸る。",
+    "exampleVi": "Đắm chìm trong cảm giác hơn người."
+   },
+   {
+    "id": "N1-v224",
+    "word": "誇り",
+    "reading": "ほこり",
+    "meaning": "niềm tự hào",
+    "example": "仕事に誇りを持っている。",
+    "exampleVi": "Tự hào về công việc của mình."
+   },
+   {
+    "id": "N1-v225",
+    "word": "決断",
+    "reading": "けつだん",
+    "meaning": "quyết đoán, quyết định",
+    "example": "留学を決断した。",
+    "exampleVi": "Đã quyết định đi du học."
+   },
+   {
+    "id": "N1-v226",
+    "word": "苦心",
+    "reading": "くしん",
+    "meaning": "khổ công",
+    "example": "苦心して作品を完成させた。",
+    "exampleVi": "Khổ công hoàn thành tác phẩm."
+   },
+   {
+    "id": "N1-v227",
+    "word": "嫉妬",
+    "reading": "しっと",
+    "meaning": "ghen tị",
+    "example": "友人の成功に嫉妬した。",
+    "exampleVi": "Ghen tị với thành công của bạn."
+   },
+   {
+    "id": "N1-v228",
+    "word": "絶望",
+    "reading": "ぜつぼう",
+    "meaning": "tuyệt vọng",
+    "example": "彼は人生に絶望していた。",
+    "exampleVi": "Anh ấy tuyệt vọng với cuộc đời."
+   },
+   {
+    "id": "N1-v229",
+    "word": "先入観",
+    "reading": "せんにゅうかん",
+    "meaning": "định kiến, thành kiến sẵn có",
+    "example": "先入観を持たずに見てほしい。",
+    "exampleVi": "Mong bạn xem mà không có định kiến."
+   },
+   {
+    "id": "N1-v230",
+    "word": "欲",
+    "reading": "よく",
+    "meaning": "lòng tham, ham muốn",
+    "example": "欲を出すと失敗する。",
+    "exampleVi": "Tham quá thì thất bại."
+   },
+   {
+    "id": "N1-v231",
+    "word": "恥",
+    "reading": "はじ",
+    "meaning": "sự xấu hổ",
+    "example": "恥をかいた。",
+    "exampleVi": "Bị bẽ mặt."
+   },
+   {
+    "id": "N1-v232",
+    "word": "疑わしい",
+    "reading": "うたがわしい",
+    "meaning": "đáng nghi",
+    "example": "その話は疑わしい。",
+    "exampleVi": "Câu chuyện đó đáng ngờ."
+   },
+   {
+    "id": "N1-v233",
+    "word": "念",
+    "reading": "ねん",
+    "meaning": "ý niệm, sự cẩn thận",
+    "example": "念のため、もう一度確認する。",
+    "exampleVi": "Để chắc chắn, kiểm tra lại lần nữa."
+   },
+   {
+    "id": "N1-v234",
+    "word": "本音",
+    "reading": "ほんね",
+    "meaning": "lòng thật, suy nghĩ thật",
+    "example": "お酒を飲むと本音が出る。",
+    "exampleVi": "Uống rượu vào thì lộ ra lòng thật."
+   },
+   {
+    "id": "N1-v235",
+    "word": "弁解",
+    "reading": "べんかい",
+    "meaning": "biện bạch",
+    "example": "今さら弁解しても遅い。",
+    "exampleVi": "Giờ biện bạch cũng muộn rồi."
+   },
+   {
+    "id": "N1-v236",
+    "word": "沈黙",
+    "reading": "ちんもく",
+    "meaning": "im lặng",
+    "example": "長い沈黙が続いた。",
+    "exampleVi": "Một khoảng im lặng dài kéo dài."
+   },
+   {
+    "id": "N1-v237",
+    "word": "専念",
+    "reading": "せんねん",
+    "meaning": "chuyên tâm",
+    "example": "治療に専念するため休職した。",
+    "exampleVi": "Nghỉ việc để chuyên tâm chữa bệnh."
+   },
+   {
+    "id": "N1-v238",
+    "word": "充実",
+    "reading": "じゅうじつ",
+    "meaning": "đầy đủ, phong phú",
+    "example": "充実した毎日を送っている。",
+    "exampleVi": "Sống những ngày trọn vẹn."
+   },
+   {
+    "id": "N1-v239",
+    "word": "相性",
+    "reading": "あいしょう",
+    "meaning": "sự hợp nhau",
+    "example": "彼とは相性がいい。",
+    "exampleVi": "Tôi với anh ấy rất hợp nhau."
+   },
+   {
+    "id": "N1-v240",
+    "word": "共感",
+    "reading": "きょうかん",
+    "meaning": "đồng cảm",
+    "example": "彼の意見に共感した。",
+    "exampleVi": "Tôi đồng cảm với ý kiến của anh ấy."
+   },
+   {
+    "id": "N1-v241",
+    "word": "協調",
+    "reading": "きょうちょう",
+    "meaning": "hợp tác, phối hợp",
+    "example": "チームでは協調性が大切だ。",
+    "exampleVi": "Trong nhóm tính hợp tác rất quan trọng."
+   },
+   {
+    "id": "N1-v242",
+    "word": "共同",
+    "reading": "きょうどう",
+    "meaning": "cùng nhau, chung",
+    "example": "二社が共同で開発した。",
+    "exampleVi": "Hai công ty cùng phát triển."
+   },
+   {
+    "id": "N1-v243",
+    "word": "激励",
+    "reading": "げきれい",
+    "meaning": "khích lệ",
+    "example": "選手たちを激励した。",
+    "exampleVi": "Khích lệ các tuyển thủ."
+   },
+   {
+    "id": "N1-v244",
+    "word": "支援",
+    "reading": "しえん",
+    "meaning": "hỗ trợ",
+    "example": "被災地を支援する。",
+    "exampleVi": "Hỗ trợ vùng bị thiên tai."
+   },
+   {
+    "id": "N1-v245",
+    "word": "指摘",
+    "reading": "してき",
+    "meaning": "chỉ ra",
+    "example": "先生に間違いを指摘された。",
+    "exampleVi": "Bị thầy chỉ ra lỗi sai."
+   },
+   {
+    "id": "N1-v246",
+    "word": "了解",
+    "reading": "りょうかい",
+    "meaning": "hiểu, đồng ý",
+    "example": "了解しました。すぐ行きます。",
+    "exampleVi": "Tôi hiểu rồi, đi ngay."
+   },
+   {
+    "id": "N1-v247",
+    "word": "承諾",
+    "reading": "しょうだく",
+    "meaning": "chấp thuận",
+    "example": "親の承諾を得て結婚した。",
+    "exampleVi": "Kết hôn với sự chấp thuận của cha mẹ."
+   },
+   {
+    "id": "N1-v248",
+    "word": "妨害",
+    "reading": "ぼうがい",
+    "meaning": "cản trở",
+    "example": "工事の騒音が睡眠を妨害している。",
+    "exampleVi": "Tiếng ồn công trình cản trở giấc ngủ."
+   },
+   {
+    "id": "N1-v249",
+    "word": "説得",
+    "reading": "せっとく",
+    "meaning": "thuyết phục",
+    "example": "父を説得するのに苦労した。",
+    "exampleVi": "Vất vả mới thuyết phục được bố."
+   },
+   {
+    "id": "N1-v250",
+    "word": "理屈",
+    "reading": "りくつ",
+    "meaning": "lý lẽ",
+    "example": "理屈ではわかっても、気持ちが追いつかない。",
+    "exampleVi": "Lý thì hiểu nhưng cảm xúc không theo kịp."
+   },
+   {
+    "id": "N1-v251",
+    "word": "推理",
+    "reading": "すいり",
+    "meaning": "suy luận",
+    "example": "推理小説が好きだ。",
+    "exampleVi": "Tôi thích tiểu thuyết trinh thám."
+   },
+   {
+    "id": "N1-v252",
+    "word": "誇張",
+    "reading": "こちょう",
+    "meaning": "phóng đại",
+    "example": "その記事は事実を誇張している。",
+    "exampleVi": "Bài báo đó phóng đại sự thật."
+   },
+   {
+    "id": "N1-v253",
+    "word": "暗示",
+    "reading": "あんじ",
+    "meaning": "ám thị, ám chỉ",
+    "example": "自分に暗示をかけて緊張をほぐす。",
+    "exampleVi": "Tự ám thị để bớt căng thẳng."
+   },
+   {
+    "id": "N1-v254",
+    "word": "錯覚",
+    "reading": "さっかく",
+    "meaning": "ảo giác, nhầm tưởng",
+    "example": "動いているような錯覚を起こす絵だ。",
+    "exampleVi": "Bức tranh gây ảo giác như đang chuyển động."
+   },
+   {
+    "id": "N1-v255",
+    "word": "視野",
+    "reading": "しや",
+    "meaning": "tầm nhìn",
+    "example": "留学して視野が広がった。",
+    "exampleVi": "Du học giúp tầm nhìn rộng mở."
+   },
+   {
+    "id": "N1-v256",
+    "word": "空白",
+    "reading": "くうはく",
+    "meaning": "khoảng trống",
+    "example": "答案用紙を空白のまま出した。",
+    "exampleVi": "Nộp giấy thi để trắng."
+   },
+   {
+    "id": "N1-v257",
+    "word": "交渉",
+    "reading": "こうしょう",
+    "meaning": "đàm phán",
+    "example": "給料について会社と交渉した。",
+    "exampleVi": "Đàm phán lương với công ty."
+   },
+   {
+    "id": "N1-v258",
+    "word": "妥協",
+    "reading": "だきょう",
+    "meaning": "thỏa hiệp",
+    "example": "品質には妥協しない。",
+    "exampleVi": "Không thỏa hiệp về chất lượng."
+   },
+   {
+    "id": "N1-v259",
+    "word": "精算",
+    "reading": "せいさん",
+    "meaning": "thanh toán chênh lệch, quyết toán",
+    "example": "乗り越した分を駅で精算した。",
+    "exampleVi": "Thanh toán phần đi quá ga ở nhà ga."
+   },
+   {
+    "id": "N1-v260",
+    "word": "光景",
+    "reading": "こうけい",
+    "meaning": "quang cảnh",
+    "example": "信じられない光景を目にした。",
+    "exampleVi": "Chứng kiến cảnh tượng khó tin."
+   },
+   {
+    "id": "N1-v261",
+    "word": "報道",
+    "reading": "ほうどう",
+    "meaning": "đưa tin",
+    "example": "事件はテレビで大きく報道された。",
+    "exampleVi": "Vụ việc được truyền hình đưa tin rộng rãi."
+   },
+   {
+    "id": "N1-v262",
+    "word": "破壊",
+    "reading": "はかい",
+    "meaning": "phá hoại, phá hủy",
+    "example": "森林の破壊が進んでいる。",
+    "exampleVi": "Rừng đang bị tàn phá."
+   },
+   {
+    "id": "N1-v263",
+    "word": "破棄",
+    "reading": "はき",
+    "meaning": "hủy bỏ",
+    "example": "古い書類を破棄した。",
+    "exampleVi": "Hủy giấy tờ cũ."
+   },
+   {
+    "id": "N1-v264",
+    "word": "対応",
+    "reading": "たいおう",
+    "meaning": "đối ứng, xử lý",
+    "example": "お客様の苦情に丁寧に対応した。",
+    "exampleVi": "Xử lý khiếu nại của khách một cách chu đáo."
+   },
+   {
+    "id": "N1-v265",
+    "word": "対処",
+    "reading": "たいしょ",
+    "meaning": "đối phó",
+    "example": "トラブルに素早く対処する。",
+    "exampleVi": "Đối phó nhanh với sự cố."
+   },
+   {
+    "id": "N1-v266",
+    "word": "取り引き",
+    "reading": "とりひき",
+    "meaning": "giao dịch",
+    "example": "その会社とは長年取り引きがある。",
+    "exampleVi": "Có giao dịch nhiều năm với công ty đó."
+   },
+   {
+    "id": "N1-v267",
+    "word": "独占",
+    "reading": "どくせん",
+    "meaning": "độc chiếm",
+    "example": "市場を一社が独占している。",
+    "exampleVi": "Một công ty độc chiếm thị trường."
+   },
+   {
+    "id": "N1-v268",
+    "word": "進出",
+    "reading": "しんしゅつ",
+    "meaning": "tiến ra, mở rộng sang",
+    "example": "海外に進出する企業が増えた。",
+    "exampleVi": "Doanh nghiệp tiến ra nước ngoài tăng lên."
+   },
+   {
+    "id": "N1-v269",
+    "word": "進化",
+    "reading": "しんか",
+    "meaning": "tiến hóa",
+    "example": "スマホは急速に進化している。",
+    "exampleVi": "Điện thoại thông minh tiến hóa nhanh."
+   },
+   {
+    "id": "N1-v270",
+    "word": "一切",
+    "reading": "いっさい",
+    "meaning": "toàn bộ; hoàn toàn không",
+    "example": "その件とは一切関係ありません。",
+    "exampleVi": "Tôi hoàn toàn không liên quan đến vụ đó."
+   },
+   {
+    "id": "N1-v271",
+    "word": "加減",
+    "reading": "かげん",
+    "meaning": "điều chỉnh; mức độ",
+    "example": "塩の加減がちょうどいい。",
+    "exampleVi": "Độ mặn vừa phải."
+   },
+   {
+    "id": "N1-v272",
+    "word": "削減",
+    "reading": "さくげん",
+    "meaning": "cắt giảm",
+    "example": "経費を削減する。",
+    "exampleVi": "Cắt giảm chi phí."
+   },
+   {
+    "id": "N1-v273",
+    "word": "余分",
+    "reading": "よぶん",
+    "meaning": "phần thừa",
+    "example": "余分なお金は持っていない。",
+    "exampleVi": "Không có tiền dư."
+   },
+   {
+    "id": "N1-v274",
+    "word": "余地",
+    "reading": "よち",
+    "meaning": "chỗ trống, dư địa",
+    "example": "まだ改善の余地がある。",
+    "exampleVi": "Vẫn còn chỗ để cải thiện."
+   },
+   {
+    "id": "N1-v275",
+    "word": "発言",
+    "reading": "はつげん",
+    "meaning": "phát ngôn",
+    "example": "会議で積極的に発言した。",
+    "exampleVi": "Tích cực phát biểu trong cuộc họp."
+   },
+   {
+    "id": "N1-v276",
+    "word": "発行",
+    "reading": "はっこう",
+    "meaning": "phát hành",
+    "example": "会員証を発行する。",
+    "exampleVi": "Phát hành thẻ hội viên."
+   },
+   {
+    "id": "N1-v277",
+    "word": "発信",
+    "reading": "はっしん",
+    "meaning": "phát tin, truyền đi",
+    "example": "SNSで情報を発信する。",
+    "exampleVi": "Đăng tải thông tin qua mạng xã hội."
+   },
+   {
+    "id": "N1-v278",
+    "word": "発酵",
+    "reading": "はっこう",
+    "meaning": "lên men",
+    "example": "納豆は大豆を発酵させた食品だ。",
+    "exampleVi": "Natto là thực phẩm đậu nành lên men."
+   },
+   {
+    "id": "N1-v279",
+    "word": "発育",
+    "reading": "はついく",
+    "meaning": "phát dục, phát triển (cơ thể)",
+    "example": "子どもの発育に良い食事。",
+    "exampleVi": "Bữa ăn tốt cho sự phát triển của trẻ."
+   },
+   {
+    "id": "N1-v280",
+    "word": "発足",
+    "reading": "ほっそく",
+    "meaning": "thành lập, ra mắt",
+    "example": "新しい委員会が発足した。",
+    "exampleVi": "Ủy ban mới được thành lập."
+   },
+   {
+    "id": "N1-v281",
+    "word": "確信",
+    "reading": "かくしん",
+    "meaning": "tin chắc",
+    "example": "勝てると確信している。",
+    "exampleVi": "Tôi tin chắc sẽ thắng."
+   },
+   {
+    "id": "N1-v282",
+    "word": "確定",
+    "reading": "かくてい",
+    "meaning": "xác định, chốt",
+    "example": "日程が確定したら連絡します。",
+    "exampleVi": "Chốt lịch xong tôi sẽ báo."
+   },
+   {
+    "id": "N1-v283",
+    "word": "確保",
+    "reading": "かくほ",
+    "meaning": "đảm bảo có, giữ chỗ",
+    "example": "早めに席を確保した。",
+    "exampleVi": "Giữ chỗ ngồi sớm."
+   },
+   {
+    "id": "N1-v284",
+    "word": "確立",
+    "reading": "かくりつ",
+    "meaning": "thiết lập vững chắc",
+    "example": "新しい制度を確立する。",
+    "exampleVi": "Thiết lập chế độ mới."
+   },
+   {
+    "id": "N1-v285",
+    "word": "反応",
+    "reading": "はんのう",
+    "meaning": "phản ứng",
+    "example": "観客の反応がよかった。",
+    "exampleVi": "Phản ứng của khán giả tốt."
+   },
+   {
+    "id": "N1-v286",
+    "word": "反射",
+    "reading": "はんしゃ",
+    "meaning": "phản xạ",
+    "example": "光が水面に反射している。",
+    "exampleVi": "Ánh sáng phản chiếu trên mặt nước."
+   },
+   {
+    "id": "N1-v287",
+    "word": "反映",
+    "reading": "はんえい",
+    "meaning": "phản ánh",
+    "example": "住民の意見を計画に反映する。",
+    "exampleVi": "Phản ánh ý kiến cư dân vào kế hoạch."
+   },
+   {
+    "id": "N1-v288",
+    "word": "反則",
+    "reading": "はんそく",
+    "meaning": "phạm luật",
+    "example": "反則で退場になった。",
+    "exampleVi": "Bị đuổi khỏi sân vì phạm luật."
+   },
+   {
+    "id": "N1-v289",
+    "word": "特許",
+    "reading": "とっきょ",
+    "meaning": "bằng sáng chế",
+    "example": "新しい技術の特許を取った。",
+    "exampleVi": "Lấy bằng sáng chế cho công nghệ mới."
+   },
+   {
+    "id": "N1-v290",
+    "word": "特有",
+    "reading": "とくゆう",
+    "meaning": "đặc hữu, riêng có",
+    "example": "この地方特有の方言がある。",
+    "exampleVi": "Có phương ngữ đặc trưng của vùng này."
+   },
+   {
+    "id": "N1-v291",
+    "word": "特定",
+    "reading": "とくてい",
+    "meaning": "xác định cụ thể; đặc định",
+    "example": "事故の原因を特定した。",
+    "exampleVi": "Đã xác định được nguyên nhân tai nạn."
+   },
+   {
+    "id": "N1-v292",
+    "word": "復帰",
+    "reading": "ふっき",
+    "meaning": "trở lại (vị trí cũ)",
+    "example": "けがから復帰した。",
+    "exampleVi": "Trở lại sau chấn thương."
+   },
+   {
+    "id": "N1-v293",
+    "word": "復旧",
+    "reading": "ふっきゅう",
+    "meaning": "khôi phục",
+    "example": "電車は一時間後に復旧した。",
+    "exampleVi": "Tàu điện hoạt động lại sau một giờ."
+   },
+   {
+    "id": "N1-v294",
+    "word": "復興",
+    "reading": "ふっこう",
+    "meaning": "phục hưng, tái thiết",
+    "example": "震災からの復興が進んでいる。",
+    "exampleVi": "Việc tái thiết sau động đất đang tiến triển."
+   },
+   {
+    "id": "N1-v295",
+    "word": "追及",
+    "reading": "ついきゅう",
+    "meaning": "truy cứu (trách nhiệm)",
+    "example": "記者が政治家の責任を追及した。",
+    "exampleVi": "Nhà báo truy cứu trách nhiệm chính trị gia."
+   },
+   {
+    "id": "N1-v296",
+    "word": "追求",
+    "reading": "ついきゅう",
+    "meaning": "theo đuổi (lợi ích, hạnh phúc)",
+    "example": "利益ばかり追求する会社。",
+    "exampleVi": "Công ty chỉ theo đuổi lợi nhuận."
+   },
+   {
+    "id": "N1-v297",
+    "word": "追究",
+    "reading": "ついきゅう",
+    "meaning": "truy cứu (chân lý, học thuật)",
+    "example": "真理を追究する。",
+    "exampleVi": "Truy tìm chân lý."
+   },
+   {
+    "id": "N1-v298",
+    "word": "追跡",
+    "reading": "ついせき",
+    "meaning": "truy đuổi, theo dõi",
+    "example": "荷物の配送状況を追跡できる。",
+    "exampleVi": "Có thể theo dõi tình trạng giao hàng."
+   },
+   {
+    "id": "N1-v299",
+    "word": "手本",
+    "reading": "てほん",
+    "meaning": "mẫu, gương mẫu",
+    "example": "兄を手本にして勉強した。",
+    "exampleVi": "Lấy anh trai làm gương để học."
+   },
+   {
+    "id": "N1-v300",
+    "word": "手がかり",
+    "reading": "てがかり",
+    "meaning": "manh mối",
+    "example": "事件の手がかりが見つかった。",
+    "exampleVi": "Đã tìm ra manh mối vụ án."
+   },
+   {
+    "id": "N1-v301",
+    "word": "手分け",
+    "reading": "てわけ",
+    "meaning": "chia nhau làm",
+    "example": "手分けして探そう。",
+    "exampleVi": "Chia nhau ra tìm nào."
+   },
+   {
+    "id": "N1-v302",
+    "word": "手配",
+    "reading": "てはい",
+    "meaning": "sắp xếp, chuẩn bị",
+    "example": "ホテルの手配をお願いします。",
+    "exampleVi": "Nhờ anh sắp xếp khách sạn."
+   },
+   {
+    "id": "N1-v303",
+    "word": "手探り",
+    "reading": "てさぐり",
+    "meaning": "mò mẫm",
+    "example": "暗闇の中を手探りで進んだ。",
+    "exampleVi": "Mò mẫm tiến lên trong bóng tối."
+   },
+   {
+    "id": "N1-v304",
+    "word": "手際",
+    "reading": "てぎわ",
+    "meaning": "sự khéo léo, tay nghề xử lý",
+    "example": "彼女は手際よく料理を作った。",
+    "exampleVi": "Cô ấy nấu ăn rất khéo léo nhanh gọn."
+   },
+   {
+    "id": "N1-v305",
+    "word": "人手",
+    "reading": "ひとで",
+    "meaning": "nhân lực",
+    "example": "人手が足りなくて困っている。",
+    "exampleVi": "Đang khổ vì thiếu người."
+   },
+   {
+    "id": "N1-v306",
+    "word": "人目",
+    "reading": "ひとめ",
+    "meaning": "con mắt người khác",
+    "example": "人目を気にせず泣いた。",
+    "exampleVi": "Khóc mà không để ý người khác nhìn."
+   },
+   {
+    "id": "N1-v307",
+    "word": "人気",
+    "reading": "ひとけ",
+    "meaning": "bóng người",
+    "example": "夜の公園は人気がない。",
+    "exampleVi": "Công viên ban đêm vắng bóng người."
+   },
+   {
+    "id": "N1-v308",
+    "word": "寄りかかる",
+    "reading": "よりかかる",
+    "meaning": "dựa vào",
+    "example": "壁に寄りかかって休んだ。",
+    "exampleVi": "Dựa vào tường nghỉ."
+   },
+   {
+    "id": "N1-v309",
+    "word": "もたれかかる",
+    "reading": "もたれかかる",
+    "meaning": "tựa vào",
+    "example": "彼は椅子にもたれかかって眠った。",
+    "exampleVi": "Anh ấy tựa vào ghế ngủ thiếp đi."
+   },
+   {
+    "id": "N1-v310",
+    "word": "つかみかかる",
+    "reading": "つかみかかる",
+    "meaning": "chộp lấy, lao vào túm",
+    "example": "怒った男がつかみかかってきた。",
+    "exampleVi": "Gã đàn ông tức giận lao vào túm tôi."
+   },
+   {
+    "id": "N1-v311",
+    "word": "突っかかる",
+    "reading": "つっかかる",
+    "meaning": "gây sự, cãi lại",
+    "example": "彼は何にでも突っかかってくる。",
+    "exampleVi": "Anh ta chuyện gì cũng gây sự."
+   },
+   {
+    "id": "N1-v312",
+    "word": "飛びかかる",
+    "reading": "とびかかる",
+    "meaning": "vồ, nhảy bổ vào",
+    "example": "猫がネズミに飛びかかった。",
+    "exampleVi": "Con mèo vồ lấy con chuột."
+   },
+   {
+    "id": "N1-v313",
+    "word": "暮れかかる",
+    "reading": "くれかかる",
+    "meaning": "sắp tối",
+    "example": "日が暮れかかってきた。",
+    "exampleVi": "Trời bắt đầu chập choạng tối."
+   },
+   {
+    "id": "N1-v314",
+    "word": "落ちかかる",
+    "reading": "おちかかる",
+    "meaning": "sắp rơi",
+    "example": "棚の本が落ちかかっている。",
+    "exampleVi": "Sách trên kệ sắp rơi."
+   },
+   {
+    "id": "N1-v315",
+    "word": "立てかける",
+    "reading": "たてかける",
+    "meaning": "dựng tựa vào",
+    "example": "傘を壁に立てかけた。",
+    "exampleVi": "Dựng ô tựa vào tường."
+   },
+   {
+    "id": "N1-v316",
+    "word": "働きかける",
+    "reading": "はたらきかける",
+    "meaning": "tác động, vận động",
+    "example": "市に公園の整備を働きかけた。",
+    "exampleVi": "Vận động thành phố sửa sang công viên."
+   },
+   {
+    "id": "N1-v317",
+    "word": "押しかける",
+    "reading": "おしかける",
+    "meaning": "kéo đến (không mời)",
+    "example": "ファンがホテルに押しかけた。",
+    "exampleVi": "Người hâm mộ kéo đến khách sạn."
+   },
+   {
+    "id": "N1-v318",
+    "word": "詰めかける",
+    "reading": "つめかける",
+    "meaning": "ùn ùn kéo đến",
+    "example": "会場に大勢の人が詰めかけた。",
+    "exampleVi": "Rất đông người kéo đến hội trường."
+   },
+   {
+    "id": "N1-v319",
+    "word": "見せかける",
+    "reading": "みせかける",
+    "meaning": "giả vờ, làm ra vẻ",
+    "example": "事故に見せかけた事件だった。",
+    "exampleVi": "Đó là vụ án ngụy trang thành tai nạn."
+   },
+   {
+    "id": "N1-v320",
+    "word": "言いかける",
+    "reading": "いいかける",
+    "meaning": "định nói (rồi thôi)",
+    "example": "彼は何か言いかけてやめた。",
+    "exampleVi": "Anh ấy định nói gì đó rồi thôi."
+   },
+   {
+    "id": "N1-v321",
+    "word": "溺れかける",
+    "reading": "おぼれかける",
+    "meaning": "suýt chết đuối",
+    "example": "子どもの頃、川で溺れかけた。",
+    "exampleVi": "Hồi nhỏ tôi suýt chết đuối ở sông."
+   },
+   {
+    "id": "N1-v322",
+    "word": "駆けつける",
+    "reading": "かけつける",
+    "meaning": "vội vã chạy đến",
+    "example": "知らせを聞いて病院に駆けつけた。",
+    "exampleVi": "Nghe tin liền chạy vội đến bệnh viện."
+   },
+   {
+    "id": "N1-v323",
+    "word": "決めつける",
+    "reading": "きめつける",
+    "meaning": "quy chụp",
+    "example": "犯人だと決めつけないで。",
+    "exampleVi": "Đừng quy chụp là thủ phạm."
+   },
+   {
+    "id": "N1-v324",
+    "word": "送りつける",
+    "reading": "おくりつける",
+    "meaning": "gửi (đơn phương) tới",
+    "example": "注文していない商品が送りつけられた。",
+    "exampleVi": "Bị gửi đến hàng không hề đặt."
+   },
+   {
+    "id": "N1-v325",
+    "word": "押しつける",
+    "reading": "おしつける",
+    "meaning": "áp đặt, đùn đẩy",
+    "example": "面倒な仕事を押しつけられた。",
+    "exampleVi": "Bị đùn đẩy việc phiền phức."
+   },
+   {
+    "id": "N1-v326",
+    "word": "たたきつける",
+    "reading": "たたきつける",
+    "meaning": "ném mạnh, đập mạnh",
+    "example": "怒って書類を机にたたきつけた。",
+    "exampleVi": "Tức giận đập mạnh giấy tờ xuống bàn."
+   },
+   {
+    "id": "N1-v327",
+    "word": "怒鳴りつける",
+    "reading": "どなりつける",
+    "meaning": "quát mắng",
+    "example": "部長に怒鳴りつけられた。",
+    "exampleVi": "Bị trưởng phòng quát mắng."
+   },
+   {
+    "id": "N1-v328",
+    "word": "備え付ける",
+    "reading": "そなえつける",
+    "meaning": "lắp đặt sẵn",
+    "example": "各部屋に消火器を備え付けた。",
+    "exampleVi": "Lắp sẵn bình chữa cháy ở mỗi phòng."
+   },
+   {
+    "id": "N1-v329",
+    "word": "飾りつける",
+    "reading": "かざりつける",
+    "meaning": "trang trí",
+    "example": "部屋をクリスマス用に飾りつけた。",
+    "exampleVi": "Trang trí phòng cho Giáng sinh."
+   },
+   {
+    "id": "N1-v330",
+    "word": "やりつける",
+    "reading": "やりつける",
+    "meaning": "quen làm",
+    "example": "やりつけない仕事で疲れた。",
+    "exampleVi": "Mệt vì làm việc không quen."
+   },
+   {
+    "id": "N1-v331",
+    "word": "勝ち取る",
+    "reading": "かちとる",
+    "meaning": "giành lấy",
+    "example": "努力して優勝を勝ち取った。",
+    "exampleVi": "Nỗ lực giành chức vô địch."
+   },
+   {
+    "id": "N1-v332",
+    "word": "つかみ取る",
+    "reading": "つかみとる",
+    "meaning": "nắm lấy, giành lấy",
+    "example": "チャンスをつかみ取る。",
+    "exampleVi": "Nắm lấy cơ hội."
+   },
+   {
+    "id": "N1-v333",
+    "word": "書き取る",
+    "reading": "かきとる",
+    "meaning": "ghi chép lại",
+    "example": "先生の話を書き取った。",
+    "exampleVi": "Chép lại lời thầy giảng."
+   },
+   {
+    "id": "N1-v334",
+    "word": "読み取る",
+    "reading": "よみとる",
+    "meaning": "đọc hiểu, nắm được",
+    "example": "筆者の意図を読み取る。",
+    "exampleVi": "Nắm được ý đồ tác giả."
+   },
+   {
+    "id": "N1-v335",
+    "word": "乗っ取る",
+    "reading": "のっとる",
+    "meaning": "chiếm đoạt, cướp quyền",
+    "example": "アカウントが乗っ取られた。",
+    "exampleVi": "Tài khoản bị chiếm đoạt."
+   },
+   {
+    "id": "N1-v336",
+    "word": "抜き取る",
+    "reading": "ぬきとる",
+    "meaning": "rút ra, lấy trộm",
+    "example": "財布から現金を抜き取られた。",
+    "exampleVi": "Bị rút trộm tiền trong ví."
+   },
+   {
+    "id": "N1-v337",
+    "word": "読み返す",
+    "reading": "よみかえす",
+    "meaning": "đọc lại",
+    "example": "手紙を何度も読み返した。",
+    "exampleVi": "Đọc lại lá thư nhiều lần."
+   },
+   {
+    "id": "N1-v338",
+    "word": "聞き返す",
+    "reading": "ききかえす",
+    "meaning": "hỏi lại",
+    "example": "聞き取れなくて聞き返した。",
+    "exampleVi": "Nghe không rõ nên hỏi lại."
+   },
+   {
+    "id": "N1-v339",
+    "word": "思い返す",
+    "reading": "おもいかえす",
+    "meaning": "nghĩ lại",
+    "example": "思い返せば楽しい時代だった。",
+    "exampleVi": "Nghĩ lại đó là thời vui vẻ."
+   },
+   {
+    "id": "N1-v340",
+    "word": "見返す",
+    "reading": "みかえす",
+    "meaning": "xem lại; cho thấy (để rửa hận)",
+    "example": "いつか彼らを見返してやる。",
+    "exampleVi": "Sẽ có ngày tôi cho họ thấy."
+   },
+   {
+    "id": "N1-v341",
+    "word": "使い切る",
+    "reading": "つかいきる",
+    "meaning": "dùng hết",
+    "example": "一か月で給料を使い切った。",
+    "exampleVi": "Tiêu hết lương trong một tháng."
+   },
+   {
+    "id": "N1-v342",
+    "word": "出し切る",
+    "reading": "だしきる",
+    "meaning": "dốc hết (sức)",
+    "example": "全力を出し切った。",
+    "exampleVi": "Đã dốc toàn lực."
+   },
+   {
+    "id": "N1-v343",
+    "word": "わかりきる",
+    "reading": "わかりきる",
+    "meaning": "hiển nhiên, ai cũng biết",
+    "example": "わかりきったことを聞くな。",
+    "exampleVi": "Đừng hỏi điều hiển nhiên."
+   },
+   {
+    "id": "N1-v344",
+    "word": "困りきる",
+    "reading": "こまりきる",
+    "meaning": "bối rối cùng cực",
+    "example": "彼は困りきった顔をしていた。",
+    "exampleVi": "Anh ấy mặt mày bối rối cực độ."
+   },
+   {
+    "id": "N1-v345",
+    "word": "澄み切る",
+    "reading": "すみきる",
+    "meaning": "trong vắt",
+    "example": "澄み切った空が広がる。",
+    "exampleVi": "Bầu trời trong vắt trải rộng."
+   },
+   {
+    "id": "N1-v346",
+    "word": "押し切る",
+    "reading": "おしきる",
+    "meaning": "bất chấp (phản đối)",
+    "example": "親の反対を押し切って結婚した。",
+    "exampleVi": "Bất chấp bố mẹ phản đối mà kết hôn."
+   },
+   {
+    "id": "N1-v347",
+    "word": "言い切る",
+    "reading": "いいきる",
+    "meaning": "khẳng định chắc nịch",
+    "example": "絶対に正しいとは言い切れない。",
+    "exampleVi": "Không thể khẳng định chắc là đúng."
+   },
+   {
+    "id": "N1-v348",
+    "word": "取り立てる",
+    "reading": "とりたてる",
+    "meaning": "đòi (nợ); đề bạt",
+    "example": "借金を取り立てる。",
+    "exampleVi": "Đòi nợ."
+   },
+   {
+    "id": "N1-v349",
+    "word": "取り組む",
+    "reading": "とりくむ",
+    "meaning": "nỗ lực giải quyết",
+    "example": "環境問題に取り組む。",
+    "exampleVi": "Nỗ lực giải quyết vấn đề môi trường."
+   },
+   {
+    "id": "N1-v350",
+    "word": "取り巻く",
+    "reading": "とりまく",
+    "meaning": "vây quanh",
+    "example": "日本を取り巻く国際情勢。",
+    "exampleVi": "Tình hình quốc tế xung quanh Nhật Bản."
+   },
+   {
+    "id": "N1-v351",
+    "word": "取り除く",
+    "reading": "とりのぞく",
+    "meaning": "loại bỏ",
+    "example": "不安を取り除く。",
+    "exampleVi": "Loại bỏ nỗi bất an."
+   },
+   {
+    "id": "N1-v352",
+    "word": "取り付ける",
+    "reading": "とりつける",
+    "meaning": "lắp đặt; đạt được (thỏa thuận)",
+    "example": "エアコンを取り付けた。",
+    "exampleVi": "Lắp điều hòa."
+   },
+   {
+    "id": "N1-v353",
+    "word": "取り扱う",
+    "reading": "とりあつかう",
+    "meaning": "xử lý, kinh doanh (hàng)",
+    "example": "この店では輸入品を取り扱っている。",
+    "exampleVi": "Cửa hàng này kinh doanh hàng nhập khẩu."
+   },
+   {
+    "id": "N1-v354",
+    "word": "取り決める",
+    "reading": "とりきめる",
+    "meaning": "thỏa thuận, quy định",
+    "example": "両国は貿易のルールを取り決めた。",
+    "exampleVi": "Hai nước thỏa thuận quy tắc thương mại."
+   },
+   {
+    "id": "N1-v355",
+    "word": "取りまとめる",
+    "reading": "とりまとめる",
+    "meaning": "tổng hợp, thu xếp",
+    "example": "意見を取りまとめて報告する。",
+    "exampleVi": "Tổng hợp ý kiến rồi báo cáo."
+   },
+   {
+    "id": "N1-v356",
+    "word": "取りやめる",
+    "reading": "とりやめる",
+    "meaning": "hủy bỏ",
+    "example": "雨のため試合を取りやめた。",
+    "exampleVi": "Hủy trận đấu vì mưa."
+   },
+   {
+    "id": "N1-v357",
+    "word": "取り寄せる",
+    "reading": "とりよせる",
+    "meaning": "đặt mua, gọi hàng về",
+    "example": "産地から野菜を取り寄せた。",
+    "exampleVi": "Đặt rau từ nơi sản xuất về."
+   },
+   {
+    "id": "N1-v358",
+    "word": "突き返す",
+    "reading": "つきかえす",
+    "meaning": "trả lại thẳng thừng",
+    "example": "報告書を上司に突き返された。",
+    "exampleVi": "Báo cáo bị sếp trả lại thẳng thừng."
+   },
+   {
+    "id": "N1-v359",
+    "word": "突き飛ばす",
+    "reading": "つきとばす",
+    "meaning": "xô ngã",
+    "example": "後ろから突き飛ばされた。",
+    "exampleVi": "Bị xô ngã từ phía sau."
+   },
+   {
+    "id": "N1-v360",
+    "word": "突き上げる",
+    "reading": "つきあげる",
+    "meaning": "đẩy lên; gây áp lực từ dưới",
+    "example": "部下から突き上げられている。",
+    "exampleVi": "Bị cấp dưới gây sức ép."
+   },
+   {
+    "id": "N1-v361",
+    "word": "突き出す",
+    "reading": "つきだす",
+    "meaning": "chìa ra; giao nộp",
+    "example": "泥棒を警察に突き出した。",
+    "exampleVi": "Giao nộp tên trộm cho cảnh sát."
+   },
+   {
+    "id": "N1-v362",
+    "word": "突き放す",
+    "reading": "つきはなす",
+    "meaning": "ruồng bỏ, để mặc",
+    "example": "困っている人を突き放すな。",
+    "exampleVi": "Đừng bỏ mặc người đang gặp khó."
+   },
+   {
+    "id": "N1-v363",
+    "word": "突きつける",
+    "reading": "つきつける",
+    "meaning": "chĩa vào; đưa ra (bằng chứng)",
+    "example": "証拠を突きつけられ、彼は黙った。",
+    "exampleVi": "Bị đưa bằng chứng ra, hắn im lặng."
+   },
+   {
+    "id": "N1-v364",
+    "word": "突き合わせる",
+    "reading": "つきあわせる",
+    "meaning": "đối chiếu",
+    "example": "二つの資料を突き合わせて確認する。",
+    "exampleVi": "Đối chiếu hai tài liệu để kiểm tra."
+   },
+   {
+    "id": "N1-v365",
+    "word": "突き止める",
+    "reading": "つきとめる",
+    "meaning": "tìm ra, xác định",
+    "example": "故障の原因を突き止めた。",
+    "exampleVi": "Đã tìm ra nguyên nhân hỏng hóc."
+   },
+   {
+    "id": "N1-v366",
+    "word": "突き詰める",
+    "reading": "つきつめる",
+    "meaning": "truy đến cùng",
+    "example": "突き詰めて考えると答えは一つだ。",
+    "exampleVi": "Nghĩ đến cùng thì đáp án chỉ có một."
+   },
+   {
+    "id": "N1-v367",
+    "word": "飛び降りる",
+    "reading": "とびおりる",
+    "meaning": "nhảy xuống",
+    "example": "階段から飛び降りて足をくじいた。",
+    "exampleVi": "Nhảy xuống cầu thang bị trẹo chân."
+   },
+   {
+    "id": "N1-v368",
+    "word": "飛び歩く",
+    "reading": "とびあるく",
+    "meaning": "đi khắp nơi",
+    "example": "彼は営業で全国を飛び歩いている。",
+    "exampleVi": "Anh ấy đi khắp nước để bán hàng."
+   },
+   {
+    "id": "N1-v369",
+    "word": "飛び起きる",
+    "reading": "とびおきる",
+    "meaning": "bật dậy",
+    "example": "地震で飛び起きた。",
+    "exampleVi": "Bật dậy vì động đất."
+   },
+   {
+    "id": "N1-v370",
+    "word": "飛び跳ねる",
+    "reading": "とびはねる",
+    "meaning": "nhảy cẫng",
+    "example": "子どもが喜んで飛び跳ねた。",
+    "exampleVi": "Đứa trẻ vui mừng nhảy cẫng lên."
+   },
+   {
+    "id": "N1-v371",
+    "word": "差し出す",
+    "reading": "さしだす",
+    "meaning": "chìa ra; gửi",
+    "example": "彼は名刺を差し出した。",
+    "exampleVi": "Anh ấy chìa danh thiếp ra."
+   },
+   {
+    "id": "N1-v372",
+    "word": "差し伸べる",
+    "reading": "さしのべる",
+    "meaning": "chìa (tay giúp đỡ)",
+    "example": "困っている人に手を差し伸べる。",
+    "exampleVi": "Chìa tay giúp người gặp khó."
+   },
+   {
+    "id": "N1-v373",
+    "word": "差し引く",
+    "reading": "さしひく",
+    "meaning": "khấu trừ",
+    "example": "給料から税金が差し引かれる。",
+    "exampleVi": "Thuế bị khấu trừ từ lương."
+   },
+   {
+    "id": "N1-v374",
+    "word": "差し控える",
+    "reading": "さしひかえる",
+    "meaning": "kiềm chế, tạm không làm",
+    "example": "コメントは差し控えます。",
+    "exampleVi": "Xin phép không bình luận."
+   },
+   {
+    "id": "N1-v375",
+    "word": "差し替える",
+    "reading": "さしかえる",
+    "meaning": "thay thế",
+    "example": "写真を新しいものに差し替えた。",
+    "exampleVi": "Thay ảnh bằng ảnh mới."
+   },
+   {
+    "id": "N1-v376",
+    "word": "差し迫る",
+    "reading": "さしせまる",
+    "meaning": "cận kề",
+    "example": "締め切りが差し迫っている。",
+    "exampleVi": "Hạn chót đang cận kề."
+   },
+   {
+    "id": "N1-v377",
+    "word": "引き上げる",
+    "reading": "ひきあげる",
+    "meaning": "kéo lên; nâng (giá)",
+    "example": "消費税が引き上げられた。",
+    "exampleVi": "Thuế tiêu dùng được nâng lên."
+   },
+   {
+    "id": "N1-v378",
+    "word": "引き下がる",
+    "reading": "ひきさがる",
+    "meaning": "rút lui",
+    "example": "このまま引き下がるわけにはいかない。",
+    "exampleVi": "Không thể cứ thế mà rút lui."
+   },
+   {
+    "id": "N1-v379",
+    "word": "引き止める",
+    "reading": "ひきとめる",
+    "meaning": "níu giữ",
+    "example": "帰ろうとする客を引き止めた。",
+    "exampleVi": "Níu khách đang định về."
+   },
+   {
+    "id": "N1-v380",
+    "word": "引き取る",
+    "reading": "ひきとる",
+    "meaning": "nhận về; rời đi",
+    "example": "捨て猫を引き取った。",
+    "exampleVi": "Nhận nuôi con mèo bị bỏ rơi."
+   },
+   {
+    "id": "N1-v381",
+    "word": "引きずる",
+    "reading": "ひきずる",
+    "meaning": "kéo lê; kéo dài",
+    "example": "失恋をいつまでも引きずっている。",
+    "exampleVi": "Mãi chưa quên được thất tình."
+   },
+   {
+    "id": "N1-v382",
+    "word": "引き締める",
+    "reading": "ひきしめる",
+    "meaning": "thắt chặt",
+    "example": "気を引き締めて試験に臨む。",
+    "exampleVi": "Tập trung tinh thần bước vào thi."
+   },
+   {
+    "id": "N1-v383",
+    "word": "引きこもる",
+    "reading": "ひきこもる",
+    "meaning": "ru rú trong nhà",
+    "example": "彼は部屋に引きこもっている。",
+    "exampleVi": "Cậu ấy ru rú trong phòng."
+   },
+   {
+    "id": "N1-v384",
+    "word": "引き伸ばす",
+    "reading": "ひきのばす",
+    "meaning": "phóng to",
+    "example": "写真を引き伸ばした。",
+    "exampleVi": "Phóng to bức ảnh."
+   },
+   {
+    "id": "N1-v385",
+    "word": "引き延ばす",
+    "reading": "ひきのばす",
+    "meaning": "kéo dài (thời gian)",
+    "example": "返事を引き延ばす。",
+    "exampleVi": "Trì hoãn câu trả lời."
+   },
+   {
+    "id": "N1-v386",
+    "word": "振り返る",
+    "reading": "ふりかえる",
+    "meaning": "ngoảnh lại; nhìn lại",
+    "example": "一年を振り返る。",
+    "exampleVi": "Nhìn lại một năm qua."
+   },
+   {
+    "id": "N1-v387",
+    "word": "振り回す",
+    "reading": "ふりまわす",
+    "meaning": "vung vẩy; làm điêu đứng",
+    "example": "彼のわがままに振り回された。",
+    "exampleVi": "Bị sự ích kỷ của anh ta làm khổ."
+   },
+   {
+    "id": "N1-v388",
+    "word": "パネル",
+    "reading": "パネル",
+    "meaning": "tấm panel; bảng",
+    "example": "太陽光パネルを屋根に設置した。",
+    "exampleVi": "Lắp tấm pin mặt trời trên mái."
+   },
+   {
+    "id": "N1-v389",
+    "word": "センサー",
+    "reading": "センサー",
+    "meaning": "cảm biến",
+    "example": "人が通るとセンサーで電気がつく。",
+    "exampleVi": "Người đi qua thì cảm biến bật đèn."
+   },
+   {
+    "id": "N1-v390",
+    "word": "ディスプレイ",
+    "reading": "ディスプレイ",
+    "meaning": "màn hình; trưng bày",
+    "example": "大きなディスプレイで作業する。",
+    "exampleVi": "Làm việc với màn hình lớn."
+   },
+   {
+    "id": "N1-v391",
+    "word": "グッズ",
+    "reading": "グッズ",
+    "meaning": "hàng hóa, đồ lưu niệm",
+    "example": "アニメのグッズを集めている。",
+    "exampleVi": "Sưu tầm đồ anime."
+   },
+   {
+    "id": "N1-v392",
+    "word": "パック",
+    "reading": "パック",
+    "meaning": "gói; tour trọn gói; mặt nạ",
+    "example": "パック旅行で京都へ行った。",
+    "exampleVi": "Đi Kyoto theo tour trọn gói."
+   },
+   {
+    "id": "N1-v393",
+    "word": "ダブル",
+    "reading": "ダブル",
+    "meaning": "đôi, kép",
+    "example": "ダブルの部屋を予約した。",
+    "exampleVi": "Đặt phòng giường đôi."
+   },
+   {
+    "id": "N1-v394",
+    "word": "カタログ",
+    "reading": "カタログ",
+    "meaning": "catalogue",
+    "example": "カタログを見て注文した。",
+    "exampleVi": "Xem catalogue rồi đặt hàng."
+   },
+   {
+    "id": "N1-v395",
+    "word": "キャンペーン",
+    "reading": "キャンペーン",
+    "meaning": "chiến dịch",
+    "example": "期間限定のキャンペーン中だ。",
+    "exampleVi": "Đang có chiến dịch giới hạn thời gian."
+   },
+   {
+    "id": "N1-v396",
+    "word": "イベント",
+    "reading": "イベント",
+    "meaning": "sự kiện",
+    "example": "週末に駅前でイベントがある。",
+    "exampleVi": "Cuối tuần có sự kiện trước ga."
+   },
+   {
+    "id": "N1-v397",
+    "word": "フェスティバル",
+    "reading": "フェスティバル",
+    "meaning": "lễ hội",
+    "example": "音楽フェスティバルに行った。",
+    "exampleVi": "Đi lễ hội âm nhạc."
+   },
+   {
+    "id": "N1-v398",
+    "word": "パレード",
+    "reading": "パレード",
+    "meaning": "diễu hành",
+    "example": "優勝チームのパレードを見た。",
+    "exampleVi": "Xem đội vô địch diễu hành."
+   },
+   {
+    "id": "N1-v399",
+    "word": "ライブ",
+    "reading": "ライブ",
+    "meaning": "buổi biểu diễn trực tiếp",
+    "example": "好きなバンドのライブに行く。",
+    "exampleVi": "Đi xem live của ban nhạc yêu thích."
+   },
+   {
+    "id": "N1-v400",
+    "word": "アウトドア",
+    "reading": "アウトドア",
+    "meaning": "hoạt động ngoài trời",
+    "example": "アウトドアが趣味だ。",
+    "exampleVi": "Sở thích là hoạt động ngoài trời."
+   },
+   {
+    "id": "N1-v401",
+    "word": "リゾート",
+    "reading": "リゾート",
+    "meaning": "khu nghỉ dưỡng",
+    "example": "南の島のリゾートで休暇を過ごした。",
+    "exampleVi": "Nghỉ phép ở khu nghỉ dưỡng đảo phía nam."
+   },
+   {
+    "id": "N1-v402",
+    "word": "スリル",
+    "reading": "スリル",
+    "meaning": "cảm giác hồi hộp",
+    "example": "スリルのある乗り物が好きだ。",
+    "exampleVi": "Thích trò chơi cảm giác mạnh."
+   },
+   {
+    "id": "N1-v403",
+    "word": "ミステリー",
+    "reading": "ミステリー",
+    "meaning": "bí ẩn; truyện trinh thám",
+    "example": "ミステリー小説を読む。",
+    "exampleVi": "Đọc tiểu thuyết trinh thám."
+   },
+   {
+    "id": "N1-v404",
+    "word": "フィクション",
+    "reading": "フィクション",
+    "meaning": "hư cấu",
+    "example": "この話はフィクションです。",
+    "exampleVi": "Câu chuyện này là hư cấu."
+   },
+   {
+    "id": "N1-v405",
+    "word": "ヒーロー",
+    "reading": "ヒーロー",
+    "meaning": "anh hùng",
+    "example": "彼は町のヒーローになった。",
+    "exampleVi": "Anh ấy trở thành người hùng của thị trấn."
+   },
+   {
+    "id": "N1-v406",
+    "word": "デビュー",
+    "reading": "デビュー",
+    "meaning": "ra mắt",
+    "example": "十八歳で歌手デビューした。",
+    "exampleVi": "Ra mắt làm ca sĩ năm 18 tuổi."
+   },
+   {
+    "id": "N1-v407",
+    "word": "プロフィール",
+    "reading": "プロフィール",
+    "meaning": "hồ sơ, tiểu sử",
+    "example": "SNSのプロフィールを更新した。",
+    "exampleVi": "Cập nhật hồ sơ mạng xã hội."
+   },
+   {
+    "id": "N1-v408",
+    "word": "イニシャル",
+    "reading": "イニシャル",
+    "meaning": "chữ cái đầu tên",
+    "example": "ハンカチにイニシャルを入れた。",
+    "exampleVi": "Thêu chữ cái đầu tên lên khăn."
+   },
+   {
+    "id": "N1-v409",
+    "word": "ポピュラーな",
+    "reading": "ポピュラーな",
+    "meaning": "phổ biến",
+    "example": "寿司は海外でもポピュラーだ。",
+    "exampleVi": "Sushi phổ biến cả ở nước ngoài."
+   },
+   {
+    "id": "N1-v410",
+    "word": "ヘルシーな",
+    "reading": "ヘルシーな",
+    "meaning": "tốt cho sức khỏe",
+    "example": "ヘルシーな料理を選ぶ。",
+    "exampleVi": "Chọn món ăn lành mạnh."
+   },
+   {
+    "id": "N1-v411",
+    "word": "レシピ",
+    "reading": "レシピ",
+    "meaning": "công thức nấu ăn",
+    "example": "ネットのレシピを見て作った。",
+    "exampleVi": "Nấu theo công thức trên mạng."
+   },
+   {
+    "id": "N1-v412",
+    "word": "スパイス",
+    "reading": "スパイス",
+    "meaning": "gia vị",
+    "example": "カレーにスパイスを加える。",
+    "exampleVi": "Thêm gia vị vào cà ri."
+   },
+   {
+    "id": "N1-v413",
+    "word": "ボリューム",
+    "reading": "ボリューム",
+    "meaning": "âm lượng; khối lượng",
+    "example": "テレビのボリュームを下げて。",
+    "exampleVi": "Vặn nhỏ tiếng tivi đi."
+   },
+   {
+    "id": "N1-v414",
+    "word": "トライ",
+    "reading": "トライ",
+    "meaning": "thử",
+    "example": "新しい料理にトライする。",
+    "exampleVi": "Thử món ăn mới."
+   },
+   {
+    "id": "N1-v415",
+    "word": "チャレンジ",
+    "reading": "チャレンジ",
+    "meaning": "thử thách",
+    "example": "N1にチャレンジするつもりだ。",
+    "exampleVi": "Định thử sức với N1."
+   },
+   {
+    "id": "N1-v416",
+    "word": "プロジェクト",
+    "reading": "プロジェクト",
+    "meaning": "dự án",
+    "example": "新しいプロジェクトが始まった。",
+    "exampleVi": "Dự án mới đã bắt đầu."
+   },
+   {
+    "id": "N1-v417",
+    "word": "パートナー",
+    "reading": "パートナー",
+    "meaning": "đối tác, bạn đời",
+    "example": "仕事のパートナーを探している。",
+    "exampleVi": "Đang tìm đối tác làm ăn."
+   },
+   {
+    "id": "N1-v418",
+    "word": "セミナー",
+    "reading": "セミナー",
+    "meaning": "hội thảo",
+    "example": "就職セミナーに参加した。",
+    "exampleVi": "Tham gia hội thảo việc làm."
+   },
+   {
+    "id": "N1-v419",
+    "word": "ゼミ",
+    "reading": "ゼミ",
+    "meaning": "lớp chuyên đề (đại học)",
+    "example": "ゼミで発表の準備をする。",
+    "exampleVi": "Chuẩn bị thuyết trình ở lớp chuyên đề."
+   },
+   {
+    "id": "N1-v420",
+    "word": "レジュメ",
+    "reading": "レジュメ",
+    "meaning": "bản tóm tắt",
+    "example": "発表のレジュメを配った。",
+    "exampleVi": "Phát bản tóm tắt bài thuyết trình."
+   },
+   {
+    "id": "N1-v421",
+    "word": "リスト",
+    "reading": "リスト",
+    "meaning": "danh sách",
+    "example": "買い物リストを作る。",
+    "exampleVi": "Lập danh sách mua sắm."
+   },
+   {
+    "id": "N1-v422",
+    "word": "ランク",
+    "reading": "ランク",
+    "meaning": "hạng, thứ bậc",
+    "example": "この店は人気ランク一位だ。",
+    "exampleVi": "Quán này đứng hạng nhất về độ yêu thích."
+   },
+   {
+    "id": "N1-v423",
+    "word": "インターンシップ",
+    "reading": "インターンシップ",
+    "meaning": "thực tập",
+    "example": "夏にインターンシップに参加する。",
+    "exampleVi": "Mùa hè tham gia thực tập."
+   },
+   {
+    "id": "N1-v424",
+    "word": "フェアな",
+    "reading": "フェアな",
+    "meaning": "công bằng",
+    "example": "フェアな競争をしよう。",
+    "exampleVi": "Hãy cạnh tranh công bằng."
+   },
+   {
+    "id": "N1-v425",
+    "word": "ボイコット",
+    "reading": "ボイコット",
+    "meaning": "tẩy chay",
+    "example": "その国の製品をボイコットした。",
+    "exampleVi": "Tẩy chay sản phẩm nước đó."
+   },
+   {
+    "id": "N1-v426",
+    "word": "アレルギー",
+    "reading": "アレルギー",
+    "meaning": "dị ứng",
+    "example": "卵アレルギーがある。",
+    "exampleVi": "Tôi bị dị ứng trứng."
+   },
+   {
+    "id": "N1-v427",
+    "word": "近年",
+    "reading": "きんねん",
+    "meaning": "những năm gần đây",
+    "example": "近年、外国人観光客が増えている。",
+    "exampleVi": "Những năm gần đây khách du lịch nước ngoài tăng."
+   },
+   {
+    "id": "N1-v428",
+    "word": "かつて",
+    "reading": "かつて",
+    "meaning": "trước đây, đã từng",
+    "example": "ここはかつて城があった場所だ。",
+    "exampleVi": "Đây từng là nơi có lâu đài."
+   },
+   {
+    "id": "N1-v429",
+    "word": "かねて",
+    "reading": "かねて",
+    "meaning": "từ trước",
+    "example": "かねてからの夢が実現した。",
+    "exampleVi": "Ước mơ ấp ủ từ lâu đã thành hiện thực."
+   },
+   {
+    "id": "N1-v430",
+    "word": "目下",
+    "reading": "もっか",
+    "meaning": "hiện nay",
+    "example": "目下、調査中です。",
+    "exampleVi": "Hiện đang điều tra."
+   },
+   {
+    "id": "N1-v431",
+    "word": "終日",
+    "reading": "しゅうじつ",
+    "meaning": "suốt ngày",
+    "example": "本日は終日禁煙です。",
+    "exampleVi": "Hôm nay cấm hút thuốc cả ngày."
+   },
+   {
+    "id": "N1-v432",
+    "word": "早急に",
+    "reading": "そうきゅうに",
+    "meaning": "khẩn trương",
+    "example": "早急に対策を立てる必要がある。",
+    "exampleVi": "Cần nhanh chóng đưa ra biện pháp."
+   },
+   {
+    "id": "N1-v433",
+    "word": "即座に",
+    "reading": "そくざに",
+    "meaning": "ngay lập tức",
+    "example": "質問に即座に答えた。",
+    "exampleVi": "Trả lời câu hỏi ngay tức thì."
+   },
+   {
+    "id": "N1-v434",
+    "word": "すかさず",
+    "reading": "すかさず",
+    "meaning": "không chần chừ, lập tức",
+    "example": "すかさず反論した。",
+    "exampleVi": "Phản bác ngay lập tức."
+   },
+   {
+    "id": "N1-v435",
+    "word": "不意に",
+    "reading": "ふいに",
+    "meaning": "bất ngờ",
+    "example": "不意に名前を呼ばれた。",
+    "exampleVi": "Bất ngờ bị gọi tên."
+   },
+   {
+    "id": "N1-v436",
+    "word": "突如",
+    "reading": "とつじょ",
+    "meaning": "đột nhiên",
+    "example": "突如、雷が鳴った。",
+    "exampleVi": "Đột nhiên sấm nổ."
+   },
+   {
+    "id": "N1-v437",
+    "word": "近々",
+    "reading": "ちかぢか",
+    "meaning": "sắp tới",
+    "example": "近々引っ越す予定だ。",
+    "exampleVi": "Sắp tới tôi định chuyển nhà."
+   },
+   {
+    "id": "N1-v438",
+    "word": "じきに",
+    "reading": "じきに",
+    "meaning": "chẳng mấy chốc",
+    "example": "じきに雨もやむだろう。",
+    "exampleVi": "Chẳng mấy chốc mưa sẽ tạnh."
+   },
+   {
+    "id": "N1-v439",
+    "word": "今どき",
+    "reading": "いまどき",
+    "meaning": "thời nay",
+    "example": "今どきの若者は…と言われる。",
+    "exampleVi": "Hay bị nói \"giới trẻ thời nay thì…\"."
+   },
+   {
+    "id": "N1-v440",
+    "word": "今や",
+    "reading": "いまや",
+    "meaning": "giờ đây",
+    "example": "スマホは今や生活必需品だ。",
+    "exampleVi": "Điện thoại giờ đây là vật dụng thiết yếu."
+   },
+   {
+    "id": "N1-v441",
+    "word": "今に",
+    "reading": "いまに",
+    "meaning": "chẳng bao lâu nữa",
+    "example": "今に見ていろ。",
+    "exampleVi": "Rồi sẽ biết tay."
+   },
+   {
+    "id": "N1-v442",
+    "word": "始終",
+    "reading": "しじゅう",
+    "meaning": "suốt, luôn luôn",
+    "example": "彼は始終文句を言っている。",
+    "exampleVi": "Anh ta lúc nào cũng phàn nàn."
+   },
+   {
+    "id": "N1-v443",
+    "word": "およそ",
+    "reading": "およそ",
+    "meaning": "khoảng; hoàn toàn (không)",
+    "example": "駅から家までおよそ十分だ。",
+    "exampleVi": "Từ ga về nhà khoảng 10 phút."
+   },
+   {
+    "id": "N1-v444",
+    "word": "極めて",
+    "reading": "きわめて",
+    "meaning": "cực kỳ",
+    "example": "極めて重要な問題だ。",
+    "exampleVi": "Vấn đề cực kỳ quan trọng."
+   },
+   {
+    "id": "N1-v445",
+    "word": "ごく",
+    "reading": "ごく",
+    "meaning": "rất, vô cùng",
+    "example": "ごく一部の人しか知らない。",
+    "exampleVi": "Chỉ một số rất ít người biết."
+   },
+   {
+    "id": "N1-v446",
+    "word": "いたって",
+    "reading": "いたって",
+    "meaning": "rất, hết sức",
+    "example": "祖父はいたって元気だ。",
+    "exampleVi": "Ông tôi rất khỏe mạnh."
+   },
+   {
+    "id": "N1-v447",
+    "word": "一通り",
+    "reading": "ひととおり",
+    "meaning": "sơ qua, đại khái",
+    "example": "資料に一通り目を通した。",
+    "exampleVi": "Đã xem qua tài liệu một lượt."
+   },
+   {
+    "id": "N1-v448",
+    "word": "やや",
+    "reading": "やや",
+    "meaning": "hơi, một chút",
+    "example": "今日はやや寒い。",
+    "exampleVi": "Hôm nay hơi lạnh."
+   },
+   {
+    "id": "N1-v449",
+    "word": "幾分",
+    "reading": "いくぶん",
+    "meaning": "phần nào",
+    "example": "熱は幾分下がった。",
+    "exampleVi": "Sốt đã giảm phần nào."
+   },
+   {
+    "id": "N1-v450",
+    "word": "そこそこ",
+    "reading": "そこそこ",
+    "meaning": "tàm tạm, kha khá",
+    "example": "そこそこの成績で合格した。",
+    "exampleVi": "Đỗ với điểm tàm tạm."
+   },
+   {
+    "id": "N1-v451",
+    "word": "若干",
+    "reading": "じゃっかん",
+    "meaning": "một chút, một ít",
+    "example": "若干の変更があります。",
+    "exampleVi": "Có một vài thay đổi nhỏ."
+   },
+   {
+    "id": "N1-v452",
+    "word": "今一つ",
+    "reading": "いまひとつ",
+    "meaning": "chưa được lắm",
+    "example": "味が今一つだ。",
+    "exampleVi": "Hương vị chưa được lắm."
+   },
+   {
+    "id": "N1-v453",
+    "word": "さんざん",
+    "reading": "さんざん",
+    "meaning": "thậm tệ, nhiều",
+    "example": "さんざん待たされた。",
+    "exampleVi": "Bị bắt chờ rất lâu."
+   },
+   {
+    "id": "N1-v454",
+    "word": "ぐっと",
+    "reading": "ぐっと",
+    "meaning": "hẳn, mạnh",
+    "example": "春になってぐっと暖かくなった。",
+    "exampleVi": "Sang xuân trời ấm hẳn lên."
+   },
+   {
+    "id": "N1-v455",
+    "word": "はるかに",
+    "reading": "はるかに",
+    "meaning": "hơn hẳn, xa",
+    "example": "新しい方がはるかに使いやすい。",
+    "exampleVi": "Cái mới dễ dùng hơn hẳn."
+   },
+   {
+    "id": "N1-v456",
+    "word": "着々と",
+    "reading": "ちゃくちゃくと",
+    "meaning": "đều đặn, vững chắc",
+    "example": "準備は着々と進んでいる。",
+    "exampleVi": "Việc chuẩn bị đang tiến triển đều đặn."
+   },
+   {
+    "id": "N1-v457",
+    "word": "さも",
+    "reading": "さも",
+    "meaning": "ra vẻ như thật",
+    "example": "彼はさも知っているように話した。",
+    "exampleVi": "Anh ta nói như thể biết rõ."
+   },
+   {
+    "id": "N1-v458",
+    "word": "何とぞ",
+    "reading": "なにとぞ",
+    "meaning": "xin vui lòng",
+    "example": "何とぞよろしくお願いいたします。",
+    "exampleVi": "Rất mong được giúp đỡ."
+   },
+   {
+    "id": "N1-v459",
+    "word": "どうやら",
+    "reading": "どうやら",
+    "meaning": "có vẻ như",
+    "example": "どうやら雨が降りそうだ。",
+    "exampleVi": "Có vẻ trời sắp mưa."
+   },
+   {
+    "id": "N1-v460",
+    "word": "よほど",
+    "reading": "よほど",
+    "meaning": "rất, hẳn là",
+    "example": "よほど疲れていたのだろう。",
+    "exampleVi": "Chắc hẳn là rất mệt."
+   },
+   {
+    "id": "N1-v461",
+    "word": "さほど",
+    "reading": "さほど",
+    "meaning": "không ~ lắm",
+    "example": "さほど難しくなかった。",
+    "exampleVi": "Không khó lắm."
+   },
+   {
+    "id": "N1-v462",
+    "word": "到底",
+    "reading": "とうてい",
+    "meaning": "hoàn toàn không thể",
+    "example": "到底間に合わない。",
+    "exampleVi": "Hoàn toàn không kịp."
+   },
+   {
+    "id": "N1-v463",
+    "word": "一見",
+    "reading": "いっけん",
+    "meaning": "thoạt nhìn",
+    "example": "一見簡単そうだが、実は難しい。",
+    "exampleVi": "Thoạt nhìn có vẻ dễ nhưng thực ra khó."
+   },
+   {
+    "id": "N1-v464",
+    "word": "一向に",
+    "reading": "いっこうに",
+    "meaning": "mãi mà không",
+    "example": "病気が一向によくならない。",
+    "exampleVi": "Bệnh mãi chẳng đỡ."
+   },
+   {
+    "id": "N1-v465",
+    "word": "一概に",
+    "reading": "いちがいに",
+    "meaning": "(không thể) nhất loạt",
+    "example": "一概に悪いとは言えない。",
+    "exampleVi": "Không thể nói nhất loạt là xấu."
+   },
+   {
+    "id": "N1-v466",
+    "word": "及び",
+    "reading": "および",
+    "meaning": "và, cùng với",
+    "example": "氏名及び住所を記入すること。",
+    "exampleVi": "Ghi họ tên và địa chỉ."
+   },
+   {
+    "id": "N1-v467",
+    "word": "もしくは",
+    "reading": "もしくは",
+    "meaning": "hoặc là",
+    "example": "電話もしくはメールで連絡してください。",
+    "exampleVi": "Hãy liên lạc bằng điện thoại hoặc email."
+   },
+   {
+    "id": "N1-v468",
+    "word": "なお",
+    "reading": "なお",
+    "meaning": "ngoài ra, thêm nữa",
+    "example": "なお、詳細は後日お知らせします。",
+    "exampleVi": "Ngoài ra, chi tiết sẽ thông báo sau."
+   },
+   {
+    "id": "N1-v469",
+    "word": "ちなみに",
+    "reading": "ちなみに",
+    "meaning": "nhân tiện",
+    "example": "ちなみに、私も同じ大学です。",
+    "exampleVi": "Nhân tiện, tôi cũng học cùng trường."
+   },
+   {
+    "id": "N1-v470",
+    "word": "もっとも",
+    "reading": "もっとも",
+    "meaning": "tuy nhiên; đương nhiên",
+    "example": "明日は休みだ。もっとも、宿題はあるが。",
+    "exampleVi": "Mai được nghỉ. Tuy nhiên vẫn có bài tập."
+   },
+   {
+    "id": "N1-v471",
+    "word": "ゆえに",
+    "reading": "ゆえに",
+    "meaning": "vì vậy",
+    "example": "我思う、ゆえに我あり。",
+    "exampleVi": "Tôi tư duy, nên tôi tồn tại."
+   },
+   {
+    "id": "N1-v472",
+    "word": "団らん",
+    "reading": "だんらん",
+    "meaning": "sum vầy",
+    "example": "家族団らんの時間を大切にしたい。",
+    "exampleVi": "Muốn trân trọng thời gian gia đình sum vầy."
+   },
+   {
+    "id": "N1-v473",
+    "word": "行楽",
+    "reading": "こうらく",
+    "meaning": "đi chơi, du ngoạn",
+    "example": "秋は行楽シーズンだ。",
+    "exampleVi": "Mùa thu là mùa du ngoạn."
+   },
+   {
+    "id": "N1-v474",
+    "word": "本場",
+    "reading": "ほんば",
+    "meaning": "nơi chính gốc",
+    "example": "本場のイタリア料理を食べた。",
+    "exampleVi": "Ăn món Ý chính gốc."
+   },
+   {
+    "id": "N1-v475",
+    "word": "褒美",
+    "reading": "ほうび",
+    "meaning": "phần thưởng",
+    "example": "頑張ったご褒美にケーキを買った。",
+    "exampleVi": "Mua bánh tự thưởng vì đã cố gắng."
+   },
+   {
+    "id": "N1-v476",
+    "word": "台無し",
+    "reading": "だいなし",
+    "meaning": "hỏng bét",
+    "example": "雨で旅行が台無しになった。",
+    "exampleVi": "Chuyến đi hỏng bét vì mưa."
+   },
+   {
+    "id": "N1-v477",
+    "word": "心構え",
+    "reading": "こころがまえ",
+    "meaning": "sự chuẩn bị tinh thần",
+    "example": "社会人としての心構えを学ぶ。",
+    "exampleVi": "Học tinh thần của người đi làm."
+   },
+   {
+    "id": "N1-v478",
+    "word": "土地",
+    "reading": "とち",
+    "meaning": "đất đai; vùng đất",
+    "example": "この土地の人は親切だ。",
+    "exampleVi": "Người vùng này tốt bụng."
+   },
+   {
+    "id": "N1-v479",
+    "word": "根気",
+    "reading": "こんき",
+    "meaning": "sự kiên nhẫn",
+    "example": "根気よく続けることが大切だ。",
+    "exampleVi": "Kiên nhẫn duy trì là quan trọng."
+   },
+   {
+    "id": "N1-v480",
+    "word": "偏見",
+    "reading": "へんけん",
+    "meaning": "thiên kiến",
+    "example": "偏見を持たずに接する。",
+    "exampleVi": "Đối xử không thiên kiến."
+   },
+   {
+    "id": "N1-v481",
+    "word": "誘惑",
+    "reading": "ゆうわく",
+    "meaning": "cám dỗ",
+    "example": "甘い物の誘惑に負けた。",
+    "exampleVi": "Thua cám dỗ đồ ngọt."
+   },
+   {
+    "id": "N1-v482",
+    "word": "束縛",
+    "reading": "そくばく",
+    "meaning": "trói buộc",
+    "example": "恋人に束縛されるのは嫌だ。",
+    "exampleVi": "Ghét bị người yêu trói buộc."
+   },
+   {
+    "id": "N1-v483",
+    "word": "油断",
+    "reading": "ゆだん",
+    "meaning": "lơ là, chủ quan",
+    "example": "油断して試合に負けた。",
+    "exampleVi": "Chủ quan nên thua trận."
+   },
+   {
+    "id": "N1-v484",
+    "word": "衝動",
+    "reading": "しょうどう",
+    "meaning": "xung động, bốc đồng",
+    "example": "衝動買いをしてしまった。",
+    "exampleVi": "Lỡ mua sắm bốc đồng."
+   },
+   {
+    "id": "N1-v485",
+    "word": "信念",
+    "reading": "しんねん",
+    "meaning": "niềm tin, tín niệm",
+    "example": "彼は信念を持って行動している。",
+    "exampleVi": "Anh ấy hành động theo niềm tin."
+   },
+   {
+    "id": "N1-v486",
+    "word": "配慮",
+    "reading": "はいりょ",
+    "meaning": "quan tâm, cân nhắc chu đáo",
+    "example": "高齢者に配慮した設計。",
+    "exampleVi": "Thiết kế quan tâm đến người cao tuổi."
+   },
+   {
+    "id": "N1-v487",
+    "word": "包容力",
+    "reading": "ほうようりょく",
+    "meaning": "sự bao dung",
+    "example": "包容力のある人に惹かれる。",
+    "exampleVi": "Bị thu hút bởi người bao dung."
+   },
+   {
+    "id": "N1-v488",
+    "word": "相応",
+    "reading": "そうおう",
+    "meaning": "tương xứng",
+    "example": "年齢相応の服装。",
+    "exampleVi": "Trang phục phù hợp lứa tuổi."
+   },
+   {
+    "id": "N1-v489",
+    "word": "並",
+    "reading": "なみ",
+    "meaning": "bình thường, trung bình",
+    "example": "並の努力では合格できない。",
+    "exampleVi": "Nỗ lực bình thường thì không đỗ được."
+   },
+   {
+    "id": "N1-v490",
+    "word": "体裁",
+    "reading": "ていさい",
+    "meaning": "thể diện, hình thức",
+    "example": "体裁を気にしすぎる。",
+    "exampleVi": "Quá để ý thể diện."
+   },
+   {
+    "id": "N1-v491",
+    "word": "背伸び",
+    "reading": "せのび",
+    "meaning": "kiễng chân; cố tỏ ra hơn mình",
+    "example": "背伸びしないで自然体でいい。",
+    "exampleVi": "Không cần gồng mình, cứ tự nhiên là được."
+   },
+   {
+    "id": "N1-v492",
+    "word": "愚痴",
+    "reading": "ぐち",
+    "meaning": "lời than vãn",
+    "example": "彼女の愚痴を聞いてあげた。",
+    "exampleVi": "Nghe cô ấy than vãn."
+   },
+   {
+    "id": "N1-v493",
+    "word": "野次",
+    "reading": "やじ",
+    "meaning": "lời la ó",
+    "example": "観客から野次が飛んだ。",
+    "exampleVi": "Khán giả la ó."
+   },
+   {
+    "id": "N1-v494",
+    "word": "差し入れ",
+    "reading": "さしいれ",
+    "meaning": "đồ ăn mang đến tiếp tế",
+    "example": "練習中に差し入れをもらった。",
+    "exampleVi": "Được tiếp tế đồ ăn trong lúc tập."
+   },
+   {
+    "id": "N1-v495",
+    "word": "声援",
+    "reading": "せいえん",
+    "meaning": "cổ vũ",
+    "example": "大きな声援を送った。",
+    "exampleVi": "Cổ vũ nhiệt tình."
+   },
+   {
+    "id": "N1-v496",
+    "word": "首脳",
+    "reading": "しゅのう",
+    "meaning": "nguyên thủ, lãnh đạo cấp cao",
+    "example": "首脳会談が開かれた。",
+    "exampleVi": "Hội nghị thượng đỉnh được tổ chức."
+   },
+   {
+    "id": "N1-v497",
+    "word": "干渉",
+    "reading": "かんしょう",
+    "meaning": "can thiệp",
+    "example": "他人の生活に干渉しない。",
+    "exampleVi": "Không can thiệp vào đời người khác."
+   },
+   {
+    "id": "N1-v498",
+    "word": "侵害",
+    "reading": "しんがい",
+    "meaning": "xâm hại",
+    "example": "プライバシーの侵害だ。",
+    "exampleVi": "Đây là xâm phạm quyền riêng tư."
+   },
+   {
+    "id": "N1-v499",
+    "word": "危機",
+    "reading": "きき",
+    "meaning": "khủng hoảng, nguy cơ",
+    "example": "会社は経営危機に陥った。",
+    "exampleVi": "Công ty rơi vào khủng hoảng."
+   },
+   {
+    "id": "N1-v500",
+    "word": "衝撃",
+    "reading": "しょうげき",
+    "meaning": "cú sốc, chấn động",
+    "example": "そのニュースは衝撃的だった。",
+    "exampleVi": "Tin đó gây chấn động."
+   },
+   {
+    "id": "N1-v501",
+    "word": "譲歩",
+    "reading": "じょうほ",
+    "meaning": "nhượng bộ",
+    "example": "お互いに譲歩して合意した。",
+    "exampleVi": "Hai bên nhượng bộ và đạt thỏa thuận."
+   },
+   {
+    "id": "N1-v502",
+    "word": "貢献",
+    "reading": "こうけん",
+    "meaning": "cống hiến",
+    "example": "地域社会に貢献したい。",
+    "exampleVi": "Muốn đóng góp cho cộng đồng."
+   },
+   {
+    "id": "N1-v503",
+    "word": "推進",
+    "reading": "すいしん",
+    "meaning": "thúc đẩy",
+    "example": "省エネを推進する。",
+    "exampleVi": "Thúc đẩy tiết kiệm năng lượng."
+   },
+   {
+    "id": "N1-v504",
+    "word": "整備",
+    "reading": "せいび",
+    "meaning": "chỉnh trang, bảo dưỡng",
+    "example": "道路を整備する。",
+    "exampleVi": "Sửa sang đường sá."
+   },
+   {
+    "id": "N1-v505",
+    "word": "歯止め",
+    "reading": "はどめ",
+    "meaning": "sự kìm hãm",
+    "example": "物価の上昇に歯止めがかからない。",
+    "exampleVi": "Không kìm hãm được giá cả tăng."
+   },
+   {
+    "id": "N1-v506",
+    "word": "成果",
+    "reading": "せいか",
+    "meaning": "thành quả",
+    "example": "努力の成果が出た。",
+    "exampleVi": "Thành quả nỗ lực đã đến."
+   },
+   {
+    "id": "N1-v507",
+    "word": "正義",
+    "reading": "せいぎ",
+    "meaning": "chính nghĩa",
+    "example": "正義のために戦う。",
+    "exampleVi": "Chiến đấu vì chính nghĩa."
+   },
+   {
+    "id": "N1-v508",
+    "word": "規律",
+    "reading": "きりつ",
+    "meaning": "kỷ luật",
+    "example": "規律正しい生活を送る。",
+    "exampleVi": "Sống có kỷ luật."
+   },
+   {
+    "id": "N1-v509",
+    "word": "秩序",
+    "reading": "ちつじょ",
+    "meaning": "trật tự",
+    "example": "社会の秩序を守る。",
+    "exampleVi": "Giữ trật tự xã hội."
+   },
+   {
+    "id": "N1-v510",
+    "word": "格差",
+    "reading": "かくさ",
+    "meaning": "chênh lệch",
+    "example": "所得の格差が広がっている。",
+    "exampleVi": "Chênh lệch thu nhập đang mở rộng."
+   },
+   {
+    "id": "N1-v511",
+    "word": "犠牲",
+    "reading": "ぎせい",
+    "meaning": "hy sinh",
+    "example": "多くの犠牲を払って得た平和。",
+    "exampleVi": "Hòa bình có được nhờ nhiều hy sinh."
+   },
+   {
+    "id": "N1-v512",
+    "word": "氾濫",
+    "reading": "はんらん",
+    "meaning": "lũ tràn; tràn lan",
+    "example": "大雨で川が氾濫した。",
+    "exampleVi": "Mưa lớn làm sông tràn bờ."
+   },
+   {
+    "id": "N1-v513",
+    "word": "見積もり",
+    "reading": "みつもり",
+    "meaning": "báo giá, ước tính",
+    "example": "修理の見積もりを出してもらった。",
+    "exampleVi": "Nhờ báo giá sửa chữa."
+   },
+   {
+    "id": "N1-v514",
+    "word": "流通",
+    "reading": "りゅうつう",
+    "meaning": "lưu thông, phân phối",
+    "example": "商品の流通コストを下げる。",
+    "exampleVi": "Hạ chi phí lưu thông hàng hóa."
+   },
+   {
+    "id": "N1-v515",
+    "word": "停滞",
+    "reading": "ていたい",
+    "meaning": "đình trệ",
+    "example": "景気が停滞している。",
+    "exampleVi": "Kinh tế đang đình trệ."
+   },
+   {
+    "id": "N1-v516",
+    "word": "不振",
+    "reading": "ふしん",
+    "meaning": "sa sút",
+    "example": "売り上げ不振が続く。",
+    "exampleVi": "Doanh số tiếp tục sa sút."
+   },
+   {
+    "id": "N1-v517",
+    "word": "廃止",
+    "reading": "はいし",
+    "meaning": "bãi bỏ",
+    "example": "その制度は廃止された。",
+    "exampleVi": "Chế độ đó đã bị bãi bỏ."
+   },
+   {
+    "id": "N1-v518",
+    "word": "繁栄",
+    "reading": "はんえい",
+    "meaning": "phồn vinh",
+    "example": "町は貿易で繁栄した。",
+    "exampleVi": "Thị trấn phồn vinh nhờ thương mại."
+   },
+   {
+    "id": "N1-v519",
+    "word": "飛躍",
+    "reading": "ひやく",
+    "meaning": "bước nhảy vọt",
+    "example": "この一年で大きく飛躍した。",
+    "exampleVi": "Một năm qua đã tiến bộ vượt bậc."
+   },
+   {
+    "id": "N1-v520",
+    "word": "両立",
+    "reading": "りょうりつ",
+    "meaning": "cân bằng cả hai",
+    "example": "仕事と家庭を両立させる。",
+    "exampleVi": "Cân bằng công việc và gia đình."
+   },
+   {
+    "id": "N1-v521",
+    "word": "分散",
+    "reading": "ぶんさん",
+    "meaning": "phân tán",
+    "example": "リスクを分散させる。",
+    "exampleVi": "Phân tán rủi ro."
+   },
+   {
+    "id": "N1-v522",
+    "word": "均衡",
+    "reading": "きんこう",
+    "meaning": "cân bằng",
+    "example": "需要と供給の均衡が崩れた。",
+    "exampleVi": "Cân bằng cung cầu bị phá vỡ."
+   },
+   {
+    "id": "N1-v523",
+    "word": "蓄積",
+    "reading": "ちくせき",
+    "meaning": "tích lũy",
+    "example": "疲労が蓄積している。",
+    "exampleVi": "Mệt mỏi đang tích tụ."
+   },
+   {
+    "id": "N1-v524",
+    "word": "延べ",
+    "reading": "のべ",
+    "meaning": "tổng cộng (cộng dồn)",
+    "example": "延べ一万人が来場した。",
+    "exampleVi": "Tổng cộng 10.000 lượt người đến."
+   },
+   {
+    "id": "N1-v525",
+    "word": "人材",
+    "reading": "じんざい",
+    "meaning": "nhân tài",
+    "example": "優秀な人材を育てる。",
+    "exampleVi": "Đào tạo nhân tài ưu tú."
+   },
+   {
+    "id": "N1-v526",
+    "word": "教養",
+    "reading": "きょうよう",
+    "meaning": "sự hiểu biết, học vấn",
+    "example": "教養のある人と話すのは楽しい。",
+    "exampleVi": "Nói chuyện với người hiểu biết thật vui."
+   },
+   {
+    "id": "N1-v527",
+    "word": "視点",
+    "reading": "してん",
+    "meaning": "góc nhìn",
+    "example": "違う視点から考えてみよう。",
+    "exampleVi": "Thử nghĩ từ góc nhìn khác."
+   },
+   {
+    "id": "N1-v528",
+    "word": "観点",
+    "reading": "かんてん",
+    "meaning": "quan điểm, phương diện",
+    "example": "安全の観点から反対する。",
+    "exampleVi": "Phản đối từ phương diện an toàn."
+   },
+   {
+    "id": "N1-v529",
+    "word": "直面",
+    "reading": "ちょくめん",
+    "meaning": "đối mặt",
+    "example": "大きな問題に直面している。",
+    "exampleVi": "Đang đối mặt vấn đề lớn."
+   },
+   {
+    "id": "N1-v530",
+    "word": "把握",
+    "reading": "はあく",
+    "meaning": "nắm bắt",
+    "example": "現状を正確に把握する。",
+    "exampleVi": "Nắm chính xác tình hình hiện tại."
+   },
+   {
+    "id": "N1-v531",
+    "word": "描写",
+    "reading": "びょうしゃ",
+    "meaning": "miêu tả",
+    "example": "心理描写が上手な作家だ。",
+    "exampleVi": "Nhà văn giỏi miêu tả tâm lý."
+   },
+   {
+    "id": "N1-v532",
+    "word": "仕掛け",
+    "reading": "しかけ",
+    "meaning": "cơ chế, mánh, bẫy",
+    "example": "このおもちゃには面白い仕掛けがある。",
+    "exampleVi": "Đồ chơi này có cơ chế thú vị."
+   },
+   {
+    "id": "N1-v533",
+    "word": "仕組み",
+    "reading": "しくみ",
+    "meaning": "cơ cấu, cách vận hành",
+    "example": "機械の仕組みを理解する。",
+    "exampleVi": "Hiểu cách máy vận hành."
+   },
+   {
+    "id": "N1-v534",
+    "word": "こつ",
+    "reading": "こつ",
+    "meaning": "bí quyết",
+    "example": "料理のこつを教えてもらった。",
+    "exampleVi": "Được chỉ bí quyết nấu ăn."
+   },
+   {
+    "id": "N1-v535",
+    "word": "先",
+    "reading": "さき",
+    "meaning": "phía trước; tương lai; đích đến",
+    "example": "この先、どうなるかわからない。",
+    "exampleVi": "Không biết sau này sẽ ra sao."
+   },
+   {
+    "id": "N1-v536",
+    "word": "先端",
+    "reading": "せんたん",
+    "meaning": "đầu mút; tiên tiến",
+    "example": "最先端の技術を使っている。",
+    "exampleVi": "Dùng công nghệ tiên tiến nhất."
+   },
+   {
+    "id": "N1-v537",
+    "word": "過程",
+    "reading": "かてい",
+    "meaning": "quá trình",
+    "example": "結果より過程が大事だ。",
+    "exampleVi": "Quá trình quan trọng hơn kết quả."
+   },
+   {
+    "id": "N1-v538",
+    "word": "起源",
+    "reading": "きげん",
+    "meaning": "nguồn gốc",
+    "example": "言葉の起源を調べる。",
+    "exampleVi": "Tìm hiểu nguồn gốc từ ngữ."
+   },
+   {
+    "id": "N1-v539",
+    "word": "唯一",
+    "reading": "ゆいいつ",
+    "meaning": "duy nhất",
+    "example": "それが唯一の方法だ。",
+    "exampleVi": "Đó là cách duy nhất."
+   },
+   {
+    "id": "N1-v540",
+    "word": "恒例",
+    "reading": "こうれい",
+    "meaning": "thường lệ",
+    "example": "恒例の花火大会が開かれた。",
+    "exampleVi": "Lễ hội pháo hoa thường niên được tổ chức."
+   },
+   {
+    "id": "N1-v541",
+    "word": "間際",
+    "reading": "まぎわ",
+    "meaning": "sát lúc",
+    "example": "出発間際に忘れ物に気づいた。",
+    "exampleVi": "Sát giờ đi mới nhận ra quên đồ."
+   },
+   {
+    "id": "N1-v542",
+    "word": "群れ",
+    "reading": "むれ",
+    "meaning": "bầy, đàn",
+    "example": "鳥の群れが空を飛んでいる。",
+    "exampleVi": "Đàn chim bay trên trời."
+   },
+   {
+    "id": "N1-v543",
+    "word": "罠",
+    "reading": "わな",
+    "meaning": "cái bẫy",
+    "example": "敵の罠にはまった。",
+    "exampleVi": "Sa vào bẫy của địch."
+   },
+   {
+    "id": "N1-v544",
+    "word": "つや",
+    "reading": "つや",
+    "meaning": "độ bóng",
+    "example": "髪につやがある。",
+    "exampleVi": "Tóc bóng mượt."
+   },
+   {
+    "id": "N1-v545",
+    "word": "陰",
+    "reading": "かげ",
+    "meaning": "bóng râm; sau lưng",
+    "example": "陰で悪口を言う。",
+    "exampleVi": "Nói xấu sau lưng."
+   },
+   {
+    "id": "N1-v546",
+    "word": "柄",
+    "reading": "がら",
+    "meaning": "hoa văn; tính cách, vóc dáng",
+    "example": "花柄のワンピースを買った。",
+    "exampleVi": "Mua váy liền họa tiết hoa."
+   },
+   {
+    "id": "N1-v547",
+    "word": "口実",
+    "reading": "こうじつ",
+    "meaning": "cái cớ",
+    "example": "病気を口実に休んだ。",
+    "exampleVi": "Lấy cớ ốm để nghỉ."
+   },
+   {
+    "id": "N1-v548",
+    "word": "差し支え",
+    "reading": "さしつかえ",
+    "meaning": "trở ngại",
+    "example": "差し支えなければ教えてください。",
+    "exampleVi": "Nếu không phiền xin cho tôi biết."
+   },
+   {
+    "id": "N1-v549",
+    "word": "しわ寄せ",
+    "reading": "しわよせ",
+    "meaning": "hậu quả dồn lên",
+    "example": "人手不足のしわ寄せが現場に来る。",
+    "exampleVi": "Hậu quả thiếu người dồn lên hiện trường."
+   },
+   {
+    "id": "N1-v550",
+    "word": "何らか",
+    "reading": "なんらか",
+    "meaning": "một cái gì đó",
+    "example": "何らかの対策が必要だ。",
+    "exampleVi": "Cần có biện pháp nào đó."
+   },
+   {
+    "id": "N1-v551",
+    "word": "銘々",
+    "reading": "めいめい",
+    "meaning": "mỗi người",
+    "example": "弁当は銘々で持参してください。",
+    "exampleVi": "Mỗi người tự mang cơm hộp."
+   },
+   {
+    "id": "N1-v552",
+    "word": "晴れる",
+    "reading": "はれる",
+    "meaning": "(nghi ngờ) được giải tỏa",
+    "example": "疑いが晴れた。",
+    "exampleVi": "Mối nghi ngờ được giải tỏa."
+   },
+   {
+    "id": "N1-v553",
+    "word": "ばれる",
+    "reading": "ばれる",
+    "meaning": "bị lộ",
+    "example": "うそがばれた。",
+    "exampleVi": "Lời nói dối bị lộ."
+   },
+   {
+    "id": "N1-v554",
+    "word": "ばらす",
+    "reading": "ばらす",
+    "meaning": "tiết lộ; tháo rời",
+    "example": "秘密をばらさないで。",
+    "exampleVi": "Đừng tiết lộ bí mật."
+   },
+   {
+    "id": "N1-v555",
+    "word": "ばらまく",
+    "reading": "ばらまく",
+    "meaning": "rải rác; phát tràn lan",
+    "example": "駅前でチラシをばらまいた。",
+    "exampleVi": "Rải tờ rơi trước ga."
+   },
+   {
+    "id": "N1-v556",
+    "word": "またぐ",
+    "reading": "またぐ",
+    "meaning": "bước qua",
+    "example": "水たまりをまたいだ。",
+    "exampleVi": "Bước qua vũng nước."
+   },
+   {
+    "id": "N1-v557",
+    "word": "控える",
+    "reading": "ひかえる",
+    "meaning": "kiềm chế; sắp tới; chờ sẵn",
+    "example": "試験を明日に控えている。",
+    "exampleVi": "Kỳ thi sắp diễn ra ngày mai."
+   },
+   {
+    "id": "N1-v558",
+    "word": "逃れる",
+    "reading": "のがれる",
+    "meaning": "thoát khỏi",
+    "example": "責任を逃れることはできない。",
+    "exampleVi": "Không thể trốn tránh trách nhiệm."
+   },
+   {
+    "id": "N1-v559",
+    "word": "逃す",
+    "reading": "のがす",
+    "meaning": "bỏ lỡ",
+    "example": "チャンスを逃した。",
+    "exampleVi": "Bỏ lỡ cơ hội."
+   },
+   {
+    "id": "N1-v560",
+    "word": "赴く",
+    "reading": "おもむく",
+    "meaning": "đi đến (nơi công tác)",
+    "example": "単身で海外に赴いた。",
+    "exampleVi": "Một mình đi công tác nước ngoài."
+   },
+   {
+    "id": "N1-v561",
+    "word": "継ぐ",
+    "reading": "つぐ",
+    "meaning": "kế thừa, nối nghiệp",
+    "example": "父の店を継ぐ。",
+    "exampleVi": "Nối nghiệp cửa hàng của bố."
+   },
+   {
+    "id": "N1-v562",
+    "word": "打ち込む",
+    "reading": "うちこむ",
+    "meaning": "miệt mài, dồn tâm sức",
+    "example": "研究に打ち込んでいる。",
+    "exampleVi": "Đang miệt mài nghiên cứu."
+   },
+   {
+    "id": "N1-v563",
+    "word": "割く",
+    "reading": "さく",
+    "meaning": "dành ra (thời gian)",
+    "example": "忙しい中、時間を割いてくれた。",
+    "exampleVi": "Bận nhưng vẫn dành thời gian cho tôi."
+   },
+   {
+    "id": "N1-v564",
+    "word": "割り当てる",
+    "reading": "わりあてる",
+    "meaning": "phân công",
+    "example": "各自に仕事を割り当てた。",
+    "exampleVi": "Phân công việc cho từng người."
+   },
+   {
+    "id": "N1-v565",
+    "word": "見なす",
+    "reading": "みなす",
+    "meaning": "coi như",
+    "example": "欠席者は棄権と見なします。",
+    "exampleVi": "Người vắng mặt bị coi như bỏ quyền."
+   },
+   {
+    "id": "N1-v566",
+    "word": "見抜く",
+    "reading": "みぬく",
+    "meaning": "nhìn thấu",
+    "example": "うそを見抜かれた。",
+    "exampleVi": "Bị nhìn thấu lời nói dối."
+   },
+   {
+    "id": "N1-v567",
+    "word": "見極める",
+    "reading": "みきわめる",
+    "meaning": "xem xét kỹ để quyết định",
+    "example": "状況を見極めてから動く。",
+    "exampleVi": "Nhìn kỹ tình hình rồi mới hành động."
+   },
+   {
+    "id": "N1-v568",
+    "word": "見逃す",
+    "reading": "みのがす",
+    "meaning": "bỏ qua; bỏ lỡ",
+    "example": "今回だけは見逃してやる。",
+    "exampleVi": "Lần này tha cho đấy."
+   },
+   {
+    "id": "N1-v569",
+    "word": "見損なう",
+    "reading": "みそこなう",
+    "meaning": "đánh giá sai (về ai)",
+    "example": "君を見損なったよ。",
+    "exampleVi": "Tôi đã nhìn lầm cậu rồi."
+   },
+   {
+    "id": "N1-v570",
+    "word": "見いだす",
+    "reading": "みいだす",
+    "meaning": "tìm ra",
+    "example": "仕事に生きがいを見いだした。",
+    "exampleVi": "Tìm thấy lẽ sống trong công việc."
+   },
+   {
+    "id": "N1-v571",
+    "word": "ちやほやする",
+    "reading": "ちやほやする",
+    "meaning": "nuông chiều, tâng bốc",
+    "example": "周りにちやほやされて育った。",
+    "exampleVi": "Lớn lên trong sự nuông chiều."
+   },
+   {
+    "id": "N1-v572",
+    "word": "けなす",
+    "reading": "けなす",
+    "meaning": "chê bai",
+    "example": "人の作品をけなすな。",
+    "exampleVi": "Đừng chê bai tác phẩm người khác."
+   },
+   {
+    "id": "N1-v573",
+    "word": "もてなす",
+    "reading": "もてなす",
+    "meaning": "tiếp đãi",
+    "example": "客を手料理でもてなした。",
+    "exampleVi": "Tiếp đãi khách bằng món tự nấu."
+   },
+   {
+    "id": "N1-v574",
+    "word": "仕える",
+    "reading": "つかえる",
+    "meaning": "phục vụ, hầu hạ",
+    "example": "王に仕える。",
+    "exampleVi": "Phục vụ nhà vua."
+   },
+   {
+    "id": "N1-v575",
+    "word": "導く",
+    "reading": "みちびく",
+    "meaning": "dẫn dắt",
+    "example": "チームを勝利に導いた。",
+    "exampleVi": "Dẫn dắt đội đến chiến thắng."
+   },
+   {
+    "id": "N1-v576",
+    "word": "背く",
+    "reading": "そむく",
+    "meaning": "làm trái, phản bội",
+    "example": "親の期待に背いた。",
+    "exampleVi": "Làm trái kỳ vọng của bố mẹ."
+   },
+   {
+    "id": "N1-v577",
+    "word": "慕う",
+    "reading": "したう",
+    "meaning": "ngưỡng mộ, yêu mến",
+    "example": "彼は後輩から慕われている。",
+    "exampleVi": "Anh ấy được đàn em yêu mến."
+   },
+   {
+    "id": "N1-v578",
+    "word": "察する",
+    "reading": "さっする",
+    "meaning": "đoán, thông cảm",
+    "example": "お気持ちはお察しします。",
+    "exampleVi": "Tôi hiểu cảm giác của anh."
+   },
+   {
+    "id": "N1-v579",
+    "word": "告げる",
+    "reading": "つげる",
+    "meaning": "báo, nói",
+    "example": "別れを告げた。",
+    "exampleVi": "Nói lời chia tay."
+   },
+   {
+    "id": "N1-v580",
+    "word": "委ねる",
+    "reading": "ゆだねる",
+    "meaning": "ủy thác, giao phó",
+    "example": "判断を専門家に委ねる。",
+    "exampleVi": "Giao phó phán đoán cho chuyên gia."
+   },
+   {
+    "id": "N1-v581",
+    "word": "訴える",
+    "reading": "うったえる",
+    "meaning": "kiện; than; kêu gọi",
+    "example": "痛みを訴える。",
+    "exampleVi": "Kêu đau."
+   },
+   {
+    "id": "N1-v582",
+    "word": "親しむ",
+    "reading": "したしむ",
+    "meaning": "thân thiết, gần gũi",
+    "example": "自然に親しむ。",
+    "exampleVi": "Gần gũi thiên nhiên."
+   },
+   {
+    "id": "N1-v583",
+    "word": "挑む",
+    "reading": "いどむ",
+    "meaning": "thách đấu, thử thách",
+    "example": "世界記録に挑む。",
+    "exampleVi": "Thử thách kỷ lục thế giới."
+   },
+   {
+    "id": "N1-v584",
+    "word": "仰ぐ",
+    "reading": "あおぐ",
+    "meaning": "ngước nhìn; xin (chỉ thị)",
+    "example": "上司の指示を仰ぐ。",
+    "exampleVi": "Xin chỉ thị của cấp trên."
+   },
+   {
+    "id": "N1-v585",
+    "word": "拝む",
+    "reading": "おがむ",
+    "meaning": "chắp tay vái",
+    "example": "神社で手を合わせて拝んだ。",
+    "exampleVi": "Chắp tay vái ở đền."
+   },
+   {
+    "id": "N1-v586",
+    "word": "葬る",
+    "reading": "ほうむる",
+    "meaning": "chôn cất; ỉm đi",
+    "example": "事件は闇に葬られた。",
+    "exampleVi": "Vụ việc bị ỉm đi."
+   },
+   {
+    "id": "N1-v587",
+    "word": "悔いる",
+    "reading": "くいる",
+    "meaning": "hối hận",
+    "example": "過去の行いを悔いている。",
+    "exampleVi": "Hối hận về việc làm trong quá khứ."
+   },
+   {
+    "id": "N1-v588",
+    "word": "憤る",
+    "reading": "いきどおる",
+    "meaning": "phẫn nộ",
+    "example": "不正に憤る。",
+    "exampleVi": "Phẫn nộ trước sự bất chính."
+   },
+   {
+    "id": "N1-v589",
+    "word": "嘆く",
+    "reading": "なげく",
+    "meaning": "than thở",
+    "example": "不運を嘆く。",
+    "exampleVi": "Than thân trách phận."
+   },
+   {
+    "id": "N1-v590",
+    "word": "もがく",
+    "reading": "もがく",
+    "meaning": "vùng vẫy",
+    "example": "水の中でもがいた。",
+    "exampleVi": "Vùng vẫy trong nước."
+   },
+   {
+    "id": "N1-v591",
+    "word": "出回る",
+    "reading": "でまわる",
+    "meaning": "xuất hiện tràn lan trên thị trường",
+    "example": "偽物が出回っている。",
+    "exampleVi": "Hàng giả đang tràn lan."
+   },
+   {
+    "id": "N1-v592",
+    "word": "富む",
+    "reading": "とむ",
+    "meaning": "giàu, phong phú",
+    "example": "変化に富んだ景色。",
+    "exampleVi": "Phong cảnh giàu biến hóa."
+   },
+   {
+    "id": "N1-v593",
+    "word": "群がる",
+    "reading": "むらがる",
+    "meaning": "tụ tập, xúm lại",
+    "example": "アリが砂糖に群がっている。",
+    "exampleVi": "Kiến bu vào đường."
+   },
+   {
+    "id": "N1-v594",
+    "word": "溶け込む",
+    "reading": "とけこむ",
+    "meaning": "hòa nhập",
+    "example": "新しい職場に溶け込んだ。",
+    "exampleVi": "Hòa nhập với nơi làm việc mới."
+   },
+   {
+    "id": "N1-v595",
+    "word": "弾む",
+    "reading": "はずむ",
+    "meaning": "nảy; rộn ràng",
+    "example": "話が弾んだ。",
+    "exampleVi": "Câu chuyện rôm rả."
+   },
+   {
+    "id": "N1-v596",
+    "word": "粘る",
+    "reading": "ねばる",
+    "meaning": "dẻo dai, bám trụ",
+    "example": "最後まで粘って逆転した。",
+    "exampleVi": "Bám trụ đến cùng và lội ngược dòng."
+   },
+   {
+    "id": "N1-v597",
+    "word": "化ける",
+    "reading": "ばける",
+    "meaning": "biến hóa, hóa thành",
+    "example": "キツネが人に化ける話。",
+    "exampleVi": "Chuyện cáo hóa thành người."
+   },
+   {
+    "id": "N1-v598",
+    "word": "しぼむ",
+    "reading": "しぼむ",
+    "meaning": "héo, xẹp",
+    "example": "風船がしぼんだ。",
+    "exampleVi": "Bóng bay xẹp đi."
+   },
+   {
+    "id": "N1-v599",
+    "word": "たるむ",
+    "reading": "たるむ",
+    "meaning": "chùng, lỏng lẻo",
+    "example": "気持ちがたるんでいる。",
+    "exampleVi": "Tinh thần đang chùng xuống."
+   },
+   {
+    "id": "N1-v600",
+    "word": "漏る",
+    "reading": "もる",
+    "meaning": "rò rỉ",
+    "example": "雨が天井から漏っている。",
+    "exampleVi": "Nước mưa dột từ trần."
+   },
+   {
+    "id": "N1-v601",
+    "word": "設ける",
+    "reading": "もうける",
+    "meaning": "thiết lập, lập ra",
+    "example": "相談窓口を設けた。",
+    "exampleVi": "Lập quầy tư vấn."
+   },
+   {
+    "id": "N1-v602",
+    "word": "閉ざす",
+    "reading": "とざす",
+    "meaning": "đóng lại",
+    "example": "心を閉ざしてしまった。",
+    "exampleVi": "Đã khép kín lòng mình."
+   },
+   {
+    "id": "N1-v603",
+    "word": "要する",
+    "reading": "ようする",
+    "meaning": "cần, đòi hỏi",
+    "example": "この仕事は根気を要する。",
+    "exampleVi": "Việc này đòi hỏi kiên nhẫn."
+   },
+   {
+    "id": "N1-v604",
+    "word": "優先する",
+    "reading": "ゆうせんする",
+    "meaning": "ưu tiên",
+    "example": "安全を最優先する。",
+    "exampleVi": "Ưu tiên an toàn hàng đầu."
+   },
+   {
+    "id": "N1-v605",
+    "word": "遠ざかる",
+    "reading": "とおざかる",
+    "meaning": "xa dần",
+    "example": "足音が遠ざかっていった。",
+    "exampleVi": "Tiếng bước chân xa dần."
+   },
+   {
+    "id": "N1-v606",
+    "word": "遠ざける",
+    "reading": "とおざける",
+    "meaning": "tránh xa, giữ khoảng cách",
+    "example": "子どもを危険から遠ざける。",
+    "exampleVi": "Giữ trẻ tránh xa nguy hiểm."
+   },
+   {
+    "id": "N1-v607",
+    "word": "浸る",
+    "reading": "ひたる",
+    "meaning": "ngâm; đắm chìm",
+    "example": "思い出に浸る。",
+    "exampleVi": "Đắm chìm trong kỷ niệm."
+   },
+   {
+    "id": "N1-v608",
+    "word": "浸す",
+    "reading": "ひたす",
+    "meaning": "ngâm",
+    "example": "タオルを水に浸す。",
+    "exampleVi": "Ngâm khăn vào nước."
+   },
+   {
+    "id": "N1-v609",
+    "word": "滅びる",
+    "reading": "ほろびる",
+    "meaning": "diệt vong",
+    "example": "恐竜は滅びた。",
+    "exampleVi": "Khủng long đã tuyệt chủng."
+   },
+   {
+    "id": "N1-v610",
+    "word": "滅ぼす",
+    "reading": "ほろぼす",
+    "meaning": "tiêu diệt",
+    "example": "敵を滅ぼした。",
+    "exampleVi": "Tiêu diệt kẻ thù."
+   },
+   {
+    "id": "N1-v611",
+    "word": "栄える",
+    "reading": "さかえる",
+    "meaning": "thịnh vượng",
+    "example": "港町として栄えた。",
+    "exampleVi": "Thịnh vượng như một thành phố cảng."
+   },
+   {
+    "id": "N1-v612",
+    "word": "定まる",
+    "reading": "さだまる",
+    "meaning": "được định ra",
+    "example": "方針が定まった。",
+    "exampleVi": "Phương châm đã được định."
+   },
+   {
+    "id": "N1-v613",
+    "word": "定める",
+    "reading": "さだめる",
+    "meaning": "quy định",
+    "example": "法律で定められている。",
+    "exampleVi": "Được quy định bởi pháp luật."
+   },
+   {
+    "id": "N1-v614",
+    "word": "なす",
+    "reading": "なす",
+    "meaning": "tạo thành, làm",
+    "example": "群れをなして飛ぶ。",
+    "exampleVi": "Bay thành đàn."
+   },
+   {
+    "id": "N1-v615",
+    "word": "担う",
+    "reading": "になう",
+    "meaning": "gánh vác",
+    "example": "次の時代を担う若者。",
+    "exampleVi": "Người trẻ gánh vác thời đại tới."
+   },
+   {
+    "id": "N1-v616",
+    "word": "とどまる",
+    "reading": "とどまる",
+    "meaning": "dừng lại, lưu lại",
+    "example": "被害は最小限にとどまった。",
+    "exampleVi": "Thiệt hại dừng ở mức tối thiểu."
+   },
+   {
+    "id": "N1-v617",
+    "word": "とどめる",
+    "reading": "とどめる",
+    "meaning": "giữ lại, hạn chế",
+    "example": "記憶にとどめる。",
+    "exampleVi": "Ghi nhớ trong lòng."
+   },
+   {
+    "id": "N1-v618",
+    "word": "尽きる",
+    "reading": "つきる",
+    "meaning": "cạn kiệt",
+    "example": "話題が尽きない。",
+    "exampleVi": "Chuyện không bao giờ hết."
+   },
+   {
+    "id": "N1-v619",
+    "word": "尽くす",
+    "reading": "つくす",
+    "meaning": "cống hiến hết mình",
+    "example": "全力を尽くす。",
+    "exampleVi": "Dốc hết sức."
+   },
+   {
+    "id": "N1-v620",
+    "word": "臨む",
+    "reading": "のぞむ",
+    "meaning": "đối mặt, tham dự; nhìn ra",
+    "example": "試合に臨む。",
+    "exampleVi": "Bước vào trận đấu."
+   },
+   {
+    "id": "N1-v621",
+    "word": "損なう",
+    "reading": "そこなう",
+    "meaning": "làm hại, làm tổn hại",
+    "example": "健康を損なう。",
+    "exampleVi": "Hại sức khỏe."
+   },
+   {
+    "id": "N1-v622",
+    "word": "漂う",
+    "reading": "ただよう",
+    "meaning": "trôi nổi; thoang thoảng",
+    "example": "いいにおいが漂っている。",
+    "exampleVi": "Mùi thơm thoang thoảng."
+   },
+   {
+    "id": "N1-v623",
+    "word": "満ちる",
+    "reading": "みちる",
+    "meaning": "tràn đầy",
+    "example": "自信に満ちた顔。",
+    "exampleVi": "Gương mặt đầy tự tin."
+   },
+   {
+    "id": "N1-v624",
+    "word": "満たす",
+    "reading": "みたす",
+    "meaning": "làm đầy; thỏa mãn",
+    "example": "条件を満たす。",
+    "exampleVi": "Đáp ứng điều kiện."
+   },
+   {
+    "id": "N1-v625",
+    "word": "匹敵する",
+    "reading": "ひってきする",
+    "meaning": "sánh ngang",
+    "example": "プロに匹敵する腕前だ。",
+    "exampleVi": "Tay nghề sánh ngang dân chuyên."
+   },
+   {
+    "id": "N1-v626",
+    "word": "はびこる",
+    "reading": "はびこる",
+    "meaning": "lan tràn (điều xấu)",
+    "example": "不正がはびこっている。",
+    "exampleVi": "Sự gian lận đang lan tràn."
+   },
+   {
+    "id": "N1-v627",
+    "word": "陥る",
+    "reading": "おちいる",
+    "meaning": "rơi vào (tình trạng xấu)",
+    "example": "パニックに陥った。",
+    "exampleVi": "Rơi vào hoảng loạn."
+   },
+   {
+    "id": "N1-v628",
+    "word": "免れる",
+    "reading": "まぬがれる",
+    "meaning": "thoát khỏi, tránh được",
+    "example": "大きな被害を免れた。",
+    "exampleVi": "Tránh được thiệt hại lớn."
+   },
+   {
+    "id": "N1-v629",
+    "word": "勝る",
+    "reading": "まさる",
+    "meaning": "vượt trội",
+    "example": "健康に勝るものはない。",
+    "exampleVi": "Không gì hơn sức khỏe."
+   },
+   {
+    "id": "N1-v630",
+    "word": "帯びる",
+    "reading": "おびる",
+    "meaning": "mang (tính chất), đeo",
+    "example": "計画が現実味を帯びてきた。",
+    "exampleVi": "Kế hoạch bắt đầu mang tính thực tế."
+   },
+   {
+    "id": "N1-v631",
+    "word": "鈍る",
+    "reading": "にぶる",
+    "meaning": "cùn đi, kém đi",
+    "example": "練習しないと腕が鈍る。",
+    "exampleVi": "Không luyện thì tay nghề kém đi."
+   },
+   {
+    "id": "N1-v632",
+    "word": "ありふれる",
+    "reading": "ありふれる",
+    "meaning": "tầm thường, phổ biến",
+    "example": "ありふれた話だ。",
+    "exampleVi": "Chuyện thường tình."
+   },
+   {
+    "id": "N1-v633",
+    "word": "冴える",
+    "reading": "さえる",
+    "meaning": "tỉnh táo; rõ nét",
+    "example": "コーヒーを飲んで頭が冴えた。",
+    "exampleVi": "Uống cà phê đầu óc tỉnh táo."
+   },
+   {
+    "id": "N1-v634",
+    "word": "ハードな",
+    "reading": "ハードな",
+    "meaning": "vất vả, khắc nghiệt",
+    "example": "毎日ハードなスケジュールだ。",
+    "exampleVi": "Lịch trình mỗi ngày rất dày đặc."
+   },
+   {
+    "id": "N1-v635",
+    "word": "フォーマルな",
+    "reading": "フォーマルな",
+    "meaning": "trang trọng",
+    "example": "フォーマルな服装で来てください。",
+    "exampleVi": "Hãy mặc trang phục trang trọng."
+   },
+   {
+    "id": "N1-v636",
+    "word": "カジュアルな",
+    "reading": "カジュアルな",
+    "meaning": "thoải mái, thường ngày",
+    "example": "カジュアルな雰囲気の店だ。",
+    "exampleVi": "Quán có không khí thoải mái."
+   },
+   {
+    "id": "N1-v637",
+    "word": "ドライな",
+    "reading": "ドライな",
+    "meaning": "khô khan, lạnh lùng (tính cách)",
+    "example": "彼は人間関係にドライだ。",
+    "exampleVi": "Anh ấy khá lạnh lùng trong quan hệ."
+   },
+   {
+    "id": "N1-v638",
+    "word": "マンネリ",
+    "reading": "マンネリ",
+    "meaning": "nhàm chán, lối mòn",
+    "example": "毎日同じでマンネリになっている。",
+    "exampleVi": "Ngày nào cũng như nhau nên thành nhàm chán."
+   },
+   {
+    "id": "N1-v639",
+    "word": "バラエティー",
+    "reading": "バラエティー",
+    "meaning": "đa dạng; chương trình tạp kỹ",
+    "example": "バラエティーに富んだメニュー。",
+    "exampleVi": "Thực đơn đa dạng."
+   },
+   {
+    "id": "N1-v640",
+    "word": "パワー",
+    "reading": "パワー",
+    "meaning": "sức mạnh",
+    "example": "パワーのあるエンジン。",
+    "exampleVi": "Động cơ mạnh mẽ."
+   },
+   {
+    "id": "N1-v641",
+    "word": "バイタリティー",
+    "reading": "バイタリティー",
+    "meaning": "sức sống",
+    "example": "彼女はバイタリティーにあふれている。",
+    "exampleVi": "Cô ấy tràn đầy sức sống."
+   },
+   {
+    "id": "N1-v642",
+    "word": "スタミナ",
+    "reading": "スタミナ",
+    "meaning": "sức bền",
+    "example": "スタミナをつけるために走る。",
+    "exampleVi": "Chạy để tăng sức bền."
+   },
+   {
+    "id": "N1-v643",
+    "word": "ピーク",
+    "reading": "ピーク",
+    "meaning": "đỉnh điểm",
+    "example": "帰省ラッシュがピークを迎えた。",
+    "exampleVi": "Cao điểm về quê lên đến đỉnh."
+   },
+   {
+    "id": "N1-v644",
+    "word": "クライマックス",
+    "reading": "クライマックス",
+    "meaning": "cao trào",
+    "example": "物語はクライマックスに入った。",
+    "exampleVi": "Câu chuyện bước vào cao trào."
+   },
+   {
+    "id": "N1-v645",
+    "word": "インパクト",
+    "reading": "インパクト",
+    "meaning": "ấn tượng mạnh",
+    "example": "インパクトのある広告。",
+    "exampleVi": "Quảng cáo gây ấn tượng mạnh."
+   },
+   {
+    "id": "N1-v646",
+    "word": "コントラスト",
+    "reading": "コントラスト",
+    "meaning": "tương phản",
+    "example": "色のコントラストが美しい。",
+    "exampleVi": "Màu sắc tương phản đẹp."
+   },
+   {
+    "id": "N1-v647",
+    "word": "トーン",
+    "reading": "トーン",
+    "meaning": "tông (màu, giọng)",
+    "example": "声のトーンを落として話す。",
+    "exampleVi": "Hạ giọng xuống khi nói."
+   },
+   {
+    "id": "N1-v648",
+    "word": "ニュアンス",
+    "reading": "ニュアンス",
+    "meaning": "sắc thái",
+    "example": "微妙なニュアンスが伝わらない。",
+    "exampleVi": "Sắc thái tinh tế không truyền đạt được."
+   },
+   {
+    "id": "N1-v649",
+    "word": "フィーリング",
+    "reading": "フィーリング",
+    "meaning": "cảm giác, cảm nhận",
+    "example": "彼とはフィーリングが合う。",
+    "exampleVi": "Tôi với anh ấy hợp cảm giác."
+   },
+   {
+    "id": "N1-v650",
+    "word": "ギャップ",
+    "reading": "ギャップ",
+    "meaning": "khoảng cách, sự khác biệt",
+    "example": "理想と現実のギャップに悩む。",
+    "exampleVi": "Khổ vì khoảng cách giữa lý tưởng và thực tế."
+   },
+   {
+    "id": "N1-v651",
+    "word": "レッテル",
+    "reading": "レッテル",
+    "meaning": "nhãn mác, cái mác",
+    "example": "怠け者のレッテルを貼られた。",
+    "exampleVi": "Bị gắn mác lười biếng."
+   },
+   {
+    "id": "N1-v652",
+    "word": "フィルター",
+    "reading": "フィルター",
+    "meaning": "bộ lọc",
+    "example": "エアコンのフィルターを掃除する。",
+    "exampleVi": "Vệ sinh bộ lọc điều hòa."
+   },
+   {
+    "id": "N1-v653",
+    "word": "ベース",
+    "reading": "ベース",
+    "meaning": "nền tảng",
+    "example": "経験をベースに考える。",
+    "exampleVi": "Suy nghĩ dựa trên kinh nghiệm."
+   },
+   {
+    "id": "N1-v654",
+    "word": "インフラ",
+    "reading": "インフラ",
+    "meaning": "cơ sở hạ tầng",
+    "example": "インフラの整備が遅れている。",
+    "exampleVi": "Xây dựng hạ tầng còn chậm."
+   },
+   {
+    "id": "N1-v655",
+    "word": "ネットワーク",
+    "reading": "ネットワーク",
+    "meaning": "mạng lưới",
+    "example": "全国にネットワークを広げる。",
+    "exampleVi": "Mở rộng mạng lưới toàn quốc."
+   },
+   {
+    "id": "N1-v656",
+    "word": "テクノロジー",
+    "reading": "テクノロジー",
+    "meaning": "công nghệ",
+    "example": "最新のテクノロジーを導入する。",
+    "exampleVi": "Áp dụng công nghệ mới nhất."
+   },
+   {
+    "id": "N1-v657",
+    "word": "テクニック",
+    "reading": "テクニック",
+    "meaning": "kỹ thuật",
+    "example": "プロのテクニックを学ぶ。",
+    "exampleVi": "Học kỹ thuật của dân chuyên."
+   },
+   {
+    "id": "N1-v658",
+    "word": "メカニズム",
+    "reading": "メカニズム",
+    "meaning": "cơ chế",
+    "example": "地震のメカニズムを研究する。",
+    "exampleVi": "Nghiên cứu cơ chế động đất."
+   },
+   {
+    "id": "N1-v659",
+    "word": "プロセス",
+    "reading": "プロセス",
+    "meaning": "quy trình",
+    "example": "決定のプロセスを公開する。",
+    "exampleVi": "Công khai quy trình ra quyết định."
+   },
+   {
+    "id": "N1-v660",
+    "word": "フィードバック",
+    "reading": "フィードバック",
+    "meaning": "phản hồi",
+    "example": "お客様のフィードバックを生かす。",
+    "exampleVi": "Tận dụng phản hồi của khách."
+   },
+   {
+    "id": "N1-v661",
+    "word": "コンセプト",
+    "reading": "コンセプト",
+    "meaning": "ý tưởng chủ đạo",
+    "example": "店のコンセプトを決める。",
+    "exampleVi": "Quyết định ý tưởng chủ đạo cho quán."
+   },
+   {
+    "id": "N1-v662",
+    "word": "ポリシー",
+    "reading": "ポリシー",
+    "meaning": "chính sách, nguyên tắc",
+    "example": "無理をしないのが私のポリシーだ。",
+    "exampleVi": "Không quá sức là nguyên tắc của tôi."
+   },
+   {
+    "id": "N1-v663",
+    "word": "アピール",
+    "reading": "アピール",
+    "meaning": "thu hút, thể hiện",
+    "example": "面接で自分の長所をアピールした。",
+    "exampleVi": "Thể hiện ưu điểm bản thân khi phỏng vấn."
+   },
+   {
+    "id": "N1-v664",
+    "word": "アクセス",
+    "reading": "アクセス",
+    "meaning": "truy cập; giao thông đi lại",
+    "example": "駅からのアクセスがいい。",
+    "exampleVi": "Đi lại từ ga thuận tiện."
+   },
+   {
+    "id": "N1-v665",
+    "word": "シフト",
+    "reading": "シフト",
+    "meaning": "chuyển dịch; ca làm",
+    "example": "来週のシフトを確認する。",
+    "exampleVi": "Kiểm tra ca làm tuần sau."
+   },
+   {
+    "id": "N1-v666",
+    "word": "チェンジ",
+    "reading": "チェンジ",
+    "meaning": "thay đổi",
+    "example": "イメージチェンジした。",
+    "exampleVi": "Đã thay đổi hình ảnh."
+   },
+   {
+    "id": "N1-v667",
+    "word": "フォーム",
+    "reading": "フォーム",
+    "meaning": "tư thế, dáng (thể thao); mẫu đơn",
+    "example": "投球フォームを直す。",
+    "exampleVi": "Sửa tư thế ném bóng."
+   },
+   {
+    "id": "N1-v668",
+    "word": "ポーズ",
+    "reading": "ポーズ",
+    "meaning": "tư thế tạo dáng",
+    "example": "カメラに向かってポーズをとる。",
+    "exampleVi": "Tạo dáng trước máy ảnh."
+   },
+   {
+    "id": "N1-v669",
+    "word": "タイミング",
+    "reading": "タイミング",
+    "meaning": "thời điểm",
+    "example": "話すタイミングを逃した。",
+    "exampleVi": "Lỡ mất thời điểm để nói."
+   },
+   {
+    "id": "N1-v670",
+    "word": "ラスト",
+    "reading": "ラスト",
+    "meaning": "cuối cùng",
+    "example": "ラストシーンで泣いた。",
+    "exampleVi": "Khóc ở cảnh cuối."
+   },
+   {
+    "id": "N1-v671",
+    "word": "スムーズな",
+    "reading": "スムーズな",
+    "meaning": "trôi chảy",
+    "example": "手続きがスムーズに進んだ。",
+    "exampleVi": "Thủ tục diễn ra trôi chảy."
+   },
+   {
+    "id": "N1-v672",
+    "word": "サイクル",
+    "reading": "サイクル",
+    "meaning": "chu kỳ",
+    "example": "生活のサイクルが乱れた。",
+    "exampleVi": "Nhịp sinh hoạt bị đảo lộn."
+   },
+   {
+    "id": "N1-v673",
+    "word": "ジェンダー",
+    "reading": "ジェンダー",
+    "meaning": "giới (xã hội)",
+    "example": "ジェンダー平等を目指す。",
+    "exampleVi": "Hướng tới bình đẳng giới."
+   },
+   {
+    "id": "N1-v674",
+    "word": "軽率な",
+    "reading": "けいそつな",
+    "meaning": "khinh suất",
+    "example": "軽率な発言で人を傷つけた。",
+    "exampleVi": "Phát ngôn khinh suất làm tổn thương người khác."
+   },
+   {
+    "id": "N1-v675",
+    "word": "怠慢な",
+    "reading": "たいまんな",
+    "meaning": "lơ là, chểnh mảng",
+    "example": "職務怠慢で処分された。",
+    "exampleVi": "Bị kỷ luật vì chểnh mảng nhiệm vụ."
+   },
+   {
+    "id": "N1-v676",
+    "word": "いい加減な",
+    "reading": "いいかげんな",
+    "meaning": "tùy tiện, cẩu thả",
+    "example": "いい加減な仕事をするな。",
+    "exampleVi": "Đừng làm việc cẩu thả."
+   },
+   {
+    "id": "N1-v677",
+    "word": "投げやりな",
+    "reading": "なげやりな",
+    "meaning": "buông xuôi, bỏ mặc",
+    "example": "投げやりな態度はよくない。",
+    "exampleVi": "Thái độ buông xuôi không tốt."
+   },
+   {
+    "id": "N1-v678",
+    "word": "素っ気ない",
+    "reading": "そっけない",
+    "meaning": "lạnh nhạt, cộc lốc",
+    "example": "素っ気ない返事をされた。",
+    "exampleVi": "Bị trả lời cộc lốc."
+   },
+   {
+    "id": "N1-v679",
+    "word": "冷ややかな",
+    "reading": "ひややかな",
+    "meaning": "lạnh lùng",
+    "example": "冷ややかな目で見られた。",
+    "exampleVi": "Bị nhìn bằng ánh mắt lạnh lùng."
+   },
+   {
+    "id": "N1-v680",
+    "word": "なれなれしい",
+    "reading": "なれなれしい",
+    "meaning": "suồng sã",
+    "example": "初対面なのになれなれしい。",
+    "exampleVi": "Mới gặp lần đầu mà đã suồng sã."
+   },
+   {
+    "id": "N1-v681",
+    "word": "あっけない",
+    "reading": "あっけない",
+    "meaning": "chóng vánh, hụt hẫng",
+    "example": "試合はあっけなく終わった。",
+    "exampleVi": "Trận đấu kết thúc chóng vánh."
+   },
+   {
+    "id": "N1-v682",
+    "word": "たくましい",
+    "reading": "たくましい",
+    "meaning": "vạm vỡ; mạnh mẽ",
+    "example": "たくましく生きる。",
+    "exampleVi": "Sống mạnh mẽ."
+   },
+   {
+    "id": "N1-v683",
+    "word": "健やかな",
+    "reading": "すこやかな",
+    "meaning": "khỏe mạnh",
+    "example": "子どもの健やかな成長を願う。",
+    "exampleVi": "Cầu mong con lớn lên khỏe mạnh."
+   },
+   {
+    "id": "N1-v684",
+    "word": "無邪気な",
+    "reading": "むじゃきな",
+    "meaning": "ngây thơ",
+    "example": "無邪気な笑顔。",
+    "exampleVi": "Nụ cười ngây thơ."
+   },
+   {
+    "id": "N1-v685",
+    "word": "無造作な",
+    "reading": "むぞうさな",
+    "meaning": "tùy ý, không cầu kỳ",
+    "example": "髪を無造作に束ねる。",
+    "exampleVi": "Buộc tóc tùy ý."
+   },
+   {
+    "id": "N1-v686",
+    "word": "優雅な",
+    "reading": "ゆうがな",
+    "meaning": "tao nhã",
+    "example": "優雅に紅茶を飲む。",
+    "exampleVi": "Uống trà một cách tao nhã."
+   },
+   {
+    "id": "N1-v687",
+    "word": "見事な",
+    "reading": "みごとな",
+    "meaning": "tuyệt vời, ngoạn mục",
+    "example": "見事な演技だった。",
+    "exampleVi": "Màn diễn tuyệt vời."
+   },
+   {
+    "id": "N1-v688",
+    "word": "申し分ない",
+    "reading": "もうしぶんない",
+    "meaning": "không chê vào đâu được",
+    "example": "条件は申し分ない。",
+    "exampleVi": "Điều kiện không chê vào đâu được."
+   },
+   {
+    "id": "N1-v689",
+    "word": "模範的な",
+    "reading": "もはんてきな",
+    "meaning": "mẫu mực",
+    "example": "模範的な学生。",
+    "exampleVi": "Sinh viên mẫu mực."
+   },
+   {
+    "id": "N1-v690",
+    "word": "まめな",
+    "reading": "まめな",
+    "meaning": "chăm chỉ, chu đáo",
+    "example": "彼はまめに連絡をくれる。",
+    "exampleVi": "Anh ấy chu đáo liên lạc thường xuyên."
+   },
+   {
+    "id": "N1-v691",
+    "word": "円滑な",
+    "reading": "えんかつな",
+    "meaning": "trơn tru, suôn sẻ",
+    "example": "会議を円滑に進める。",
+    "exampleVi": "Tiến hành cuộc họp suôn sẻ."
+   },
+   {
+    "id": "N1-v692",
+    "word": "迅速な",
+    "reading": "じんそくな",
+    "meaning": "nhanh chóng",
+    "example": "迅速な対応に感謝する。",
+    "exampleVi": "Cảm ơn sự xử lý nhanh chóng."
+   },
+   {
+    "id": "N1-v693",
+    "word": "速やかな",
+    "reading": "すみやかな",
+    "meaning": "mau lẹ",
+    "example": "速やかに避難してください。",
+    "exampleVi": "Hãy sơ tán nhanh chóng."
+   },
+   {
+    "id": "N1-v694",
+    "word": "素早い",
+    "reading": "すばやい",
+    "meaning": "nhanh nhẹn",
+    "example": "素早い動きでボールを取った。",
+    "exampleVi": "Bắt bóng bằng động tác nhanh nhẹn."
+   },
+   {
+    "id": "N1-v695",
+    "word": "敏捷な",
+    "reading": "びんしょうな",
+    "meaning": "nhanh nhẹn, lanh lẹ",
+    "example": "猿は敏捷な動物だ。",
+    "exampleVi": "Khỉ là loài nhanh nhẹn."
+   },
+   {
+    "id": "N1-v696",
+    "word": "詳細な",
+    "reading": "しょうさいな",
+    "meaning": "chi tiết",
+    "example": "詳細な説明を求める。",
+    "exampleVi": "Yêu cầu giải thích chi tiết."
+   },
+   {
+    "id": "N1-v697",
+    "word": "緻密な",
+    "reading": "ちみつな",
+    "meaning": "tỉ mỉ, chặt chẽ",
+    "example": "緻密な計画を立てる。",
+    "exampleVi": "Lập kế hoạch tỉ mỉ."
+   },
+   {
+    "id": "N1-v698",
+    "word": "まれな",
+    "reading": "まれな",
+    "meaning": "hiếm",
+    "example": "こんな例はまれだ。",
+    "exampleVi": "Trường hợp này hiếm gặp."
+   },
+   {
+    "id": "N1-v699",
+    "word": "ひそかな",
+    "reading": "ひそかな",
+    "meaning": "thầm kín, bí mật",
+    "example": "ひそかに彼女を思っている。",
+    "exampleVi": "Thầm thương cô ấy."
+   },
+   {
+    "id": "N1-v700",
+    "word": "細やかな",
+    "reading": "こまやかな",
+    "meaning": "tỉ mỉ, ân cần",
+    "example": "細やかな気配りに感動した。",
+    "exampleVi": "Cảm động trước sự quan tâm chu đáo."
+   },
+   {
+    "id": "N1-v701",
+    "word": "些細な",
+    "reading": "ささいな",
+    "meaning": "vụn vặt",
+    "example": "些細なことでけんかした。",
+    "exampleVi": "Cãi nhau vì chuyện vặt."
+   },
+   {
+    "id": "N1-v702",
+    "word": "切実な",
+    "reading": "せつじつな",
+    "meaning": "thiết tha, bức thiết",
+    "example": "住民の切実な願い。",
+    "exampleVi": "Mong mỏi tha thiết của cư dân."
+   },
+   {
+    "id": "N1-v703",
+    "word": "痛切な",
+    "reading": "つうせつな",
+    "meaning": "thấm thía",
+    "example": "力不足を痛切に感じた。",
+    "exampleVi": "Thấm thía sự non kém của mình."
+   },
+   {
+    "id": "N1-v704",
+    "word": "切ない",
+    "reading": "せつない",
+    "meaning": "day dứt, buồn thương",
+    "example": "切ない恋の歌。",
+    "exampleVi": "Bài hát về mối tình day dứt."
+   },
+   {
+    "id": "N1-v705",
+    "word": "うっとうしい",
+    "reading": "うっとうしい",
+    "meaning": "khó chịu, ủ dột",
+    "example": "梅雨はうっとうしい。",
+    "exampleVi": "Mùa mưa thật khó chịu."
+   },
+   {
+    "id": "N1-v706",
+    "word": "煩わしい",
+    "reading": "わずらわしい",
+    "meaning": "phiền phức",
+    "example": "煩わしい手続きが多い。",
+    "exampleVi": "Nhiều thủ tục phiền phức."
+   },
+   {
+    "id": "N1-v707",
+    "word": "厄介な",
+    "reading": "やっかいな",
+    "meaning": "rắc rối",
+    "example": "厄介な問題に巻き込まれた。",
+    "exampleVi": "Bị cuốn vào vấn đề rắc rối."
+   },
+   {
+    "id": "N1-v708",
+    "word": "たやすい",
+    "reading": "たやすい",
+    "meaning": "dễ dàng",
+    "example": "口で言うのはたやすい。",
+    "exampleVi": "Nói thì dễ."
+   },
+   {
+    "id": "N1-v709",
+    "word": "思わしい",
+    "reading": "おもわしい",
+    "meaning": "như mong muốn (thường dùng phủ định)",
+    "example": "結果は思わしくなかった。",
+    "exampleVi": "Kết quả không như mong đợi."
+   },
+   {
+    "id": "N1-v710",
+    "word": "淡い",
+    "reading": "あわい",
+    "meaning": "nhạt; mong manh",
+    "example": "淡い色のシャツ。",
+    "exampleVi": "Áo sơ mi màu nhạt."
+   },
+   {
+    "id": "N1-v711",
+    "word": "淡白な",
+    "reading": "たんぱくな",
+    "meaning": "thanh đạm; không màng",
+    "example": "淡白な味の魚。",
+    "exampleVi": "Cá có vị thanh đạm."
+   },
+   {
+    "id": "N1-v712",
+    "word": "はかない",
+    "reading": "はかない",
+    "meaning": "phù du, mong manh",
+    "example": "はかない夢だった。",
+    "exampleVi": "Đó là giấc mộng phù du."
+   },
+   {
+    "id": "N1-v713",
+    "word": "なだらかな",
+    "reading": "なだらかな",
+    "meaning": "thoai thoải",
+    "example": "なだらかな坂道を上る。",
+    "exampleVi": "Leo con dốc thoai thoải."
+   },
+   {
+    "id": "N1-v714",
+    "word": "緩やかな",
+    "reading": "ゆるやかな",
+    "meaning": "chậm rãi, thoai thoải",
+    "example": "景気は緩やかに回復している。",
+    "exampleVi": "Kinh tế phục hồi chậm rãi."
+   },
+   {
+    "id": "N1-v715",
+    "word": "のどかな",
+    "reading": "のどかな",
+    "meaning": "thanh bình",
+    "example": "のどかな田舎の風景。",
+    "exampleVi": "Phong cảnh quê thanh bình."
+   },
+   {
+    "id": "N1-v716",
+    "word": "和やかな",
+    "reading": "なごやかな",
+    "meaning": "hòa nhã, ấm cúng",
+    "example": "会は和やかな雰囲気で進んだ。",
+    "exampleVi": "Buổi họp diễn ra trong không khí ấm cúng."
+   },
+   {
+    "id": "N1-v717",
+    "word": "第一",
+    "reading": "だいいち",
+    "meaning": "trước hết; hàng đầu",
+    "example": "安全第一で作業する。",
+    "exampleVi": "Làm việc với an toàn là trên hết."
+   },
+   {
+    "id": "N1-v718",
+    "word": "かけがえのない",
+    "reading": "かけがえのない",
+    "meaning": "không gì thay thế được",
+    "example": "かけがえのない友人。",
+    "exampleVi": "Người bạn không thể thay thế."
+   },
+   {
+    "id": "N1-v719",
+    "word": "格別な",
+    "reading": "かくべつな",
+    "meaning": "đặc biệt",
+    "example": "仕事の後のビールは格別だ。",
+    "exampleVi": "Bia sau giờ làm ngon đặc biệt."
+   },
+   {
+    "id": "N1-v720",
+    "word": "画期的な",
+    "reading": "かっきてきな",
+    "meaning": "mang tính bước ngoặt",
+    "example": "画期的な発明だ。",
+    "exampleVi": "Phát minh mang tính bước ngoặt."
+   },
+   {
+    "id": "N1-v721",
+    "word": "重宝な",
+    "reading": "ちょうほうな",
+    "meaning": "tiện dụng, quý",
+    "example": "この鍋はとても重宝だ。",
+    "exampleVi": "Cái nồi này rất tiện dụng."
+   },
+   {
+    "id": "N1-v722",
+    "word": "無難な",
+    "reading": "ぶなんな",
+    "meaning": "an toàn, không sai sót",
+    "example": "無難な選択をした。",
+    "exampleVi": "Đã chọn phương án an toàn."
+   },
+   {
+    "id": "N1-v723",
+    "word": "紛らわしい",
+    "reading": "まぎらわしい",
+    "meaning": "dễ nhầm lẫn",
+    "example": "紛らわしい名前だ。",
+    "exampleVi": "Cái tên dễ gây nhầm lẫn."
+   },
+   {
+    "id": "N1-v724",
+    "word": "生ぬるい",
+    "reading": "なまぬるい",
+    "meaning": "âm ấm; nửa vời",
+    "example": "生ぬるい対策では効果がない。",
+    "exampleVi": "Biện pháp nửa vời thì không hiệu quả."
+   },
+   {
+    "id": "N1-v725",
+    "word": "したたかな",
+    "reading": "したたかな",
+    "meaning": "lì lợm, khôn lỏi",
+    "example": "したたかな交渉相手。",
+    "exampleVi": "Đối tác đàm phán khôn lỏi."
+   },
+   {
+    "id": "N1-v726",
+    "word": "もろい",
+    "reading": "もろい",
+    "meaning": "giòn, dễ vỡ; yếu lòng",
+    "example": "年を取って涙もろくなった。",
+    "exampleVi": "Có tuổi nên dễ rơi nước mắt."
+   },
+   {
+    "id": "N1-v727",
+    "word": "ややこしい",
+    "reading": "ややこしい",
+    "meaning": "rắc rối, phức tạp",
+    "example": "ややこしい話はやめよう。",
+    "exampleVi": "Thôi chuyện rắc rối đi."
+   },
+   {
+    "id": "N1-v728",
+    "word": "まちまちな",
+    "reading": "まちまちな",
+    "meaning": "khác nhau, mỗi người một kiểu",
+    "example": "意見がまちまちだ。",
+    "exampleVi": "Mỗi người một ý."
+   },
+   {
+    "id": "N1-v729",
+    "word": "生々しい",
+    "reading": "なまなましい",
+    "meaning": "sống động, trần trụi",
+    "example": "生々しい戦争の記録。",
+    "exampleVi": "Ghi chép sống động về chiến tranh."
+   },
+   {
+    "id": "N1-v730",
+    "word": "露骨な",
+    "reading": "ろこつな",
+    "meaning": "lộ liễu",
+    "example": "露骨にいやな顔をした。",
+    "exampleVi": "Lộ rõ vẻ khó chịu."
+   },
+   {
+    "id": "N1-v731",
+    "word": "重厚な",
+    "reading": "じゅうこうな",
+    "meaning": "trang nghiêm, bề thế",
+    "example": "重厚な建物。",
+    "exampleVi": "Tòa nhà bề thế."
+   },
+   {
+    "id": "N1-v732",
+    "word": "厳かな",
+    "reading": "おごそかな",
+    "meaning": "trang nghiêm",
+    "example": "式は厳かに行われた。",
+    "exampleVi": "Buổi lễ diễn ra trang nghiêm."
+   },
+   {
+    "id": "N1-v733",
+    "word": "希薄な",
+    "reading": "きはくな",
+    "meaning": "loãng; mờ nhạt",
+    "example": "近所づきあいが希薄になった。",
+    "exampleVi": "Quan hệ hàng xóm trở nên nhạt nhòa."
+   },
+   {
+    "id": "N1-v734",
+    "word": "旺盛な",
+    "reading": "おうせいな",
+    "meaning": "dồi dào, mạnh mẽ",
+    "example": "好奇心が旺盛な子ども。",
+    "exampleVi": "Đứa trẻ có tính tò mò mạnh."
+   },
+   {
+    "id": "N1-v735",
+    "word": "圧倒的な",
+    "reading": "あっとうてきな",
+    "meaning": "áp đảo",
+    "example": "圧倒的な強さで勝った。",
+    "exampleVi": "Thắng với sức mạnh áp đảo."
+   },
+   {
+    "id": "N1-v736",
+    "word": "生理的な",
+    "reading": "せいりてきな",
+    "meaning": "sinh lý",
+    "example": "生理的に受け付けない。",
+    "exampleVi": "Về mặt bản năng không chịu nổi."
+   },
+   {
+    "id": "N1-v737",
+    "word": "致命的な",
+    "reading": "ちめいてきな",
+    "meaning": "chí mạng",
+    "example": "致命的なミスを犯した。",
+    "exampleVi": "Mắc lỗi chí mạng."
+   },
+   {
+    "id": "N1-v738",
+    "word": "著しい",
+    "reading": "いちじるしい",
+    "meaning": "đáng kể, rõ rệt",
+    "example": "著しい進歩が見られる。",
+    "exampleVi": "Thấy tiến bộ rõ rệt."
+   },
+   {
+    "id": "N1-v739",
+    "word": "顕著な",
+    "reading": "けんちょな",
+    "meaning": "nổi bật, rõ rệt",
+    "example": "効果が顕著に表れた。",
+    "exampleVi": "Hiệu quả thể hiện rõ rệt."
+   },
+   {
+    "id": "N1-v740",
+    "word": "莫大な",
+    "reading": "ばくだいな",
+    "meaning": "khổng lồ",
+    "example": "莫大な費用がかかる。",
+    "exampleVi": "Tốn chi phí khổng lồ."
+   },
+   {
+    "id": "N1-v741",
+    "word": "おびただしい",
+    "reading": "おびただしい",
+    "meaning": "vô số, cực kỳ nhiều",
+    "example": "おびただしい数の鳥。",
+    "exampleVi": "Vô số chim."
+   },
+   {
+    "id": "N1-v742",
+    "word": "堪能な",
+    "reading": "たんのうな",
+    "meaning": "thông thạo",
+    "example": "彼は英語に堪能だ。",
+    "exampleVi": "Anh ấy thông thạo tiếng Anh."
+   },
+   {
+    "id": "N1-v743",
+    "word": "主催",
+    "reading": "しゅさい",
+    "meaning": "tổ chức, chủ trì",
+    "example": "市が主催するマラソン大会。",
+    "exampleVi": "Giải marathon do thành phố tổ chức."
+   },
+   {
+    "id": "N1-v744",
+    "word": "企画",
+    "reading": "きかく",
+    "meaning": "lên kế hoạch, dự án",
+    "example": "新商品を企画する。",
+    "exampleVi": "Lên kế hoạch sản phẩm mới."
+   },
+   {
+    "id": "N1-v745",
+    "word": "趣旨",
+    "reading": "しゅし",
+    "meaning": "mục đích, ý chính",
+    "example": "会の趣旨を説明する。",
+    "exampleVi": "Giải thích mục đích của buổi họp."
+   },
+   {
+    "id": "N1-v746",
+    "word": "要領",
+    "reading": "ようりょう",
+    "meaning": "cách làm hiệu quả; ý chính",
+    "example": "彼は要領がいい。",
+    "exampleVi": "Anh ấy làm việc rất khéo léo."
+   },
+   {
+    "id": "N1-v747",
+    "word": "便宜",
+    "reading": "べんぎ",
+    "meaning": "sự tiện lợi, ưu đãi",
+    "example": "便宜を図ってもらった。",
+    "exampleVi": "Được tạo điều kiện thuận lợi."
+   },
+   {
+    "id": "N1-v748",
+    "word": "駆使",
+    "reading": "くし",
+    "meaning": "sử dụng thành thạo",
+    "example": "三か国語を駆使して働く。",
+    "exampleVi": "Làm việc thông thạo ba thứ tiếng."
+   },
+   {
+    "id": "N1-v749",
+    "word": "実践",
+    "reading": "じっせん",
+    "meaning": "thực hành",
+    "example": "学んだことを実践する。",
+    "exampleVi": "Thực hành điều đã học."
+   },
+   {
+    "id": "N1-v750",
+    "word": "措置",
+    "reading": "そち",
+    "meaning": "biện pháp",
+    "example": "必要な措置をとる。",
+    "exampleVi": "Áp dụng biện pháp cần thiết."
+   },
+   {
+    "id": "N1-v751",
+    "word": "是正",
+    "reading": "ぜせい",
+    "meaning": "sửa chữa (cho đúng)",
+    "example": "格差を是正する。",
+    "exampleVi": "Điều chỉnh chênh lệch."
+   },
+   {
+    "id": "N1-v752",
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaning": "đúng sai",
+    "example": "制度の是非を問う。",
+    "exampleVi": "Đặt câu hỏi về đúng sai của chế độ."
+   },
+   {
+    "id": "N1-v753",
+    "word": "模索",
+    "reading": "もさく",
+    "meaning": "mò mẫm tìm kiếm",
+    "example": "解決策を模索している。",
+    "exampleVi": "Đang tìm tòi giải pháp."
+   },
+   {
+    "id": "N1-v754",
+    "word": "折衷",
+    "reading": "せっちゅう",
+    "meaning": "dung hòa",
+    "example": "和洋折衷の建物。",
+    "exampleVi": "Tòa nhà kết hợp Nhật – Tây."
+   },
+   {
+    "id": "N1-v755",
+    "word": "許容",
+    "reading": "きょよう",
+    "meaning": "cho phép, chấp nhận",
+    "example": "許容範囲を超えている。",
+    "exampleVi": "Vượt quá phạm vi cho phép."
+   },
+   {
+    "id": "N1-v756",
+    "word": "緩和",
+    "reading": "かんわ",
+    "meaning": "nới lỏng, giảm nhẹ",
+    "example": "規制が緩和された。",
+    "exampleVi": "Quy chế được nới lỏng."
+   },
+   {
+    "id": "N1-v757",
+    "word": "解除",
+    "reading": "かいじょ",
+    "meaning": "gỡ bỏ, hủy",
+    "example": "警報が解除された。",
+    "exampleVi": "Cảnh báo được gỡ bỏ."
+   },
+   {
+    "id": "N1-v758",
+    "word": "自粛",
+    "reading": "じしゅく",
+    "meaning": "tự kiềm chế",
+    "example": "外出を自粛する。",
+    "exampleVi": "Tự hạn chế ra ngoài."
+   },
+   {
+    "id": "N1-v759",
+    "word": "監視",
+    "reading": "かんし",
+    "meaning": "giám sát",
+    "example": "カメラで監視している。",
+    "exampleVi": "Giám sát bằng camera."
+   },
+   {
+    "id": "N1-v760",
+    "word": "禁物",
+    "reading": "きんもつ",
+    "meaning": "điều cấm kỵ",
+    "example": "油断は禁物だ。",
+    "exampleVi": "Lơ là là điều tối kỵ."
+   },
+   {
+    "id": "N1-v761",
+    "word": "疑惑",
+    "reading": "ぎわく",
+    "meaning": "nghi vấn",
+    "example": "政治家の疑惑が報じられた。",
+    "exampleVi": "Nghi vấn về chính trị gia được đưa tin."
+   },
+   {
+    "id": "N1-v762",
+    "word": "見解",
+    "reading": "けんかい",
+    "meaning": "quan điểm",
+    "example": "専門家の見解を聞く。",
+    "exampleVi": "Nghe quan điểm chuyên gia."
+   },
+   {
+    "id": "N1-v763",
+    "word": "認識",
+    "reading": "にんしき",
+    "meaning": "nhận thức",
+    "example": "問題の深刻さを認識する。",
+    "exampleVi": "Nhận thức mức độ nghiêm trọng của vấn đề."
+   },
+   {
+    "id": "N1-v764",
+    "word": "概念",
+    "reading": "がいねん",
+    "meaning": "khái niệm",
+    "example": "新しい概念を説明する。",
+    "exampleVi": "Giải thích khái niệm mới."
+   },
+   {
+    "id": "N1-v765",
+    "word": "架空",
+    "reading": "かくう",
+    "meaning": "hư cấu, không có thật",
+    "example": "架空の人物。",
+    "exampleVi": "Nhân vật hư cấu."
+   },
+   {
+    "id": "N1-v766",
+    "word": "神秘",
+    "reading": "しんぴ",
+    "meaning": "thần bí",
+    "example": "宇宙の神秘。",
+    "exampleVi": "Bí ẩn vũ trụ."
+   },
+   {
+    "id": "N1-v767",
+    "word": "驚異",
+    "reading": "きょうい",
+    "meaning": "kỳ diệu, đáng kinh ngạc",
+    "example": "自然の驚異。",
+    "exampleVi": "Sự kỳ diệu của thiên nhiên."
+   },
+   {
+    "id": "N1-v768",
+    "word": "兆し",
+    "reading": "きざし",
+    "meaning": "dấu hiệu",
+    "example": "景気回復の兆しが見える。",
+    "exampleVi": "Thấy dấu hiệu phục hồi kinh tế."
+   },
+   {
+    "id": "N1-v769",
+    "word": "成り行き",
+    "reading": "なりゆき",
+    "meaning": "diễn biến",
+    "example": "成り行きに任せる。",
+    "exampleVi": "Để mặc diễn biến."
+   },
+   {
+    "id": "N1-v770",
+    "word": "道のり",
+    "reading": "みちのり",
+    "meaning": "chặng đường",
+    "example": "合格までの道のりは長い。",
+    "exampleVi": "Chặng đường đến khi đỗ còn dài."
+   },
+   {
+    "id": "N1-v771",
+    "word": "行く手",
+    "reading": "ゆくて",
+    "meaning": "đường phía trước",
+    "example": "行く手を阻まれた。",
+    "exampleVi": "Bị chặn đường phía trước."
+   },
+   {
+    "id": "N1-v772",
+    "word": "果て",
+    "reading": "はて",
+    "meaning": "tận cùng",
+    "example": "世界の果てまで行きたい。",
+    "exampleVi": "Muốn đi đến tận cùng thế giới."
+   },
+   {
+    "id": "N1-v773",
+    "word": "目安",
+    "reading": "めやす",
+    "meaning": "tiêu chuẩn, mốc ước lượng",
+    "example": "一日二時間を目安に勉強する。",
+    "exampleVi": "Học khoảng hai tiếng mỗi ngày làm mốc."
+   },
+   {
+    "id": "N1-v774",
+    "word": "めど",
+    "reading": "めど",
+    "meaning": "triển vọng, mục tiêu",
+    "example": "完成のめどが立った。",
+    "exampleVi": "Đã thấy triển vọng hoàn thành."
+   },
+   {
+    "id": "N1-v775",
+    "word": "声明",
+    "reading": "せいめい",
+    "meaning": "tuyên bố",
+    "example": "政府が声明を発表した。",
+    "exampleVi": "Chính phủ ra tuyên bố."
+   },
+   {
+    "id": "N1-v776",
+    "word": "統率",
+    "reading": "とうそつ",
+    "meaning": "chỉ huy, lãnh đạo",
+    "example": "チームを統率する力。",
+    "exampleVi": "Năng lực dẫn dắt đội."
+   },
+   {
+    "id": "N1-v777",
+    "word": "勢力",
+    "reading": "せいりょく",
+    "meaning": "thế lực",
+    "example": "台風の勢力が弱まった。",
+    "exampleVi": "Sức mạnh cơn bão yếu đi."
+   },
+   {
+    "id": "N1-v778",
+    "word": "台頭",
+    "reading": "たいとう",
+    "meaning": "trỗi dậy",
+    "example": "新興国の台頭。",
+    "exampleVi": "Sự trỗi dậy của các nước mới nổi."
+   },
+   {
+    "id": "N1-v779",
+    "word": "形勢",
+    "reading": "けいせい",
+    "meaning": "tình thế",
+    "example": "形勢が逆転した。",
+    "exampleVi": "Tình thế đã đảo ngược."
+   },
+   {
+    "id": "N1-v780",
+    "word": "突破",
+    "reading": "とっぱ",
+    "meaning": "vượt qua, phá vỡ",
+    "example": "一次試験を突破した。",
+    "exampleVi": "Vượt qua vòng thi thứ nhất."
+   },
+   {
+    "id": "N1-v781",
+    "word": "開拓",
+    "reading": "かいたく",
+    "meaning": "khai phá",
+    "example": "新しい市場を開拓する。",
+    "exampleVi": "Khai phá thị trường mới."
+   },
+   {
+    "id": "N1-v782",
+    "word": "拡散",
+    "reading": "かくさん",
+    "meaning": "lan truyền",
+    "example": "情報がSNSで拡散した。",
+    "exampleVi": "Thông tin lan truyền trên mạng xã hội."
+   },
+   {
+    "id": "N1-v783",
+    "word": "膨張",
+    "reading": "ぼうちょう",
+    "meaning": "phình to, bành trướng",
+    "example": "予算が膨張している。",
+    "exampleVi": "Ngân sách đang phình to."
+   },
+   {
+    "id": "N1-v784",
+    "word": "無数",
+    "reading": "むすう",
+    "meaning": "vô số",
+    "example": "空に無数の星が輝いている。",
+    "exampleVi": "Vô số ngôi sao lấp lánh trên trời."
+   },
+   {
+    "id": "N1-v785",
+    "word": "阻害",
+    "reading": "そがい",
+    "meaning": "cản trở",
+    "example": "成長を阻害する要因。",
+    "exampleVi": "Yếu tố cản trở tăng trưởng."
+   },
+   {
+    "id": "N1-v786",
+    "word": "擁護",
+    "reading": "ようご",
+    "meaning": "bảo vệ, bênh vực",
+    "example": "人権を擁護する。",
+    "exampleVi": "Bảo vệ nhân quyền."
+   },
+   {
+    "id": "N1-v787",
+    "word": "保障",
+    "reading": "ほしょう",
+    "meaning": "bảo đảm (quyền, an ninh)",
+    "example": "安全を保障する。",
+    "exampleVi": "Bảo đảm an toàn."
+   },
+   {
+    "id": "N1-v788",
+    "word": "補償",
+    "reading": "ほしょう",
+    "meaning": "bồi thường",
+    "example": "被害者に補償する。",
+    "exampleVi": "Bồi thường cho nạn nhân."
+   },
+   {
+    "id": "N1-v789",
+    "word": "補足",
+    "reading": "ほそく",
+    "meaning": "bổ sung",
+    "example": "説明を補足します。",
+    "exampleVi": "Tôi xin bổ sung giải thích."
+   },
+   {
+    "id": "N1-v790",
+    "word": "補給",
+    "reading": "ほきゅう",
+    "meaning": "tiếp tế, bổ sung",
+    "example": "水分を補給する。",
+    "exampleVi": "Bổ sung nước."
+   },
+   {
+    "id": "N1-v791",
+    "word": "添加",
+    "reading": "てんか",
+    "meaning": "thêm vào (chất phụ gia)",
+    "example": "保存料を添加していない食品。",
+    "exampleVi": "Thực phẩm không thêm chất bảo quản."
+   },
+   {
+    "id": "N1-v792",
+    "word": "成分",
+    "reading": "せいぶん",
+    "meaning": "thành phần",
+    "example": "薬の成分を調べる。",
+    "exampleVi": "Kiểm tra thành phần thuốc."
+   },
+   {
+    "id": "N1-v793",
+    "word": "除外",
+    "reading": "じょがい",
+    "meaning": "loại trừ",
+    "example": "未成年は対象から除外される。",
+    "exampleVi": "Người vị thành niên bị loại khỏi đối tượng."
+   },
+   {
+    "id": "N1-v794",
+    "word": "還元",
+    "reading": "かんげん",
+    "meaning": "hoàn lại",
+    "example": "利益を社会に還元する。",
+    "exampleVi": "Hoàn lại lợi nhuận cho xã hội."
+   },
+   {
+    "id": "N1-v795",
+    "word": "共存",
+    "reading": "きょうぞん",
+    "meaning": "cùng tồn tại",
+    "example": "自然と共存する。",
+    "exampleVi": "Cùng tồn tại với thiên nhiên."
+   },
+   {
+    "id": "N1-v796",
+    "word": "奨励",
+    "reading": "しょうれい",
+    "meaning": "khuyến khích",
+    "example": "国は省エネを奨励している。",
+    "exampleVi": "Nhà nước khuyến khích tiết kiệm năng lượng."
+   },
+   {
+    "id": "N1-v797",
+    "word": "報酬",
+    "reading": "ほうしゅう",
+    "meaning": "thù lao",
+    "example": "仕事の報酬を受け取る。",
+    "exampleVi": "Nhận thù lao công việc."
+   },
+   {
+    "id": "N1-v798",
+    "word": "待望",
+    "reading": "たいぼう",
+    "meaning": "mong đợi",
+    "example": "待望の新作が発売された。",
+    "exampleVi": "Tác phẩm mới được mong đợi đã ra mắt."
+   },
+   {
+    "id": "N1-v799",
+    "word": "節度",
+    "reading": "せつど",
+    "meaning": "chừng mực",
+    "example": "節度を守って飲む。",
+    "exampleVi": "Uống có chừng mực."
+   },
+   {
+    "id": "N1-v800",
+    "word": "義理",
+    "reading": "ぎり",
+    "meaning": "nghĩa vụ, tình nghĩa",
+    "example": "義理を欠く。",
+    "exampleVi": "Thiếu tình nghĩa."
+   },
+   {
+    "id": "N1-v801",
+    "word": "情緒",
+    "reading": "じょうちょ",
+    "meaning": "cảm xúc; phong vị",
+    "example": "情緒あふれる町並み。",
+    "exampleVi": "Phố xá đậm phong vị."
+   },
+   {
+    "id": "N1-v802",
+    "word": "無為",
+    "reading": "むい",
+    "meaning": "vô vi, không làm gì",
+    "example": "無為に時間を過ごす。",
+    "exampleVi": "Để thời gian trôi qua vô ích."
+   },
+   {
+    "id": "N1-v803",
+    "word": "風潮",
+    "reading": "ふうちょう",
+    "meaning": "trào lưu",
+    "example": "最近の風潮に流される。",
+    "exampleVi": "Bị cuốn theo trào lưu gần đây."
+   },
+   {
+    "id": "N1-v804",
+    "word": "実態",
+    "reading": "じったい",
+    "meaning": "thực trạng",
+    "example": "調査で実態が明らかになった。",
+    "exampleVi": "Khảo sát làm rõ thực trạng."
+   },
+   {
+    "id": "N1-v805",
+    "word": "暴露",
+    "reading": "ばくろ",
+    "meaning": "phơi bày",
+    "example": "秘密を暴露する。",
+    "exampleVi": "Phơi bày bí mật."
+   },
+   {
+    "id": "N1-v806",
+    "word": "逃亡",
+    "reading": "とうぼう",
+    "meaning": "bỏ trốn",
+    "example": "犯人は海外に逃亡した。",
+    "exampleVi": "Thủ phạm trốn ra nước ngoài."
+   },
+   {
+    "id": "N1-v807",
+    "word": "逃避",
+    "reading": "とうひ",
+    "meaning": "trốn tránh",
+    "example": "現実から逃避する。",
+    "exampleVi": "Trốn tránh thực tại."
+   },
+   {
+    "id": "N1-v808",
+    "word": "第三者",
+    "reading": "だいさんしゃ",
+    "meaning": "bên thứ ba",
+    "example": "第三者の意見を聞く。",
+    "exampleVi": "Nghe ý kiến của bên thứ ba."
+   },
+   {
+    "id": "N1-v809",
+    "word": "言い分",
+    "reading": "いいぶん",
+    "meaning": "lý lẽ, ý kiến (của mình)",
+    "example": "両者の言い分を聞く。",
+    "exampleVi": "Nghe lý lẽ của cả hai bên."
+   },
+   {
+    "id": "N1-v810",
+    "word": "言いなり",
+    "reading": "いいなり",
+    "meaning": "răm rắp nghe theo",
+    "example": "親の言いなりになる。",
+    "exampleVi": "Răm rắp nghe theo cha mẹ."
+   },
+   {
+    "id": "N1-v811",
+    "word": "模倣",
+    "reading": "もほう",
+    "meaning": "mô phỏng, bắt chước",
+    "example": "他社の製品を模倣する。",
+    "exampleVi": "Bắt chước sản phẩm công ty khác."
+   },
+   {
+    "id": "N1-v812",
+    "word": "着目",
+    "reading": "ちゃくもく",
+    "meaning": "chú ý tới",
+    "example": "細部に着目する。",
+    "exampleVi": "Chú ý đến chi tiết."
+   },
+   {
+    "id": "N1-v813",
+    "word": "趣",
+    "reading": "おもむき",
+    "meaning": "phong vị, nét",
+    "example": "趣のある庭。",
+    "exampleVi": "Khu vườn có nét riêng."
+   },
+   {
+    "id": "N1-v814",
+    "word": "渦",
+    "reading": "うず",
+    "meaning": "xoáy nước",
+    "example": "渦を巻く。",
+    "exampleVi": "Cuộn xoáy."
+   },
+   {
+    "id": "N1-v815",
+    "word": "溝",
+    "reading": "みぞ",
+    "meaning": "rãnh; sự rạn nứt",
+    "example": "二人の間に溝ができた。",
+    "exampleVi": "Giữa hai người nảy sinh rạn nứt."
+   },
+   {
+    "id": "N1-v816",
+    "word": "折",
+    "reading": "おり",
+    "meaning": "dịp",
+    "example": "近くにお越しの折はお寄りください。",
+    "exampleVi": "Khi có dịp đến gần, xin ghé chơi."
+   },
+   {
+    "id": "N1-v817",
+    "word": "つる",
+    "reading": "つる",
+    "meaning": "treo; bị chuột rút",
+    "example": "足がつった。",
+    "exampleVi": "Bị chuột rút ở chân."
+   },
+   {
+    "id": "N1-v818",
+    "word": "つるす",
+    "reading": "つるす",
+    "meaning": "treo, móc",
+    "example": "洗濯物をつるす。",
+    "exampleVi": "Treo đồ giặt."
+   },
+   {
+    "id": "N1-v819",
+    "word": "研ぐ",
+    "reading": "とぐ",
+    "meaning": "mài; vo gạo",
+    "example": "包丁を研ぐ。",
+    "exampleVi": "Mài dao."
+   },
+   {
+    "id": "N1-v820",
+    "word": "もむ",
+    "reading": "もむ",
+    "meaning": "xoa bóp",
+    "example": "肩をもんであげる。",
+    "exampleVi": "Xoa bóp vai cho."
+   },
+   {
+    "id": "N1-v821",
+    "word": "揺さぶる",
+    "reading": "ゆさぶる",
+    "meaning": "lay động",
+    "example": "心を揺さぶる映画。",
+    "exampleVi": "Bộ phim lay động lòng người."
+   },
+   {
+    "id": "N1-v822",
+    "word": "もたれる",
+    "reading": "もたれる",
+    "meaning": "tựa; đầy bụng",
+    "example": "食べ過ぎて胃がもたれる。",
+    "exampleVi": "Ăn nhiều quá bị đầy bụng."
+   },
+   {
+    "id": "N1-v823",
+    "word": "しがみつく",
+    "reading": "しがみつく",
+    "meaning": "bám chặt",
+    "example": "子どもが母親にしがみついた。",
+    "exampleVi": "Đứa trẻ bám chặt lấy mẹ."
+   },
+   {
+    "id": "N1-v824",
+    "word": "付きまとう",
+    "reading": "つきまとう",
+    "meaning": "đeo bám",
+    "example": "不安が付きまとう。",
+    "exampleVi": "Nỗi bất an cứ đeo bám."
+   },
+   {
+    "id": "N1-v825",
+    "word": "おびえる",
+    "reading": "おびえる",
+    "meaning": "sợ hãi",
+    "example": "雷におびえる犬。",
+    "exampleVi": "Con chó sợ sấm."
+   },
+   {
+    "id": "N1-v826",
+    "word": "見せびらかす",
+    "reading": "みせびらかす",
+    "meaning": "khoe khoang",
+    "example": "新しい時計を見せびらかす。",
+    "exampleVi": "Khoe chiếc đồng hồ mới."
+   },
+   {
+    "id": "N1-v827",
+    "word": "ねだる",
+    "reading": "ねだる",
+    "meaning": "vòi vĩnh",
+    "example": "子どもにおもちゃをねだられた。",
+    "exampleVi": "Bị con vòi đồ chơi."
+   },
+   {
+    "id": "N1-v828",
+    "word": "触れ合う",
+    "reading": "ふれあう",
+    "meaning": "tiếp xúc, giao lưu",
+    "example": "動物と触れ合う。",
+    "exampleVi": "Tiếp xúc với động vật."
+   },
+   {
+    "id": "N1-v829",
+    "word": "とぼける",
+    "reading": "とぼける",
+    "meaning": "giả ngây",
+    "example": "とぼけても無駄だ。",
+    "exampleVi": "Giả ngơ cũng vô ích."
+   },
+   {
+    "id": "N1-v830",
+    "word": "ごまかす",
+    "reading": "ごまかす",
+    "meaning": "lừa lọc, lấp liếm",
+    "example": "年齢をごまかす。",
+    "exampleVi": "Khai man tuổi."
+   },
+   {
+    "id": "N1-v831",
+    "word": "脅かす",
+    "reading": "おびやかす",
+    "meaning": "đe dọa",
+    "example": "平和を脅かす。",
+    "exampleVi": "Đe dọa hòa bình."
+   },
+   {
+    "id": "N1-v832",
+    "word": "戸惑う",
+    "reading": "とまどう",
+    "meaning": "bối rối",
+    "example": "急な質問に戸惑った。",
+    "exampleVi": "Bối rối trước câu hỏi đột ngột."
+   },
+   {
+    "id": "N1-v833",
+    "word": "慎む",
+    "reading": "つつしむ",
+    "meaning": "thận trọng, kiêng",
+    "example": "言葉を慎む。",
+    "exampleVi": "Thận trọng lời nói."
+   },
+   {
+    "id": "N1-v834",
+    "word": "わきまえる",
+    "reading": "わきまえる",
+    "meaning": "hiểu rõ, biết điều",
+    "example": "立場をわきまえる。",
+    "exampleVi": "Biết rõ vị trí của mình."
+   },
+   {
+    "id": "N1-v835",
+    "word": "はばかる",
+    "reading": "はばかる",
+    "meaning": "e ngại, kiêng dè",
+    "example": "人目をはばからず泣いた。",
+    "exampleVi": "Khóc không ngại ánh nhìn người khác."
+   },
+   {
+    "id": "N1-v836",
+    "word": "手こずる",
+    "reading": "てこずる",
+    "meaning": "vất vả xử lý",
+    "example": "この問題には手こずった。",
+    "exampleVi": "Vất vả với vấn đề này."
+   },
+   {
+    "id": "N1-v837",
+    "word": "懲りる",
+    "reading": "こりる",
+    "meaning": "chừa, ngán",
+    "example": "一度失敗して懲りた。",
+    "exampleVi": "Thất bại một lần là chừa."
+   },
+   {
+    "id": "N1-v838",
+    "word": "とがめる",
+    "reading": "とがめる",
+    "meaning": "trách móc; cắn rứt",
+    "example": "良心がとがめる。",
+    "exampleVi": "Lương tâm cắn rứt."
+   },
+   {
+    "id": "N1-v839",
+    "word": "償う",
+    "reading": "つぐなう",
+    "meaning": "đền bù, chuộc",
+    "example": "罪を償う。",
+    "exampleVi": "Chuộc tội."
+   },
+   {
+    "id": "N1-v840",
+    "word": "凝る",
+    "reading": "こる",
+    "meaning": "mải mê; mỏi cứng",
+    "example": "肩が凝った。",
+    "exampleVi": "Bị mỏi vai."
+   },
+   {
+    "id": "N1-v841",
+    "word": "凝らす",
+    "reading": "こらす",
+    "meaning": "tập trung",
+    "example": "工夫を凝らした料理。",
+    "exampleVi": "Món ăn được chăm chút công phu."
+   },
+   {
+    "id": "N1-v842",
+    "word": "こだわる",
+    "reading": "こだわる",
+    "meaning": "câu nệ, kỹ tính",
+    "example": "素材にこだわる。",
+    "exampleVi": "Kỹ tính về nguyên liệu."
+   },
+   {
+    "id": "N1-v843",
+    "word": "極める",
+    "reading": "きわめる",
+    "meaning": "đạt đến đỉnh cao",
+    "example": "道を極める。",
+    "exampleVi": "Đạt đến đỉnh cao của nghề."
+   },
+   {
+    "id": "N1-v844",
+    "word": "遂げる",
+    "reading": "とげる",
+    "meaning": "hoàn thành, đạt được",
+    "example": "目的を遂げる。",
+    "exampleVi": "Đạt được mục đích."
+   },
+   {
+    "id": "N1-v845",
+    "word": "掲げる",
+    "reading": "かかげる",
+    "meaning": "giương cao; nêu",
+    "example": "目標を掲げる。",
+    "exampleVi": "Nêu ra mục tiêu."
+   },
+   {
+    "id": "N1-v846",
+    "word": "図る",
+    "reading": "はかる",
+    "meaning": "mưu cầu, tìm cách",
+    "example": "問題の解決を図る。",
+    "exampleVi": "Tìm cách giải quyết vấn đề."
+   },
+   {
+    "id": "N1-v847",
+    "word": "操る",
+    "reading": "あやつる",
+    "meaning": "điều khiển",
+    "example": "人形を操る。",
+    "exampleVi": "Điều khiển con rối."
+   },
+   {
+    "id": "N1-v848",
+    "word": "仕切る",
+    "reading": "しきる",
+    "meaning": "ngăn chia; điều hành",
+    "example": "会議を仕切る。",
+    "exampleVi": "Điều hành cuộc họp."
+   },
+   {
+    "id": "N1-v849",
+    "word": "施す",
+    "reading": "ほどこす",
+    "meaning": "thực hiện; ban cho",
+    "example": "治療を施す。",
+    "exampleVi": "Tiến hành điều trị."
+   },
+   {
+    "id": "N1-v850",
+    "word": "間に合う",
+    "reading": "まにあう",
+    "meaning": "đủ dùng; kịp",
+    "example": "これで十分間に合う。",
+    "exampleVi": "Cái này là đủ dùng."
+   },
+   {
+    "id": "N1-v851",
+    "word": "こなす",
+    "reading": "こなす",
+    "meaning": "xử lý thuần thục",
+    "example": "多くの仕事をこなす。",
+    "exampleVi": "Xử lý nhiều việc."
+   },
+   {
+    "id": "N1-v852",
+    "word": "徹する",
+    "reading": "てっする",
+    "meaning": "triệt để, hết mình",
+    "example": "裏方に徹する。",
+    "exampleVi": "Hết mình làm hậu trường."
+   },
+   {
+    "id": "N1-v853",
+    "word": "行き詰まる",
+    "reading": "いきづまる",
+    "meaning": "bế tắc",
+    "example": "研究が行き詰まった。",
+    "exampleVi": "Nghiên cứu bế tắc."
+   },
+   {
+    "id": "N1-v854",
+    "word": "滞る",
+    "reading": "とどこおる",
+    "meaning": "đình trệ, chậm trễ",
+    "example": "家賃の支払いが滞っている。",
+    "exampleVi": "Tiền nhà đang chậm trả."
+   },
+   {
+    "id": "N1-v855",
+    "word": "据え置く",
+    "reading": "すえおく",
+    "meaning": "giữ nguyên",
+    "example": "料金を据え置く。",
+    "exampleVi": "Giữ nguyên mức phí."
+   },
+   {
+    "id": "N1-v856",
+    "word": "携わる",
+    "reading": "たずさわる",
+    "meaning": "tham gia, làm (nghề)",
+    "example": "教育に携わる。",
+    "exampleVi": "Làm trong ngành giáo dục."
+   },
+   {
+    "id": "N1-v857",
+    "word": "携える",
+    "reading": "たずさえる",
+    "meaning": "mang theo",
+    "example": "手土産を携えて訪問する。",
+    "exampleVi": "Mang quà đến thăm."
+   },
+   {
+    "id": "N1-v858",
+    "word": "募る",
+    "reading": "つのる",
+    "meaning": "chiêu mộ; tăng thêm",
+    "example": "ボランティアを募る。",
+    "exampleVi": "Chiêu mộ tình nguyện viên."
+   },
+   {
+    "id": "N1-v859",
+    "word": "たどる",
+    "reading": "たどる",
+    "meaning": "lần theo",
+    "example": "記憶をたどる。",
+    "exampleVi": "Lần theo ký ức."
+   },
+   {
+    "id": "N1-v860",
+    "word": "探る",
+    "reading": "さぐる",
+    "meaning": "dò tìm",
+    "example": "原因を探る。",
+    "exampleVi": "Dò tìm nguyên nhân."
+   },
+   {
+    "id": "N1-v861",
+    "word": "裏付ける",
+    "reading": "うらづける",
+    "meaning": "chứng minh",
+    "example": "証拠が証言を裏付けた。",
+    "exampleVi": "Bằng chứng xác thực lời khai."
+   },
+   {
+    "id": "N1-v862",
+    "word": "うかがう",
+    "reading": "うかがう",
+    "meaning": "dò xét; hỏi thăm",
+    "example": "相手の様子をうかがう。",
+    "exampleVi": "Dò xét thái độ đối phương."
+   },
+   {
+    "id": "N1-v863",
+    "word": "謀る",
+    "reading": "はかる",
+    "meaning": "mưu toan",
+    "example": "暗殺を謀る。",
+    "exampleVi": "Mưu toan ám sát."
+   },
+   {
+    "id": "N1-v864",
+    "word": "欺く",
+    "reading": "あざむく",
+    "meaning": "lừa dối",
+    "example": "敵を欺く。",
+    "exampleVi": "Lừa kẻ địch."
+   },
+   {
+    "id": "N1-v865",
+    "word": "阻む",
+    "reading": "はばむ",
+    "meaning": "ngăn chặn",
+    "example": "行く手を阻む。",
+    "exampleVi": "Chặn đường."
+   },
+   {
+    "id": "N1-v866",
+    "word": "遮る",
+    "reading": "さえぎる",
+    "meaning": "che chắn; ngắt lời",
+    "example": "話を遮る。",
+    "exampleVi": "Ngắt lời."
+   },
+   {
+    "id": "N1-v867",
+    "word": "潜む",
+    "reading": "ひそむ",
+    "meaning": "ẩn nấp",
+    "example": "危険が潜んでいる。",
+    "exampleVi": "Nguy hiểm đang ẩn nấp."
+   },
+   {
+    "id": "N1-v868",
+    "word": "潜める",
+    "reading": "ひそめる",
+    "meaning": "giấu; hạ (giọng)",
+    "example": "声を潜めて話す。",
+    "exampleVi": "Hạ giọng nói thầm."
+   },
+   {
+    "id": "N1-v869",
+    "word": "揺らぐ",
+    "reading": "ゆらぐ",
+    "meaning": "lung lay",
+    "example": "決心が揺らぐ。",
+    "exampleVi": "Quyết tâm lung lay."
+   },
+   {
+    "id": "N1-v870",
+    "word": "もめる",
+    "reading": "もめる",
+    "meaning": "tranh cãi",
+    "example": "遺産相続でもめる。",
+    "exampleVi": "Tranh chấp thừa kế."
+   },
+   {
+    "id": "N1-v871",
+    "word": "翻る",
+    "reading": "ひるがえる",
+    "meaning": "bay phấp phới; thay đổi",
+    "example": "旗が風に翻る。",
+    "exampleVi": "Lá cờ bay phấp phới."
+   },
+   {
+    "id": "N1-v872",
+    "word": "翻す",
+    "reading": "ひるがえす",
+    "meaning": "lật lại, thay đổi",
+    "example": "前言を翻す。",
+    "exampleVi": "Nuốt lời."
+   },
+   {
+    "id": "N1-v873",
+    "word": "歪む",
+    "reading": "ゆがむ",
+    "meaning": "méo mó",
+    "example": "画面が歪んでいる。",
+    "exampleVi": "Màn hình bị méo."
+   },
+   {
+    "id": "N1-v874",
+    "word": "こじれる",
+    "reading": "こじれる",
+    "meaning": "trở nên rắc rối",
+    "example": "話がこじれた。",
+    "exampleVi": "Câu chuyện trở nên rắc rối."
+   },
+   {
+    "id": "N1-v875",
+    "word": "食い違う",
+    "reading": "くいちがう",
+    "meaning": "mâu thuẫn, vênh nhau",
+    "example": "二人の証言が食い違う。",
+    "exampleVi": "Lời khai hai người vênh nhau."
+   },
+   {
+    "id": "N1-v876",
+    "word": "隔たる",
+    "reading": "へだたる",
+    "meaning": "cách xa",
+    "example": "考え方が大きく隔たっている。",
+    "exampleVi": "Cách nghĩ khác xa nhau."
+   },
+   {
+    "id": "N1-v877",
+    "word": "隔てる",
+    "reading": "へだてる",
+    "meaning": "ngăn cách",
+    "example": "川を隔てて向かい合う。",
+    "exampleVi": "Đối diện nhau cách một con sông."
+   },
+   {
+    "id": "N1-v878",
+    "word": "釣り合う",
+    "reading": "つりあう",
+    "meaning": "cân đối, xứng",
+    "example": "二人はよく釣り合っている。",
+    "exampleVi": "Hai người rất xứng đôi."
+   },
+   {
+    "id": "N1-v879",
+    "word": "絡む",
+    "reading": "からむ",
+    "meaning": "dính líu; vướng",
+    "example": "事件に金が絡んでいる。",
+    "exampleVi": "Tiền bạc dính líu đến vụ việc."
+   },
+   {
+    "id": "N1-v880",
+    "word": "絡まる",
+    "reading": "からまる",
+    "meaning": "rối",
+    "example": "コードが絡まった。",
+    "exampleVi": "Dây bị rối."
+   },
+   {
+    "id": "N1-v881",
+    "word": "絡める",
+    "reading": "からめる",
+    "meaning": "kết hợp, gắn với",
+    "example": "パスタにソースを絡める。",
+    "exampleVi": "Trộn sốt với mì."
+   },
+   {
+    "id": "N1-v882",
+    "word": "紛れる",
+    "reading": "まぎれる",
+    "meaning": "lẫn vào; khuây khỏa",
+    "example": "人ごみに紛れる。",
+    "exampleVi": "Lẫn vào đám đông."
+   },
+   {
+    "id": "N1-v883",
+    "word": "紛らす",
+    "reading": "まぎらす",
+    "meaning": "làm khuây",
+    "example": "音楽で気を紛らす。",
+    "exampleVi": "Giải khuây bằng âm nhạc."
+   },
+   {
+    "id": "N1-v884",
+    "word": "かさばる",
+    "reading": "かさばる",
+    "meaning": "cồng kềnh",
+    "example": "荷物がかさばる。",
+    "exampleVi": "Hành lý cồng kềnh."
+   },
+   {
+    "id": "N1-v885",
+    "word": "かさむ",
+    "reading": "かさむ",
+    "meaning": "tăng lên (chi phí)",
+    "example": "費用がかさむ。",
+    "exampleVi": "Chi phí tăng lên."
+   },
+   {
+    "id": "N1-v886",
+    "word": "しなびる",
+    "reading": "しなびる",
+    "meaning": "héo quắt",
+    "example": "野菜がしなびた。",
+    "exampleVi": "Rau bị héo."
+   },
+   {
+    "id": "N1-v887",
+    "word": "廃れる",
+    "reading": "すたれる",
+    "meaning": "lỗi thời, mai một",
+    "example": "その習慣は廃れた。",
+    "exampleVi": "Phong tục đó đã mai một."
+   },
+   {
+    "id": "N1-v888",
+    "word": "よみがえる",
+    "reading": "よみがえる",
+    "meaning": "hồi sinh",
+    "example": "記憶がよみがえる。",
+    "exampleVi": "Ký ức sống lại."
+   },
+   {
+    "id": "N1-v889",
+    "word": "潤う",
+    "reading": "うるおう",
+    "meaning": "ẩm; sung túc",
+    "example": "観光で町が潤う。",
+    "exampleVi": "Thị trấn sung túc nhờ du lịch."
+   },
+   {
+    "id": "N1-v890",
+    "word": "潤す",
+    "reading": "うるおす",
+    "meaning": "làm ẩm",
+    "example": "喉を潤す。",
+    "exampleVi": "Làm dịu cổ họng."
+   },
+   {
+    "id": "N1-v891",
+    "word": "和らぐ",
+    "reading": "やわらぐ",
+    "meaning": "dịu đi",
+    "example": "痛みが和らいだ。",
+    "exampleVi": "Cơn đau dịu đi."
+   },
+   {
+    "id": "N1-v892",
+    "word": "和らげる",
+    "reading": "やわらげる",
+    "meaning": "làm dịu",
+    "example": "緊張を和らげる。",
+    "exampleVi": "Làm dịu căng thẳng."
+   },
+   {
+    "id": "N1-v893",
+    "word": "くつろぐ",
+    "reading": "くつろぐ",
+    "meaning": "thư giãn",
+    "example": "家でくつろぐ。",
+    "exampleVi": "Thư giãn ở nhà."
+   },
+   {
+    "id": "N1-v894",
+    "word": "一気に",
+    "reading": "いっきに",
+    "meaning": "một mạch",
+    "example": "一気に読み終えた。",
+    "exampleVi": "Đọc một mạch hết."
+   },
+   {
+    "id": "N1-v895",
+    "word": "きっぱり",
+    "reading": "きっぱり",
+    "meaning": "dứt khoát",
+    "example": "きっぱり断った。",
+    "exampleVi": "Từ chối dứt khoát."
+   },
+   {
+    "id": "N1-v896",
+    "word": "てきぱき",
+    "reading": "てきぱき",
+    "meaning": "nhanh nhẹn, gọn gàng",
+    "example": "てきぱきと仕事を片付ける。",
+    "exampleVi": "Giải quyết công việc nhanh gọn."
+   },
+   {
+    "id": "N1-v897",
+    "word": "ぐずぐず",
+    "reading": "ぐずぐず",
+    "meaning": "lề mề",
+    "example": "ぐずぐずしないで早く。",
+    "exampleVi": "Đừng lề mề, nhanh lên."
+   },
+   {
+    "id": "N1-v898",
+    "word": "とっさに",
+    "reading": "とっさに",
+    "meaning": "theo phản xạ",
+    "example": "とっさにブレーキを踏んだ。",
+    "exampleVi": "Theo phản xạ đạp phanh."
+   },
+   {
+    "id": "N1-v899",
+    "word": "まごまご",
+    "reading": "まごまご",
+    "meaning": "lúng túng",
+    "example": "道がわからずまごまごした。",
+    "exampleVi": "Không biết đường nên lúng túng."
+   },
+   {
+    "id": "N1-v900",
+    "word": "つくづく",
+    "reading": "つくづく",
+    "meaning": "thấm thía",
+    "example": "つくづく自分が嫌になる。",
+    "exampleVi": "Thấm thía chán ghét bản thân."
+   },
+   {
+    "id": "N1-v901",
+    "word": "うんざり",
+    "reading": "うんざり",
+    "meaning": "ngán ngẩm",
+    "example": "長い会議にうんざりした。",
+    "exampleVi": "Ngán ngẩm vì cuộc họp dài."
+   },
+   {
+    "id": "N1-v902",
+    "word": "てっきり",
+    "reading": "てっきり",
+    "meaning": "cứ ngỡ chắc chắn",
+    "example": "てっきり休みだと思った。",
+    "exampleVi": "Cứ ngỡ chắc là ngày nghỉ."
+   },
+   {
+    "id": "N1-v903",
+    "word": "いっそ",
+    "reading": "いっそ",
+    "meaning": "thà rằng",
+    "example": "いっそやめてしまおう。",
+    "exampleVi": "Thà bỏ luôn cho xong."
+   },
+   {
+    "id": "N1-v904",
+    "word": "誠に",
+    "reading": "まことに",
+    "meaning": "thật sự",
+    "example": "誠に申し訳ございません。",
+    "exampleVi": "Thành thật xin lỗi."
+   },
+   {
+    "id": "N1-v905",
+    "word": "殊に",
+    "reading": "ことに",
+    "meaning": "đặc biệt là",
+    "example": "今年の夏は殊に暑い。",
+    "exampleVi": "Hè năm nay đặc biệt nóng."
+   },
+   {
+    "id": "N1-v906",
+    "word": "まさに",
+    "reading": "まさに",
+    "meaning": "chính xác là",
+    "example": "まさに天才だ。",
+    "exampleVi": "Đúng là thiên tài."
+   },
+   {
+    "id": "N1-v907",
+    "word": "ひたすら",
+    "reading": "ひたすら",
+    "meaning": "một mực, chỉ chăm chăm",
+    "example": "ひたすら練習する。",
+    "exampleVi": "Chăm chăm luyện tập."
+   },
+   {
+    "id": "N1-v908",
+    "word": "めっきり",
+    "reading": "めっきり",
+    "meaning": "rõ rệt (thay đổi)",
+    "example": "めっきり寒くなった。",
+    "exampleVi": "Trời lạnh hẳn đi."
+   },
+   {
+    "id": "N1-v909",
+    "word": "あえて",
+    "reading": "あえて",
+    "meaning": "dám, cố ý",
+    "example": "あえて反対意見を言う。",
+    "exampleVi": "Dám nói ý kiến phản đối."
+   },
+   {
+    "id": "N1-v910",
+    "word": "あわや",
+    "reading": "あわや",
+    "meaning": "suýt nữa",
+    "example": "あわや大事故になるところだった。",
+    "exampleVi": "Suýt nữa thành tai nạn lớn."
+   },
+   {
+    "id": "N1-v911",
+    "word": "もろに",
+    "reading": "もろに",
+    "meaning": "trực diện",
+    "example": "ボールがもろに顔に当たった。",
+    "exampleVi": "Quả bóng đập thẳng vào mặt."
+   },
+   {
+    "id": "N1-v912",
+    "word": "いやに",
+    "reading": "いやに",
+    "meaning": "khác thường",
+    "example": "今日はいやに静かだ。",
+    "exampleVi": "Hôm nay yên ắng lạ thường."
+   },
+   {
+    "id": "N1-v913",
+    "word": "やけに",
+    "reading": "やけに",
+    "meaning": "quá ư",
+    "example": "やけに暑い日だ。",
+    "exampleVi": "Ngày nóng quá ư."
+   },
+   {
+    "id": "N1-v914",
+    "word": "むやみに",
+    "reading": "むやみに",
+    "meaning": "bừa bãi, thiếu suy nghĩ",
+    "example": "むやみに薬を飲まないこと。",
+    "exampleVi": "Không uống thuốc bừa bãi."
+   },
+   {
+    "id": "N1-v915",
+    "word": "やたら",
+    "reading": "やたら",
+    "meaning": "bừa, quá mức",
+    "example": "やたら疲れる。",
+    "exampleVi": "Mệt quá mức."
+   },
+   {
+    "id": "N1-v916",
+    "word": "何しろ",
+    "reading": "なにしろ",
+    "meaning": "dù sao, bởi vì",
+    "example": "何しろ忙しくて時間がない。",
+    "exampleVi": "Dù sao cũng bận quá chẳng có thời gian."
+   },
+   {
+    "id": "N1-v917",
+    "word": "専ら",
+    "reading": "もっぱら",
+    "meaning": "chủ yếu, chuyên",
+    "example": "休日は専ら寝ている。",
+    "exampleVi": "Ngày nghỉ chủ yếu là ngủ."
+   },
+   {
+    "id": "N1-v918",
+    "word": "一応",
+    "reading": "いちおう",
+    "meaning": "tạm thời, đại khái",
+    "example": "一応確認しておく。",
+    "exampleVi": "Tạm kiểm tra cho chắc."
+   },
+   {
+    "id": "N1-v919",
+    "word": "一旦",
+    "reading": "いったん",
+    "meaning": "một khi; tạm",
+    "example": "一旦家に帰る。",
+    "exampleVi": "Tạm về nhà đã."
+   },
+   {
+    "id": "N1-v920",
+    "word": "ひとまず",
+    "reading": "ひとまず",
+    "meaning": "tạm thời",
+    "example": "ひとまず安心した。",
+    "exampleVi": "Tạm yên tâm."
+   },
+   {
+    "id": "N1-v921",
+    "word": "追って",
+    "reading": "おって",
+    "meaning": "sau này",
+    "example": "詳細は追って連絡します。",
+    "exampleVi": "Chi tiết sẽ báo sau."
+   },
+   {
+    "id": "N1-v922",
+    "word": "現に",
+    "reading": "げんに",
+    "meaning": "thực tế là",
+    "example": "現に私が見たのだ。",
+    "exampleVi": "Thực tế chính tôi đã thấy."
+   },
+   {
+    "id": "N1-v923",
+    "word": "いわば",
+    "reading": "いわば",
+    "meaning": "có thể nói là",
+    "example": "彼はいわば会社の顔だ。",
+    "exampleVi": "Anh ấy có thể nói là bộ mặt của công ty."
+   },
+   {
+    "id": "N1-v924",
+    "word": "一律に",
+    "reading": "いちりつに",
+    "meaning": "đồng loạt",
+    "example": "一律に料金を上げる。",
+    "exampleVi": "Tăng phí đồng loạt."
+   },
+   {
+    "id": "N1-v925",
+    "word": "各々",
+    "reading": "おのおの",
+    "meaning": "mỗi người",
+    "example": "各々意見を述べた。",
+    "exampleVi": "Mỗi người nêu ý kiến."
+   },
+   {
+    "id": "N1-v926",
+    "word": "もはや",
+    "reading": "もはや",
+    "meaning": "đã không còn",
+    "example": "もはや手遅れだ。",
+    "exampleVi": "Đã quá muộn rồi."
+   },
+   {
+    "id": "N1-v927",
+    "word": "漠然と",
+    "reading": "ばくぜんと",
+    "meaning": "mơ hồ",
+    "example": "漠然とした不安。",
+    "exampleVi": "Nỗi bất an mơ hồ."
+   },
+   {
+    "id": "N1-v928",
+    "word": "まして",
+    "reading": "まして",
+    "meaning": "huống chi",
+    "example": "大人でも難しい。まして子どもには無理だ。",
+    "exampleVi": "Người lớn còn khó, huống chi trẻ con."
+   },
+   {
+    "id": "N1-v929",
+    "word": "なおさら",
+    "reading": "なおさら",
+    "meaning": "càng thêm",
+    "example": "だめと言われるとなおさらやりたくなる。",
+    "exampleVi": "Bị cấm lại càng muốn làm."
+   },
+   {
+    "id": "N1-v930",
+    "word": "ひいては",
+    "reading": "ひいては",
+    "meaning": "và rộng hơn nữa là",
+    "example": "個人の成長がひいては社会の発展につながる。",
+    "exampleVi": "Sự trưởng thành cá nhân rộng ra dẫn tới phát triển xã hội."
+   },
+   {
+    "id": "N1-v931",
+    "word": "明くる",
+    "reading": "あくる",
+    "meaning": "(ngày) hôm sau",
+    "example": "明くる日、彼は出発した。",
+    "exampleVi": "Hôm sau anh ấy lên đường."
+   },
+   {
+    "id": "N1-v932",
+    "word": "去る",
+    "reading": "さる",
+    "meaning": "(ngày) vừa qua",
+    "example": "去る五日に式が行われた。",
+    "exampleVi": "Buổi lễ diễn ra hôm mùng 5 vừa qua."
+   },
+   {
+    "id": "N1-v933",
+    "word": "ありとあらゆる",
+    "reading": "ありとあらゆる",
+    "meaning": "tất cả mọi",
+    "example": "ありとあらゆる方法を試した。",
+    "exampleVi": "Đã thử mọi cách."
+   },
+   {
+    "id": "N1-v934",
+    "word": "話しかける",
+    "reading": "はなしかける",
+    "meaning": "bắt chuyện",
+    "example": "知らない人に話しかけられた。",
+    "exampleVi": "Bị người lạ bắt chuyện."
+   },
+   {
+    "id": "N1-v935",
+    "word": "言い返す",
+    "reading": "いいかえす",
+    "meaning": "cãi lại",
+    "example": "親に言い返す。",
+    "exampleVi": "Cãi lại bố mẹ."
+   },
+   {
+    "id": "N1-v936",
+    "word": "無神経な",
+    "reading": "むしんけいな",
+    "meaning": "vô tâm",
+    "example": "無神経な一言で傷ついた。",
+    "exampleVi": "Tổn thương vì một câu vô tâm."
+   },
+   {
+    "id": "N1-v937",
+    "word": "経緯",
+    "reading": "けいい",
+    "meaning": "đầu đuôi sự việc",
+    "example": "事件の経緯を説明する。",
+    "exampleVi": "Giải thích đầu đuôi vụ việc."
+   },
+   {
+    "id": "N1-v938",
+    "word": "樹立",
+    "reading": "じゅりつ",
+    "meaning": "thiết lập (kỷ lục, chính quyền)",
+    "example": "世界新記録を樹立した。",
+    "exampleVi": "Lập kỷ lục thế giới mới."
    }
   ],
   "kanji": [
