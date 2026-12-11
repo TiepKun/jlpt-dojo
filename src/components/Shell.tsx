@@ -1,0 +1,96 @@
+'use client';
+
+import type {ReactNode} from 'react';
+import Link from 'next/link';
+import {usePathname} from 'next/navigation';
+import {AppShell} from '@astryxdesign/core/AppShell';
+import {Divider} from '@astryxdesign/core/Divider';
+import {SideNav, SideNavHeading, SideNavItem, SideNavSection} from '@astryxdesign/core/SideNav';
+import {NavIcon} from '@astryxdesign/core/NavIcon';
+import {Icon} from '@astryxdesign/core/Icon';
+import {LinkProvider} from '@astryxdesign/core/Link';
+import {SegmentedControl, SegmentedControlItem} from '@astryxdesign/core/SegmentedControl';
+import {VStack} from '@astryxdesign/core/Stack';
+import {
+  HomeIcon,
+  LanguageIcon,
+  PencilSquareIcon,
+  PuzzlePieceIcon,
+  BookOpenIcon,
+  SpeakerWaveIcon,
+  ClockIcon,
+  ArchiveBoxIcon,
+  AcademicCapIcon,
+} from '@heroicons/react/24/outline';
+import {useProgress} from '@/lib/progress';
+import {LEVELS} from '@/lib/types';
+import type {Level} from '@/lib/types';
+
+const NAV = [
+  {href: '/', label: 'Tổng quan', icon: HomeIcon},
+  {href: '/tu-vung', label: 'Từ vựng', icon: LanguageIcon},
+  {href: '/kanji', label: 'Kanji', icon: PencilSquareIcon},
+  {href: '/ngu-phap', label: 'Ngữ pháp', icon: PuzzlePieceIcon},
+  {href: '/doc-hieu', label: 'Đọc hiểu', icon: BookOpenIcon},
+  {href: '/nghe-hieu', label: 'Nghe hiểu', icon: SpeakerWaveIcon},
+];
+
+export function Shell({children}: {children: ReactNode}) {
+  const path = usePathname();
+  const {p, setLevel} = useProgress();
+  return (
+    <LinkProvider component={Link}>
+      <AppShell
+        sideNav={
+          <SideNav
+            collapsible
+            header={
+              <SideNavHeading
+                heading="JLPT Dōjō"
+                icon={<NavIcon icon={<Icon icon={AcademicCapIcon} size="sm" />} />}
+                headingHref="/"
+              />
+            }
+            footer={
+              <SideNavSection title="Kho đề" isHeaderHidden>
+                <SideNavItem
+                  label="Kho đề riêng"
+                  icon={ArchiveBoxIcon}
+                  href="/kho-de"
+                  isSelected={path === '/kho-de'}
+                />
+              </SideNavSection>
+            }>
+            <VStack gap={2}>
+              <SegmentedControl
+                label="Cấp độ"
+                layout="fill"
+                value={p.level}
+                onChange={v => setLevel(v as Level)}>
+                {LEVELS.map(l => (
+                  <SegmentedControlItem key={l} value={l} label={l} />
+                ))}
+              </SegmentedControl>
+              <SideNavSection title="Học" isHeaderHidden>
+                {NAV.map(n => (
+                  <SideNavItem
+                    key={n.href}
+                    label={n.label}
+                    icon={n.icon}
+                    href={n.href}
+                    isSelected={path === n.href}
+                  />
+                ))}
+              </SideNavSection>
+              <Divider />
+              <SideNavSection title="Luyện thi" isHeaderHidden>
+                <SideNavItem label="Thi thử" icon={ClockIcon} href="/thi-thu" isSelected={path === '/thi-thu'} />
+              </SideNavSection>
+            </VStack>
+          </SideNav>
+        }>
+        {children}
+      </AppShell>
+    </LinkProvider>
+  );
+}

@@ -1,0 +1,85 @@
+'use client';
+
+import {useState} from 'react';
+import {Grid} from '@astryxdesign/core/Grid';
+import {VStack} from '@astryxdesign/core/Stack';
+import {TextInput} from '@astryxdesign/core/TextInput';
+import {Table, TableBody, TableCell, TableHeader, TableHeaderCell, TableRow} from '@astryxdesign/core/Table';
+import {Page} from './Page';
+import {Flashcards} from './Flashcards';
+import {useProgress} from '@/lib/progress';
+import {getContent} from '@/lib/content';
+
+export function DeckPage({kind}: {kind: 'vocab' | 'kanji'}) {
+  const {p} = useProgress();
+  const c = getContent(p.level);
+  const [find, setFind] = useState('');
+  const f = find.trim().toLowerCase();
+  const vocab = c.vocab.filter(v => !f || Object.values(v).join(' ').toLowerCase().includes(f));
+  const kanji = c.kanji.filter(k => !f || Object.values(k).join(' ').toLowerCase().includes(f));
+  return (
+    <Page
+      title={`${kind === 'vocab' ? 'Từ vựng' : 'Kanji'} ${p.level}`}
+      lead={
+        kind === 'vocab'
+          ? 'Ôn theo lịch lặp lại ngắt quãng. Thẻ chọn Quên sẽ quay lại ngay trong buổi.'
+          : 'Âm Hán Việt, âm On, âm Kun và từ ghép thường gặp.'
+      }>
+      <Grid columns={{minWidth: 340}} gap={6}>
+        <Flashcards items={kind === 'vocab' ? c.vocab : c.kanji} section={kind} />
+        <VStack gap={2}>
+          <TextInput
+            type="search"
+            label={`Tìm trong ${kind === 'vocab' ? c.vocab.length : c.kanji.length} mục`}
+            placeholder="Gõ chữ Nhật hoặc nghĩa tiếng Việt"
+            value={find}
+            onChange={setFind}
+            hasClear
+            startIcon="search"
+          />
+          {kind === 'vocab' ? (
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHeaderCell>Từ</TableHeaderCell>
+                  <TableHeaderCell>Cách đọc</TableHeaderCell>
+                  <TableHeaderCell>Nghĩa</TableHeaderCell>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {vocab.map(v => (
+                  <TableRow key={v.id}>
+                    <TableCell>{v.word}</TableCell>
+                    <TableCell>{v.reading}</TableCell>
+                    <TableCell>{v.meaning}</TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          ) : (
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHeaderCell>Chữ</TableHeaderCell>
+                  <TableHeaderCell>Hán Việt</TableHeaderCell>
+                  <TableHeaderCell>Âm đọc</TableHeaderCell>
+                  <TableHeaderCell>Từ ghép</TableHeaderCell>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {kanji.map(k => (
+                  <TableRow key={k.id}>
+                    <TableCell>{k.char}</TableCell>
+                    <TableCell>{k.hanViet}</TableCell>
+                    <TableCell>{k.on} / {k.kun}</TableCell>
+                    <TableCell>{k.words}</TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          )}
+        </VStack>
+      </Grid>
+    </Page>
+  );
+}

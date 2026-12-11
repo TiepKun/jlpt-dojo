@@ -1,0 +1,746 @@
+{
+ "N3": {
+  "vocab": [
+   {
+    "id": "N3-v0",
+    "word": "経験",
+    "reading": "けいけん",
+    "meaning": "kinh nghiệm",
+    "example": "海外で働いた経験があります。",
+    "exampleVi": "Tôi có kinh nghiệm làm việc ở nước ngoài."
+   },
+   {
+    "id": "N3-v1",
+    "word": "確認",
+    "reading": "かくにん",
+    "meaning": "xác nhận, kiểm tra lại",
+    "example": "出かける前に、もう一度確認してください。",
+    "exampleVi": "Trước khi ra ngoài, hãy kiểm tra lại một lần nữa."
+   },
+   {
+    "id": "N3-v2",
+    "word": "準備",
+    "reading": "じゅんび",
+    "meaning": "chuẩn bị",
+    "example": "会議の準備はもうできましたか。",
+    "exampleVi": "Việc chuẩn bị cho cuộc họp xong chưa?"
+   },
+   {
+    "id": "N3-v3",
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning": "tỉ lệ",
+    "example": "クラスの女性の割合は六割だ。",
+    "exampleVi": "Tỉ lệ nữ trong lớp là 60%."
+   },
+   {
+    "id": "N3-v4",
+    "word": "締め切り",
+    "reading": "しめきり",
+    "meaning": "hạn chót",
+    "example": "レポートの締め切りは金曜日です。",
+    "exampleVi": "Hạn nộp báo cáo là thứ Sáu."
+   },
+   {
+    "id": "N3-v5",
+    "word": "慌てる",
+    "reading": "あわてる",
+    "meaning": "hoảng hốt, cuống lên",
+    "example": "地震のときは慌てずに行動しよう。",
+    "exampleVi": "Khi động đất hãy hành động bình tĩnh, đừng hoảng."
+   },
+   {
+    "id": "N3-v6",
+    "word": "素直",
+    "reading": "すなお",
+    "meaning": "thật thà, ngoan ngoãn",
+    "example": "彼は素直に自分の間違いを認めた。",
+    "exampleVi": "Anh ấy thật thà thừa nhận lỗi của mình."
+   },
+   {
+    "id": "N3-v7",
+    "word": "偶然",
+    "reading": "ぐうぜん",
+    "meaning": "tình cờ, ngẫu nhiên",
+    "example": "駅で偶然、昔の友達に会った。",
+    "exampleVi": "Tôi tình cờ gặp bạn cũ ở ga."
+   }
+  ],
+  "kanji": [
+   {
+    "id": "N3-k0",
+    "char": "験",
+    "hanViet": "NGHIỆM",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "thử, kiểm nghiệm",
+    "words": "経験・試験"
+   },
+   {
+    "id": "N3-k1",
+    "char": "確",
+    "hanViet": "XÁC",
+    "on": "カク",
+    "kun": "たし-か",
+    "meaning": "chắc chắn",
+    "words": "確認・正確"
+   },
+   {
+    "id": "N3-k2",
+    "char": "準",
+    "hanViet": "CHUẨN",
+    "on": "ジュン",
+    "kun": "—",
+    "meaning": "tiêu chuẩn",
+    "words": "準備・基準"
+   },
+   {
+    "id": "N3-k3",
+    "char": "割",
+    "hanViet": "CÁT",
+    "on": "カツ",
+    "kun": "わ-る・わり",
+    "meaning": "chia, cắt, tỉ lệ",
+    "words": "割合・割引"
+   },
+   {
+    "id": "N3-k4",
+    "char": "慌",
+    "hanViet": "HOẢNG",
+    "on": "コウ",
+    "kun": "あわ-てる",
+    "meaning": "hoảng hốt",
+    "words": "慌てる"
+   },
+   {
+    "id": "N3-k5",
+    "char": "偶",
+    "hanViet": "NGẪU",
+    "on": "グウ",
+    "kun": "—",
+    "meaning": "ngẫu nhiên, số chẵn",
+    "words": "偶然・偶数"
+   }
+  ],
+  "grammar": [
+   {
+    "id": "N3-g0",
+    "pattern": "〜たばかり",
+    "structure": "Vた ＋ ばかり",
+    "meaning": "vừa mới (làm gì)",
+    "example": "日本に来たばかりです。",
+    "exampleVi": "Tôi vừa mới đến Nhật.",
+    "quiz": {
+     "stem": "さっき昼ご飯を食べた（　）なのに、もうお腹が空いた。",
+     "options": [
+      "ばかり",
+      "ながら",
+      "まま",
+      "ほど"
+     ]
+    }
+   },
+   {
+    "id": "N3-g1",
+    "pattern": "〜わけがない",
+    "structure": "普通形 ＋ わけがない",
+    "meaning": "không đời nào, không thể nào",
+    "example": "彼がそんなことを言うわけがない。",
+    "exampleVi": "Không đời nào anh ấy nói điều đó.",
+    "quiz": {
+     "stem": "あんなに練習したのだから、負ける（　）。",
+     "options": [
+      "わけがない",
+      "わけだ",
+      "はずだ",
+      "ことだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g2",
+    "pattern": "〜ことにする",
+    "structure": "Vる/Vない ＋ ことにする",
+    "meaning": "quyết định (tự mình)",
+    "example": "来年から日本で働くことにした。",
+    "exampleVi": "Tôi quyết định từ năm sau làm việc ở Nhật.",
+    "quiz": {
+     "stem": "健康のために、自分で毎朝走る（　）。",
+     "options": [
+      "ことにした",
+      "ようになった",
+      "ことがある",
+      "ところだ"
+     ]
+    }
+   },
+   {
+    "id": "N3-g3",
+    "pattern": "〜おかげで",
+    "structure": "N の/普通形 ＋ おかげで",
+    "meaning": "nhờ có (kết quả tốt)",
+    "example": "先生のおかげで合格できました。",
+    "exampleVi": "Nhờ thầy mà tôi đã đỗ.",
+    "quiz": {
+     "stem": "友達が手伝ってくれた（　）、早く終わった。",
+     "options": [
+      "おかげで",
+      "せいで",
+      "くせに",
+      "ために"
+     ]
+    }
+   }
+  ],
+  "reading": [
+   {
+    "id": "N3-r0",
+    "text": "最近、駅前に新しい図書館ができた。以前の図書館は古くて狭かったが、新しい図書館は広く、静かに勉強できる席もたくさんある。また、夜九時まで開いているので、仕事が終わってからでも利用できる。ただ、人気があるため、週末は席がすぐにいっぱいになってしまう。",
+    "questions": [
+     {
+      "stem": "新しい図書館について正しいものはどれか。",
+      "options": [
+       "仕事の後でも利用できる",
+       "古くて狭い",
+       "週末は空いている",
+       "勉強する席が少ない"
+      ]
+     },
+     {
+      "stem": "週末に問題になるのは何か。",
+      "options": [
+       "席が足りなくなる",
+       "閉館が早い",
+       "うるさい",
+       "駅から遠い"
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "id": "N3-l0",
+    "lines": [
+     {
+      "speaker": "男",
+      "text": "すみません、この近くに郵便局はありますか。"
+     },
+     {
+      "speaker": "女",
+      "text": "はい、この道をまっすぐ行って、二つ目の信号を右に曲がると、左側にありますよ。"
+     },
+     {
+      "speaker": "男",
+      "text": "二つ目の信号を右ですね。ありがとうございます。"
+     }
+    ],
+    "question": {
+     "stem": "郵便局はどこにありますか。",
+     "options": [
+      "二つ目の信号を右に曲がって左側",
+      "一つ目の信号を右に曲がって左側",
+      "二つ目の信号を左に曲がって右側",
+      "まっすぐ行った突き当たり"
+     ]
+    }
+   }
+  ]
+ },
+ "N2": {
+  "vocab": [
+   {
+    "id": "N2-v0",
+    "word": "把握",
+    "reading": "はあく",
+    "meaning": "nắm bắt, nắm rõ",
+    "example": "まず現状を把握する必要がある。",
+    "exampleVi": "Trước tiên cần nắm rõ hiện trạng."
+   },
+   {
+    "id": "N2-v1",
+    "word": "妥協",
+    "reading": "だきょう",
+    "meaning": "thỏa hiệp",
+    "example": "双方が妥協して、ようやく合意した。",
+    "exampleVi": "Hai bên thỏa hiệp và cuối cùng đã đồng ý."
+   },
+   {
+    "id": "N2-v2",
+    "word": "措置",
+    "reading": "そち",
+    "meaning": "biện pháp",
+    "example": "政府は緊急の措置をとった。",
+    "exampleVi": "Chính phủ đã áp dụng biện pháp khẩn cấp."
+   },
+   {
+    "id": "N2-v3",
+    "word": "著しい",
+    "reading": "いちじるしい",
+    "meaning": "rõ rệt, đáng kể",
+    "example": "この町は人口の減少が著しい。",
+    "exampleVi": "Dân số thị trấn này giảm rõ rệt."
+   },
+   {
+    "id": "N2-v4",
+    "word": "怠る",
+    "reading": "おこたる",
+    "meaning": "lơ là, sao nhãng",
+    "example": "注意を怠ると事故につながる。",
+    "exampleVi": "Lơ là cảnh giác sẽ dẫn đến tai nạn."
+   },
+   {
+    "id": "N2-v5",
+    "word": "円滑",
+    "reading": "えんかつ",
+    "meaning": "suôn sẻ",
+    "example": "会議が円滑に進んだ。",
+    "exampleVi": "Cuộc họp diễn ra suôn sẻ."
+   },
+   {
+    "id": "N2-v6",
+    "word": "見込み",
+    "reading": "みこみ",
+    "meaning": "dự kiến, triển vọng",
+    "example": "工事は来月終わる見込みだ。",
+    "exampleVi": "Công trình dự kiến xong vào tháng sau."
+   },
+   {
+    "id": "N2-v7",
+    "word": "依頼",
+    "reading": "いらい",
+    "meaning": "nhờ, yêu cầu",
+    "example": "翻訳を専門家に依頼した。",
+    "exampleVi": "Tôi đã nhờ chuyên gia dịch."
+   }
+  ],
+  "kanji": [
+   {
+    "id": "N2-k0",
+    "char": "把",
+    "hanViet": "BẢ",
+    "on": "ハ",
+    "kun": "—",
+    "meaning": "nắm, cầm",
+    "words": "把握"
+   },
+   {
+    "id": "N2-k1",
+    "char": "妥",
+    "hanViet": "THỎA",
+    "on": "ダ",
+    "kun": "—",
+    "meaning": "thỏa đáng",
+    "words": "妥協・妥当"
+   },
+   {
+    "id": "N2-k2",
+    "char": "措",
+    "hanViet": "THỐ",
+    "on": "ソ",
+    "kun": "—",
+    "meaning": "đặt, xử lý",
+    "words": "措置"
+   },
+   {
+    "id": "N2-k3",
+    "char": "著",
+    "hanViet": "TRỨ",
+    "on": "チョ",
+    "kun": "あらわ-す・いちじる-しい",
+    "meaning": "nổi bật, sáng tác",
+    "words": "著しい・著者"
+   },
+   {
+    "id": "N2-k4",
+    "char": "怠",
+    "hanViet": "ĐÃI",
+    "on": "タイ",
+    "kun": "おこた-る・なま-ける",
+    "meaning": "lười, lơ là",
+    "words": "怠る・怠慢"
+   },
+   {
+    "id": "N2-k5",
+    "char": "依",
+    "hanViet": "Y",
+    "on": "イ・エ",
+    "kun": "—",
+    "meaning": "dựa vào",
+    "words": "依頼・依存"
+   }
+  ],
+  "grammar": [
+   {
+    "id": "N2-g0",
+    "pattern": "〜にもかかわらず",
+    "structure": "普通形/N ＋ にもかかわらず",
+    "meaning": "mặc dù, bất chấp",
+    "example": "雨にもかかわらず、多くの人が集まった。",
+    "exampleVi": "Mặc dù mưa, nhiều người vẫn tập trung.",
+    "quiz": {
+     "stem": "雨（　）、試合は予定通り行われた。",
+     "options": [
+      "にもかかわらず",
+      "をきっかけに",
+      "に限らず",
+      "に沿って"
+     ]
+    }
+   },
+   {
+    "id": "N2-g1",
+    "pattern": "〜ざるを得ない",
+    "structure": "Vない(bỏ ない) ＋ ざるを得ない",
+    "meaning": "buộc phải, đành phải",
+    "example": "上司の命令なので、行かざるを得ない。",
+    "exampleVi": "Vì là lệnh cấp trên nên đành phải đi.",
+    "quiz": {
+     "stem": "上司の命令なので、やら（　）。",
+     "options": [
+      "ざるを得ない",
+      "ずにはいられない",
+      "ないことはない",
+      "かねない"
+     ]
+    }
+   },
+   {
+    "id": "N2-g2",
+    "pattern": "〜をきっかけに",
+    "structure": "N ＋ をきっかけに",
+    "meaning": "nhân dịp, nhờ cơ duyên",
+    "example": "留学をきっかけに、料理を始めた。",
+    "exampleVi": "Nhân dịp du học, tôi bắt đầu nấu ăn.",
+    "quiz": {
+     "stem": "留学（　）、日本の文化に興味を持った。",
+     "options": [
+      "をきっかけに",
+      "にもかかわらず",
+      "に限らず",
+      "をめぐって"
+     ]
+    }
+   },
+   {
+    "id": "N2-g3",
+    "pattern": "〜に限らず",
+    "structure": "N ＋ に限らず",
+    "meaning": "không chỉ … mà cả",
+    "example": "この店は週末に限らず、平日も混んでいる。",
+    "exampleVi": "Quán này không chỉ cuối tuần mà ngày thường cũng đông.",
+    "quiz": {
+     "stem": "この映画は子ども（　）、大人にも人気がある。",
+     "options": [
+      "に限らず",
+      "をきっかけに",
+      "にもかかわらず",
+      "に反して"
+     ]
+    }
+   }
+  ],
+  "reading": [
+   {
+    "id": "N2-r0",
+    "text": "在宅勤務が広がったことで、通勤にかかる時間が減り、家族と過ごす時間が増えたと感じる人は多い。一方で、同僚と気軽に話す機会が減り、孤独を感じるという声も少なくない。働く場所の自由が増えた今、企業に求められているのは、単に制度を整えることではなく、社員同士のつながりをどう保つかを考えることだろう。",
+    "questions": [
+     {
+      "stem": "筆者が企業に必要だと考えていることは何か。",
+      "options": [
+       "社員同士のつながりを保つ工夫",
+       "在宅勤務をやめること",
+       "通勤時間を減らすこと",
+       "制度を整えることだけ"
+      ]
+     },
+     {
+      "stem": "在宅勤務の問題点として挙げられているのは何か。",
+      "options": [
+       "孤独を感じる人がいる",
+       "家族との時間が減る",
+       "通勤が長くなる",
+       "給料が下がる"
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "id": "N2-l0",
+    "lines": [
+     {
+      "speaker": "女",
+      "text": "課長、明日の会議の資料なんですが、十部で足りますか。"
+     },
+     {
+      "speaker": "男",
+      "text": "ああ、取引先の方も二人来ることになったから、あと二部お願い。それと、グラフは白黒じゃなくてカラーで印刷してくれる？"
+     },
+     {
+      "speaker": "女",
+      "text": "わかりました。"
+     }
+    ],
+    "question": {
+     "stem": "女の人は資料を何部、どのように印刷しますか。",
+     "options": [
+      "十二部、カラーで",
+      "十部、白黒で",
+      "十二部、白黒で",
+      "十部、カラーで"
+     ]
+    }
+   }
+  ]
+ },
+ "N1": {
+  "vocab": [
+   {
+    "id": "N1-v0",
+    "word": "懸念",
+    "reading": "けねん",
+    "meaning": "lo ngại",
+    "example": "景気の悪化が懸念されている。",
+    "exampleVi": "Người ta lo ngại kinh tế xấu đi."
+   },
+   {
+    "id": "N1-v1",
+    "word": "踏襲",
+    "reading": "とうしゅう",
+    "meaning": "kế thừa, noi theo",
+    "example": "新社長は前社長の方針を踏襲した。",
+    "exampleVi": "Giám đốc mới kế thừa đường lối của giám đốc cũ."
+   },
+   {
+    "id": "N1-v2",
+    "word": "是正",
+    "reading": "ぜせい",
+    "meaning": "chấn chỉnh, sửa sai",
+    "example": "男女間の賃金格差を是正する。",
+    "exampleVi": "Chấn chỉnh chênh lệch lương giữa nam và nữ."
+   },
+   {
+    "id": "N1-v3",
+    "word": "頑な",
+    "reading": "かたくな",
+    "meaning": "cố chấp, ngoan cố",
+    "example": "彼は頑なに意見を変えなかった。",
+    "exampleVi": "Anh ta cố chấp không đổi ý kiến."
+   },
+   {
+    "id": "N1-v4",
+    "word": "抜本的",
+    "reading": "ばっぽんてき",
+    "meaning": "triệt để, tận gốc",
+    "example": "抜本的な改革が求められている。",
+    "exampleVi": "Cần một cuộc cải cách triệt để."
+   },
+   {
+    "id": "N1-v5",
+    "word": "赴く",
+    "reading": "おもむく",
+    "meaning": "đi đến, lên đường tới",
+    "example": "彼は単身で現地に赴いた。",
+    "exampleVi": "Anh ấy một mình lên đường tới hiện trường."
+   },
+   {
+    "id": "N1-v6",
+    "word": "秀逸",
+    "reading": "しゅういつ",
+    "meaning": "xuất sắc",
+    "example": "この作品は構成が秀逸だ。",
+    "exampleVi": "Bố cục tác phẩm này rất xuất sắc."
+   },
+   {
+    "id": "N1-v7",
+    "word": "斡旋",
+    "reading": "あっせん",
+    "meaning": "giới thiệu, môi giới",
+    "example": "大学が就職を斡旋してくれた。",
+    "exampleVi": "Trường đại học đã giới thiệu việc làm cho tôi."
+   }
+  ],
+  "kanji": [
+   {
+    "id": "N1-k0",
+    "char": "懸",
+    "hanViet": "HUYỀN",
+    "on": "ケン・ケ",
+    "kun": "か-ける",
+    "meaning": "treo, lo lắng",
+    "words": "懸念・懸命"
+   },
+   {
+    "id": "N1-k1",
+    "char": "襲",
+    "hanViet": "TẬP",
+    "on": "シュウ",
+    "kun": "おそ-う",
+    "meaning": "tấn công, kế tục",
+    "words": "踏襲・襲撃"
+   },
+   {
+    "id": "N1-k2",
+    "char": "是",
+    "hanViet": "THỊ",
+    "on": "ゼ",
+    "kun": "—",
+    "meaning": "đúng, phải",
+    "words": "是正・是非"
+   },
+   {
+    "id": "N1-k3",
+    "char": "頑",
+    "hanViet": "NGOAN",
+    "on": "ガン",
+    "kun": "—",
+    "meaning": "cứng đầu",
+    "words": "頑固・頑な"
+   },
+   {
+    "id": "N1-k4",
+    "char": "赴",
+    "hanViet": "PHÓ",
+    "on": "フ",
+    "kun": "おもむ-く",
+    "meaning": "đi đến",
+    "words": "赴任・赴く"
+   },
+   {
+    "id": "N1-k5",
+    "char": "斡",
+    "hanViet": "OÁT",
+    "on": "アツ",
+    "kun": "—",
+    "meaning": "xoay chuyển",
+    "words": "斡旋"
+   }
+  ],
+  "grammar": [
+   {
+    "id": "N1-g0",
+    "pattern": "〜をものともせず",
+    "structure": "N ＋ をものともせず",
+    "meaning": "bất chấp (khó khăn), không hề nao núng",
+    "example": "彼は嵐をものともせず出発した。",
+    "exampleVi": "Anh ấy lên đường bất chấp bão.",
+    "quiz": {
+     "stem": "彼は怪我（　）、最後まで走り抜いた。",
+     "options": [
+      "をものともせず",
+      "にかかわらず",
+      "にひきかえ",
+      "をもって"
+     ]
+    }
+   },
+   {
+    "id": "N1-g1",
+    "pattern": "〜にかたくない",
+    "structure": "Vる/N ＋ にかたくない",
+    "meaning": "không khó để (tưởng tượng…)",
+    "example": "親の悲しみは想像にかたくない。",
+    "exampleVi": "Không khó để hình dung nỗi buồn của cha mẹ.",
+    "quiz": {
+     "stem": "彼の努力を思えば、合格した時の喜びは想像（　）。",
+     "options": [
+      "にかたくない",
+      "に足りない",
+      "ずにはおかない",
+      "までもない"
+     ]
+    }
+   },
+   {
+    "id": "N1-g2",
+    "pattern": "〜といえども",
+    "structure": "N/普通形 ＋ といえども",
+    "meaning": "dù là … đi nữa",
+    "example": "子どもといえども、ルールは守るべきだ。",
+    "exampleVi": "Dù là trẻ con cũng phải giữ luật.",
+    "quiz": {
+     "stem": "専門家（　）、すべてを知っているわけではない。",
+     "options": [
+      "といえども",
+      "ともなると",
+      "とあって",
+      "ならでは"
+     ]
+    }
+   },
+   {
+    "id": "N1-g3",
+    "pattern": "〜ずにはおかない",
+    "structure": "Vない(bỏ ない) ＋ ずにはおかない",
+    "meaning": "nhất định khiến, không thể không",
+    "example": "その映画は観る人を感動させずにはおかない。",
+    "exampleVi": "Bộ phim ấy chắc chắn làm người xem xúc động.",
+    "quiz": {
+     "stem": "彼の演説は聞く人の心を動かさ（　）。",
+     "options": [
+      "ずにはおかない",
+      "ざるを得ない",
+      "ないではすまない",
+      "かねない"
+     ]
+    }
+   }
+  ],
+  "reading": [
+   {
+    "id": "N1-r0",
+    "text": "効率を追い求めるあまり、私たちは「無駄」を一方的に悪とみなしてきたのではないか。寄り道をしたからこそ出会えた風景や、目的のない会話から生まれた発想は枚挙にいとまがない。無駄を徹底的に排除した社会は、確かに速くはなるだろう。しかし、その速さと引き換えに、偶然がもたらす豊かさを手放しているのだとしたら、それは果たして進歩と呼べるのだろうか。",
+    "questions": [
+     {
+      "stem": "筆者の考えに最も近いものはどれか。",
+      "options": [
+       "無駄にも価値がある場合がある",
+       "無駄はすべて排除すべきだ",
+       "効率より速さが大切だ",
+       "偶然は進歩を妨げる"
+      ]
+     },
+     {
+      "stem": "「それ」が指すものは何か。",
+      "options": [
+       "速さと引き換えに偶然の豊かさを手放すこと",
+       "寄り道をすること",
+       "目的のない会話",
+       "効率を追い求めないこと"
+      ]
+     }
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "id": "N1-l0",
+    "lines": [
+     {
+      "speaker": "男",
+      "text": "新しいプロジェクトの件、予算はなんとか通りそうなんだけど、問題は人手なんだよね。"
+     },
+     {
+      "speaker": "女",
+      "text": "外部に委託するという手もありますが。"
+     },
+     {
+      "speaker": "男",
+      "text": "それも考えたけど、情報の管理を考えると、やっぱり社内で何とかしたい。他の部署から一時的に応援を頼めないか、掛け合ってみるよ。"
+     }
+    ],
+    "question": {
+     "stem": "男の人はこれから何をしますか。",
+     "options": [
+      "他の部署に応援を頼む",
+      "予算を申請する",
+      "外部に委託する",
+      "情報管理の規則を作る"
+     ]
+    }
+   }
+  ]
+ }
+}
