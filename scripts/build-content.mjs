@@ -94,6 +94,26 @@ for (const level of ['N3', 'N2', 'N1']) {
     console.log(level, kind, content[level][key].length);
   }
 }
+// Lời giải cho câu luyện ngữ pháp: nghĩa mẫu đúng + nghĩa của các phương án sai (nếu là mẫu có trong kho).
+const allGrammar = ['N3', 'N2', 'N1'].flatMap(l => content[l].grammar);
+const bare = s => s.replace(/[〜～]/g, '').replace(/[（(].*?[)）]/g, '').trim();
+const findPattern = opt => allGrammar.find(g => bare(g.pattern) === bare(opt)) ?? allGrammar.find(g => bare(opt).length >= 2 && bare(g.pattern).startsWith(bare(opt)));
+for (const level of ['N3', 'N2', 'N1'])
+  for (const g of content[level].grammar) {
+    if (g.quiz.explanation) continue;
+    const [right, ...wrong] = g.quiz.options;
+    const lines = [
+      `Câu đúng: ${g.quiz.stem.replace(/（\s*）|（　）|\(\s*\)/, right)}`,
+      `Mẫu ${g.pattern} (${g.structure}): ${g.meaning}.`,
+      `Ví dụ: ${g.example} → ${g.exampleVi}`,
+      'Các phương án khác:',
+      ...wrong.map(o => {
+        const m = findPattern(o);
+        return m && m.id !== g.id ? `• ${o}: ${m.pattern} = ${m.meaning}, không hợp với câu này.` : `• ${o}: không hợp nghĩa hoặc cách nối ở câu này.`;
+      }),
+    ];
+    g.quiz.explanation = lines.join('\n');
+  }
 content.topics = {
   vocab: [...VOCAB_TOPICS, ...VOCAB_FALLBACK].map(({id, name}) => ({id, name})),
   grammar: [...GRAMMAR_TOPICS, ...GRAMMAR_FALLBACK].map(({id, name}) => ({id, name})),

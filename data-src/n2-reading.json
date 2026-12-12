@@ -10,7 +10,8 @@
      "在宅勤務をやめること",
      "通勤時間を減らすこと",
      "制度を整えることだけ"
-    ]
+    ],
+    "explanation": "Câu cuối: 企業に求められているのは「社員同士のつながりをどう保つかを考えること」.\nCấu trúc 「単にAではなく、B」: ý chính nằm ở B."
    },
    {
     "stem": "在宅勤務の問題点として挙げられているのは何か。",
@@ -19,7 +20,8 @@
      "家族との時間が減る",
      "通勤が長くなる",
      "給料が下がる"
-    ]
+    ],
+    "explanation": "「同僚と気軽に話す機会が減り、孤独を感じるという声も少なくない」→ có người cảm thấy cô đơn.\nThời gian đi làm giảm và thời gian với gia đình tăng là mặt TỐT."
    }
   ]
  },
@@ -34,7 +36,8 @@
      "若者が都市へ出て行った",
      "応募がほとんどなかった",
      "空き家が増えた"
-    ]
+    ],
+    "explanation": "「予想を上回る応募があった」: 上回る = vượt quá → nhiều hơn dự kiến.\nSai: người trẻ ra thành phố là nguyên nhân của vấn đề, không phải kết quả."
    },
    {
     "stem": "町に残っている課題は何か。",
@@ -43,7 +46,8 @@
      "家を建てること",
      "子どもを育てること",
      "自然を守ること"
-    ]
+    ],
+    "explanation": "「仕事の確保は依然として大きな課題」: 依然として = vẫn còn → việc tạo chỗ làm cho người chuyển đến."
    }
   ]
  },
@@ -58,7 +62,8 @@
      "スマートフォンが高いこと",
      "情報が少ないこと",
      "発信する人が少ないこと"
-    ]
+    ],
+    "explanation": "「確かめられていない情報が瞬く間に広がり、混乱を招く」: 瞬く間に = trong nháy mắt.\nBài không phàn nàn về giá điện thoại hay việc thiếu thông tin."
    },
    {
     "stem": "筆者が勧めていることは何か。",
@@ -67,7 +72,8 @@
      "スマートフォンを使わないこと",
      "情報を発信しないこと",
      "新しい情報だけを信じること"
-    ]
+    ],
+    "explanation": "「拡散する前に一度立ち止まること」và kiểm tra nguồn, thời điểm, đối chiếu tài liệu khác → xác minh trước khi lan truyền.\nBài không bảo bỏ điện thoại hay ngừng đăng thông tin."
    }
   ]
  },
@@ -82,7 +88,8 @@
      "勉強の時間が増えて効率が上がる",
      "記憶が整理される",
      "試験の結果がよくなる"
-    ]
+    ],
+    "explanation": "「睡眠が不足すると、集中力や記憶力が落ち」: 落ちる = giảm sút.\nSai: hiệu quả còn KÉM đi (かえって効率が悪くなる); trí nhớ được sắp xếp khi NGỦ, không phải khi thiếu ngủ."
    },
    {
     "stem": "「そのため」とはどういう意味か。",
@@ -91,7 +98,8 @@
      "徹夜すると集中できるため",
      "試験が難しいため",
      "睡眠時間が長すぎるため"
-    ]
+    ],
+    "explanation": "「そのため」 chỉ lý do ở câu ngay trước: 新しく覚えたことは寝ている間に整理され、記憶として定着する.\nMẹo: từ chỉ thị (それ、その、そのため) thường chỉ nội dung câu liền trước."
    }
   ]
  },
@@ -106,7 +114,8 @@
      "ポイントがたまらないこと",
      "記録が残らないこと",
      "現金が必要なこと"
-    ]
+    ],
+    "explanation": "「お金を使っている実感がわきにくく、気づいたら使いすぎていた」→ khó nhận ra mình tiêu quá tay.\nSai: bài nói ĐƯỢC tích điểm và CÓ lưu lịch sử; không cần tiền mặt."
    },
    {
     "stem": "筆者はどうすればよいと言っているか。",
@@ -115,7 +124,8 @@
      "キャッシュレス決済をやめる",
      "現金だけを使う",
      "ポイントを使わない"
-    ]
+    ],
+    "explanation": "「毎週一度は履歴を見直す」→ xem lại lịch sử thanh toán định kỳ.\nBài không khuyên bỏ thanh toán không tiền mặt; むしろ ở đây = ngược lại còn có ích."
    }
   ]
  },
@@ -130,7 +140,8 @@
      "友だちがいないから",
      "店が安いから",
      "映画館が少ないから"
-    ]
+    ],
+    "explanation": "「自分のペースで好きなものを楽しめるとして、むしろ積極的に一人の時間を選ぶ」.\nBài không nói vì không có bạn hay vì quán rẻ."
    },
    {
     "stem": "店はどのような対応をしているか。",
@@ -139,7 +150,8 @@
      "ひとり客を断っている",
      "値段を上げている",
      "団体客だけを受け入れている"
-    ]
+    ],
+    "explanation": "「カウンター席を増やすなど」: ghế quầy là chỗ một người ngồi được → tăng chỗ cho khách đi một mình (歓迎する工夫)."
    }
   ]
  }

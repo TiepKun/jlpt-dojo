@@ -23,10 +23,12 @@ export type Progress = {
   days: Record<string, [number, number]>;
   /** Chuỗi ngày học dài nhất. */
   bestStreak: number;
+  /** Các phần hướng dẫn đã xem (đồng bộ theo tài khoản). */
+  tours: Record<string, true>;
 };
 
 const KEY = 'jlpt-dojo:v1';
-const EMPTY: Progress = {level: 'N3', cards: {}, score: {}, streak: 0, lastDay: '', days: {}, bestStreak: 0};
+const EMPTY: Progress = {level: 'N3', cards: {}, score: {}, streak: 0, lastDay: '', days: {}, bestStreak: 0, tours: {}};
 
 type Ctx = {
   p: Progress;
@@ -37,6 +39,10 @@ type Ctx = {
   user: User | null;
   isOwner: boolean;
   syncState: 'local' | 'syncing' | 'synced' | 'error';
+  /** Đã đọc xong tiến độ trên máy và (nếu đăng nhập) trên tài khoản. */
+  ready: boolean;
+  markTour: (key: string) => void;
+  resetTours: () => void;
 };
 
 const ProgressContext = createContext<Ctx | null>(null);
@@ -78,7 +84,8 @@ export function merge(a: Progress, b: Progress): Progress {
     if (!x || v[1] > x[1]) days[k] = v;
   }
   const newer = a.lastDay >= b.lastDay ? a : b;
-  return {...newer, cards, score, days, bestStreak: Math.max(a.bestStreak ?? 0, b.bestStreak ?? 0, a.streak, b.streak), streak: Math.max(a.lastDay === newer.lastDay ? a.streak : 0, b.lastDay === newer.lastDay ? b.streak : 0)};
+  const tours = {...(a.tours ?? {}), ...(b.tours ?? {})};
+  return {...newer, cards, score, days, tours, bestStreak: Math.max(a.bestStreak ?? 0, b.bestStreak ?? 0, a.streak, b.streak), streak: Math.max(a.lastDay === newer.lastDay ? a.streak : 0, b.lastDay === newer.lastDay ? b.streak : 0)};
 }
 
 export function ProgressProvider({children}: {children: ReactNode}) {
@@ -86,6 +93,7 @@ export function ProgressProvider({children}: {children: ReactNode}) {
   const [user, setUser] = useState<User | null>(null);
   const [isOwner, setIsOwner] = useState(false);
   const [syncState, setSyncState] = useState<Ctx['syncState']>('local');
+  const [ready, setReady] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const userRef = useRef<User | null>(null);
 
@@ -94,6 +102,7 @@ export function ProgressProvider({children}: {children: ReactNode}) {
       const saved = localStorage.getItem(KEY);
       if (saved) setP({...EMPTY, ...JSON.parse(saved)});
     } catch {}
+    if (!supabase) setReady(true);
   }, []);
 
   const push = useCallback((next: Progress) => {
@@ -116,13 +125,17 @@ export function ProgressProvider({children}: {children: ReactNode}) {
       userRef.current = u;
       setUser(u);
       setIsOwner(false);
-      if (!u) return setSyncState('local');
+      if (!u) {
+        setReady(true);
+        return setSyncState('local');
+      }
       setSyncState('syncing');
       const [{data, error}, owner] = await Promise.all([
         supabase!.from('progress').select('data').eq('user_id', u.id).maybeSingle(),
         supabase!.from('owners').select('user_id').eq('user_id', u.id).maybeSingle(),
       ]);
       setIsOwner(!!owner.data);
+      setReady(true);
       if (error) return setSyncState('error');
       setP(prev => {
         const merged = data?.data ? merge(prev, {...EMPTY, ...(data.data as Progress)}) : prev;
@@ -166,6 +179,9 @@ export function ProgressProvider({children}: {children: ReactNode}) {
     user,
     isOwner,
     syncState,
+    ready,
+    markTour: key => update(x => ({...x, tours: {...(x.tours ?? {}), [key]: true}})),
+    resetTours: () => update(x => ({...x, tours: {}})),
   };
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;

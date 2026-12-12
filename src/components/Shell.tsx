@@ -24,9 +24,11 @@ import {
   AcademicCapIcon,
   ChartBarIcon,
   LightBulbIcon,
+  QuestionMarkCircleIcon,
 } from '@heroicons/react/24/outline';
 import {useProgress} from '@/lib/progress';
 import {useThemeMode} from '@/lib/theme-mode';
+import {Tour} from './Tour';
 import type {ThemeMode} from '@/lib/theme-mode';
 import {LEVELS} from '@/lib/types';
 import type {Level} from '@/lib/types';
@@ -71,6 +73,11 @@ export function Shell({children}: {children: ReactNode}) {
                   isSelected={path === '/kho-de'}
                 />
                 <SideNavItem
+                  label="Hướng dẫn"
+                  icon={QuestionMarkCircleIcon}
+                  onClick={() => window.dispatchEvent(new Event('jlpt-tour'))}
+                />
+                <SideNavItem
                   label={user ? 'Tài khoản' : 'Đăng nhập'}
                   icon={UserCircleIcon}
                   href="/tai-khoan"
@@ -109,6 +116,7 @@ export function Shell({children}: {children: ReactNode}) {
           </SideNav>
         }>
         {children}
+        <Tour />
       </AppShell>
     </LinkProvider>
   );

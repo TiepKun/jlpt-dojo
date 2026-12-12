@@ -5,7 +5,10 @@ import {VStack} from '@astryxdesign/core/Stack';
 import {Banner} from '@astryxdesign/core/Banner';
 import {Table, TableBody, TableCell, TableHeader, TableHeaderCell, TableRow} from '@astryxdesign/core/Table';
 import {Link} from '@astryxdesign/core/Link';
+import {SegmentedControl, SegmentedControlItem} from '@astryxdesign/core/SegmentedControl';
 import {Page} from '@/components/Page';
+import {useProgress} from '@/lib/progress';
+import {LEVELS} from '@/lib/types';
 import {supabase} from '@/lib/supabase';
 import exams from '@/data/exams.json';
 
@@ -17,6 +20,10 @@ type Exam = {level: string; session: string};
  */
 export default function ArchivePage() {
   const list = exams as Exam[];
+  const {p} = useProgress();
+  const [level, setLevel] = useState<string>(p.level);
+  useEffect(() => setLevel(p.level), [p.level]);
+  const shown = list.filter(e => e.level === level);
   const [links, setLinks] = useState<Record<string, string> | null>(null);
   useEffect(() => {
     if (!supabase) return setLinks({});
@@ -34,18 +41,21 @@ export default function ArchivePage() {
           description="Làm đề đủ giờ như thi thật, chấm bằng đáp án, rồi quay lại phần Từ vựng, Ngữ pháp để ôn những chỗ sai."
           collapsible={false}
         />
+        <SegmentedControl label="Chọn cấp đề" value={level} onChange={setLevel}>
+          {LEVELS.map(l => (
+            <SegmentedControlItem key={l} value={l} label={`Đề ${l}`} />
+          ))}
+        </SegmentedControl>
         <Table>
           <TableHeader>
             <TableRow>
-              <TableHeaderCell>Cấp</TableHeaderCell>
-              <TableHeaderCell>Kỳ thi</TableHeaderCell>
+              <TableHeaderCell>Kỳ thi {level}</TableHeaderCell>
               <TableHeaderCell>Đề</TableHeaderCell>
             </TableRow>
           </TableHeader>
           <TableBody>
-            {list.map(e => (
+            {shown.map(e => (
               <TableRow key={e.level + e.session}>
-                <TableCell>{e.level}</TableCell>
                 <TableCell>{e.session}</TableCell>
                 <TableCell>
                   {links?.[e.level + e.session] ? (

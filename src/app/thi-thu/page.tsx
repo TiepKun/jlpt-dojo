@@ -16,6 +16,7 @@ import {Quiz} from '@/components/Quiz';
 import {useProgress} from '@/lib/progress';
 import {getContent, shuffle} from '@/lib/content';
 import {AudioBar} from '@/components/AudioBar';
+import {contextQ, kanjiMeaningQ, readingQ} from '@/lib/practice';
 import {SECTION_LABEL} from '@/lib/types';
 import type {Level, Question, Section} from '@/lib/types';
 
@@ -64,20 +65,14 @@ function buildExam(level: Level, k: number): Item[] {
   const items: Item[] = [];
   const kanjiWords = c.vocab.filter(v => /\p{Script=Han}/u.test(v.word) && v.word !== v.reading);
   // 問題1 漢字読み
-  for (const v of shuffle(kanjiWords).slice(0, 3 * k)) {
-    const near = shuffle(kanjiWords.filter(w => w !== v && Math.abs(w.reading.length - v.reading.length) <= 1));
-    items.push({section: 'vocab', q: {stem: `＿＿の言葉の読み方として最もよいものを選びなさい。\n「${v.word}」`, options: [v.reading, ...near.map(w => w.reading).filter(r => r !== v.reading).slice(0, 3)]}});
+  for (const v of shuffle(kanjiWords).slice(0, 3 * k)) items.push({section: 'vocab', q: readingQ(v, c.vocab)});
+  // 文脈規定
+  for (const v of shuffle(c.vocab.filter(v => v.example?.includes(v.word))).slice(0, 3 * k)) {
+    const q = contextQ(v, c.vocab);
+    if (q) items.push({section: 'vocab', q});
   }
-  // 問題 文脈規定: câu ví dụ bỏ trống từ cần điền
-  const ctx = c.vocab.filter(v => v.example?.includes(v.word));
-  for (const v of shuffle(ctx).slice(0, 3 * k)) {
-    const others = shuffle(c.vocab.filter(w => w !== v && w.word.length >= 2 && w.topic === v.topic));
-    const pool = others.length >= 3 ? others : shuffle(c.vocab.filter(w => w !== v));
-    items.push({section: 'vocab', q: {stem: `（　　）に入れるのに最もよいものを選びなさい。\n${v.example.replace(v.word, '（　　）')}`, options: [v.word, ...pool.map(w => w.word).filter(w => w !== v.word).slice(0, 3)]}});
-  }
-  // Kanji: nghĩa Hán Việt
-  for (const x of shuffle(c.kanji).slice(0, 2 * k))
-    items.push({section: 'kanji', q: {stem: `Chữ「${x.char}」có âm Hán Việt và nghĩa là gì?`, options: [`${x.hanViet} · ${x.meaning}`, ...shuffle(c.kanji.filter(w => w !== x)).slice(0, 3).map(w => `${w.hanViet} · ${w.meaning}`)]}});
+  // Kanji
+  for (const x of shuffle(c.kanji).slice(0, 2 * k)) items.push({section: 'kanji', q: kanjiMeaningQ(x, c.kanji)});
   // 文法
   for (const g of shuffle(c.grammar).slice(0, 5 * k)) items.push({section: 'grammar', q: g.quiz});
   // 読解

@@ -58,9 +58,6 @@ function GrammarTopic({items}: {items: Grammar[]}) {
           {items.map((x, i) => (
             <VStack key={x.id} gap={2}>
               {i > 0 && <Divider />}
-              <Text type="supporting" color="secondary">
-                {x.pattern}
-              </Text>
               <Quiz q={x.quiz} onAnswer={ok => record('grammar', ok)} />
             </VStack>
           ))}

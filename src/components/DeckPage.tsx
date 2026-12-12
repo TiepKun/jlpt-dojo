@@ -7,6 +7,9 @@ import {TextInput} from '@astryxdesign/core/TextInput';
 import {Table, TableBody, TableCell, TableHeader, TableHeaderCell, TableRow} from '@astryxdesign/core/Table';
 import {Page} from './Page';
 import {Flashcards} from './Flashcards';
+import {Practice} from './Practice';
+import {ModeSwitch} from './Topics';
+import {kanjiPractice} from '@/lib/practice';
 import {useProgress} from '@/lib/progress';
 import {getContent} from '@/lib/content';
 
@@ -14,6 +17,7 @@ export function DeckPage({kind}: {kind: 'vocab' | 'kanji'}) {
   const {p} = useProgress();
   const c = getContent(p.level);
   const [find, setFind] = useState('');
+  const [mode, setMode] = useState('cards');
   const f = find.trim().toLowerCase();
   const vocab = c.vocab.filter(v => !f || Object.values(v).join(' ').toLowerCase().includes(f));
   const kanji = c.kanji.filter(k => !f || Object.values(k).join(' ').toLowerCase().includes(f));
@@ -25,6 +29,10 @@ export function DeckPage({kind}: {kind: 'vocab' | 'kanji'}) {
           ? 'Ôn theo lịch lặp lại ngắt quãng. Thẻ chọn Quên sẽ quay lại ngay trong buổi.'
           : 'Âm Hán Việt, âm On, âm Kun và từ ghép thường gặp.'
       }>
+      {kind === 'kanji' && <ModeSwitch value={mode} onChange={setMode} modes={[['cards', 'Flashcard và bảng'], ['quiz', 'Luyện tập']]} />}
+      {mode === 'quiz' ? (
+        <Practice key={p.level} section="kanji" make={() => kanjiPractice(c.kanji)} />
+      ) : (
       <Grid columns={{minWidth: 340}} gap={6}>
         <Flashcards items={kind === 'vocab' ? c.vocab : c.kanji} section={kind} />
         <VStack gap={2}>
@@ -80,6 +88,7 @@ export function DeckPage({kind}: {kind: 'vocab' | 'kanji'}) {
           )}
         </VStack>
       </Grid>
+      )}
     </Page>
   );
 }

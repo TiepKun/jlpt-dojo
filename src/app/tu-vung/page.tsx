@@ -5,6 +5,8 @@ import {Grid} from '@astryxdesign/core/Grid';
 import {Heading} from '@astryxdesign/core/Heading';
 import {Text} from '@astryxdesign/core/Text';
 import {Flashcards} from '@/components/Flashcards';
+import {Practice} from '@/components/Practice';
+import {vocabPractice} from '@/lib/practice';
 import {ModeSwitch, SplitCell, TopicPage, useMemoGroups} from '@/components/Topics';
 import {useProgress} from '@/lib/progress';
 import {getContent, VOCAB_TOPICS} from '@/lib/content';
@@ -44,12 +46,14 @@ function VocabGrid({items}: {items: Vocab[]}) {
   );
 }
 
-function VocabTopic({items}: {items: Vocab[]}) {
+function VocabTopic({items, pool}: {items: Vocab[]; pool: Vocab[]}) {
   const [mode, setMode] = useState('grid');
   return (
     <>
-      <ModeSwitch value={mode} onChange={setMode} modes={[['grid', 'Danh sách ô'], ['cards', 'Flashcard']]} />
-      {mode === 'grid' ? <VocabGrid items={items} /> : <Flashcards items={items} section="vocab" />}
+      <ModeSwitch value={mode} onChange={setMode} modes={[['grid', 'Danh sách ô'], ['cards', 'Flashcard'], ['quiz', 'Luyện tập']]} />
+      {mode === 'grid' && <VocabGrid items={items} />}
+      {mode === 'cards' && <Flashcards items={items} section="vocab" />}
+      {mode === 'quiz' && <Practice section="vocab" make={() => vocabPractice(items, pool)} />}
     </>
   );
 }
@@ -68,7 +72,7 @@ export default function VocabPage() {
         const r = vocab.filter(v => [v.word, v.reading, v.meaning, v.hanViet ?? ''].join(' ').toLowerCase().includes(q));
         return r.length ? <VocabGrid items={r.slice(0, 60)} /> : <Text color="secondary">Không tìm thấy từ nào.</Text>;
       }}
-      renderTopic={g => <VocabTopic items={g.items} />}
+      renderTopic={g => <VocabTopic items={g.items} pool={vocab} />}
     />
   );
 }
