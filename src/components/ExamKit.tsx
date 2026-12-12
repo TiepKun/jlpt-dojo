@@ -1,5 +1,7 @@
 'use client';
 
+import {useIsPhone} from '@/lib/use-phone';
+import {BOTTOM_NAV_HEIGHT} from './BottomNav';
 import {useEffect, useRef, useState} from 'react';
 import type {ReactNode} from 'react';
 import {Button} from '@astryxdesign/core/Button';
@@ -71,9 +73,10 @@ export function useCountdown(seconds: number, running: boolean, onEnd: () => voi
 
 /** Gấu nhắc giờ, nổi ở góc dưới màn hình. */
 export function BearToast({show, ja, text}: {show: boolean; ja: string; text: string}) {
+  const isPhone = useIsPhone();
   if (!show) return null;
   return (
-    <VStack role="status" aria-live="assertive" style={{position: 'fixed', right: 'var(--spacing-6)', bottom: 'var(--spacing-6)', zIndex: 900, maxWidth: 'min(90vw, 22rem)'}}>
+    <VStack role="status" aria-live="assertive" style={{position: 'fixed', right: isPhone ? 'var(--spacing-3)' : 'var(--spacing-6)', bottom: isPhone ? `calc(${BOTTOM_NAV_HEIGHT} + var(--spacing-4) + env(safe-area-inset-bottom))` : 'var(--spacing-6)', zIndex: 900, maxWidth: 'min(90vw, 22rem)'}}>
       <Card elevation="high" padding={3}>
         <BearSays mood="talk" ja={ja} size={56}>
           <Text>{text}</Text>

@@ -1,6 +1,9 @@
 'use client';
 
+import {useState} from 'react';
 import type {ReactNode} from 'react';
+import {useMediaQuery} from '@astryxdesign/core/hooks';
+import {BottomNav, BOTTOM_NAV_HEIGHT} from './BottomNav';
 import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 import {AppShell} from '@astryxdesign/core/AppShell';
@@ -46,9 +49,14 @@ export function Shell({children}: {children: ReactNode}) {
   const path = usePathname();
   const {p, setLevel, user} = useProgress();
   const {mode, setMode} = useThemeMode();
+  // Hợp đồng responsive: >=768px giữ nguyên thanh bên; <768px thanh bên vào menu trượt (MobileNav)
+  // và thêm thanh điều hướng dưới cùng (BottomNav), nút "Thêm" mở menu trượt.
+  const isPhone = useMediaQuery('(max-width: 767px)');
+  const [isDrawerOpen, setDrawerOpen] = useState(false);
   return (
     <LinkProvider component={Link}>
       <AppShell
+        mobileNav={{isOpen: isDrawerOpen, onOpenChange: setDrawerOpen}}
         sideNav={
           <SideNav
             collapsible
@@ -116,6 +124,8 @@ export function Shell({children}: {children: ReactNode}) {
           </SideNav>
         }>
         {children}
+        {isPhone && <VStack aria-hidden style={{height: `calc(${BOTTOM_NAV_HEIGHT} + var(--spacing-4) + env(safe-area-inset-bottom))`}} />}
+        {isPhone && <BottomNav onMore={() => setDrawerOpen(true)} />}
         <Tour />
       </AppShell>
     </LinkProvider>

@@ -1,5 +1,6 @@
 'use client';
 
+import {useIsPhone} from '@/lib/use-phone';
 import {useEffect, useMemo, useState} from 'react';
 import {VStack, HStack} from '@astryxdesign/core/Stack';
 import {Card} from '@astryxdesign/core/Card';
@@ -158,6 +159,7 @@ function Results({level, parts, answers, onAgain}: {level: Level; parts: Part[];
 }
 
 export default function MockExamPage() {
+  const isPhone = useIsPhone();
   const {p, record} = useProgress();
   const [parts, setParts] = useState<Part[] | null>(null);
   const [only, setOnly] = useState('all');
@@ -232,10 +234,10 @@ export default function MockExamPage() {
         </TableBody>
       </Table>
       <HStack gap={2} vAlign="end" wrap="wrap">
-        <SegmentedControl label="Phạm vi thi" value={only} onChange={setOnly}>
-          <SegmentedControlItem value="all" label="Đề đầy đủ" />
+        <SegmentedControl label="Phạm vi thi" value={only} onChange={setOnly} layout={isPhone ? 'fill' : undefined}>
+          <SegmentedControlItem value="all" label={isPhone ? 'Cả đề' : 'Đề đầy đủ'} />
           {preview.map((x, i) => (
-            <SegmentedControlItem key={x.id} value={x.id} label={`Chỉ phần ${i + 1}`} />
+            <SegmentedControlItem key={x.id} value={x.id} label={isPhone ? `Phần ${i + 1}` : `Chỉ phần ${i + 1}`} />
           ))}
         </SegmentedControl>
         <Button label="Bắt đầu" variant="primary" onClick={start} />

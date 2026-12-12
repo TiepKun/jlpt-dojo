@@ -1,5 +1,6 @@
 'use client';
 
+import {useIsPhone} from '@/lib/use-phone';
 import {useEffect, useState} from 'react';
 import {VStack, HStack} from '@astryxdesign/core/Stack';
 import {Divider} from '@astryxdesign/core/Divider';
@@ -20,6 +21,7 @@ const MINS = ['5', '10', '20', '30'];
  * - Tính giờ: làm hết rồi nộp (hoặc hết giờ), gấu tổng kết và giải thích từng câu.
  */
 export function QuizSet({make, deps = []}: {make: () => ExamItem[]; deps?: unknown[]}) {
+  const isPhone = useIsPhone();
   const {record} = useProgress();
   const [items, setItems] = useState<ExamItem[]>([]);
   const [round, setRound] = useState(0);
@@ -57,8 +59,8 @@ export function QuizSet({make, deps = []}: {make: () => ExamItem[]; deps?: unkno
           setMode(v);
           setRound(r => r + 1);
         }}>
-        <SegmentedControlItem value="instant" label="Hiện đáp án ngay" />
-        <SegmentedControlItem value="timed" label="Kiểm tra tính giờ" />
+        <SegmentedControlItem value="instant" label={isPhone ? 'Đáp án ngay' : 'Hiện đáp án ngay'} />
+        <SegmentedControlItem value="timed" label={isPhone ? 'Tính giờ' : 'Kiểm tra tính giờ'} />
       </SegmentedControl>
       <Button label="Đổi bộ câu khác" variant="ghost" onClick={() => setRound(r => r + 1)} />
     </HStack>
@@ -97,9 +99,9 @@ export function QuizSet({make, deps = []}: {make: () => ExamItem[]; deps?: unkno
               {items.length} câu. Đáp án chỉ hiện khi bạn nộp bài hoặc hết giờ. Còn 10 phút thì gấu sẽ nhắc.
             </Text>
             <HStack gap={2} vAlign="center" wrap="wrap">
-              <SegmentedControl label="Thời gian" value={mins} onChange={setMins}>
+              <SegmentedControl label="Thời gian (phút)" value={mins} onChange={setMins} layout={isPhone ? 'fill' : undefined}>
                 {MINS.map(m => (
-                  <SegmentedControlItem key={m} value={m} label={`${m} phút`} />
+                  <SegmentedControlItem key={m} value={m} label={isPhone ? `${m}′` : `${m} phút`} />
                 ))}
               </SegmentedControl>
               <Button label="Bắt đầu" variant="primary" onClick={() => setPhase('running')} />

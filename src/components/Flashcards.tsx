@@ -220,7 +220,7 @@ export function Flashcards({items, section}: {items: Item[]; section: Section}) 
         </Text>
         <IconButton label="Thẻ sau" tooltip="Thẻ sau (→)" icon={<Icon icon={ChevronRightIcon} />} onClick={() => go(1)} />
       </HStack>
-      <Grid columns={4} gap={1}>
+      <Grid columns={{minWidth: 140, max: 4}} gap={1}>
         {GRADES.map(({g, label}) => (
           <Button
             key={g}

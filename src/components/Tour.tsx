@@ -24,7 +24,7 @@ const byText = (tag: string, text: string) => () =>
 /** Vòng giới thiệu chung, hiện ở trang đầu tiên người học mở. */
 const INTRO: Step[] = [
   {ja: 'こんにちは！', text: 'Mình là Gấu Dōjō. Mình dẫn bạn đi một vòng xem web dùng thế nào nhé, chỉ mất một phút thôi.'},
-  {at: '[aria-label="Cấp độ"]', text: 'Đầu tiên, chọn cấp bạn đang ôn: N3, N2 hoặc N1. Mọi trang đều đổi theo cấp này.'},
+  {at: '[aria-label="Cấp độ"]', text: 'Đầu tiên, chọn cấp bạn đang ôn: N3, N2 hoặc N1 (trên điện thoại: bấm nút Thêm ở góc dưới). Mọi trang đều đổi theo cấp này.'},
   {at: nav('/'), text: 'Tổng quan: thẻ cần ôn hôm nay và số ngày còn lại đến kỳ thi.'},
   {at: nav('/tu-vung'), ja: 'ここで単語！', text: 'Đây là nơi học từ vựng, chia theo chủ đề. Mỗi ngày nên bắt đầu từ đây.'},
   {at: nav('/kanji'), text: 'Kanji: âm Hán Việt, âm On/Kun, từ ghép, có flashcard và luyện tập.'},
@@ -39,7 +39,7 @@ const INTRO: Step[] = [
   {at: '[aria-label="Giao diện"]', text: 'Chọn giao diện Sáng, Tối hoặc theo hệ thống.'},
   {
     ja: 'がんばろう！',
-    text: 'Thứ tự gợi ý mỗi ngày: Từ vựng → Ngữ pháp → Đọc hoặc Nghe → thỉnh thoảng Thi thử. Muốn xem lại hướng dẫn, bấm "Hướng dẫn" ở cuối thanh bên.',
+    text: 'Thứ tự gợi ý mỗi ngày: Từ vựng → Ngữ pháp → Đọc hoặc Nghe → thỉnh thoảng Thi thử. Muốn xem lại hướng dẫn, bấm "Hướng dẫn" ở cuối thanh bên (trên điện thoại: nút Thêm ở góc dưới).',
   },
 ];
 
