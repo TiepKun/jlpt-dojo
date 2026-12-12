@@ -23,8 +23,11 @@ import {
   UserCircleIcon,
   AcademicCapIcon,
   ChartBarIcon,
+  LightBulbIcon,
 } from '@heroicons/react/24/outline';
 import {useProgress} from '@/lib/progress';
+import {useThemeMode} from '@/lib/theme-mode';
+import type {ThemeMode} from '@/lib/theme-mode';
 import {LEVELS} from '@/lib/types';
 import type {Level} from '@/lib/types';
 
@@ -40,6 +43,7 @@ const NAV = [
 export function Shell({children}: {children: ReactNode}) {
   const path = usePathname();
   const {p, setLevel, user} = useProgress();
+  const {mode, setMode} = useThemeMode();
   return (
     <LinkProvider component={Link}>
       <AppShell
@@ -55,8 +59,13 @@ export function Shell({children}: {children: ReactNode}) {
             }
             footer={
               <SideNavSection title="Kho đề" isHeaderHidden>
+                <SegmentedControl label="Giao diện" layout="fill" size="sm" value={mode} onChange={v => setMode(v as ThemeMode)}>
+                  <SegmentedControlItem value="light" label="Sáng" />
+                  <SegmentedControlItem value="dark" label="Tối" />
+                  <SegmentedControlItem value="system" label="Hệ thống" />
+                </SegmentedControl>
                 <SideNavItem
-                  label="Kho đề riêng"
+                  label="Kho đề"
                   icon={ArchiveBoxIcon}
                   href="/kho-de"
                   isSelected={path === '/kho-de'}
@@ -94,6 +103,7 @@ export function Shell({children}: {children: ReactNode}) {
               <SideNavSection title="Luyện thi" isHeaderHidden>
                 <SideNavItem label="Thi thử" icon={ClockIcon} href="/thi-thu" isSelected={path === '/thi-thu'} />
                 <SideNavItem label="Thống kê" icon={ChartBarIcon} href="/thong-ke" isSelected={path === '/thong-ke'} />
+                <SideNavItem label="Tips học và thi" icon={LightBulbIcon} href="/tips" isSelected={path === '/tips'} />
               </SideNavSection>
             </VStack>
           </SideNav>

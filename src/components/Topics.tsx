@@ -1,0 +1,179 @@
+'use client';
+
+import {useEffect, useMemo, useState} from 'react';
+import type {ReactNode} from 'react';
+import Image from 'next/image';
+import {Grid} from '@astryxdesign/core/Grid';
+import {Card} from '@astryxdesign/core/Card';
+import {ClickableCard} from '@astryxdesign/core/ClickableCard';
+import {HStack, VStack} from '@astryxdesign/core/Stack';
+import {Heading} from '@astryxdesign/core/Heading';
+import {Text} from '@astryxdesign/core/Text';
+import {Button} from '@astryxdesign/core/Button';
+import {ProgressBar} from '@astryxdesign/core/ProgressBar';
+import {TextInput} from '@astryxdesign/core/TextInput';
+import {SegmentedControl, SegmentedControlItem} from '@astryxdesign/core/SegmentedControl';
+import {Page} from './Page';
+import {useProgress} from '@/lib/progress';
+import {speakJa} from '@/lib/speech';
+import type {Topic} from '@/lib/types';
+
+export type Group<T> = {id: string; name: string; items: T[]};
+
+const FALLBACK = new Set(['dong-tu', 'tinh-tu', 'pho-tu', 'khai-niem', 'khac']);
+const CHUNK = 50;
+
+/** Gom mục theo chủ đề; nhóm "theo loại từ" quá dài thì chia thành phần 1, 2, 3… */
+export function groupByTopic<T extends {topic: string}>(items: T[], topics: Topic[]): Group<T>[] {
+  const out: Group<T>[] = [];
+  for (const t of topics) {
+    const list = items.filter(i => i.topic === t.id);
+    if (!list.length) continue;
+    if (FALLBACK.has(t.id) && list.length > CHUNK * 1.4) {
+      const n = Math.ceil(list.length / CHUNK);
+      for (let k = 0; k < n; k++) {
+        const part = list.slice(Math.floor((k * list.length) / n), Math.floor(((k + 1) * list.length) / n));
+        out.push({id: `${t.id}~${k + 1}`, name: `${t.name} ${k + 1}`, items: part});
+      }
+    } else out.push({id: t.id, name: t.name, items: list});
+  }
+  return out;
+}
+
+/** Lưới thẻ chủ đề; bấm một thẻ để mở. */
+export function TopicGrid<T extends {id: string}>({
+  groups,
+  onOpen,
+  unit,
+  showProgress = true,
+}: {
+  groups: Group<T>[];
+  onOpen: (id: string) => void;
+  unit: string;
+  showProgress?: boolean;
+}) {
+  const {p} = useProgress();
+  return (
+    <Grid columns={{minWidth: 220}} gap={3}>
+      {groups.map(g => {
+        const seen = g.items.filter(i => p.cards[i.id]).length;
+        return (
+          <ClickableCard key={g.id} label={`Mở chủ đề ${g.name}`} onClick={() => onOpen(g.id)} elevation="low">
+            <VStack gap={2}>
+              <Heading level={3}>{g.name}</Heading>
+              <Text type="supporting" color="secondary">
+                {g.items.length} {unit}
+                {showProgress ? ` · đã học ${seen}` : ''}
+              </Text>
+              {showProgress && (
+                <ProgressBar label={`Tiến độ ${g.name}`} isLabelHidden value={seen} max={Math.max(1, g.items.length)} />
+              )}
+            </VStack>
+          </ClickableCard>
+        );
+      })}
+    </Grid>
+  );
+}
+
+/** Trang có danh sách chủ đề và phần chi tiết của chủ đề đang mở. */
+export function TopicPage<T extends {id: string}>({
+  title,
+  lead,
+  groups,
+  unit,
+  showProgress,
+  search,
+  renderTopic,
+}: {
+  title: string;
+  lead: string;
+  groups: Group<T>[];
+  unit: string;
+  showProgress?: boolean;
+  /** Ô tìm kiếm trên trang danh sách: trả về phần kết quả, hoặc null khi ô trống. */
+  search?: (q: string) => ReactNode | null;
+  renderTopic: (g: Group<T>) => ReactNode;
+}) {
+  const {p} = useProgress();
+  const [open, setOpen] = useState<string | null>(null);
+  const [q, setQ] = useState('');
+  useEffect(() => setOpen(null), [p.level]);
+  const g = groups.find(x => x.id === open);
+  if (g) {
+    return (
+      <Page title={g.name} lead={`${title} · ${g.items.length} ${unit}`}>
+        <HStack>
+          <Button label="← Tất cả chủ đề" variant="ghost" onClick={() => setOpen(null)} />
+        </HStack>
+        {renderTopic(g)}
+      </Page>
+    );
+  }
+  const found = search && q.trim() ? search(q.trim().toLowerCase()) : null;
+  return (
+    <Page title={title} lead={lead}>
+      {search && (
+        <TextInput
+          type="search"
+          label="Tìm nhanh"
+          placeholder="Gõ chữ Nhật, cách đọc, âm Hán Việt hoặc nghĩa"
+          value={q}
+          onChange={setQ}
+          hasClear
+          startIcon="search"
+        />
+      )}
+      {found ?? <TopicGrid groups={groups} onOpen={setOpen} unit={unit} showProgress={showProgress} />}
+    </Page>
+  );
+}
+
+/** Chọn giữa xem dạng ô và học bằng thẻ. */
+export function ModeSwitch({value, onChange, modes}: {value: string; onChange: (v: string) => void; modes: [string, string][]}) {
+  return (
+    <SegmentedControl label="Cách học" value={value} onChange={onChange}>
+      {modes.map(([v, l]) => (
+        <SegmentedControlItem key={v} value={v} label={l} />
+      ))}
+    </SegmentedControl>
+  );
+}
+
+/** Một ô: bên trái là ảnh và phần chính, bên phải là ví dụ. */
+export function SplitCell({
+  image,
+  left,
+  example,
+  exampleVi,
+}: {
+  image?: string;
+  left: ReactNode;
+  example: string;
+  exampleVi: string;
+}) {
+  return (
+    <Card padding={4}>
+      <Grid columns={{minWidth: 180}} gap={4}>
+        <HStack gap={3} vAlign="start">
+          {image && <Image src={image} alt="" width={72} height={72} unoptimized style={{objectFit: 'contain', flexShrink: 0}} />}
+          <VStack gap={0.5}>{left}</VStack>
+        </HStack>
+        <VStack gap={1}>
+          <Text type="supporting" color="secondary">
+            Ví dụ
+          </Text>
+          <Text>{example}</Text>
+          <Text color="secondary">{exampleVi}</Text>
+          <HStack>
+            <Button label="Nghe ví dụ" variant="ghost" size="sm" onClick={() => speakJa([example])} />
+          </HStack>
+        </VStack>
+      </Grid>
+    </Card>
+  );
+}
+
+export function useMemoGroups<T extends {topic: string}>(items: T[], topics: Topic[]) {
+  return useMemo(() => groupByTopic(items, topics), [items, topics]);
+}

@@ -1,7 +1,11 @@
 import raw from '@/data/content.json';
-import type {Level, LevelContent} from './types';
+import type {Level, LevelContent, Topic} from './types';
 
-const content = raw as Record<Level, LevelContent>;
+const content = raw as unknown as Record<Level, LevelContent> & {topics: {vocab: Topic[]; grammar: Topic[]}};
+
+export const VOCAB_TOPICS: Topic[] = content.topics.vocab;
+export const GRAMMAR_TOPICS: Topic[] = content.topics.grammar;
+export const topicName = (list: Topic[], id: string) => list.find(t => t.id === id)?.name ?? id;
 
 export function getContent(level: Level): LevelContent {
   return content[level];

@@ -13,6 +13,9 @@ export type Vocab = {
   exampleVi: string;
   /** Self-hosted illustration under /public/illust (irasutoya), concrete words only. */
   image?: string;
+  /** Âm Hán Việt của phần kanji, viết hoa. */
+  hanViet?: string;
+  topic: string;
   /** Where the word was seen: "sách", "đề 7/2026"… */
   source?: string;
 };
@@ -36,12 +39,14 @@ export type Grammar = {
   exampleVi: string;
   image?: string;
   quiz: Question;
+  topic: string;
 };
 
-export type Reading = {id: string; text: string; questions: Question[]};
+export type Reading = {id: string; topic: string; text: string; questions: Question[]};
 
 export type Listening = {
   id: string;
+  topic: string;
   lines: {speaker: string; text: string}[];
   question: Question;
 };
@@ -62,3 +67,5 @@ export const SECTION_LABEL: Record<Section, string> = {
   reading: 'Đọc hiểu',
   listen: 'Nghe hiểu',
 };
+
+export type Topic = {id: string; name: string};

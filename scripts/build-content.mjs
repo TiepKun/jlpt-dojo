@@ -3,11 +3,24 @@
 // Nghĩa và ví dụ do nhóm tự soạn; sách chỉ dùng để chọn danh sách từ.
 import fs from 'node:fs';
 import path from 'node:path';
+import {vocabTopic, grammarTopic, VOCAB_TOPICS, VOCAB_FALLBACK, GRAMMAR_TOPICS, GRAMMAR_FALLBACK} from './topics.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const file = path.join(root, 'src/data/content.json');
 const content = JSON.parse(fs.readFileSync(file, 'utf8'));
 const src = path.join(root, 'data-src');
+
+// hanviet.json: kanji -> âm Hán Việt (Unihan kVietnamese + hanviet-pinyin-words + bảng kanji tự soạn, đã sửa tay)
+const hanviet = JSON.parse(fs.readFileSync(path.join(src, 'hanviet.json'), 'utf8'));
+const hv = w => [...w].filter(c => /\p{Script=Han}/u.test(c)).map(c => hanviet[c] ?? '').filter(Boolean).join(' ').toUpperCase();
+// topic-override.tsv: từ hoặc mẫu ngữ pháp<TAB>mã chủ đề
+const override = new Map();
+const ovFile = path.join(src, 'topic-override.tsv');
+if (fs.existsSync(ovFile))
+  for (const l of fs.readFileSync(ovFile, 'utf8').split('\n')) {
+    const [w, t] = l.split('\t');
+    if (w && t) override.set(w, t.trim());
+  }
 
 // illust.tsv: word<TAB>/illust/file<TAB>trang nguồn irasutoya (do tools/fetch_illust.py tạo)
 const illust = new Map();
@@ -30,7 +43,10 @@ for (const level of ['N3', 'N2', 'N1']) {
       const key = word + '|' + reading;
       if (seen.has(key)) continue;
       seen.add(key);
-      vocab.push({id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, ...(illust.has(word) ? {image: illust.get(word)} : {})});
+      const v = {id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, hanViet: hv(word), ...(illust.has(word) ? {image: illust.get(word)} : {})};
+      if (!v.hanViet) delete v.hanViet;
+      v.topic = override.get(word) ?? vocabTopic(v);
+      vocab.push(v);
     }
   content[level].vocab = vocab;
   console.log(level, 'vocab', vocab.length);
@@ -50,6 +66,7 @@ for (const level of ['N3', 'N2', 'N1']) {
     content[level].grammar = g.filter(r => !seen.has(r[0]) && seen.add(r[0])).map((r, i) => ({
       id: `${level}-g${i}`, pattern: r[0], structure: r[1], meaning: r[2], example: r[3], exampleVi: r[4],
       quiz: {stem: r[5], options: r.slice(6, 10), ...(r[10] ? {explanation: r[10]} : {})},
+      topic: override.get(r[0]) ?? grammarTopic({meaning: r[2]}),
       // Hình minh họa: lấy hình của từ vựng (≥2 ký tự) xuất hiện trong câu ví dụ.
       ...(() => {
         const w = [...illust.keys()].filter(k => k.length >= 2 && r[3]?.includes(k.replace(/な$/, '')))[0];
@@ -67,4 +84,18 @@ for (const level of ['N3', 'N2', 'N1']) {
     console.log(level, 'kanji', content[level].kanji.length);
   }
 }
+// {lv}-reading.json / {lv}-listening.json: bài tự soạn, mỗi bài có topic (mã chủ đề từ vựng).
+for (const level of ['N3', 'N2', 'N1']) {
+  const lv = level.toLowerCase();
+  for (const [kind, key, tag] of [['reading', 'reading', 'r'], ['listening', 'listening', 'l']]) {
+    const f = path.join(src, `${lv}-${kind}.json`);
+    if (!fs.existsSync(f)) continue;
+    content[level][key] = JSON.parse(fs.readFileSync(f, 'utf8')).map((x, i) => ({id: `${level}-${tag}${i}`, ...x}));
+    console.log(level, kind, content[level][key].length);
+  }
+}
+content.topics = {
+  vocab: [...VOCAB_TOPICS, ...VOCAB_FALLBACK].map(({id, name}) => ({id, name})),
+  grammar: [...GRAMMAR_TOPICS, ...GRAMMAR_FALLBACK].map(({id, name}) => ({id, name})),
+};
 fs.writeFileSync(file, JSON.stringify(content, null, 1));

@@ -26,11 +26,12 @@ create table if not exists public.private_exams (
 );
 alter table public.private_exams enable row level security;
 drop policy if exists "owners only" on public.private_exams;
-create policy "owners only" on public.private_exams
-  for select using (exists (select 1 from public.owners o where o.user_id = auth.uid()));
+-- 2026-12-12: chủ web quyết định để link đề công khai cho mọi người xem.
+drop policy if exists "public read" on public.private_exams;
+create policy "public read" on public.private_exams for select using (true);
 
 -- Data API: project tạo với "Grant API access to new tables" tắt, nên cấp quyền rõ ràng.
 grant usage on schema public to anon, authenticated;
 grant select, insert, update, delete on public.progress to authenticated;
 grant select on public.owners to authenticated;
-grant select on public.private_exams to authenticated;
+grant select on public.private_exams to anon, authenticated;

@@ -18,9 +18,11 @@ export function Quiz({q, onAnswer}: {q: Question; onAnswer?: (ok: boolean) => vo
   const right = q.options[0];
   return (
     <VStack gap={2}>
-      <Text type="large">
-        {q.stem}
-      </Text>
+      {q.stem.split('\n').map((line, i) => (
+        <Text key={i} type="large">
+          {line}
+        </Text>
+      ))}
       <Grid columns={{minWidth: 200}} gap={1.5}>
         {opts.map(o => (
           <Button
