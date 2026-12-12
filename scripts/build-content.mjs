@@ -22,15 +22,14 @@ if (fs.existsSync(ovFile))
     if (w && t) override.set(w, t.trim());
   }
 
-// illust-loose.tsv: hình tìm theo nội dung (tools/fetch_illust_loose.py), dùng khi không có hình khớp chính xác.
-const loose = new Map();
-const looseFile = path.join(src, 'illust-loose.tsv');
-if (fs.existsSync(looseFile))
-  for (const l of fs.readFileSync(looseFile, 'utf8').split('\n')) {
-    const [w, img, , title = ''] = l.split('\t');
-    // Chỉ giữ hình có tên chứa chính từ đó (hoặc gốc từ), tránh hình lạc nghĩa.
-    const stem = (w || '').replace(/(する|な|的|に|と|い)$/, '');
-    if (w && img && (title.includes(w) || (stem.length >= 2 && title.includes(stem)))) loose.set(w, img);
+// illust-checked.tsv: level<TAB>v|g<TAB>từ/mẫu<TAB>hình<TAB>trang irasutoya<TAB>tiêu đề<TAB>head|ex<TAB>từ khớp
+// Hình đã được kiểm tra bằng mắt: khớp chính từ đó (head) hoặc một từ trong câu ví dụ (ex).
+const checked = new Map();
+const checkedFile = path.join(src, 'illust-checked.tsv');
+if (fs.existsSync(checkedFile))
+  for (const l of fs.readFileSync(checkedFile, 'utf8').split('\n')) {
+    const [lvl, kind, w, img] = l.split('\t');
+    if (w && img) checked.set(`${lvl}|${kind}|${w}`, img);
   }
 // illust.tsv: word<TAB>/illust/file<TAB>trang nguồn irasutoya (do tools/fetch_illust.py tạo)
 const illust = new Map();
@@ -53,7 +52,7 @@ for (const level of ['N3', 'N2', 'N1']) {
       const key = word + '|' + reading;
       if (seen.has(key)) continue;
       seen.add(key);
-      const v = {id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, hanViet: hv(word), ...(illust.has(word) ? {image: illust.get(word)} : loose.has(word) ? {image: loose.get(word)} : {})};
+      const v = {id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, hanViet: hv(word), ...(illust.has(word) ? {image: illust.get(word)} : checked.has(`${level}|v|${word}`) ? {image: checked.get(`${level}|v|${word}`)} : {})};
       if (!v.hanViet) delete v.hanViet;
       v.topic = override.get(word) ?? vocabTopic(v);
       vocab.push(v);
@@ -77,12 +76,7 @@ for (const level of ['N3', 'N2', 'N1']) {
       id: `${level}-g${i}`, pattern: r[0], structure: r[1], meaning: r[2], example: r[3], exampleVi: r[4],
       quiz: {stem: r[5], options: r.slice(6, 10), ...(r[10] ? {explanation: r[10]} : {})},
       topic: override.get(r[0]) ?? grammarTopic({meaning: r[2]}),
-      // Hình minh họa: lấy hình của từ vựng (≥2 ký tự) xuất hiện trong câu ví dụ.
-      ...(() => {
-        const all = new Map([...loose, ...illust]);
-        const w = [...all.keys()].filter(k => k.length >= 2 && r[3]?.includes(k.replace(/(な|する)$/, ''))).sort((a, b) => b.length - a.length)[0];
-        return w ? {image: all.get(w)} : {};
-      })(),
+      ...(checked.has(`${level}|g|${r[0]}`) ? {image: checked.get(`${level}|g|${r[0]}`)} : {}),
     }));
     console.log(level, 'grammar', content[level].grammar.length);
   }
@@ -148,7 +142,5 @@ content.topics = {
 };
 // Mục chưa có hình riêng: dùng hình của chủ đề.
 for (const level of ['N3', 'N2', 'N1']) {
-  for (const v of content[level].vocab) if (!v.image && topicImg.has(v.topic)) v.image = topicImg.get(v.topic);
-  for (const g of content[level].grammar) if (!g.image && topicImg.has(g.topic)) g.image = topicImg.get(g.topic);
 }
 fs.writeFileSync(file, JSON.stringify(content, null, 1));
