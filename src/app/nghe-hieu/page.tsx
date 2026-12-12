@@ -10,7 +10,7 @@ import {Page} from '@/components/Page';
 import {Quiz} from '@/components/Quiz';
 import {useProgress} from '@/lib/progress';
 import {getContent} from '@/lib/content';
-import {speakJa} from '@/lib/speech';
+import {AudioBar} from '@/components/AudioBar';
 
 export default function ListeningPage() {
   const {p, record} = useProgress();
@@ -21,8 +21,8 @@ export default function ListeningPage() {
       {l.map(x => (
         <Grid key={x.id} columns={{minWidth: 340}} gap={6}>
           <VStack gap={2}>
+            <AudioBar lines={x.lines.map(z => z.text)} />
             <HStack gap={1} wrap="wrap">
-              <Button label="Phát hội thoại" variant="primary" onClick={() => speakJa(x.lines.map(z => z.text))} />
               <Button
                 label={shown[x.id] ? 'Ẩn lời thoại' : 'Hiện lời thoại'}
                 onClick={() => setShown(s => ({...s, [x.id]: !s[x.id]}))}

@@ -18,7 +18,7 @@ type Exam = {level: string; session: string};
  */
 export default function ArchivePage() {
   const list = exams as Exam[];
-  const {isOwner} = useProgress();
+  const {isOwner, user} = useProgress();
   const [links, setLinks] = useState<Record<string, string>>({});
   useEffect(() => {
     if (!supabase || !isOwner) return setLinks({});
@@ -36,6 +36,22 @@ export default function ArchivePage() {
           description="Đề và file nghe được lưu riêng tư, không đưa vào trang công khai."
           collapsible={false}
         />
+        {!user && (
+          <Banner
+            status="warning"
+            title="Bạn chưa đăng nhập"
+            description="Đăng nhập bằng email chủ web ở trang Tài khoản để thấy link đề."
+            collapsible={false}
+          />
+        )}
+        {user && !isOwner && (
+          <Banner
+            status="warning"
+            title="Tài khoản này không phải chủ web"
+            description="Chỉ tài khoản chủ web mới mở được đề thi."
+            collapsible={false}
+          />
+        )}
         <Table>
           <TableHeader>
             <TableRow>
@@ -52,6 +68,8 @@ export default function ArchivePage() {
                 <TableCell>
                   {links[e.level + e.session] ? (
                     <Link href={links[e.level + e.session]} isExternalLink>Mở đề</Link>
+                  ) : isOwner ? (
+                    'Chưa có link'
                   ) : (
                     'Chỉ chủ web'
                   )}

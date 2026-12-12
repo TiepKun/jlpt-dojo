@@ -12,7 +12,7 @@ import {Page} from '@/components/Page';
 import {Quiz} from '@/components/Quiz';
 import {useProgress} from '@/lib/progress';
 import {getContent, shuffle} from '@/lib/content';
-import {speakJa} from '@/lib/speech';
+import {AudioBar} from '@/components/AudioBar';
 import {SECTION_LABEL} from '@/lib/types';
 import type {Level, Question, Section} from '@/lib/types';
 
@@ -129,9 +129,7 @@ export default function MockExamPage() {
         </Card>
       )}
       {it.lines && (
-        <HStack>
-          <Button label="Nghe đoạn hội thoại" onClick={() => speakJa(it.lines!)} />
-        </HStack>
+        <AudioBar key={i} lines={it.lines} label="Đoạn hội thoại" />
       )}
       <Quiz key={i} q={it.q} onAnswer={ok => setAns(a => ({...a, [i]: ok}))} />
       <HStack gap={1} hAlign="end">

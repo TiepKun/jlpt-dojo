@@ -19,10 +19,14 @@ export type Progress = {
   score: Record<string, [number, number]>;
   streak: number;
   lastDay: string;
+  /** Nhật ký theo ngày: "2026-12-12" -> [đúng, tổng] (mọi cấp độ). */
+  days: Record<string, [number, number]>;
+  /** Chuỗi ngày học dài nhất. */
+  bestStreak: number;
 };
 
 const KEY = 'jlpt-dojo:v1';
-const EMPTY: Progress = {level: 'N3', cards: {}, score: {}, streak: 0, lastDay: ''};
+const EMPTY: Progress = {level: 'N3', cards: {}, score: {}, streak: 0, lastDay: '', days: {}, bestStreak: 0};
 
 type Ctx = {
   p: Progress;
@@ -41,13 +45,19 @@ function touch(p: Progress): Progress {
   const today = localDate();
   if (p.lastDay === today) return p;
   const streak = p.lastDay === localDate(-1) ? p.streak + 1 : 1;
-  return {...p, streak, lastDay: today};
+  return {...p, streak, lastDay: today, bestStreak: Math.max(p.bestStreak ?? 0, streak)};
 }
 
 function addScore(p: Progress, section: Section, ok: boolean): Progress {
   const k = `${p.level}:${section}`;
   const [a, b] = p.score[k] ?? [0, 0];
-  return touch({...p, score: {...p.score, [k]: [a + (ok ? 1 : 0), b + 1]}});
+  const today = localDate();
+  const [da, db] = p.days?.[today] ?? [0, 0];
+  return touch({
+    ...p,
+    score: {...p.score, [k]: [a + (ok ? 1 : 0), b + 1]},
+    days: {...p.days, [today]: [da + (ok ? 1 : 0), db + 1]},
+  });
 }
 
 /** Gộp tiến độ trên máy và trên tài khoản: mỗi thẻ lấy bản đã ôn nhiều hơn / xa hơn. */
@@ -62,8 +72,13 @@ export function merge(a: Progress, b: Progress): Progress {
     const x = score[k];
     if (!x || v[1] > x[1]) score[k] = v;
   }
+  const days = {...(a.days ?? {})};
+  for (const [k, v] of Object.entries(b.days ?? {})) {
+    const x = days[k];
+    if (!x || v[1] > x[1]) days[k] = v;
+  }
   const newer = a.lastDay >= b.lastDay ? a : b;
-  return {...newer, cards, score, streak: Math.max(a.lastDay === newer.lastDay ? a.streak : 0, b.lastDay === newer.lastDay ? b.streak : 0)};
+  return {...newer, cards, score, days, bestStreak: Math.max(a.bestStreak ?? 0, b.bestStreak ?? 0, a.streak, b.streak), streak: Math.max(a.lastDay === newer.lastDay ? a.streak : 0, b.lastDay === newer.lastDay ? b.streak : 0)};
 }
 
 export function ProgressProvider({children}: {children: ReactNode}) {

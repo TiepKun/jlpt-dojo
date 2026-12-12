@@ -22,6 +22,7 @@ import {
   ArchiveBoxIcon,
   UserCircleIcon,
   AcademicCapIcon,
+  ChartBarIcon,
 } from '@heroicons/react/24/outline';
 import {useProgress} from '@/lib/progress';
 import {LEVELS} from '@/lib/types';
@@ -92,6 +93,7 @@ export function Shell({children}: {children: ReactNode}) {
               <Divider />
               <SideNavSection title="Luyện thi" isHeaderHidden>
                 <SideNavItem label="Thi thử" icon={ClockIcon} href="/thi-thu" isSelected={path === '/thi-thu'} />
+                <SideNavItem label="Thống kê" icon={ChartBarIcon} href="/thong-ke" isSelected={path === '/thong-ke'} />
               </SideNavSection>
             </VStack>
           </SideNav>
