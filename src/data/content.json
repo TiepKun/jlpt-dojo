@@ -64,6 +64,7 @@
     "example": "後輩の相談にのる。",
     "exampleVi": "Lắng nghe đàn em tâm sự.",
     "hanViet": "HẬU BỐI",
+    "image": "/illust/svg/n3-ba7473fb50.svg",
     "topic": "con-nguoi"
    },
    {
@@ -85,6 +86,7 @@
     "example": "高齢の両親と住んでいる。",
     "exampleVi": "Tôi sống cùng bố mẹ đã cao tuổi.",
     "hanViet": "CAO LINH",
+    "image": "/illust/svg/n3-bf54e7675d.svg",
     "topic": "khai-niem"
    },
    {
@@ -95,6 +97,7 @@
     "example": "友人と旅行に行った。",
     "exampleVi": "Tôi đi du lịch cùng bạn.",
     "hanViet": "HỮU NHÂN",
+    "image": "/illust/svg/n3-598e52e988.svg",
     "topic": "con-nguoi"
    },
    {
@@ -116,6 +119,7 @@
     "example": "ここに生年月日を書いてください。",
     "exampleVi": "Hãy ghi ngày tháng năm sinh vào đây.",
     "hanViet": "SINH NIÊN NGUYỆT NHẬT",
+    "image": "/illust/svg/n3-f9bc831c38.svg",
     "topic": "khai-niem"
    },
    {
@@ -126,6 +130,7 @@
     "example": "新しい町が誕生した。",
     "exampleVi": "Một thị trấn mới ra đời.",
     "hanViet": "ĐẢN SINH",
+    "image": "/illust/svg/n3-267a5dcea9.svg",
     "topic": "con-nguoi"
    },
    {
@@ -136,6 +141,7 @@
     "example": "年をとると体が弱くなる。",
     "exampleVi": "Có tuổi thì cơ thể yếu đi.",
     "hanViet": "NIÊN",
+    "image": "/illust/svg/n3-24bc47ef93.svg",
     "topic": "khai-niem"
    },
    {
@@ -146,6 +152,7 @@
     "example": "ご出身はどちらですか。",
     "exampleVi": "Bạn quê ở đâu?",
     "hanViet": "XUẤT THÂN",
+    "image": "/illust/svg/n3-6e70ee23b3.svg",
     "topic": "khai-niem"
    },
    {
@@ -178,6 +185,7 @@
     "example": "日本では18歳で成人になる。",
     "exampleVi": "Ở Nhật, 18 tuổi là trưởng thành.",
     "hanViet": "THÀNH NHÂN",
+    "image": "/illust/svg/n3-b0588929d1.svg",
     "topic": "con-nguoi"
    },
    {
@@ -254,6 +262,7 @@
     "example": "日本の生活に慣れた。",
     "exampleVi": "Tôi đã quen với cuộc sống ở Nhật.",
     "hanViet": "SINH HOẠT",
+    "image": "/illust/svg/n3-71f3ad5ca8.svg",
     "topic": "khai-niem"
    },
    {
@@ -275,6 +284,7 @@
     "example": "学歴より経験が大切だ。",
     "exampleVi": "Kinh nghiệm quan trọng hơn bằng cấp.",
     "hanViet": "HỌC LỊCH",
+    "image": "/illust/svg/n3-941760ec8b.svg",
     "topic": "hoc-tap"
    },
    {
@@ -384,6 +394,7 @@
     "example": "風邪で授業を欠席した。",
     "exampleVi": "Bị cảm nên tôi vắng buổi học.",
     "hanViet": "KHIẾM TỊCH",
+    "image": "/illust/svg/n3-46a16e711f.svg",
     "topic": "khai-niem"
    },
    {
@@ -493,6 +504,7 @@
     "example": "日本の歴史に興味がある。",
     "exampleVi": "Tôi quan tâm đến lịch sử Nhật Bản.",
     "hanViet": "HƯNG VỊ",
+    "image": "/illust/svg/n3-7c4a3525b6.svg",
     "topic": "khai-niem"
    },
    {
@@ -514,6 +526,7 @@
     "example": "友達と会う約束がある。",
     "exampleVi": "Tôi có hẹn gặp bạn.",
     "hanViet": "ƯỚC THÚC",
+    "image": "/illust/svg/n3-4d7b30ae3e.svg",
     "topic": "con-nguoi"
    },
    {
@@ -567,6 +580,7 @@
     "example": "希望の会社に入れた。",
     "exampleVi": "Tôi vào được công ty mình mong muốn.",
     "hanViet": "HY VỌNG",
+    "image": "/illust/svg/n3-fe7770269b.svg",
     "topic": "cam-xuc"
    },
    {
@@ -610,6 +624,7 @@
     "example": "努力すれば必ずできる。",
     "exampleVi": "Nếu nỗ lực thì nhất định làm được.",
     "hanViet": "NỖ LỰC",
+    "image": "/illust/svg/n3-ed69852fc5.svg",
     "topic": "cam-xuc"
    },
    {
@@ -719,6 +734,7 @@
     "example": "近所にスーパーがある。",
     "exampleVi": "Gần nhà có siêu thị.",
     "hanViet": "CẬN SỞ",
+    "image": "/illust/svg/n3-570aebc88e.svg",
     "topic": "con-nguoi"
    },
    {
@@ -740,6 +756,7 @@
     "example": "小銭がない。",
     "exampleVi": "Tôi không có tiền lẻ.",
     "hanViet": "TIỂU TIỀN",
+    "image": "/illust/svg/n3-86497bf329.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -761,6 +778,7 @@
     "example": "坂を上る。",
     "exampleVi": "Leo dốc.",
     "hanViet": "PHẢN",
+    "image": "/illust/svg/n3-0a882f4802.svg",
     "topic": "khai-niem"
    },
    {
@@ -815,6 +833,7 @@
     "example": "多くの人が集まった。",
     "exampleVi": "Nhiều người đã tập trung.",
     "hanViet": "ĐA",
+    "image": "/illust/svg/n3-d679cd57b7.svg",
     "topic": "dong-tu"
    },
    {
@@ -825,6 +844,7 @@
     "example": "試合の前半が終わった。",
     "exampleVi": "Hiệp một của trận đấu đã kết thúc.",
     "hanViet": "TIỀN BÁN",
+    "image": "/illust/svg/n3-8555aaf0cc.svg",
     "topic": "khai-niem"
    },
    {
@@ -835,6 +855,7 @@
     "example": "後半に逆転した。",
     "exampleVi": "Lội ngược dòng ở hiệp hai.",
     "hanViet": "HẬU BÁN",
+    "image": "/illust/svg/n3-7a7a2494b0.svg",
     "topic": "khai-niem"
    },
    {
@@ -845,6 +866,7 @@
     "example": "今日の気温は最高30度だ。",
     "exampleVi": "Nhiệt độ cao nhất hôm nay là 30 độ.",
     "hanViet": "TỐI CAO",
+    "image": "/illust/svg/n3-b73de90862.svg",
     "topic": "khai-niem"
    },
    {
@@ -855,6 +877,7 @@
     "example": "最低でも1時間はかかる。",
     "exampleVi": "Ít nhất cũng mất 1 tiếng.",
     "hanViet": "TỐI ĐÊ",
+    "image": "/illust/svg/n3-0f5e572428.svg",
     "topic": "khai-niem"
    },
    {
@@ -865,6 +888,7 @@
     "example": "最初は難しかった。",
     "exampleVi": "Ban đầu thì khó.",
     "hanViet": "TỐI SƠ",
+    "image": "/illust/svg/n3-3adab908f0.svg",
     "topic": "thoi-gian"
    },
    {
@@ -875,6 +899,7 @@
     "example": "最後まであきらめない。",
     "exampleVi": "Không bỏ cuộc đến phút cuối.",
     "hanViet": "TỐI HẬU",
+    "image": "/illust/svg/n3-a9a60f1e8c.svg",
     "topic": "thoi-gian"
    },
    {
@@ -885,6 +910,7 @@
     "example": "このドアは自動で開く。",
     "exampleVi": "Cửa này tự động mở.",
     "hanViet": "TỰ ĐỘNG",
+    "image": "/illust/svg/n3-d059b71c51.svg",
     "topic": "khai-niem"
    },
    {
@@ -906,6 +932,7 @@
     "example": "明るい性格の人。",
     "exampleVi": "Người có tính cách vui vẻ.",
     "hanViet": "TÍNH CÁCH",
+    "image": "/illust/svg/n3-035a12bcf4.svg",
     "topic": "cam-xuc"
    },
    {
@@ -916,6 +943,7 @@
     "example": "この金属の性質を調べる。",
     "exampleVi": "Tìm hiểu tính chất của kim loại này.",
     "hanViet": "TÍNH CHẤT",
+    "image": "/illust/svg/n3-17c470e2d1.svg",
     "topic": "khai-niem"
    },
    {
@@ -948,6 +976,7 @@
     "example": "新しい製品を発売する。",
     "exampleVi": "Ra mắt sản phẩm mới.",
     "hanViet": "CHẾ PHẨM",
+    "image": "/illust/svg/n3-c1c80d4c29.svg",
     "topic": "cong-viec"
    },
    {
@@ -958,6 +987,7 @@
     "example": "野菜が値上がりした。",
     "exampleVi": "Rau đã tăng giá.",
     "hanViet": "TRỊ THƯỢNG",
+    "image": "/illust/svg/n3-174e01ce25.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -968,6 +998,7 @@
     "example": "生の魚を食べる。",
     "exampleVi": "Ăn cá sống.",
     "hanViet": "SINH",
+    "image": "/illust/svg/n3-2bbd7b883c.svg",
     "topic": "khai-niem"
    },
    {
@@ -978,6 +1009,7 @@
     "example": "洗濯物が乾いた。",
     "exampleVi": "Quần áo phơi đã khô.",
     "hanViet": "CAN",
+    "image": "/illust/svg/n3-ae11f2c3a3.svg",
     "topic": "dong-tu"
    },
    {
@@ -1043,6 +1075,7 @@
     "example": "駅への道を尋ねた。",
     "exampleVi": "Tôi đã hỏi đường đến ga.",
     "hanViet": "TẦM",
+    "image": "/illust/svg/n3-e3d05c3855.svg",
     "topic": "dong-tu"
    },
    {
@@ -1064,6 +1097,7 @@
     "example": "「助けて」と叫んだ。",
     "exampleVi": "Đã hét lên \"Cứu với\".",
     "hanViet": "KHIẾU",
+    "image": "/illust/svg/n3-c4a426e42d.svg",
     "topic": "dong-tu"
    },
    {
@@ -1074,6 +1108,7 @@
     "example": "彼は黙ってしまった。",
     "exampleVi": "Anh ấy im bặt.",
     "hanViet": "MẶC",
+    "image": "/illust/svg/n3-17fd548f2d.svg",
     "topic": "dong-tu"
    },
    {
@@ -1106,6 +1141,7 @@
     "example": "洗濯物を畳む。",
     "exampleVi": "Gấp quần áo.",
     "hanViet": "ĐIỆP",
+    "image": "/illust/svg/n3-702fed0a4c.svg",
     "topic": "dong-tu"
    },
    {
@@ -1116,6 +1152,7 @@
     "example": "友達を映画に誘った。",
     "exampleVi": "Tôi đã rủ bạn đi xem phim.",
     "hanViet": "DỤ",
+    "image": "/illust/svg/n3-ffb7fe5e0a.svg",
     "topic": "dong-tu"
    },
    {
@@ -1137,6 +1174,7 @@
     "example": "荷物を預かってもらう。",
     "exampleVi": "Nhờ giữ hộ hành lý.",
     "hanViet": "DỰ",
+    "image": "/illust/svg/n3-bf12fc6c61.svg",
     "topic": "dong-tu"
    },
    {
@@ -1169,6 +1207,7 @@
     "example": "ノートを写させてもらう。",
     "exampleVi": "Mượn vở để chép.",
     "hanViet": "TẢ",
+    "image": "/illust/svg/n3-18e3fb6273.svg",
     "topic": "dong-tu"
    },
    {
@@ -1190,6 +1229,7 @@
     "example": "セミナーに申し込んだ。",
     "exampleVi": "Tôi đã đăng ký hội thảo.",
     "hanViet": "THÂN —",
+    "image": "/illust/svg/n3-0209f3425b.svg",
     "topic": "dong-tu"
    },
    {
@@ -1222,6 +1262,7 @@
     "example": "犯人が捕まった。",
     "exampleVi": "Thủ phạm đã bị bắt.",
     "hanViet": "BẮT",
+    "image": "/illust/svg/n3-1eecd0eed1.svg",
     "topic": "dong-tu"
    },
    {
@@ -1232,6 +1273,7 @@
     "example": "駅まで車に乗せてもらった。",
     "exampleVi": "Tôi được cho đi nhờ xe đến ga.",
     "hanViet": "THỪA",
+    "image": "/illust/svg/n3-f96ced7383.svg",
     "topic": "giao-thong"
    },
    {
@@ -1242,6 +1284,7 @@
     "example": "駅前で降ろしてください。",
     "exampleVi": "Cho tôi xuống trước ga.",
     "hanViet": "GIÁNG",
+    "image": "/illust/svg/n3-3faeec3360.svg",
     "topic": "dong-tu"
    },
    {
@@ -1263,6 +1306,7 @@
     "example": "早く風邪を治したい。",
     "exampleVi": "Muốn nhanh khỏi cảm.",
     "hanViet": "TRỊ",
+    "image": "/illust/svg/n3-3025c3a86e.svg",
     "topic": "co-the"
    },
    {
@@ -1283,6 +1327,7 @@
     "example": "猫が子どもを生んだ。",
     "exampleVi": "Con mèo đã đẻ con.",
     "hanViet": "SINH",
+    "image": "/illust/svg/n3-10920add5d.svg",
     "topic": "con-nguoi"
    },
    {
@@ -1293,6 +1338,7 @@
     "example": "旅行先で彼と出会った。",
     "exampleVi": "Tôi gặp anh ấy trong chuyến đi.",
     "hanViet": "XUẤT HỘI",
+    "image": "/illust/svg/n3-ac9772e1b8.svg",
     "topic": "dong-tu"
    },
    {
@@ -1303,6 +1349,7 @@
     "example": "先生のお宅を訪ねた。",
     "exampleVi": "Tôi đã đến thăm nhà thầy.",
     "hanViet": "PHỎNG",
+    "image": "/illust/svg/n3-214fa18912.svg",
     "topic": "con-nguoi"
    },
    {
@@ -1313,6 +1360,7 @@
     "example": "彼女と付き合っている。",
     "exampleVi": "Tôi đang hẹn hò với cô ấy.",
     "hanViet": "PHÓ HỢP",
+    "image": "/illust/svg/n3-629b66efdf.svg",
     "topic": "con-nguoi"
    },
    {
@@ -1323,6 +1371,7 @@
     "example": "この薬はよく効く。",
     "exampleVi": "Thuốc này rất hiệu nghiệm.",
     "hanViet": "HIỆU",
+    "image": "/illust/svg/n3-b63411bab1.svg",
     "topic": "co-the"
    },
    {
@@ -1344,6 +1393,7 @@
     "example": "毎日学校に通う。",
     "exampleVi": "Hằng ngày đi học.",
     "hanViet": "THÔNG",
+    "image": "/illust/svg/n3-fcba8dbfbb.svg",
     "topic": "giao-thong"
    },
    {
@@ -1354,6 +1404,7 @@
     "example": "机を動かす。",
     "exampleVi": "Dịch chuyển bàn.",
     "hanViet": "ĐỘNG",
+    "image": "/illust/svg/n3-88296fb62b.svg",
     "topic": "dong-tu"
    },
    {
@@ -1374,6 +1425,7 @@
     "meaning": "va, đâm vào",
     "example": "車をぶつけてしまった。",
     "exampleVi": "Tôi lỡ đâm xe.",
+    "image": "/illust/svg/n3-66df0224ab.svg",
     "topic": "dong-tu"
    },
    {
@@ -1426,6 +1478,7 @@
     "example": "祖父が亡くなった。",
     "exampleVi": "Ông tôi đã qua đời.",
     "hanViet": "VONG",
+    "image": "/illust/svg/n3-6bf0e66979.svg",
     "topic": "dong-tu"
    },
    {
@@ -1436,6 +1489,7 @@
     "example": "東京で生まれた。",
     "exampleVi": "Tôi sinh ra ở Tokyo.",
     "hanViet": "SINH",
+    "image": "/illust/svg/n3-1e67b1e016.svg",
     "topic": "con-nguoi"
    },
    {
@@ -1446,6 +1500,7 @@
     "example": "料理が少し残った。",
     "exampleVi": "Đồ ăn còn thừa một chút.",
     "hanViet": "TÀN",
+    "image": "/illust/svg/n3-2d85f92bf4.svg",
     "topic": "dong-tu"
    },
    {
@@ -1456,6 +1511,7 @@
     "example": "メモを残す。",
     "exampleVi": "Để lại lời nhắn.",
     "hanViet": "TÀN",
+    "image": "/illust/svg/n3-f871cd3a93.svg",
     "topic": "dong-tu"
    },
    {
@@ -1466,6 +1522,7 @@
     "example": "最近太った。",
     "exampleVi": "Dạo này tôi béo lên.",
     "hanViet": "THÁI",
+    "image": "/illust/svg/n3-181ff44491.svg",
     "topic": "dong-tu"
    },
    {
@@ -1498,6 +1555,7 @@
     "example": "荷物を車に積む。",
     "exampleVi": "Chất hành lý lên xe.",
     "hanViet": "TÍCH",
+    "image": "/illust/svg/n3-38e53813ad.svg",
     "topic": "dong-tu"
    },
    {
@@ -1684,6 +1742,7 @@
     "example": "肝臓の働き。",
     "exampleVi": "Chức năng của gan.",
     "hanViet": "ĐỘNG",
+    "image": "/illust/svg/n3-ccc8108274.svg",
     "topic": "cong-viec"
    },
    {
@@ -1694,6 +1753,7 @@
     "example": "学校の決まりを守る。",
     "exampleVi": "Tuân thủ quy định của trường.",
     "hanViet": "QUYẾT",
+    "image": "/illust/svg/n3-9459ea1565.svg",
     "topic": "khai-niem"
    },
    {
@@ -1704,6 +1764,7 @@
     "example": "外で騒ぎが起きた。",
     "exampleVi": "Bên ngoài xảy ra náo loạn.",
     "hanViet": "TAO",
+    "image": "/illust/svg/n3-a7c82227a8.svg",
     "topic": "khai-niem"
    },
    {
@@ -1725,6 +1786,7 @@
     "example": "友達の頼みを聞く。",
     "exampleVi": "Nghe lời nhờ của bạn.",
     "hanViet": "LẠI",
+    "image": "/illust/svg/n3-938ee84b3e.svg",
     "topic": "khai-niem"
    },
    {
@@ -1746,6 +1808,7 @@
     "example": "二つの違いは何ですか。",
     "exampleVi": "Hai cái khác nhau ở đâu?",
     "hanViet": "VI",
+    "image": "/illust/svg/n3-f780273c91.svg",
     "topic": "tinh-tu"
    },
    {
@@ -1756,6 +1819,7 @@
     "example": "初めはうまくいかなかった。",
     "exampleVi": "Lúc đầu không suôn sẻ.",
     "hanViet": "SƠ",
+    "image": "/illust/svg/n3-5b85cac0c8.svg",
     "topic": "khai-niem"
    },
    {
@@ -1788,6 +1852,7 @@
     "example": "行きはバスで行った。",
     "exampleVi": "Lúc đi tôi đi bằng xe buýt.",
     "hanViet": "HÀNH",
+    "image": "/illust/svg/n3-019770474f.svg",
     "topic": "khai-niem"
    },
    {
@@ -1798,6 +1863,7 @@
     "example": "帰りに買い物する。",
     "exampleVi": "Mua sắm trên đường về.",
     "hanViet": "QUY",
+    "image": "/illust/svg/n3-b6061f07c8.svg",
     "topic": "khai-niem"
    },
    {
@@ -1808,6 +1874,7 @@
     "example": "急ぎの仕事がある。",
     "exampleVi": "Có việc gấp.",
     "hanViet": "CẤP",
+    "image": "/illust/svg/n3-cce7190ad1.svg",
     "topic": "khai-niem"
    },
    {
@@ -1829,6 +1896,7 @@
     "example": "彼に貸しがある。",
     "exampleVi": "Anh ấy nợ tôi một lần.",
     "hanViet": "THẢI",
+    "image": "/illust/svg/n3-0b90710f64.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -1839,6 +1907,7 @@
     "example": "借りを返す。",
     "exampleVi": "Trả món nợ.",
     "hanViet": "TÁ",
+    "image": "/illust/svg/n3-584834b9d3.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -1849,6 +1918,7 @@
     "example": "私たちの勝ちだ。",
     "exampleVi": "Chúng ta thắng rồi.",
     "hanViet": "THẮNG",
+    "image": "/illust/svg/n3-8f9555c76b.svg",
     "topic": "giai-tri"
    },
    {
@@ -1870,6 +1940,7 @@
     "example": "駅まで迎えに行く。",
     "exampleVi": "Ra ga đón.",
     "hanViet": "NGHÊNH",
+    "image": "/illust/svg/n3-fe301be229.svg",
     "topic": "khai-niem"
    },
    {
@@ -1880,6 +1951,7 @@
     "example": "新しい生活の始まり。",
     "exampleVi": "Khởi đầu cuộc sống mới.",
     "hanViet": "THỦY",
+    "image": "/illust/svg/n3-1de88250e3.svg",
     "topic": "khai-niem"
    },
    {
@@ -1901,6 +1973,7 @@
     "example": "戻りは何時ですか。",
     "exampleVi": "Mấy giờ quay lại?",
     "hanViet": "LỆ",
+    "image": "/illust/svg/n3-6f5f23e7ef.svg",
     "topic": "khai-niem"
    },
    {
@@ -1911,6 +1984,7 @@
     "example": "友達との別れが寂しい。",
     "exampleVi": "Chia tay bạn thật buồn.",
     "hanViet": "BIỆT",
+    "image": "/illust/svg/n3-f01d6710ee.svg",
     "topic": "khai-niem"
    },
    {
@@ -1943,6 +2017,7 @@
     "example": "会場が笑いに包まれた。",
     "exampleVi": "Hội trường tràn ngập tiếng cười.",
     "hanViet": "TIẾU",
+    "image": "/illust/svg/n3-1e2a3b59d0.svg",
     "topic": "tinh-tu"
    },
    {
@@ -1953,6 +2028,7 @@
     "example": "驚きの結果だった。",
     "exampleVi": "Kết quả thật bất ngờ.",
     "hanViet": "KINH",
+    "image": "/illust/svg/n3-00169a9f0d.svg",
     "topic": "cam-xuc"
    },
    {
@@ -1974,6 +2050,7 @@
     "example": "悲しみを乗り越える。",
     "exampleVi": "Vượt qua nỗi buồn.",
     "hanViet": "BI",
+    "image": "/illust/svg/n3-e80575993f.svg",
     "topic": "cam-xuc"
    },
    {
@@ -2027,6 +2104,7 @@
     "example": "彼は我慢強い。",
     "exampleVi": "Anh ấy rất nhẫn nại.",
     "hanViet": "NGÃ MẠN CƯỜNG",
+    "image": "/illust/svg/n3-e7d073a8d5.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2037,6 +2115,7 @@
     "example": "正直に話してください。",
     "exampleVi": "Hãy nói thật.",
     "hanViet": "CHÍNH TRỰC",
+    "image": "/illust/svg/n3-0a9870ae8a.svg",
     "topic": "cam-xuc"
    },
    {
@@ -2046,6 +2125,7 @@
     "meaning": "keo kiệt",
     "example": "彼はけちだ。",
     "exampleVi": "Anh ta keo kiệt.",
+    "image": "/illust/svg/n3-11e971da22.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2055,6 +2135,7 @@
     "meaning": "ích kỷ, bướng",
     "example": "わがままを言わないで。",
     "exampleVi": "Đừng có bướng.",
+    "image": "/illust/svg/n3-8d5e8a74f8.svg",
     "topic": "cam-xuc"
    },
    {
@@ -2065,6 +2146,7 @@
     "example": "積極的に発言する。",
     "exampleVi": "Phát biểu chủ động.",
     "hanViet": "TÍCH CỰC ĐÍCH",
+    "image": "/illust/svg/n3-d54783b882.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2075,6 +2157,7 @@
     "example": "消極的な態度。",
     "exampleVi": "Thái độ thụ động.",
     "hanViet": "TIÊU CỰC ĐÍCH",
+    "image": "/illust/svg/n3-0a6e223fbc.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2085,6 +2168,7 @@
     "example": "結果に満足している。",
     "exampleVi": "Tôi hài lòng với kết quả.",
     "hanViet": "MÃN TÚC",
+    "image": "/illust/svg/n3-097445ea66.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2095,6 +2179,7 @@
     "example": "給料に不満がある。",
     "exampleVi": "Bất mãn với lương.",
     "hanViet": "BẤT MÃN",
+    "image": "/illust/svg/n3-3ebc3a7073.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2105,6 +2190,7 @@
     "example": "試験の結果が不安だ。",
     "exampleVi": "Lo về kết quả thi.",
     "hanViet": "BẤT AN",
+    "image": "/illust/svg/n3-b5680a9161.svg",
     "topic": "cam-xuc"
    },
    {
@@ -2126,6 +2212,7 @@
     "example": "楽な仕事はない。",
     "exampleVi": "Không có việc gì nhàn.",
     "hanViet": "LẠC",
+    "image": "/illust/svg/n3-919fb11370.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2136,6 +2223,7 @@
     "example": "面倒な手続き。",
     "exampleVi": "Thủ tục rắc rối.",
     "hanViet": "DIỆN ĐẢO",
+    "image": "/illust/svg/n3-ffa1a2e67d.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2157,6 +2245,7 @@
     "example": "怒るのは当然だ。",
     "exampleVi": "Tức giận là đương nhiên.",
     "hanViet": "ĐƯƠNG NHIÊN",
+    "image": "/illust/svg/n3-4e17eecbe4.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2167,6 +2256,7 @@
     "example": "派手な服。",
     "exampleVi": "Quần áo sặc sỡ.",
     "hanViet": "PHÁI THỦ",
+    "image": "/illust/svg/n3-5480a8fdd5.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2177,6 +2267,7 @@
     "example": "地味な色のスーツ。",
     "exampleVi": "Bộ vest màu trầm.",
     "hanViet": "ĐỊA VỊ",
+    "image": "/illust/svg/n3-a9bba49bdc.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2208,6 +2299,7 @@
     "meaning": "khá hơn",
     "example": "昨日よりはましだ。",
     "exampleVi": "Khá hơn hôm qua.",
+    "image": "/illust/svg/n3-17d48e7009.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2218,6 +2310,7 @@
     "example": "時間を無駄にしない。",
     "exampleVi": "Không lãng phí thời gian.",
     "hanViet": "VÔ ĐÀ",
+    "image": "/illust/svg/n3-e2ecee1467.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -2228,6 +2321,7 @@
     "example": "自由な時間がほしい。",
     "exampleVi": "Muốn có thời gian tự do.",
     "hanViet": "TỰ DO",
+    "image": "/illust/svg/n3-d91a2b7d29.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2238,6 +2332,7 @@
     "example": "不自由な生活。",
     "exampleVi": "Cuộc sống thiếu thốn.",
     "hanViet": "BẤT TỰ DO",
+    "image": "/illust/svg/n3-837874596e.svg",
     "topic": "tinh-tu"
    },
    {
@@ -2248,6 +2343,7 @@
     "example": "この辺りは静かだ。",
     "exampleVi": "Khu này yên tĩnh.",
     "hanViet": "BIÊN",
+    "image": "/illust/svg/n3-8a0fcd910f.svg",
     "topic": "khai-niem"
    },
    {
@@ -2269,6 +2365,7 @@
     "example": "風が強まる。",
     "exampleVi": "Gió mạnh lên.",
     "hanViet": "CƯỜNG",
+    "image": "/illust/svg/n3-fe84f91e16.svg",
     "topic": "dong-tu"
    },
    {
@@ -2279,6 +2376,7 @@
     "example": "火を強める。",
     "exampleVi": "Vặn lửa to hơn.",
     "hanViet": "CƯỜNG",
+    "image": "/illust/svg/n3-f1ae1f0d32.svg",
     "topic": "dong-tu"
    },
    {
@@ -2289,6 +2387,7 @@
     "example": "火を弱める。",
     "exampleVi": "Vặn nhỏ lửa.",
     "hanViet": "NHƯỢC",
+    "image": "/illust/svg/n3-9bd8c8ffd4.svg",
     "topic": "dong-tu"
    },
    {
@@ -2299,6 +2398,7 @@
     "example": "うわさが広まった。",
     "exampleVi": "Tin đồn lan ra.",
     "hanViet": "QUẢNG",
+    "image": "/illust/svg/n3-9e54d234c4.svg",
     "topic": "dong-tu"
    },
    {
@@ -2309,6 +2409,7 @@
     "example": "日本文化を世界に広める。",
     "exampleVi": "Truyền bá văn hóa Nhật ra thế giới.",
     "hanViet": "QUẢNG",
+    "image": "/illust/svg/n3-7e0a15ab1f.svg",
     "topic": "dong-tu"
    },
    {
@@ -2319,6 +2420,7 @@
     "example": "理解が深まる。",
     "exampleVi": "Hiểu biết sâu thêm.",
     "hanViet": "THÂM",
+    "image": "/illust/svg/n3-fff50aaacc.svg",
     "topic": "dong-tu"
    },
    {
@@ -2329,6 +2431,7 @@
     "example": "友情を深める。",
     "exampleVi": "Thắt chặt tình bạn.",
     "hanViet": "THÂM",
+    "image": "/illust/svg/n3-69bc6e41a3.svg",
     "topic": "dong-tu"
    },
    {
@@ -2339,6 +2442,7 @@
     "example": "犬の世話をする。",
     "exampleVi": "Chăm sóc chó.",
     "hanViet": "THẾ THOẠI",
+    "image": "/illust/svg/n3-627cdd5a3f.svg",
     "topic": "khai-niem"
    },
    {
@@ -2349,6 +2453,7 @@
     "example": "明るい家庭。",
     "exampleVi": "Gia đình vui vẻ.",
     "hanViet": "GIA ĐÌNH",
+    "image": "/illust/svg/n3-d96c1c550b.svg",
     "topic": "con-nguoi"
    },
    {
@@ -2370,6 +2475,7 @@
     "example": "両親に感謝している。",
     "exampleVi": "Tôi biết ơn bố mẹ.",
     "hanViet": "CẢM TẠ",
+    "image": "/illust/svg/n3-e6ba8fe54d.svg",
     "topic": "khai-niem"
    },
    {
@@ -2402,6 +2508,7 @@
     "example": "意地悪をしないで。",
     "exampleVi": "Đừng chơi xấu.",
     "hanViet": "Ý ĐỊA ÁC",
+    "image": "/illust/svg/n3-4ce3c5fbcc.svg",
     "topic": "khai-niem"
    },
    {
@@ -2422,6 +2529,7 @@
     "example": "電気を節約する。",
     "exampleVi": "Tiết kiệm điện.",
     "hanViet": "TIẾT ƯỚC",
+    "image": "/illust/svg/n3-98bc85d7c6.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -2454,6 +2562,7 @@
     "example": "計画を実行する。",
     "exampleVi": "Thực hiện kế hoạch.",
     "hanViet": "THỰC HÀNH",
+    "image": "/illust/svg/n3-2068d3d11c.svg",
     "topic": "khai-niem"
    },
    {
@@ -2475,6 +2584,7 @@
     "example": "気温の変化が激しい。",
     "exampleVi": "Nhiệt độ thay đổi thất thường.",
     "hanViet": "BIẾN HÓA",
+    "image": "/illust/svg/n3-e842f0c02d.svg",
     "topic": "khai-niem"
    },
    {
@@ -2485,6 +2595,7 @@
     "example": "体力をつける。",
     "exampleVi": "Rèn thể lực.",
     "hanViet": "THỂ LỰC",
+    "image": "/illust/svg/n3-11ba5ac621.svg",
     "topic": "khai-niem"
    },
    {
@@ -2495,6 +2606,7 @@
     "example": "試合で大活躍した。",
     "exampleVi": "Tỏa sáng trong trận đấu.",
     "hanViet": "HOẠT DƯỢC",
+    "image": "/illust/svg/n3-46512ca87e.svg",
     "topic": "khai-niem"
    },
    {
@@ -2570,6 +2682,7 @@
     "example": "今年流行の色。",
     "exampleVi": "Màu đang thịnh hành năm nay.",
     "hanViet": "LƯU HÀNH",
+    "image": "/illust/svg/n3-5352744015.svg",
     "topic": "khai-niem"
    },
    {
@@ -2580,6 +2693,7 @@
     "example": "新商品を宣伝する。",
     "exampleVi": "Quảng bá sản phẩm mới.",
     "hanViet": "TUYÊN TRUYỀN",
+    "image": "/illust/svg/n3-94558b69d5.svg",
     "topic": "khai-niem"
    },
    {
@@ -2601,6 +2715,7 @@
     "example": "世界が注目している。",
     "exampleVi": "Cả thế giới đang chú ý.",
     "hanViet": "CHÚ MỤC",
+    "image": "/illust/svg/n3-aca5e9d825.svg",
     "topic": "khai-niem"
    },
    {
@@ -2798,6 +2913,7 @@
     "example": "体の調子がいい。",
     "exampleVi": "Thể trạng tốt.",
     "hanViet": "ĐIỀU TỬ",
+    "image": "/illust/svg/n3-6c980ffb31.svg",
     "topic": "khai-niem"
    },
    {
@@ -2819,6 +2935,7 @@
     "example": "事故の原因を調べる。",
     "exampleVi": "Điều tra nguyên nhân tai nạn.",
     "hanViet": "NGUYÊN NHÂN",
+    "image": "/illust/svg/n3-80ac9fff41.svg",
     "topic": "khai-niem"
    },
    {
@@ -2829,6 +2946,7 @@
     "example": "試験の結果が出た。",
     "exampleVi": "Đã có kết quả thi.",
     "hanViet": "KẾT QUẢ",
+    "image": "/illust/svg/n3-a0ae681f80.svg",
     "topic": "khai-niem"
    },
    {
@@ -2839,6 +2957,7 @@
     "example": "問題を解決する。",
     "exampleVi": "Giải quyết vấn đề.",
     "hanViet": "GIẢI QUYẾT",
+    "image": "/illust/svg/n3-5694b17e61.svg",
     "topic": "khai-niem"
    },
    {
@@ -2871,6 +2990,7 @@
     "example": "内容を理解する。",
     "exampleVi": "Hiểu nội dung.",
     "hanViet": "LÝ GIẢI",
+    "image": "/illust/svg/n3-53e88b7d8c.svg",
     "topic": "khai-niem"
    },
    {
@@ -2881,6 +3001,7 @@
     "example": "新しい星を発見した。",
     "exampleVi": "Phát hiện ngôi sao mới.",
     "hanViet": "PHÁT KIẾN",
+    "image": "/illust/svg/n3-81bd0c5943.svg",
     "topic": "khai-niem"
    },
    {
@@ -2902,6 +3023,7 @@
     "example": "この話とは関係ない。",
     "exampleVi": "Không liên quan đến chuyện này.",
     "hanViet": "QUAN HỆ",
+    "image": "/illust/svg/n3-1e6840d906.svg",
     "topic": "con-nguoi"
    },
    {
@@ -2912,6 +3034,7 @@
     "example": "団体で旅行する。",
     "exampleVi": "Du lịch theo đoàn.",
     "hanViet": "ĐOÀN THỂ",
+    "image": "/illust/svg/n3-12a7e11511.svg",
     "topic": "xa-hoi"
    },
    {
@@ -2966,6 +3089,7 @@
     "example": "本の題名。",
     "exampleVi": "Tên sách.",
     "hanViet": "ĐỀ DANH",
+    "image": "/illust/svg/n3-1003be95a6.svg",
     "topic": "khai-niem"
    },
    {
@@ -3009,6 +3133,7 @@
     "example": "近道をして帰る。",
     "exampleVi": "Đi đường tắt về nhà.",
     "hanViet": "CẬN ĐẠO",
+    "image": "/illust/svg/n3-2cc25f1225.svg",
     "topic": "giao-thong"
    },
    {
@@ -3019,6 +3144,7 @@
     "example": "町の中心。",
     "exampleVi": "Trung tâm thị trấn.",
     "hanViet": "TRUNG TÂM",
+    "image": "/illust/svg/n3-073bb411d3.svg",
     "topic": "khai-niem"
    },
    {
@@ -3040,6 +3166,7 @@
     "example": "道の幅が狭い。",
     "exampleVi": "Đường hẹp.",
     "hanViet": "BỨC",
+    "image": "/illust/svg/n3-613c7cd675.svg",
     "topic": "thoi-gian"
    },
    {
@@ -3050,6 +3177,7 @@
     "example": "試験の範囲。",
     "exampleVi": "Phạm vi thi.",
     "hanViet": "PHẠM VY",
+    "image": "/illust/svg/n3-595fe4e739.svg",
     "topic": "khai-niem"
    },
    {
@@ -3060,6 +3188,7 @@
     "example": "話の内容。",
     "exampleVi": "Nội dung câu chuyện.",
     "hanViet": "NỘI DUNG",
+    "image": "/illust/svg/n3-2b9e240f04.svg",
     "topic": "khai-niem"
    },
    {
@@ -3070,6 +3199,7 @@
     "example": "この車の特徴。",
     "exampleVi": "Đặc trưng của chiếc xe này.",
     "hanViet": "ĐẶC TRƯNG",
+    "image": "/illust/svg/n3-e402af9ce8.svg",
     "topic": "khai-niem"
    },
    {
@@ -3080,6 +3210,7 @@
     "example": "普通の生活。",
     "exampleVi": "Cuộc sống bình thường.",
     "hanViet": "PHỔ THÔNG",
+    "image": "/illust/svg/n3-042aebebdb.svg",
     "topic": "khai-niem"
    },
    {
@@ -3090,6 +3221,7 @@
     "example": "約束を守るのは当たり前だ。",
     "exampleVi": "Giữ lời hứa là điều đương nhiên.",
     "hanViet": "ĐƯƠNG TIỀN",
+    "image": "/illust/svg/n3-53bfd80f23.svg",
     "topic": "khai-niem"
    },
    {
@@ -3100,6 +3232,7 @@
     "example": "別の方法。",
     "exampleVi": "Cách khác.",
     "hanViet": "BIỆT",
+    "image": "/illust/svg/n3-fb204899ee.svg",
     "topic": "khai-niem"
    },
    {
@@ -3110,6 +3243,7 @@
     "example": "国籍はベトナムです。",
     "exampleVi": "Quốc tịch Việt Nam.",
     "hanViet": "QUỐC TỊCH",
+    "image": "/illust/svg/n3-f7ec92514a.svg",
     "topic": "khai-niem"
    },
    {
@@ -3120,6 +3254,7 @@
     "example": "東洋の文化。",
     "exampleVi": "Văn hóa phương Đông.",
     "hanViet": "ĐÔNG DƯƠNG",
+    "image": "/illust/svg/n3-e8a8438154.svg",
     "topic": "khai-niem"
    },
    {
@@ -3130,6 +3265,7 @@
     "example": "西洋の料理。",
     "exampleVi": "Món ăn phương Tây.",
     "hanViet": "TÂY DƯƠNG",
+    "image": "/illust/svg/n3-0051684fa4.svg",
     "topic": "khai-niem"
    },
    {
@@ -3151,6 +3287,7 @@
     "example": "山の景色がきれいだ。",
     "exampleVi": "Phong cảnh núi đẹp.",
     "hanViet": "CẢNH SẮC",
+    "image": "/illust/svg/n3-d700cc467a.svg",
     "topic": "khai-niem"
    },
    {
@@ -3183,6 +3320,7 @@
     "example": "荷物が届いた。",
     "exampleVi": "Hàng đã đến.",
     "hanViet": "GIỚI",
+    "image": "/illust/svg/n3-aa3fe643ca.svg",
     "topic": "dong-tu"
    },
    {
@@ -3203,6 +3341,7 @@
     "meaning": "nắm, chộp",
     "example": "腕をつかむ。",
     "exampleVi": "Nắm lấy tay.",
+    "image": "/illust/svg/n3-443b413e6b.svg",
     "topic": "dong-tu"
    },
    {
@@ -3224,6 +3363,7 @@
     "example": "ドアを押さえる。",
     "exampleVi": "Giữ cửa.",
     "hanViet": "ÁP",
+    "image": "/illust/svg/n3-d69742be90.svg",
     "topic": "dong-tu"
    },
    {
@@ -3245,6 +3385,7 @@
     "example": "値段を比べる。",
     "exampleVi": "So sánh giá.",
     "hanViet": "TỶ",
+    "image": "/illust/svg/n3-9b98b4013f.svg",
     "topic": "dong-tu"
    },
    {
@@ -3255,6 +3396,7 @@
     "example": "その服、よく似合う。",
     "exampleVi": "Bộ đó rất hợp với bạn.",
     "hanViet": "TỰ HỢP",
+    "image": "/illust/svg/n3-126a51cb6f.svg",
     "topic": "dong-tu"
    },
    {
@@ -3265,6 +3407,7 @@
     "example": "母に似ている。",
     "exampleVi": "Giống mẹ.",
     "hanViet": "TỰ",
+    "image": "/illust/svg/n3-c2d2997c81.svg",
     "topic": "dong-tu"
    },
    {
@@ -3275,6 +3418,7 @@
     "example": "本物に似せて作る。",
     "exampleVi": "Làm giống đồ thật.",
     "hanViet": "TỰ",
+    "image": "/illust/svg/n3-19ef16e2d0.svg",
     "topic": "dong-tu"
    },
    {
@@ -3296,6 +3440,7 @@
     "example": "塩を少し足す。",
     "exampleVi": "Thêm chút muối.",
     "hanViet": "TÚC",
+    "image": "/illust/svg/n3-a87da19a4b.svg",
     "topic": "dong-tu"
    },
    {
@@ -3349,6 +3494,7 @@
     "meaning": "bắt nạt",
     "example": "弱い者をいじめるな。",
     "exampleVi": "Đừng bắt nạt kẻ yếu.",
+    "image": "/illust/svg/n3-a4ad4dcd63.svg",
     "topic": "dong-tu"
    },
    {
@@ -3358,6 +3504,7 @@
     "meaning": "lừa",
     "example": "お年寄りをだます。",
     "exampleVi": "Lừa người già.",
+    "image": "/illust/svg/n3-3e2fff0471.svg",
     "topic": "dong-tu"
    },
    {
@@ -3379,6 +3526,7 @@
     "example": "虫を殺す。",
     "exampleVi": "Giết côn trùng.",
     "hanViet": "SÁT",
+    "image": "/illust/svg/n3-acb1adad7f.svg",
     "topic": "dong-tu"
    },
    {
@@ -3400,6 +3548,7 @@
     "example": "席が埋まった。",
     "exampleVi": "Chỗ ngồi đã kín.",
     "hanViet": "MAI",
+    "image": "/illust/svg/n3-8dde66a1d3.svg",
     "topic": "dong-tu"
    },
    {
@@ -3421,6 +3570,7 @@
     "example": "山に囲まれた町。",
     "exampleVi": "Thị trấn bao quanh bởi núi.",
     "hanViet": "VY",
+    "image": "/illust/svg/n3-e73fbf279a.svg",
     "topic": "dong-tu"
    },
    {
@@ -3442,6 +3592,7 @@
     "example": "目を閉じる。",
     "exampleVi": "Nhắm mắt.",
     "hanViet": "BẾ",
+    "image": "/illust/svg/n3-c4b820dd02.svg",
     "topic": "dong-tu"
    },
    {
@@ -3473,6 +3624,7 @@
     "meaning": "lật (trang)",
     "example": "ページをめくる。",
     "exampleVi": "Lật trang.",
+    "image": "/illust/svg/n3-a1bd15d4e9.svg",
     "topic": "dong-tu"
    },
    {
@@ -3483,6 +3635,7 @@
     "example": "駅で彼を見かけた。",
     "exampleVi": "Tôi bắt gặp anh ấy ở ga.",
     "hanViet": "KIẾN",
+    "image": "/illust/svg/n3-dd39154853.svg",
     "topic": "dong-tu"
    },
    {
@@ -3493,6 +3646,7 @@
     "example": "答えを確かめる。",
     "exampleVi": "Kiểm tra lại đáp án.",
     "hanViet": "XÁC",
+    "image": "/illust/svg/n3-c05333d6b0.svg",
     "topic": "hoc-tap"
    },
    {
@@ -3503,6 +3657,7 @@
     "example": "新しい方法を試す。",
     "exampleVi": "Thử cách mới.",
     "hanViet": "THÍ",
+    "image": "/illust/svg/n3-ed37da8b4c.svg",
     "topic": "dong-tu"
    },
    {
@@ -3513,6 +3668,7 @@
     "example": "同じ失敗を繰り返す。",
     "exampleVi": "Lặp lại cùng một thất bại.",
     "hanViet": "SÀO PHẢN",
+    "image": "/illust/svg/n3-dcee27f3e1.svg",
     "topic": "dong-tu"
    },
    {
@@ -3545,6 +3701,7 @@
     "example": "家を建てる。",
     "exampleVi": "Xây nhà.",
     "hanViet": "KIẾN",
+    "image": "/illust/svg/n3-b0ea38a6c1.svg",
     "topic": "dong-tu"
    },
    {
@@ -3555,6 +3712,7 @@
     "example": "子どもを育てる。",
     "exampleVi": "Nuôi dạy con.",
     "hanViet": "DỤC",
+    "image": "/illust/svg/n3-0e7a28c5b1.svg",
     "topic": "thien-nhien"
    },
    {
@@ -3565,6 +3723,7 @@
     "example": "時計が壊れた。",
     "exampleVi": "Đồng hồ hỏng rồi.",
     "hanViet": "HOẠI",
+    "image": "/illust/svg/n3-025495581c.svg",
     "topic": "dong-tu"
    },
    {
@@ -3597,6 +3756,7 @@
     "example": "袋が破れた。",
     "exampleVi": "Túi bị rách.",
     "hanViet": "PHÁ",
+    "image": "/illust/svg/n3-a17b76e5dd.svg",
     "topic": "dong-tu"
    },
    {
@@ -3607,6 +3767,7 @@
     "example": "ひざを曲げる。",
     "exampleVi": "Gập đầu gối.",
     "hanViet": "KHÚC",
+    "image": "/illust/svg/n3-4d8c2cbd28.svg",
     "topic": "dong-tu"
    },
    {
@@ -3650,6 +3811,7 @@
     "example": "川が流れる。",
     "exampleVi": "Sông chảy.",
     "hanViet": "LƯU",
+    "image": "/illust/svg/n3-b4d02890ac.svg",
     "topic": "dong-tu"
    },
    {
@@ -3693,6 +3855,7 @@
     "example": "慌てて家を出た。",
     "exampleVi": "Vội vã ra khỏi nhà.",
     "hanViet": "HOẢNG",
+    "image": "/illust/svg/n3-d8ffa1de1a.svg",
     "topic": "dong-tu"
    },
    {
@@ -3703,6 +3866,7 @@
     "example": "目を覚ます。",
     "exampleVi": "Tỉnh giấc.",
     "hanViet": "GIÁC",
+    "image": "/illust/svg/n3-119effeeed.svg",
     "topic": "dong-tu"
    },
    {
@@ -3713,6 +3877,7 @@
     "example": "ぐっすり眠る。",
     "exampleVi": "Ngủ say.",
     "hanViet": "MIÊN",
+    "image": "/illust/svg/n3-30c68da644.svg",
     "topic": "dong-tu"
    },
    {
@@ -3774,6 +3939,7 @@
     "meaning": "tập luyện",
     "example": "毎朝トレーニングする。",
     "exampleVi": "Tập luyện mỗi sáng.",
+    "image": "/illust/svg/n3-d34cf836c3.svg",
     "topic": "giai-tri"
    },
    {
@@ -3803,6 +3969,7 @@
     "meaning": "ý tưởng",
     "example": "いいアイデアが浮かんだ。",
     "exampleVi": "Nảy ra ý tưởng hay.",
+    "image": "/illust/svg/n3-1341b03f7b.svg",
     "topic": "khai-niem"
    },
    {
@@ -3822,6 +3989,7 @@
     "meaning": "giờ cao điểm",
     "example": "朝のラッシュは大変だ。",
     "exampleVi": "Giờ cao điểm buổi sáng rất vất vả.",
+    "image": "/illust/svg/n3-d085b18960.svg",
     "topic": "khai-niem"
    },
    {
@@ -3921,6 +4089,7 @@
     "meaning": "làm bán thời gian",
     "example": "母はスーパーでパートをしている。",
     "exampleVi": "Mẹ tôi làm bán thời gian ở siêu thị.",
+    "image": "/illust/svg/n3-3d93b2aa52.svg",
     "topic": "thoi-gian"
    },
    {
@@ -3950,6 +4119,7 @@
     "meaning": "đồ ăn nhanh",
     "example": "ファストフードは体に悪い。",
     "exampleVi": "Đồ ăn nhanh có hại cho sức khỏe.",
+    "image": "/illust/svg/n3-ca4339d75b.svg",
     "topic": "an-uong"
    },
    {
@@ -3969,6 +4139,7 @@
     "meaning": "thông báo (loa)",
     "example": "駅のアナウンスを聞く。",
     "exampleVi": "Nghe thông báo ở ga.",
+    "image": "/illust/svg/n3-d6af21aa27.svg",
     "topic": "thong-tin"
    },
    {
@@ -3978,6 +4149,7 @@
     "meaning": "tin nhắn",
     "example": "メッセージを送る。",
     "exampleVi": "Gửi tin nhắn.",
+    "image": "/illust/svg/n3-cd40f03b32.svg",
     "topic": "thong-tin"
    },
    {
@@ -3997,6 +4169,7 @@
     "meaning": "phần trăm",
     "example": "30パーセント引き。",
     "exampleVi": "Giảm 30%.",
+    "image": "/illust/svg/n3-cbefd0c0d6.svg",
     "topic": "thoi-gian"
    },
    {
@@ -4039,6 +4212,7 @@
     "meaning": "ngầu, đẹp trai",
     "example": "かっこいい車。",
     "exampleVi": "Chiếc xe ngầu.",
+    "image": "/illust/svg/n3-4fecb06077.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4049,6 +4223,7 @@
     "example": "この川は浅い。",
     "exampleVi": "Con sông này nông.",
     "hanViet": "THIỂN",
+    "image": "/illust/svg/n3-ff74bf792c.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4068,6 +4243,7 @@
     "meaning": "chói mắt",
     "example": "太陽がまぶしい。",
     "exampleVi": "Mặt trời chói mắt.",
+    "image": "/illust/svg/n3-3edc011865.svg",
     "topic": "co-the"
    },
    {
@@ -4100,6 +4276,7 @@
     "example": "新鮮な野菜。",
     "exampleVi": "Rau tươi.",
     "hanViet": "TÂN TIÊN",
+    "image": "/illust/svg/n3-228b416e75.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4110,6 +4287,7 @@
     "example": "豊かな自然。",
     "exampleVi": "Thiên nhiên phong phú.",
     "hanViet": "PHONG",
+    "image": "/illust/svg/n3-9387d62dab.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4120,6 +4298,7 @@
     "example": "立派な建物。",
     "exampleVi": "Tòa nhà bề thế.",
     "hanViet": "LẬP PHÁI",
+    "image": "/illust/svg/n3-2592ba9ca1.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4130,6 +4309,7 @@
     "example": "正確な時間。",
     "exampleVi": "Thời gian chính xác.",
     "hanViet": "CHÍNH XÁC",
+    "image": "/illust/svg/n3-c4538b2710.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4151,6 +4331,7 @@
     "example": "必要な書類。",
     "exampleVi": "Giấy tờ cần thiết.",
     "hanViet": "TẤT YẾU",
+    "image": "/illust/svg/n3-987b6a7e98.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4160,6 +4341,7 @@
     "meaning": "lãng phí, tiếc",
     "example": "捨てるのはもったいない。",
     "exampleVi": "Vứt đi thì phí.",
+    "image": "/illust/svg/n3-f2238f9449.svg",
     "topic": "tien-mua-sam"
    },
    {
@@ -4180,6 +4362,7 @@
     "meaning": "giống hệt",
     "example": "父にそっくりだ。",
     "exampleVi": "Giống hệt bố.",
+    "image": "/illust/svg/n3-76b3e40dcb.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4201,6 +4384,7 @@
     "example": "特別な日。",
     "exampleVi": "Ngày đặc biệt.",
     "hanViet": "ĐẶC BIỆT",
+    "image": "/illust/svg/n3-eb573ecd43.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4222,6 +4406,7 @@
     "example": "様々な意見。",
     "exampleVi": "Nhiều ý kiến khác nhau.",
     "hanViet": "DẠNG",
+    "image": "/illust/svg/n3-2486892ed3.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4232,6 +4417,7 @@
     "example": "実現可能な計画。",
     "exampleVi": "Kế hoạch khả thi.",
     "hanViet": "KHẢ NĂNG",
+    "image": "/illust/svg/n3-ba1abcb511.svg",
     "topic": "hoc-tap"
    },
    {
@@ -4242,6 +4428,7 @@
     "example": "基本的なルール。",
     "exampleVi": "Quy tắc cơ bản.",
     "hanViet": "CƠ BẢN ĐÍCH",
+    "image": "/illust/svg/n3-ca26899328.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4273,6 +4460,7 @@
     "example": "非常に大切だ。",
     "exampleVi": "Vô cùng quan trọng.",
     "hanViet": "PHI THƯỜNG",
+    "image": "/illust/svg/n3-4b388d5f1c.svg",
     "topic": "khai-niem"
    },
    {
@@ -4282,6 +4470,7 @@
     "meaning": "hầu hết",
     "example": "ほとんど終わった。",
     "exampleVi": "Gần xong rồi.",
+    "image": "/illust/svg/n3-9258848bba.svg",
     "topic": "pho-tu"
    },
    {
@@ -4292,6 +4481,7 @@
     "example": "大体わかった。",
     "exampleVi": "Tôi hiểu đại khái.",
     "hanViet": "ĐẠI THỂ",
+    "image": "/illust/svg/n3-c220f075b0.svg",
     "topic": "khai-niem"
    },
    {
@@ -4312,6 +4502,7 @@
     "example": "結構おいしい。",
     "exampleVi": "Khá ngon.",
     "hanViet": "KẾT CẤU",
+    "image": "/illust/svg/n3-9b7a68fc60.svg",
     "topic": "khai-niem"
    },
    {
@@ -4321,6 +4512,7 @@
     "meaning": "đáng kể",
     "example": "だいぶ慣れた。",
     "exampleVi": "Đã quen nhiều rồi.",
+    "image": "/illust/svg/n3-66a61ae341.svg",
     "topic": "dong-tu"
    },
    {
@@ -4340,6 +4532,7 @@
     "meaning": "hoàn toàn",
     "example": "すっかり忘れていた。",
     "exampleVi": "Quên sạch.",
+    "image": "/illust/svg/n3-d579f51c5e.svg",
     "topic": "pho-tu"
    },
    {
@@ -4359,6 +4552,7 @@
     "meaning": "sát nút",
     "example": "ぎりぎり間に合った。",
     "exampleVi": "Kịp sát nút.",
+    "image": "/illust/svg/n3-12a3a8c697.svg",
     "topic": "pho-tu"
    },
    {
@@ -4368,6 +4562,7 @@
     "meaning": "vừa khít",
     "example": "サイズがぴったりだ。",
     "exampleVi": "Kích cỡ vừa khít.",
+    "image": "/illust/svg/n3-392b991214.svg",
     "topic": "pho-tu"
    },
    {
@@ -4377,6 +4572,7 @@
     "meaning": "thường thì",
     "example": "週末はたいてい家にいる。",
     "exampleVi": "Cuối tuần thường ở nhà.",
+    "image": "/illust/svg/n3-658eef479e.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4387,6 +4583,7 @@
     "example": "前もって連絡してください。",
     "exampleVi": "Hãy liên lạc trước.",
     "hanViet": "TIỀN",
+    "image": "/illust/svg/n3-d8ffe4a27b.svg",
     "topic": "khai-niem"
    },
    {
@@ -4396,6 +4593,7 @@
     "meaning": "ngay lập tức",
     "example": "すぐ行きます。",
     "exampleVi": "Tôi đi ngay.",
+    "image": "/illust/svg/n3-b165428e68.svg",
     "topic": "dong-tu"
    },
    {
@@ -4405,6 +4603,7 @@
     "meaning": "sắp sửa",
     "example": "もうすぐ夏休みだ。",
     "exampleVi": "Sắp nghỉ hè rồi.",
+    "image": "/illust/svg/n3-c4693539ae.svg",
     "topic": "dong-tu"
    },
    {
@@ -4415,6 +4614,7 @@
     "example": "突然雨が降り出した。",
     "exampleVi": "Đột nhiên trời đổ mưa.",
     "hanViet": "ĐỘT NHIÊN",
+    "image": "/illust/svg/n3-fd52f20822.svg",
     "topic": "pho-tu"
    },
    {
@@ -4425,6 +4625,7 @@
     "example": "いつの間にか寝ていた。",
     "exampleVi": "Ngủ lúc nào không hay.",
     "hanViet": "GIAN",
+    "image": "/illust/svg/n3-27017de7fc.svg",
     "topic": "khai-niem"
    },
    {
@@ -4434,6 +4635,7 @@
     "meaning": "một lúc, một thời gian",
     "example": "しばらくお待ちください。",
     "exampleVi": "Xin vui lòng đợi một lát.",
+    "image": "/illust/svg/n3-8b31c8ba5d.svg",
     "topic": "thoi-gian"
    },
    {
@@ -4455,6 +4657,7 @@
     "example": "客が次々に来た。",
     "exampleVi": "Khách đến liên tiếp.",
     "hanViet": "THỨ",
+    "image": "/illust/svg/n3-05c237da9a.svg",
     "topic": "khai-niem"
    },
    {
@@ -4464,6 +4667,7 @@
     "meaning": "nhanh chóng, liên tục",
     "example": "どんどん上手になる。",
     "exampleVi": "Tiến bộ nhanh chóng.",
+    "image": "/illust/svg/n3-676fad910a.svg",
     "topic": "pho-tu"
    },
    {
@@ -4473,6 +4677,7 @@
     "meaning": "ngày càng",
     "example": "ますます寒くなる。",
     "exampleVi": "Ngày càng lạnh.",
+    "image": "/illust/svg/n3-5e333fa74e.svg",
     "topic": "dong-tu"
    },
    {
@@ -4482,6 +4687,7 @@
     "meaning": "cuối cùng cũng",
     "example": "やっと終わった。",
     "exampleVi": "Cuối cùng cũng xong.",
+    "image": "/illust/svg/n3-681a35aa51.svg",
     "topic": "thoi-gian"
    },
    {
@@ -4491,6 +4697,7 @@
     "meaning": "rốt cuộc",
     "example": "とうとう雨が降り出した。",
     "exampleVi": "Rốt cuộc trời cũng mưa.",
+    "image": "/illust/svg/n3-5771b73f4f.svg",
     "topic": "dong-tu"
    },
    {
@@ -4500,6 +4707,7 @@
     "meaning": "quả nhiên",
     "example": "やはり彼が犯人だった。",
     "exampleVi": "Quả nhiên anh ta là thủ phạm.",
+    "image": "/illust/svg/n3-e2f5e9647d.svg",
     "topic": "pho-tu"
    },
    {
@@ -4519,6 +4727,7 @@
     "meaning": "cố gắng hết mức",
     "example": "なるべく早く来てください。",
     "exampleVi": "Hãy đến sớm nhất có thể.",
+    "image": "/illust/svg/n3-7400b01055.svg",
     "topic": "dong-tu"
    },
    {
@@ -4529,6 +4738,7 @@
     "example": "案外簡単だった。",
     "exampleVi": "Dễ không ngờ.",
     "hanViet": "ÁN NGOẠI",
+    "image": "/illust/svg/n3-347b8398d1.svg",
     "topic": "khai-niem"
    },
    {
@@ -4538,6 +4748,7 @@
     "meaning": "có lẽ, biết đâu",
     "example": "もしかすると雨かもしれない。",
     "exampleVi": "Biết đâu trời mưa.",
+    "image": "/illust/svg/n3-a9fc212795.svg",
     "topic": "pho-tu"
    },
    {
@@ -4568,6 +4779,7 @@
     "example": "思わず笑ってしまった。",
     "exampleVi": "Bất giác bật cười.",
     "hanViet": "TƯ",
+    "image": "/illust/svg/n3-0e76200272.svg",
     "topic": "khai-niem"
    },
    {
@@ -4577,6 +4789,7 @@
     "meaning": "thở phào",
     "example": "無事と聞いてほっとした。",
     "exampleVi": "Nghe bình an thì thở phào.",
+    "image": "/illust/svg/n3-bd46c15161.svg",
     "topic": "co-the"
    },
    {
@@ -4586,6 +4799,7 @@
     "meaning": "bực bội",
     "example": "待たされていらいらする。",
     "exampleVi": "Bị bắt chờ nên bực bội.",
+    "image": "/illust/svg/n3-b62de5d19a.svg",
     "topic": "cam-xuc"
    },
    {
@@ -4596,6 +4810,7 @@
     "example": "実は、話があります。",
     "exampleVi": "Thật ra tôi có chuyện muốn nói.",
     "hanViet": "THỰC",
+    "image": "/illust/svg/n3-b21df0d07e.svg",
     "topic": "khai-niem"
    },
    {
@@ -4650,6 +4865,7 @@
     "example": "歯の治療をする。",
     "exampleVi": "Chữa răng.",
     "hanViet": "TRỊ LIỆU",
+    "image": "/illust/svg/n3-07d702670e.svg",
     "topic": "co-the"
    },
    {
@@ -4660,6 +4876,7 @@
     "example": "風邪の症状。",
     "exampleVi": "Triệu chứng cảm.",
     "hanViet": "CHỨNG TRẠNG",
+    "image": "/illust/svg/n3-28bb6aa11d.svg",
     "topic": "khai-niem"
    },
    {
@@ -4714,6 +4931,7 @@
     "example": "命を大切にする。",
     "exampleVi": "Trân trọng sinh mạng.",
     "hanViet": "MỆNH",
+    "image": "/illust/svg/n3-681db18c64.svg",
     "topic": "khai-niem"
    },
    {
@@ -4724,6 +4942,7 @@
     "example": "一生忘れない。",
     "exampleVi": "Cả đời không quên.",
     "hanViet": "NHẤT SINH",
+    "image": "/illust/svg/n3-317422ce8f.svg",
     "topic": "khai-niem"
    },
    {
@@ -4733,6 +4952,7 @@
     "meaning": "to (khẩu ngữ)",
     "example": "でかい家。",
     "exampleVi": "Căn nhà to.",
+    "image": "/illust/svg/n3-95604d5876.svg",
     "topic": "tinh-tu"
    },
    {
@@ -4754,6 +4974,7 @@
     "example": "遅れた訳を話す。",
     "exampleVi": "Nói lý do đến muộn.",
     "hanViet": "DỊCH",
+    "image": "/illust/svg/n3-8f9b78a143.svg",
     "topic": "khai-niem"
    },
    {
@@ -4775,6 +4996,7 @@
     "example": "爪をかむ癖がある。",
     "exampleVi": "Có tật cắn móng tay.",
     "hanViet": "PHÍCH",
+    "image": "/illust/svg/n3-6a6fc2a5d1.svg",
     "topic": "khai-niem"
    },
    {
@@ -4785,6 +5007,7 @@
     "example": "礼儀正しい人。",
     "exampleVi": "Người lễ phép.",
     "hanViet": "LỄ NGHI",
+    "image": "/illust/svg/n3-d372077803.svg",
     "topic": "khai-niem"
    },
    {
@@ -4806,6 +5029,7 @@
     "example": "月の表面。",
     "exampleVi": "Bề mặt mặt trăng.",
     "hanViet": "BIỂU DIỆN",
+    "image": "/illust/svg/n3-c2525fb4fc.svg",
     "topic": "khai-niem"
    },
    {
@@ -4838,6 +5062,7 @@
     "example": "ビルが完成した。",
     "exampleVi": "Tòa nhà đã hoàn thành.",
     "hanViet": "HOÀN THÀNH",
+    "image": "/illust/svg/n3-11cedd1c18.svg",
     "topic": "khai-niem"
    },
    {
@@ -4859,6 +5084,7 @@
     "example": "例外は認めない。",
     "exampleVi": "Không chấp nhận ngoại lệ.",
     "hanViet": "LỆ NGOẠI",
+    "image": "/illust/svg/n3-e55c446e79.svg",
     "topic": "khai-niem"
    },
    {
@@ -4869,6 +5095,7 @@
     "example": "基本から学ぶ。",
     "exampleVi": "Học từ cơ bản.",
     "hanViet": "CƠ BẢN",
+    "image": "/illust/svg/n3-c457b2852a.svg",
     "topic": "khai-niem"
    },
    {
@@ -4879,6 +5106,7 @@
     "example": "世界記録を出す。",
     "exampleVi": "Lập kỷ lục thế giới.",
     "hanViet": "KÝ LỤC",
+    "image": "/illust/svg/n3-7dee12bb5b.svg",
     "topic": "hoc-tap"
    },
    {
@@ -4889,6 +5117,7 @@
     "example": "体の状態がいい。",
     "exampleVi": "Tình trạng sức khỏe tốt.",
     "hanViet": "TRẠNG THÁI",
+    "image": "/illust/svg/n3-0ba03fd0a6.svg",
     "topic": "khai-niem"
    },
    {
@@ -4899,6 +5128,7 @@
     "example": "今日の出来事を話す。",
     "exampleVi": "Kể chuyện xảy ra hôm nay.",
     "hanViet": "XUẤT LAI SỰ",
+    "image": "/illust/svg/n3-82a75c9c98.svg",
     "topic": "khai-niem"
    },
    {
@@ -4909,6 +5139,7 @@
     "example": "新しい案を提案する。",
     "exampleVi": "Đề xuất phương án mới.",
     "hanViet": "ĐỀ ÁN",
+    "image": "/illust/svg/n3-b74c063737.svg",
     "topic": "khai-niem"
    },
    {
@@ -4919,6 +5150,7 @@
     "example": "知識を増やす。",
     "exampleVi": "Tăng kiến thức.",
     "hanViet": "TRI THỨC",
+    "image": "/illust/svg/n3-b638793243.svg",
     "topic": "hoc-tap"
    },
    {
@@ -4929,6 +5161,7 @@
     "example": "実力を発揮する。",
     "exampleVi": "Phát huy thực lực.",
     "hanViet": "THỰC LỰC",
+    "image": "/illust/svg/n3-d67d90b54d.svg",
     "topic": "khai-niem"
    },
    {
@@ -4950,6 +5183,7 @@
     "example": "クラスの代表に選ばれた。",
     "exampleVi": "Được chọn làm đại diện lớp.",
     "hanViet": "ĐẠI BIỂU",
+    "image": "/illust/svg/n3-d23602f0f8.svg",
     "topic": "khai-niem"
    },
    {
@@ -4971,6 +5205,7 @@
     "example": "薬の効果が出た。",
     "exampleVi": "Thuốc đã có hiệu quả.",
     "hanViet": "HIỆU QUẢ",
+    "image": "/illust/svg/n3-8a98e3df73.svg",
     "topic": "khai-niem"
    },
    {
@@ -4981,6 +5216,7 @@
     "example": "いい印象を与える。",
     "exampleVi": "Gây ấn tượng tốt.",
     "hanViet": "ẤN TƯỢNG",
+    "image": "/illust/svg/n3-3626b62185.svg",
     "topic": "khai-niem"
    },
    {
@@ -4991,6 +5227,7 @@
     "example": "手で合図する。",
     "exampleVi": "Ra hiệu bằng tay.",
     "hanViet": "HỢP ĐỒ",
+    "image": "/illust/svg/n3-8d2a17de99.svg",
     "topic": "khai-niem"
    },
    {
@@ -5001,6 +5238,7 @@
     "example": "共通の趣味。",
     "exampleVi": "Sở thích chung.",
     "hanViet": "CỘNG THÔNG",
+    "image": "/illust/svg/n3-bba317ad7e.svg",
     "topic": "khai-niem"
    },
    {
@@ -5011,6 +5249,7 @@
     "example": "大切な点を強調する。",
     "exampleVi": "Nhấn mạnh điểm quan trọng.",
     "hanViet": "CƯỜNG ĐIỀU",
+    "image": "/illust/svg/n3-ce576c6926.svg",
     "topic": "khai-niem"
    },
    {
@@ -5021,6 +5260,7 @@
     "example": "説明を省略する。",
     "exampleVi": "Lược bỏ phần giải thích.",
     "hanViet": "TỈNH LƯỢC",
+    "image": "/illust/svg/n3-82281ff034.svg",
     "topic": "khai-niem"
    },
    {
@@ -5031,6 +5271,7 @@
     "example": "新しいことに挑戦する。",
     "exampleVi": "Thử thách điều mới.",
     "hanViet": "KHIÊU CHIẾN",
+    "image": "/illust/svg/n3-1b284b7425.svg",
     "topic": "khai-niem"
    },
    {
@@ -5052,6 +5293,7 @@
     "example": "勇気を出して話す。",
     "exampleVi": "Lấy can đảm để nói.",
     "hanViet": "DŨNG KHÍ",
+    "image": "/illust/svg/n3-7072179ad3.svg",
     "topic": "khai-niem"
    },
    {
@@ -5062,6 +5304,7 @@
     "example": "資格を取る。",
     "exampleVi": "Lấy chứng chỉ.",
     "hanViet": "TƯ CÁCH",
+    "image": "/illust/svg/n3-90962d84c8.svg",
     "topic": "khai-niem"
    },
    {
@@ -5083,6 +5326,7 @@
     "example": "本人が来てください。",
     "exampleVi": "Mời chính chủ đến.",
     "hanViet": "BẢN NHÂN",
+    "image": "/illust/svg/n3-576268c467.svg",
     "topic": "con-nguoi"
    },
    {
@@ -5104,6 +5348,7 @@
     "example": "データを保存する。",
     "exampleVi": "Lưu dữ liệu.",
     "hanViet": "BẢO TỒN",
+    "image": "/illust/svg/n3-d6349e45b5.svg",
     "topic": "khai-niem"
    },
    {
@@ -5125,6 +5370,7 @@
     "example": "環境を守る。",
     "exampleVi": "Bảo vệ môi trường.",
     "hanViet": "HOÀN CẢNH",
+    "image": "/illust/svg/n3-67ebf06b59.svg",
     "topic": "hoc-tap"
    },
    {
@@ -5146,6 +5392,7 @@
     "example": "睡眠が不足している。",
     "exampleVi": "Thiếu ngủ.",
     "hanViet": "BẤT TÚC",
+    "image": "/illust/svg/n3-6b9f9e7a53.svg",
     "topic": "khai-niem"
    },
    {
@@ -5156,6 +5403,7 @@
     "example": "平均点を出す。",
     "exampleVi": "Tính điểm trung bình.",
     "hanViet": "BÌNH QUÂN",
+    "image": "/illust/svg/n3-53be2f2c49.svg",
     "topic": "thoi-gian"
    },
    {
@@ -5166,6 +5414,7 @@
     "example": "男女の割合。",
     "exampleVi": "Tỉ lệ nam nữ.",
     "hanViet": "CÁT HỢP",
+    "image": "/illust/svg/n3-0c99a9efba.svg",
     "topic": "thoi-gian"
    },
    {
@@ -5176,6 +5425,7 @@
     "example": "商売がうまい。",
     "exampleVi": "Buôn bán giỏi.",
     "hanViet": "THƯƠNG MẠI",
+    "image": "/illust/svg/n3-116cdf4fb5.svg",
     "topic": "khai-niem"
    },
    {
@@ -5197,6 +5447,7 @@
     "example": "質がいい。",
     "exampleVi": "Chất lượng tốt.",
     "hanViet": "CHẤT",
+    "image": "/illust/svg/n3-848fd7f291.svg",
     "topic": "khai-niem"
    },
    {
@@ -5207,6 +5458,7 @@
     "example": "古い型の車。",
     "exampleVi": "Xe đời cũ.",
     "hanViet": "HÌNH",
+    "image": "/illust/svg/n3-aef1fe0436.svg",
     "topic": "khai-niem"
    },
    {
@@ -5261,6 +5513,7 @@
     "example": "現代の社会。",
     "exampleVi": "Xã hội hiện đại.",
     "hanViet": "HIỆN ĐẠI",
+    "image": "/illust/svg/n3-b8c80b480c.svg",
     "topic": "khai-niem"
    },
    {
@@ -5271,6 +5524,7 @@
     "example": "21世紀。",
     "exampleVi": "Thế kỷ 21.",
     "hanViet": "THẾ KỶ",
+    "image": "/illust/svg/n3-7d00064a6d.svg",
     "topic": "khai-niem"
    },
    {
@@ -5292,6 +5546,7 @@
     "example": "大都市に住む。",
     "exampleVi": "Sống ở đô thị lớn.",
     "hanViet": "ĐÔ THỊ",
+    "image": "/illust/svg/n3-d57d5fa503.svg",
     "topic": "khai-niem"
    },
    {
@@ -5302,6 +5557,7 @@
     "example": "戦争に反対する。",
     "exampleVi": "Phản đối chiến tranh.",
     "hanViet": "CHIẾN TRANH",
+    "image": "/illust/svg/n3-31660a9fcd.svg",
     "topic": "xa-hoi"
    },
    {
@@ -5345,6 +5601,7 @@
     "example": "計画を進める。",
     "exampleVi": "Xúc tiến kế hoạch.",
     "hanViet": "TIẾN",
+    "image": "/illust/svg/n3-ccc33207f3.svg",
     "topic": "dong-tu"
    },
    {
@@ -5366,6 +5623,7 @@
     "example": "山を越える。",
     "exampleVi": "Vượt núi.",
     "hanViet": "VIỆT",
+    "image": "/illust/svg/n3-9cf48fc9a9.svg",
     "topic": "dong-tu"
    },
    {
@@ -5376,6 +5634,7 @@
     "example": "約束の時間が過ぎた。",
     "exampleVi": "Đã quá giờ hẹn.",
     "hanViet": "QUÁ",
+    "image": "/illust/svg/n3-fbca5179c0.svg",
     "topic": "dong-tu"
    },
    {
@@ -5397,6 +5656,7 @@
     "example": "風邪を移された。",
     "exampleVi": "Bị lây cảm.",
     "hanViet": "DI",
+    "image": "/illust/svg/n3-8795d378cd.svg",
     "topic": "dong-tu"
    },
    {
@@ -5418,6 +5678,7 @@
     "example": "情報を得る。",
     "exampleVi": "Có được thông tin.",
     "hanViet": "ĐẮC",
+    "image": "/illust/svg/n3-6c592bfe0c.svg",
     "topic": "dong-tu"
    },
    {
@@ -5439,6 +5700,7 @@
     "example": "いい本を薦める。",
     "exampleVi": "Giới thiệu sách hay.",
     "hanViet": "TIẾN",
+    "image": "/illust/svg/n3-d472c4af40.svg",
     "topic": "con-nguoi"
    },
    {
@@ -5449,6 +5711,7 @@
     "example": "仕事を部下に任せる。",
     "exampleVi": "Giao việc cho cấp dưới.",
     "hanViet": "NHIỆM",
+    "image": "/illust/svg/n3-298cde19ec.svg",
     "topic": "dong-tu"
    },
    {
@@ -5481,6 +5744,7 @@
     "example": "平和を望む。",
     "exampleVi": "Mong muốn hòa bình.",
     "hanViet": "VỌNG",
+    "image": "/illust/svg/n3-20ff191eca.svg",
     "topic": "dong-tu"
    },
    {
@@ -5491,6 +5755,7 @@
     "example": "彼の話を信じる。",
     "exampleVi": "Tin lời anh ấy.",
     "hanViet": "TÍN",
+    "image": "/illust/svg/n3-8b5f4525d3.svg",
     "topic": "dong-tu"
    },
    {
@@ -5501,6 +5766,7 @@
     "example": "日本語が通じた。",
     "exampleVi": "Tiếng Nhật đã được hiểu.",
     "hanViet": "THÔNG",
+    "image": "/illust/svg/n3-6f6cfd56ee.svg",
     "topic": "dong-tu"
    },
    {
@@ -5511,6 +5777,7 @@
     "example": "このゲームに飽きた。",
     "exampleVi": "Chán trò chơi này rồi.",
     "hanViet": "BÃO",
+    "image": "/illust/svg/n3-bc2b826906.svg",
     "topic": "dong-tu"
    },
    {
@@ -5521,6 +5788,7 @@
     "example": "いい考えを思いついた。",
     "exampleVi": "Nghĩ ra ý hay.",
     "hanViet": "TƯ",
+    "image": "/illust/svg/n3-729d56bff4.svg",
     "topic": "dong-tu"
    },
    {
@@ -5531,6 +5799,7 @@
     "example": "人を思いやる気持ち。",
     "exampleVi": "Lòng quan tâm người khác.",
     "hanViet": "TƯ",
+    "image": "/illust/svg/n3-ca9db5a129.svg",
     "topic": "dong-tu"
    },
    {
@@ -5541,6 +5810,7 @@
     "example": "家族と暮らす。",
     "exampleVi": "Sống cùng gia đình.",
     "hanViet": "MỘ",
+    "image": "/illust/svg/n3-ecd2f6daea.svg",
     "topic": "dong-tu"
    },
    {
@@ -5572,6 +5842,7 @@
     "meaning": "được làm ra, có thể",
     "example": "駅前に新しい店ができた。",
     "exampleVi": "Trước ga có cửa hàng mới.",
+    "image": "/illust/svg/n3-742e852d02.svg",
     "topic": "dong-tu"
    },
    {
@@ -5593,6 +5864,7 @@
     "example": "牛乳を切らしている。",
     "exampleVi": "Hết sữa rồi.",
     "hanViet": "THIẾT",
+    "image": "/illust/svg/n3-142c5b56c7.svg",
     "topic": "dong-tu"
    },
    {
@@ -5603,6 +5875,7 @@
     "example": "気持ちが伝わった。",
     "exampleVi": "Tình cảm đã được truyền đạt.",
     "hanViet": "TRUYỀN",
+    "image": "/illust/svg/n3-13e971a587.svg",
     "topic": "dong-tu"
    },
    {
@@ -5613,6 +5886,7 @@
     "example": "よろしくお伝えください。",
     "exampleVi": "Cho tôi gửi lời hỏi thăm.",
     "hanViet": "TRUYỀN",
+    "image": "/illust/svg/n3-d5a1b116d5.svg",
     "topic": "dong-tu"
    },
    {
@@ -5623,6 +5897,7 @@
     "example": "勉強を続ける。",
     "exampleVi": "Tiếp tục học.",
     "hanViet": "TỤC",
+    "image": "/illust/svg/n3-375385d444.svg",
     "topic": "dong-tu"
    },
    {
@@ -5642,6 +5917,7 @@
     "meaning": "kết nối",
     "example": "二つの部屋をつなげる。",
     "exampleVi": "Nối hai phòng.",
+    "image": "/illust/svg/n3-0522a022f6.svg",
     "topic": "dong-tu"
    },
    {
@@ -5652,6 +5928,7 @@
     "example": "背が伸びた。",
     "exampleVi": "Cao lên.",
     "hanViet": "THÂN",
+    "image": "/illust/svg/n3-8f1b0507e9.svg",
     "topic": "dong-tu"
    },
    {
@@ -5673,6 +5950,7 @@
     "example": "締め切りを延ばす。",
     "exampleVi": "Gia hạn hạn chót.",
     "hanViet": "DIÊN",
+    "image": "/illust/svg/n3-d38ba6f300.svg",
     "topic": "thoi-gian"
    },
    {
@@ -5683,6 +5961,7 @@
     "example": "予定が重なった。",
     "exampleVi": "Lịch bị trùng.",
     "hanViet": "TRỌNG",
+    "image": "/illust/svg/n3-dc59aa66db.svg",
     "topic": "con-nguoi"
    },
    {
@@ -5693,6 +5972,7 @@
     "example": "皿を重ねる。",
     "exampleVi": "Chồng đĩa lên nhau.",
     "hanViet": "TRỌNG",
+    "image": "/illust/svg/n3-7292e59786.svg",
     "topic": "con-nguoi"
    },
    {
@@ -5725,6 +6005,7 @@
     "example": "ホームページに写真を載せる。",
     "exampleVi": "Đăng ảnh lên trang web.",
     "hanViet": "TẢI",
+    "image": "/illust/svg/n3-d5181fc772.svg",
     "topic": "dong-tu"
    },
    {
@@ -5734,6 +6015,7 @@
     "meaning": "đủ, tề tựu",
     "example": "全員そろった。",
     "exampleVi": "Mọi người đã đủ mặt.",
+    "image": "/illust/svg/n3-98c2ce4127.svg",
     "topic": "dong-tu"
    },
    {
@@ -5743,6 +6025,7 @@
     "meaning": "sắp đủ, xếp ngay",
     "example": "靴をそろえる。",
     "exampleVi": "Xếp giày ngay ngắn.",
+    "image": "/illust/svg/n3-a4e2a5335d.svg",
     "topic": "dong-tu"
    },
    {
@@ -5752,6 +6035,7 @@
     "meaning": "được tổng hợp, thống nhất",
     "example": "意見がまとまった。",
     "exampleVi": "Ý kiến đã thống nhất.",
+    "image": "/illust/svg/n3-b14211250b.svg",
     "topic": "thoi-gian"
    },
    {
@@ -5761,6 +6045,7 @@
     "meaning": "tổng hợp",
     "example": "レポートをまとめる。",
     "exampleVi": "Tổng hợp báo cáo.",
+    "image": "/illust/svg/n3-2f06218259.svg",
     "topic": "thoi-gian"
    },
    {
@@ -5771,6 +6056,7 @@
     "example": "服にしみが付いた。",
     "exampleVi": "Áo bị dính vết bẩn.",
     "hanViet": "PHÓ",
+    "image": "/illust/svg/n3-40f6bffe52.svg",
     "topic": "dong-tu"
    },
    {
@@ -5780,6 +6066,7 @@
     "meaning": "tích tụ",
     "example": "ストレスがたまる。",
     "exampleVi": "Căng thẳng tích tụ.",
+    "image": "/illust/svg/n3-0f9dc1ce55.svg",
     "topic": "dong-tu"
    },
    {
@@ -5789,6 +6076,7 @@
     "meaning": "tích lũy",
     "example": "お金をためる。",
     "exampleVi": "Tích tiền.",
+    "image": "/illust/svg/n3-29e92900aa.svg",
     "topic": "dong-tu"
    },
    {
@@ -5810,6 +6098,7 @@
     "example": "気持ちを言葉で表す。",
     "exampleVi": "Biểu đạt cảm xúc bằng lời.",
     "hanViet": "BIỂU",
+    "image": "/illust/svg/n3-0edbe7f840.svg",
     "topic": "dong-tu"
    },
    {
@@ -5820,6 +6109,7 @@
     "example": "月が姿を現した。",
     "exampleVi": "Mặt trăng ló ra.",
     "hanViet": "HIỆN",
+    "image": "/illust/svg/n3-9f9169538d.svg",
     "topic": "dong-tu"
    },
    {
@@ -5841,6 +6131,7 @@
     "example": "夜が明けた。",
     "exampleVi": "Trời đã sáng.",
     "hanViet": "MINH",
+    "image": "/illust/svg/n3-8f4cd893c5.svg",
     "topic": "dong-tu"
    },
    {
@@ -5850,6 +6141,7 @@
     "meaning": "đối tác, bạn đời",
     "example": "仕事のパートナー。",
     "exampleVi": "Đối tác công việc.",
+    "image": "/illust/svg/n3-0d84275d02.svg",
     "topic": "con-nguoi"
    },
    {
@@ -5879,6 +6171,7 @@
     "meaning": "sự hài hước",
     "example": "ユーモアのある人。",
     "exampleVi": "Người có khiếu hài hước.",
+    "image": "/illust/svg/n3-1196df3d09.svg",
     "topic": "khai-niem"
    },
    {
@@ -5888,6 +6181,7 @@
     "meaning": "sốc",
     "example": "その知らせにショックを受けた。",
     "exampleVi": "Bị sốc vì tin đó.",
+    "image": "/illust/svg/n3-3a4876688a.svg",
     "topic": "khai-niem"
    },
    {
@@ -5917,6 +6211,7 @@
     "meaning": "trình độ, mức",
     "example": "レベルが高い。",
     "exampleVi": "Trình độ cao.",
+    "image": "/illust/svg/n3-f91b53031a.svg",
     "topic": "khai-niem"
    },
    {
@@ -5926,6 +6221,7 @@
     "meaning": "tăng",
     "example": "給料がアップした。",
     "exampleVi": "Lương tăng.",
+    "image": "/illust/svg/n3-6a36d738aa.svg",
     "topic": "khai-niem"
    },
    {
@@ -5935,6 +6231,7 @@
     "meaning": "cộng, có lợi",
     "example": "経験がプラスになる。",
     "exampleVi": "Kinh nghiệm sẽ có ích.",
+    "image": "/illust/svg/n3-3dcca24602.svg",
     "topic": "khai-niem"
    },
    {
@@ -5944,6 +6241,7 @@
     "meaning": "trừ, bất lợi",
     "example": "マイナスのイメージ。",
     "exampleVi": "Hình ảnh tiêu cực.",
+    "image": "/illust/svg/n3-90f9efc637.svg",
     "topic": "khai-niem"
    },
    {
@@ -5953,6 +6251,7 @@
     "meaning": "hình ảnh, ấn tượng",
     "example": "会社のイメージ。",
     "exampleVi": "Hình ảnh công ty.",
+    "image": "/illust/svg/n3-dc6b8496c6.svg",
     "topic": "khai-niem"
    },
    {
@@ -5962,6 +6261,7 @@
     "meaning": "quyền riêng tư",
     "example": "プライバシーを守る。",
     "exampleVi": "Bảo vệ quyền riêng tư.",
+    "image": "/illust/svg/n3-00effe6204.svg",
     "topic": "khai-niem"
    },
    {
@@ -6001,6 +6301,7 @@
     "meaning": "lỗi",
     "example": "計算ミスをした。",
     "exampleVi": "Tính toán sai.",
+    "image": "/illust/svg/n3-0217c5e2e4.svg",
     "topic": "khai-niem"
    },
    {
@@ -6020,6 +6321,7 @@
     "meaning": "tiêu đề",
     "example": "曲のタイトル。",
     "exampleVi": "Tên bài hát.",
+    "image": "/illust/svg/n3-b318a3ed92.svg",
     "topic": "khai-niem"
    },
    {
@@ -6039,6 +6341,7 @@
     "meaning": "cốt truyện",
     "example": "映画のストーリー。",
     "exampleVi": "Cốt truyện phim.",
+    "image": "/illust/svg/n3-d12f22b3f7.svg",
     "topic": "khai-niem"
    },
    {
@@ -6088,6 +6391,7 @@
     "meaning": "kiểu, mẫu người",
     "example": "好きなタイプ。",
     "exampleVi": "Mẫu người yêu thích.",
+    "image": "/illust/svg/n3-9e65bef75a.svg",
     "topic": "con-nguoi"
    },
    {
@@ -6158,6 +6462,7 @@
     "example": "ご飯を炊く。",
     "exampleVi": "Nấu cơm.",
     "hanViet": "XUY",
+    "image": "/illust/svg/n3-482d802b98.svg",
     "topic": "an-uong"
    },
    {
@@ -6200,6 +6505,7 @@
     "meaning": "luộc",
     "example": "卵をゆでる。",
     "exampleVi": "Luộc trứng.",
+    "image": "/illust/svg/n3-84832d828e.svg",
     "topic": "an-uong"
    },
    {
@@ -6220,6 +6526,7 @@
     "meaning": "(ngủ) say",
     "example": "ぐっすり眠った。",
     "exampleVi": "Ngủ say.",
+    "image": "/illust/svg/n3-101c16b457.svg",
     "topic": "pho-tu"
    },
    {
@@ -6229,6 +6536,7 @@
     "meaning": "rõ ràng",
     "example": "はっきり言う。",
     "exampleVi": "Nói rõ ràng.",
+    "image": "/illust/svg/n3-4c01de2b03.svg",
     "topic": "pho-tu"
    },
    {
@@ -6238,6 +6546,7 @@
     "meaning": "nhẹ nhàng",
     "example": "そっとドアを閉める。",
     "exampleVi": "Nhẹ nhàng đóng cửa.",
+    "image": "/illust/svg/n3-4e287eb1fc.svg",
     "topic": "pho-tu"
    },
    {
@@ -6248,6 +6557,7 @@
     "example": "別々に払う。",
     "exampleVi": "Trả riêng.",
     "hanViet": "BIỆT",
+    "image": "/illust/svg/n3-9269bd8ae9.svg",
     "topic": "khai-niem"
    },
    {
@@ -6257,6 +6567,7 @@
     "meaning": "mỗi, từng",
     "example": "それぞれ意見が違う。",
     "exampleVi": "Mỗi người một ý.",
+    "image": "/illust/svg/n3-5071a204cf.svg",
     "topic": "pho-tu"
    },
    {
@@ -6267,6 +6578,7 @@
     "example": "互いに助け合う。",
     "exampleVi": "Giúp đỡ lẫn nhau.",
     "hanViet": "HỖ",
+    "image": "/illust/svg/n3-1232c49dfd.svg",
     "topic": "khai-niem"
    },
    {
@@ -6277,6 +6589,7 @@
     "example": "直接話す。",
     "exampleVi": "Nói chuyện trực tiếp.",
     "hanViet": "TRỰC TIẾP",
+    "image": "/illust/svg/n3-ec5fa2456c.svg",
     "topic": "khai-niem"
    },
    {
@@ -6287,6 +6600,7 @@
     "example": "本当にありがとう。",
     "exampleVi": "Thật sự cảm ơn.",
     "hanViet": "BẢN ĐƯƠNG",
+    "image": "/illust/svg/n3-69ea22c3e2.svg",
     "topic": "khai-niem"
    },
    {
@@ -6297,6 +6611,7 @@
     "example": "特に問題はない。",
     "exampleVi": "Không có vấn đề gì đặc biệt.",
     "hanViet": "ĐẶC",
+    "image": "/illust/svg/n3-f812cfca90.svg",
     "topic": "khai-niem"
    },
    {
@@ -6306,6 +6621,7 @@
     "meaning": "chỉ, nhưng",
     "example": "ただ見ているだけ。",
     "exampleVi": "Chỉ đứng xem thôi.",
+    "image": "/illust/svg/n3-f7da86ac67.svg",
     "topic": "pho-tu"
    },
    {
@@ -6316,6 +6632,7 @@
     "example": "決してうそをつかない。",
     "exampleVi": "Tuyệt đối không nói dối.",
     "hanViet": "QUYẾT",
+    "image": "/illust/svg/n3-2919617cbf.svg",
     "topic": "khai-niem"
    },
    {
@@ -6326,6 +6643,7 @@
     "example": "少しも疲れていない。",
     "exampleVi": "Không mệt chút nào.",
     "hanViet": "THIỂU",
+    "image": "/illust/svg/n3-123ed269a2.svg",
     "topic": "khai-niem"
    },
    {
@@ -6335,6 +6653,7 @@
     "meaning": "chẳng chút nào",
     "example": "ちっとも面白くない。",
     "exampleVi": "Chẳng thú vị chút nào.",
+    "image": "/illust/svg/n3-225bff3bc1.svg",
     "topic": "pho-tu"
    },
    {
@@ -6344,6 +6663,7 @@
     "meaning": "rất, không thể nào",
     "example": "とても一日では終わらない。",
     "exampleVi": "Một ngày sao mà xong được.",
+    "image": "/illust/svg/n3-0c8f1284da.svg",
     "topic": "pho-tu"
    },
    {
@@ -6353,6 +6673,7 @@
     "meaning": "dù thế nào",
     "example": "どんなに忙しくても電話する。",
     "exampleVi": "Dù bận thế nào cũng gọi điện.",
+    "image": "/illust/svg/n3-5827450452.svg",
     "topic": "pho-tu"
    },
    {
@@ -6362,6 +6683,7 @@
     "meaning": "bằng mọi giá",
     "example": "どうしても行きたい。",
     "exampleVi": "Bằng mọi giá muốn đi.",
+    "image": "/illust/svg/n3-fdd0557b90.svg",
     "topic": "pho-tu"
    },
    {
@@ -6371,6 +6693,7 @@
     "meaning": "cứ như là",
     "example": "まるで夢のようだ。",
     "exampleVi": "Cứ như là mơ.",
+    "image": "/illust/svg/n3-c219c6f006.svg",
     "topic": "pho-tu"
    },
    {
@@ -6380,6 +6703,7 @@
     "meaning": "rốt cuộc là",
     "example": "いったい何があったの。",
     "exampleVi": "Rốt cuộc đã có chuyện gì?",
+    "image": "/illust/svg/n3-9c95d774e1.svg",
     "topic": "tinh-tu"
    },
    {
@@ -6389,6 +6713,7 @@
     "meaning": "chỉ vỏn vẹn",
     "example": "たった100円。",
     "exampleVi": "Chỉ vỏn vẹn 100 yên.",
+    "image": "/illust/svg/n3-8ad81ccd82.svg",
     "topic": "pho-tu"
    },
    {
@@ -6398,6 +6723,7 @@
     "meaning": "vì thế",
     "example": "それで遅れたんです。",
     "exampleVi": "Vì thế mà tôi đến muộn.",
+    "image": "/illust/svg/n3-d5d583817d.svg",
     "topic": "pho-tu"
    },
    {
@@ -6407,6 +6733,7 @@
     "meaning": "do đó, thế là",
     "example": "そこで先生に相談した。",
     "exampleVi": "Thế là tôi hỏi ý kiến thầy.",
+    "image": "/illust/svg/n3-45b8854c10.svg",
     "topic": "pho-tu"
    },
    {
@@ -6416,6 +6743,7 @@
     "meaning": "hơn nữa",
     "example": "安い、そのうえおいしい。",
     "exampleVi": "Rẻ, hơn nữa lại ngon.",
+    "image": "/illust/svg/n3-c70fb2361c.svg",
     "topic": "pho-tu"
    },
    {
@@ -6425,6 +6753,7 @@
     "meaning": "ngoài ra, lại",
     "example": "また、駅からも近い。",
     "exampleVi": "Ngoài ra còn gần ga.",
+    "image": "/illust/svg/n3-d73211512a.svg",
     "topic": "pho-tu"
    },
    {
@@ -6434,6 +6763,7 @@
     "meaning": "hoặc",
     "example": "ペンまたは鉛筆で書く。",
     "exampleVi": "Viết bằng bút mực hoặc bút chì.",
+    "image": "/illust/svg/n3-cfa0b6508f.svg",
     "topic": "pho-tu"
    },
    {
@@ -6443,6 +6773,7 @@
     "meaning": "hay là",
     "example": "コーヒー、それとも紅茶？",
     "exampleVi": "Cà phê hay trà?",
+    "image": "/illust/svg/n3-95c647452e.svg",
     "topic": "pho-tu"
    },
    {
@@ -6452,6 +6783,7 @@
     "meaning": "tóm lại, tức là",
     "example": "つまり、反対ということですね。",
     "exampleVi": "Tức là bạn phản đối nhỉ.",
+    "image": "/illust/svg/n3-4dc1287df1.svg",
     "topic": "pho-tu"
    }
   ],
@@ -7951,7 +8283,8 @@
      ],
      "explanation": "Câu đúng: さっき昼ご飯を食べたばかりなのに、もうお腹が空いた。\nMẫu 〜たばかり (Vた ＋ ばかり): vừa mới (làm gì).\nVí dụ: 日本に来たばかりです。 → Tôi vừa mới đến Nhật.\nCác phương án khác:\n• ながら: 〜ながら = vừa ~ vừa ~, không hợp với câu này.\n• まま: 〜まま = giữ nguyên trạng thái, không hợp với câu này.\n• ほど: 〜ほど = đến mức ~, không hợp với câu này."
     },
-    "topic": "thoi-diem"
+    "topic": "thoi-diem",
+    "image": "/illust/svg/n3-5cfd3ceb21.svg"
    },
    {
     "id": "N3-g1",
@@ -7970,7 +8303,8 @@
      ],
      "explanation": "Câu đúng: ちょうど今、駅に着いたところです。\nMẫu 〜ところだ (Vる/Vている/Vた ＋ ところだ): sắp / đang / vừa mới (thời điểm).\nVí dụ: 今から出かけるところです。 → Tôi đang định ra ngoài.\nCác phương án khác:\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này.\n• ため: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• はず: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này."
     },
-    "topic": "thoi-diem"
+    "topic": "thoi-diem",
+    "image": "/illust/svg/n3-57012a9039.svg"
    },
    {
     "id": "N3-g2",
@@ -7989,7 +8323,8 @@
      ],
      "explanation": "Câu đúng: 温かいうちに食べてください。\nMẫu 〜うちに (Vる/Vない/Aい/Naな/Nの ＋ うちに): trong lúc còn ~ (tranh thủ).\nVí dụ: 若いうちにいろいろな経験をしたい。 → Muốn trải nghiệm nhiều khi còn trẻ.\nCác phương án khác:\n• あいだ: không hợp nghĩa hoặc cách nối ở câu này.\n• まえに: không hợp nghĩa hoặc cách nối ở câu này.\n• とたん: 〜とたん(に) = vừa ~ thì ngay lập tức, không hợp với câu này."
     },
-    "topic": "thoi-diem"
+    "topic": "thoi-diem",
+    "image": "/illust/svg/n3-539b6277b1.svg"
    },
    {
     "id": "N3-g3",
@@ -8048,7 +8383,8 @@
      ],
      "explanation": "Câu đúng: ドアを開けたとたん、猫が飛び出した。\nMẫu 〜とたん(に) (Vた ＋ とたん(に)): vừa ~ thì ngay lập tức.\nVí dụ: 立ち上がったとたん、めまいがした。 → Vừa đứng dậy thì chóng mặt.\nCác phương án khác:\n• うちに: 〜うちに = trong lúc còn ~ (tranh thủ), không hợp với câu này.\n• ばかりに: 〜ばかりに = chỉ vì ~ (mà hậu quả xấu), không hợp với câu này.\n• あいだ: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-1d42e1a3f9.svg"
    },
    {
     "id": "N3-g6",
@@ -8087,7 +8423,8 @@
      ],
      "explanation": "Câu đúng: 練習して、泳げるようになりました。\nMẫu 〜ようになる (Vる/Vれる ＋ ようになる): trở nên (có thể) ~.\nVí dụ: 日本語が話せるようになった。 → Tôi đã nói được tiếng Nhật.\nCác phương án khác:\n• ことに: 〜ことに = thật là ~ (cảm xúc), không hợp với câu này.\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• そうに: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "nguyen-nhan"
+    "topic": "nguyen-nhan",
+    "image": "/illust/svg/n3-68c3c2f114.svg"
    },
    {
     "id": "N3-g8",
@@ -8106,7 +8443,8 @@
      ],
      "explanation": "Câu đúng: 健康のため、タバコをやめることにした。\nMẫu 〜ことにする (Vる/Vない ＋ ことにする): quyết định (tự mình).\nVí dụ: 来年留学することにした。 → Tôi quyết định năm sau đi du học.\nCác phương án khác:\n• ように: 〜ように（目的） = để có thể ~ / để không ~, không hợp với câu này.\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• ものに: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-2b1fc73b3f.svg"
    },
    {
     "id": "N3-g9",
@@ -8165,7 +8503,8 @@
      ],
      "explanation": "Câu đúng: 後ろの人にも聞こえるように、大きな声で話した。\nMẫu 〜ように（目的） (Vる(khả năng)/Vない ＋ ように): để có thể ~ / để không ~.\nVí dụ: 忘れないようにメモした。 → Ghi chú để không quên.\nCác phương án khác:\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• ことに: 〜ことに = thật là ~ (cảm xúc), không hợp với câu này.\n• ほど: 〜ほど = đến mức ~, không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-4edb6d026b.svg"
    },
    {
     "id": "N3-g12",
@@ -8184,7 +8523,8 @@
      ],
      "explanation": "Câu đúng: 友達が手伝ってくれたおかげで、早く終わった。\nMẫu 〜おかげで (普通形/Nの ＋ おかげで): nhờ ~ (kết quả tốt).\nVí dụ: 先生のおかげで合格できた。 → Nhờ thầy mà tôi đỗ.\nCác phương án khác:\n• せいで: 〜せいで = tại vì ~ (kết quả xấu), không hợp với câu này.\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• くせに: 〜くせに = thế mà, vậy mà (trách móc), không hợp với câu này."
     },
-    "topic": "nguyen-nhan"
+    "topic": "nguyen-nhan",
+    "image": "/illust/svg/n3-706f5b69f9.svg"
    },
    {
     "id": "N3-g13",
@@ -8203,7 +8543,8 @@
      ],
      "explanation": "Câu đúng: 寝坊したせいで、電車に乗り遅れた。\nMẫu 〜せいで (普通形/Nの ＋ せいで): tại vì ~ (kết quả xấu).\nVí dụ: 雨のせいで試合が中止になった。 → Vì mưa mà trận đấu bị hủy.\nCác phương án khác:\n• おかげで: 〜おかげで = nhờ ~ (kết quả tốt), không hợp với câu này.\n• ように: 〜ように（目的） = để có thể ~ / để không ~, không hợp với câu này.\n• ばかりで: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "nguyen-nhan"
+    "topic": "nguyen-nhan",
+    "image": "/illust/svg/n3-4c3803a034.svg"
    },
    {
     "id": "N3-g14",
@@ -8222,7 +8563,8 @@
      ],
      "explanation": "Câu đúng: この本は読めば読むほど面白くなる。\nMẫu 〜ば〜ほど (Vば Vる ＋ ほど): càng ~ càng ~.\nVí dụ: 練習すればするほど上手になる。 → Càng luyện càng giỏi.\nCác phương án khác:\n• まで: 〜までもない = không cần phải ~, không hợp với câu này.\n• だけ: 〜だけでなく = không chỉ ~ mà còn, không hợp với câu này.\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này."
     },
-    "topic": "muc-do"
+    "topic": "muc-do",
+    "image": "/illust/svg/n3-974de8b851.svg"
    },
    {
     "id": "N3-g15",
@@ -8241,7 +8583,8 @@
      ],
      "explanation": "Câu đúng: 涙が出るほど笑った。\nMẫu 〜ほど (Vる/N ＋ ほど): đến mức ~.\nVí dụ: 泣きたいほど疲れた。 → Mệt đến mức muốn khóc.\nCác phương án khác:\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này.\n• しか: 〜しかない = chỉ còn cách ~, không hợp với câu này.\n• など: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "muc-do"
+    "topic": "muc-do",
+    "image": "/illust/svg/n3-773eb1b604.svg"
    },
    {
     "id": "N3-g16",
@@ -8300,7 +8643,8 @@
      ],
      "explanation": "Câu đúng: この店は安いばかりか、味もいい。\nMẫu 〜ばかりか (普通形 ＋ ばかりか): không những ~ mà còn.\nVí dụ: 彼は英語ばかりか中国語も話せる。 → Anh ấy không chỉ nói tiếng Anh mà cả tiếng Trung.\nCác phương án khác:\n• だけで: 〜だけでなく = không chỉ ~ mà còn, không hợp với câu này.\n• ばかりに: 〜ばかりに = chỉ vì ~ (mà hậu quả xấu), không hợp với câu này.\n• ほどか: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-80fd6bae28.svg"
    },
    {
     "id": "N3-g19",
@@ -8339,7 +8683,8 @@
      ],
      "explanation": "Câu đúng: 誰も手伝ってくれないなら、一人でやるしかない。\nMẫu 〜しかない (Vる ＋ しかない): chỉ còn cách ~.\nVí dụ: バスがないので歩くしかない。 → Không có xe buýt nên chỉ còn cách đi bộ.\nCác phương án khác:\n• ほかない: không hợp nghĩa hoặc cách nối ở câu này.\n• ことだ: 〜ことだ = nên ~ (lời khuyên), không hợp với câu này.\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này."
     },
-    "topic": "muc-do"
+    "topic": "muc-do",
+    "image": "/illust/svg/n3-c5852001f5.svg"
    },
    {
     "id": "N3-g21",
@@ -8358,7 +8703,8 @@
      ],
      "explanation": "Câu đúng: 簡単な試験だから、そんなに緊張することはない。\nMẫu 〜ことはない (Vる ＋ ことはない): không cần phải ~.\nVí dụ: 心配することはないよ。 → Không cần lo đâu.\nCác phương án khác:\n• わけではない: 〜わけではない = không hẳn là ~, không hợp với câu này.\n• ものではない: không hợp nghĩa hoặc cách nối ở câu này.\n• はずがない: 〜はずがない = không thể nào ~, không hợp với câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-860137200b.svg"
    },
    {
     "id": "N3-g22",
@@ -8377,7 +8723,8 @@
      ],
      "explanation": "Câu đúng: 毎日練習しているのだから、上手なわけだ。\nMẫu 〜わけだ (普通形 ＋ わけだ): thảo nào, hèn chi.\nVí dụ: 十年住んでいたなら、日本語が上手なわけだ。 → Sống 10 năm thì giỏi tiếng Nhật là phải.\nCác phương án khác:\n• はずがない: 〜はずがない = không thể nào ~, không hợp với câu này.\n• ことだ: 〜ことだ = nên ~ (lời khuyên), không hợp với câu này.\n• ものか: 〜ものか／〜もんか = nhất định không ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-dcff18bb58.svg"
    },
    {
     "id": "N3-g23",
@@ -8396,7 +8743,8 @@
      ],
      "explanation": "Câu đúng: お金持ちだからといって、幸せなわけではない。\nMẫu 〜わけではない (普通形 ＋ わけではない): không hẳn là ~.\nVí dụ: 嫌いなわけではないが、あまり食べない。 → Không hẳn là ghét nhưng ít ăn.\nCác phương án khác:\n• ことはない: 〜ことはない = không cần phải ~, không hợp với câu này.\n• はずだ: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này.\n• ものだ: 〜ものだ = lẽ thường; hồi đó hay ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-c496812727.svg"
    },
    {
     "id": "N3-g24",
@@ -8415,7 +8763,8 @@
      ],
      "explanation": "Câu đúng: 一日でこの量を覚えられるわけがない。\nMẫu 〜わけがない (普通形 ＋ わけがない): không đời nào ~.\nVí dụ: あの真面目な彼がうそをつくわけがない。 → Người nghiêm túc như anh ấy không đời nào nói dối.\nCác phương án khác:\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này.\n• ことだ: 〜ことだ = nên ~ (lời khuyên), không hợp với câu này.\n• ものだ: 〜ものだ = lẽ thường; hồi đó hay ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-09c60e1b9c.svg"
    },
    {
     "id": "N3-g25",
@@ -8434,7 +8783,8 @@
      ],
      "explanation": "Câu đúng: 彼は日本に十年いたから、日本語が話せるはずだ。\nMẫu 〜はずだ (普通形 ＋ はずだ): chắc chắn là ~ (suy đoán có căn cứ).\nVí dụ: もう出発したから、そろそろ着くはずだ。 → Đã xuất phát rồi nên chắc sắp tới.\nCác phương án khác:\n• わけがない: 〜わけがない = không đời nào ~, không hợp với câu này.\n• ことだ: 〜ことだ = nên ~ (lời khuyên), không hợp với câu này.\n• ものか: 〜ものか／〜もんか = nhất định không ~, không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-0ef4f0c9cc.svg"
    },
    {
     "id": "N3-g26",
@@ -8473,7 +8823,8 @@
      ],
      "explanation": "Câu đúng: 学生はもっと本を読むべきだ。\nMẫu 〜べきだ (Vる ＋ べきだ): nên, phải (đạo lý).\nVí dụ: 約束は守るべきだ。 → Lời hứa thì phải giữ.\nCác phương án khác:\n• はず: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này.\n• わけ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này.\n• こと: 〜ことにする = quyết định (tự mình), không hợp với câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-de83772bf3.svg"
    },
    {
     "id": "N3-g28",
@@ -8492,7 +8843,8 @@
      ],
      "explanation": "Câu đúng: 電気が消えている。誰もいないようだ。\nMẫu 〜ようだ (普通形(Naな/Nの) ＋ ようだ): hình như, có vẻ.\nVí dụ: 誰か来たようだ。 → Hình như có ai đến.\nCác phương án khác:\n• そう: không hợp nghĩa hoặc cách nối ở câu này.\n• らしい: 〜らしい = nghe nói; đúng chất ~, không hợp với câu này.\n• はず: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-20f63bf263.svg"
    },
    {
     "id": "N3-g29",
@@ -8511,7 +8863,8 @@
      ],
      "explanation": "Câu đúng: 今日は春らしい暖かい日だ。\nMẫu 〜らしい (普通形 ＋ らしい): nghe nói; đúng chất ~.\nVí dụ: 彼は来月結婚するらしい。 → Nghe nói tháng sau anh ấy cưới.\nCác phương án khác:\n• ような: không hợp nghĩa hoặc cách nối ở câu này.\n• みたいに: không hợp nghĩa hoặc cách nối ở câu này.\n• そうな: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-c7aac90992.svg"
    },
    {
     "id": "N3-g30",
@@ -8550,7 +8903,8 @@
      ],
      "explanation": "Câu đúng: この服は子どもっぽいから着たくない。\nMẫu 〜っぽい (Vます/N/Aい ＋ っぽい): có vẻ, hay ~.\nVí dụ: 最近忘れっぽくなった。 → Dạo này hay quên.\nCác phương án khác:\n• らしい: 〜らしい = nghe nói; đúng chất ~, không hợp với câu này.\n• みたい: 〜みたいだ = giống như, hình như (văn nói), không hợp với câu này.\n• ような: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-9754bcc57d.svg"
    },
    {
     "id": "N3-g32",
@@ -8569,7 +8923,8 @@
      ],
      "explanation": "Câu đúng: 最近、仕事が忙しくて寝不足になりがちだ。\nMẫu 〜がちだ (Vます/N ＋ がちだ): hay, dễ bị (xấu).\nVí dụ: 冬は風邪をひきがちだ。 → Mùa đông hay bị cảm.\nCác phương án khác:\n• ぎみ: không hợp nghĩa hoặc cách nối ở câu này.\n• っぽい: 〜っぽい = có vẻ, hay ~, không hợp với câu này.\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-4b2ec664e2.svg"
    },
    {
     "id": "N3-g33",
@@ -8588,7 +8943,8 @@
      ],
      "explanation": "Câu đúng: 最近太り気味なので、運動を始めた。\nMẫu 〜気味 (Vます/N ＋ 気味): hơi có vẻ ~.\nVí dụ: 風邪気味なので早く寝ます。 → Hơi cảm nên đi ngủ sớm.\nCác phương án khác:\n• がち: 〜がちだ = hay, dễ bị (xấu), không hợp với câu này.\n• っぽい: 〜っぽい = có vẻ, hay ~, không hợp với câu này.\n• だらけ: 〜だらけ = đầy ~ (tiêu cực), không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-f31c9fc4fb.svg"
    },
    {
     "id": "N3-g34",
@@ -8607,7 +8963,8 @@
      ],
      "explanation": "Câu đúng: このレポートは間違いだらけだ。\nMẫu 〜だらけ (N ＋ だらけ): đầy ~ (tiêu cực).\nVí dụ: 部屋がほこりだらけだ。 → Phòng đầy bụi.\nCác phương án khác:\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này.\n• がち: 〜がちだ = hay, dễ bị (xấu), không hợp với câu này.\n• っぽい: 〜っぽい = có vẻ, hay ~, không hợp với câu này."
     },
-    "topic": "muc-do"
+    "topic": "muc-do",
+    "image": "/illust/svg/n3-2eb020d322.svg"
    },
    {
     "id": "N3-g35",
@@ -8626,7 +8983,8 @@
      ],
      "explanation": "Câu đúng: テレビを見ながらご飯を食べる。\nMẫu 〜ながら (Vます ＋ ながら): vừa ~ vừa ~.\nVí dụ: 音楽を聞きながら勉強する。 → Vừa nghe nhạc vừa học.\nCác phương án khác:\n• ついでに: 〜ついでに = nhân tiện ~, không hợp với câu này.\n• うちに: 〜うちに = trong lúc còn ~ (tranh thủ), không hợp với câu này.\n• まま: 〜まま = giữ nguyên trạng thái, không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-8d96fc8852.svg"
    },
    {
     "id": "N3-g36",
@@ -8685,7 +9043,8 @@
      ],
      "explanation": "Câu đúng: 窓を開けっぱなしで出かけてしまった。\nMẫu 〜っぱなし (Vます ＋ っぱなし): để nguyên (không xử lý).\nVí dụ: 水を出しっぱなしにしないで。 → Đừng để nước chảy hoài.\nCác phương án khác:\n• ながら: 〜ながら = vừa ~ vừa ~, không hợp với câu này.\n• ついで: 〜ついでに = nhân tiện ~, không hợp với câu này.\n• がち: 〜がちだ = hay, dễ bị (xấu), không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-69f19c2b35.svg"
    },
    {
     "id": "N3-g39",
@@ -8724,7 +9083,8 @@
      ],
      "explanation": "Câu đúng: 先生が言ったとおりにやってみた。\nMẫu 〜とおり(に) (Vる/Vた/Nの ＋ とおり): đúng như ~.\nVí dụ: 説明書のとおりに組み立てた。 → Lắp ráp đúng như sách hướng dẫn.\nCác phương án khác:\n• ほど: 〜ほど = đến mức ~, không hợp với câu này.\n• まま: 〜まま = giữ nguyên trạng thái, không hợp với câu này.\n• うち: 〜うちに = trong lúc còn ~ (tranh thủ), không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-289e96168c.svg"
    },
    {
     "id": "N3-g41",
@@ -8743,7 +9103,8 @@
      ],
      "explanation": "Câu đúng: この小説は有名な作家によって書かれた。\nMẫu 〜によって (N ＋ によって): tùy theo; bởi; bằng.\nVí dụ: 国によって習慣が違う。 → Tùy nước mà phong tục khác nhau.\nCác phương án khác:\n• について: 〜について = về ~, không hợp với câu này.\n• にとって: 〜にとって = đối với ~ (lập trường), không hợp với câu này.\n• に対して: 〜に対して = đối với; trái lại, không hợp với câu này."
     },
-    "topic": "pham-vi"
+    "topic": "pham-vi",
+    "image": "/illust/svg/n3-e16efe06d9.svg"
    },
    {
     "id": "N3-g42",
@@ -8762,7 +9123,8 @@
      ],
      "explanation": "Câu đúng: 環境問題についてレポートを書く。\nMẫu 〜について (N ＋ について): về ~.\nVí dụ: 日本の文化について調べる。 → Tìm hiểu về văn hóa Nhật.\nCác phương án khác:\n• にとって: 〜にとって = đối với ~ (lập trường), không hợp với câu này.\n• によって: 〜によって = tùy theo; bởi; bằng, không hợp với câu này.\n• に比べて: 〜に比べて = so với ~, không hợp với câu này."
     },
-    "topic": "pham-vi"
+    "topic": "pham-vi",
+    "image": "/illust/svg/n3-e5d2e0e49d.svg"
    },
    {
     "id": "N3-g43",
@@ -8781,7 +9143,8 @@
      ],
      "explanation": "Câu đúng: この写真は私にとって宝物だ。\nMẫu 〜にとって (N ＋ にとって): đối với ~ (lập trường).\nVí dụ: 私にとって家族が一番大切だ。 → Đối với tôi gia đình là quan trọng nhất.\nCác phương án khác:\n• に対して: 〜に対して = đối với; trái lại, không hợp với câu này.\n• について: 〜について = về ~, không hợp với câu này.\n• によって: 〜によって = tùy theo; bởi; bằng, không hợp với câu này."
     },
-    "topic": "danh-gia"
+    "topic": "danh-gia",
+    "image": "/illust/svg/n3-30a1a7162d.svg"
    },
    {
     "id": "N3-g44",
@@ -8800,7 +9163,8 @@
      ],
      "explanation": "Câu đúng: 兄は活発なのに対して、弟はおとなしい。\nMẫu 〜に対して (N ＋ に対して): đối với; trái lại.\nVí dụ: お客様に対して失礼な態度をとるな。 → Đừng có thái độ thất lễ với khách.\nCác phương án khác:\n• にとって: 〜にとって = đối với ~ (lập trường), không hợp với câu này.\n• について: 〜について = về ~, không hợp với câu này.\n• によって: 〜によって = tùy theo; bởi; bằng, không hợp với câu này."
     },
-    "topic": "nhuong-bo"
+    "topic": "nhuong-bo",
+    "image": "/illust/svg/n3-1d6ac41380.svg"
    },
    {
     "id": "N3-g45",
@@ -8819,7 +9183,8 @@
      ],
      "explanation": "Câu đúng: 東京に比べて、大阪は物価が安い。\nMẫu 〜に比べて (N ＋ に比べて): so với ~.\nVí dụ: 去年に比べて今年は雪が多い。 → So với năm ngoái năm nay tuyết nhiều.\nCác phương án khác:\n• に対して: 〜に対して = đối với; trái lại, không hợp với câu này.\n• によって: 〜によって = tùy theo; bởi; bằng, không hợp với câu này.\n• について: 〜について = về ~, không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-438e629f88.svg"
    },
    {
     "id": "N3-g46",
@@ -8838,7 +9203,8 @@
      ],
      "explanation": "Câu đúng: 十二月にしては暖かい日だ。\nMẫu 〜にしては (普通形/N ＋ にしては): so với ~ thì (trái kỳ vọng).\nVí dụ: 初めてにしては上手だね。 → So với lần đầu thì giỏi đấy.\nCác phương án khác:\n• にとって: 〜にとって = đối với ~ (lập trường), không hợp với câu này.\n• として: 〜として = với tư cách ~, không hợp với câu này.\n• につれて: 〜につれて = cùng với ~ (thay đổi theo), không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-b2b57c1ec7.svg"
    },
    {
     "id": "N3-g47",
@@ -8877,7 +9243,8 @@
      ],
      "explanation": "Câu đúng: 時間がたつにつれて、悲しみも薄れた。\nMẫu 〜につれて (Vる/N ＋ につれて): cùng với ~ (thay đổi theo).\nVí dụ: 年をとるにつれて体力が落ちる。 → Càng có tuổi thể lực càng giảm.\nCác phương án khác:\n• に対して: 〜に対して = đối với; trái lại, không hợp với câu này.\n• によって: 〜によって = tùy theo; bởi; bằng, không hợp với câu này.\n• として: 〜として = với tư cách ~, không hợp với câu này."
     },
-    "topic": "pham-vi"
+    "topic": "pham-vi",
+    "image": "/illust/svg/n3-e83d83641c.svg"
    },
    {
     "id": "N3-g49",
@@ -8896,7 +9263,8 @@
      ],
      "explanation": "Câu đúng: 経済の発展とともに、生活も便利になった。\nMẫu 〜とともに (Vる/N ＋ とともに): cùng với ~.\nVí dụ: 家族とともに暮らす。 → Sống cùng gia đình.\nCác phương án khác:\n• にとって: 〜にとって = đối với ~ (lập trường), không hợp với câu này.\n• として: 〜として = với tư cách ~, không hợp với câu này.\n• に対して: 〜に対して = đối với; trái lại, không hợp với câu này."
     },
-    "topic": "pham-vi"
+    "topic": "pham-vi",
+    "image": "/illust/svg/n3-849fb52b4e.svg"
    },
    {
     "id": "N3-g50",
@@ -8935,7 +9303,8 @@
      ],
      "explanation": "Câu đúng: 若者を中心に人気がある。\nMẫu 〜を中心に (N ＋ を中心に): lấy ~ làm trung tâm.\nVí dụ: 駅を中心に町が広がっている。 → Thị trấn mở rộng lấy nhà ga làm trung tâm.\nCác phương án khác:\n• をはじめ: 〜をはじめ = tiêu biểu là ~, trước hết là ~, không hợp với câu này.\n• をもとに: 〜をもとに = dựa trên ~, không hợp với câu này.\n• をこめて: 〜をこめて = gửi gắm, chứa chan ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-7c1fd0d090.svg"
    },
    {
     "id": "N3-g52",
@@ -8954,7 +9323,8 @@
      ],
      "explanation": "Câu đúng: アンケートの結果をもとに報告書を書いた。\nMẫu 〜をもとに (N ＋ をもとに): dựa trên ~.\nVí dụ: 実話をもとに映画を作った。 → Làm phim dựa trên chuyện có thật.\nCác phương án khác:\n• をこめて: 〜をこめて = gửi gắm, chứa chan ~, không hợp với câu này.\n• を中心に: 〜を中心に = lấy ~ làm trung tâm, không hợp với câu này.\n• をはじめ: 〜をはじめ = tiêu biểu là ~, trước hết là ~, không hợp với câu này."
     },
-    "topic": "pham-vi"
+    "topic": "pham-vi",
+    "image": "/illust/svg/n3-5935189381.svg"
    },
    {
     "id": "N3-g53",
@@ -8973,7 +9343,8 @@
      ],
      "explanation": "Câu đúng: 感謝の気持ちをこめて花を贈った。\nMẫu 〜をこめて (N ＋ をこめて): gửi gắm, chứa chan ~.\nVí dụ: 心をこめて手紙を書いた。 → Viết thư bằng cả tấm lòng.\nCác phương án khác:\n• をもとに: 〜をもとに = dựa trên ~, không hợp với câu này.\n• をはじめ: 〜をはじめ = tiêu biểu là ~, trước hết là ~, không hợp với câu này.\n• を通じて: 〜を通じて／〜を通して = thông qua; suốt ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-f30f4d8d4a.svg"
    },
    {
     "id": "N3-g54",
@@ -8992,7 +9363,8 @@
      ],
      "explanation": "Câu đúng: インターネットを通じて世界中の人とつながる。\nMẫu 〜を通じて／〜を通して (N ＋ を通じて): thông qua; suốt ~.\nVí dụ: 友人を通じて彼と知り合った。 → Quen anh ấy thông qua bạn.\nCác phương án khác:\n• をこめて: 〜をこめて = gửi gắm, chứa chan ~, không hợp với câu này.\n• をもとに: 〜をもとに = dựa trên ~, không hợp với câu này.\n• をはじめ: 〜をはじめ = tiêu biểu là ~, trước hết là ~, không hợp với câu này."
     },
-    "topic": "thoi-diem"
+    "topic": "thoi-diem",
+    "image": "/illust/svg/n3-004d3ddefc.svg"
    },
    {
     "id": "N3-g55",
@@ -9011,7 +9383,8 @@
      ],
      "explanation": "Câu đúng: ベッドに入ったとたん、眠ってしまった。\nMẫu 〜たとたん (Vた ＋ とたん): vừa ~ thì.\nVí dụ: 家を出たとたん、雨が降り出した。 → Vừa ra khỏi nhà thì trời mưa.\nCác phương án khác:\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này.\n• うち: 〜うちに = trong lúc còn ~ (tranh thủ), không hợp với câu này.\n• まま: 〜まま = giữ nguyên trạng thái, không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-e776720e1b.svg"
    },
    {
     "id": "N3-g56",
@@ -9050,7 +9423,8 @@
      ],
      "explanation": "Câu đúng: 日本人だからといって、敬語が完璧なわけではない。\nMẫu 〜からといって (普通形 ＋ からといって): không phải cứ vì ~ mà.\nVí dụ: 高いからといって良いとは限らない。 → Không phải cứ đắt là tốt.\nCác phương án khác:\n• からこそ: 〜からこそ = chính vì ~, không hợp với câu này.\n• からには: 〜からには = đã ~ thì nhất định, không hợp với câu này.\n• からでないと: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "nguyen-nhan"
+    "topic": "nguyen-nhan",
+    "image": "/illust/svg/n3-a605199647.svg"
    },
    {
     "id": "N3-g58",
@@ -9069,7 +9443,8 @@
      ],
      "explanation": "Câu đúng: 高い薬がよく効くとは限らない。\nMẫu 〜とは限らない (普通形 ＋ とは限らない): chưa chắc đã ~.\nVí dụ: 有名な店がおいしいとは限らない。 → Quán nổi tiếng chưa chắc đã ngon.\nCác phương án khác:\n• に違いない: 〜に違いない = chắc chắn là ~, không hợp với câu này.\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này.\n• はずだ: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-0fe1f88a51.svg"
    },
    {
     "id": "N3-g59",
@@ -9088,7 +9463,8 @@
      ],
      "explanation": "Câu đúng: 電気がついているから、彼は家にいるに違いない。\nMẫu 〜に違いない (普通形 ＋ に違いない): chắc chắn là ~.\nVí dụ: あの人は犯人に違いない。 → Người đó chắc chắn là thủ phạm.\nCác phương án khác:\n• とは限らない: 〜とは限らない = chưa chắc đã ~, không hợp với câu này.\n• わけがない: 〜わけがない = không đời nào ~, không hợp với câu này.\n• ことはない: 〜ことはない = không cần phải ~, không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-2019dec214.svg"
    },
    {
     "id": "N3-g60",
@@ -9107,7 +9483,8 @@
      ],
      "explanation": "Câu đúng: もしかしたら、彼は来ないかもしれない。\nMẫu 〜かもしれない (普通形 ＋ かもしれない): có lẽ ~.\nVí dụ: 明日は雨が降るかもしれない。 → Có lẽ mai trời mưa.\nCác phương án khác:\n• に違いない: 〜に違いない = chắc chắn là ~, không hợp với câu này.\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này.\n• べきだ: 〜べきだ = nên, phải (đạo lý), không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-fe8ccfec75.svg"
    },
    {
     "id": "N3-g61",
@@ -9126,7 +9503,8 @@
      ],
      "explanation": "Câu đúng: 風邪を治したいなら、よく寝ることだ。\nMẫu 〜ことだ (Vる/Vない ＋ ことだ): nên ~ (lời khuyên).\nVí dụ: 合格したければ、毎日勉強することだ。 → Muốn đỗ thì nên học mỗi ngày.\nCác phương án khác:\n• ものだ: 〜ものだ = lẽ thường; hồi đó hay ~, không hợp với câu này.\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này.\n• はずだ: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-b248547c9b.svg"
    },
    {
     "id": "N3-g62",
@@ -9145,7 +9523,8 @@
      ],
      "explanation": "Câu đúng: 人の話は最後まで聞くものだ。\nMẫu 〜ものだ (Vる/Vた ＋ ものだ): lẽ thường; hồi đó hay ~.\nVí dụ: 子どものころはよく川で遊んだものだ。 → Hồi bé tôi hay chơi ở sông.\nCác phương án khác:\n• ことだ: 〜ことだ = nên ~ (lời khuyên), không hợp với câu này.\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này.\n• はずだ: 〜はずだ = chắc chắn là ~ (suy đoán có căn cứ), không hợp với câu này."
     },
-    "topic": "so-sanh"
+    "topic": "so-sanh",
+    "image": "/illust/svg/n3-c35371c76d.svg"
    },
    {
     "id": "N3-g63",
@@ -9164,7 +9543,8 @@
      ],
      "explanation": "Câu đúng: 免許は取ったものの、運転に自信がない。\nMẫu 〜ものの (普通形 ＋ ものの): mặc dù ~ nhưng.\nVí dụ: 買ったものの、一度も使っていない。 → Mua rồi nhưng chưa dùng lần nào.\nCác phương án khác:\n• ものだ: 〜ものだ = lẽ thường; hồi đó hay ~, không hợp với câu này.\n• ものか: 〜ものか／〜もんか = nhất định không ~, không hợp với câu này.\n• ことに: 〜ことに = thật là ~ (cảm xúc), không hợp với câu này."
     },
-    "topic": "nhuong-bo"
+    "topic": "nhuong-bo",
+    "image": "/illust/svg/n3-1bf5a5b11f.svg"
    },
    {
     "id": "N3-g64",
@@ -9183,7 +9563,8 @@
      ],
      "explanation": "Câu đúng: 自分ではできないくせに、文句ばかり言う。\nMẫu 〜くせに (普通形/Nの ＋ くせに): thế mà, vậy mà (trách móc).\nVí dụ: 知っているくせに教えてくれない。 → Biết mà chẳng chịu chỉ.\nCác phương án khác:\n• ものの: 〜ものの = mặc dù ~ nhưng, không hợp với câu này.\n• おかげで: 〜おかげで = nhờ ~ (kết quả tốt), không hợp với câu này.\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này."
     },
-    "topic": "nhuong-bo"
+    "topic": "nhuong-bo",
+    "image": "/illust/svg/n3-2110538cc7.svg"
    },
    {
     "id": "N3-g65",
@@ -9202,7 +9583,8 @@
      ],
      "explanation": "Câu đúng: 何度も言ったのに、まだわからないの？\nMẫu 〜のに (普通形 ＋ のに): vậy mà; để.\nVí dụ: せっかく作ったのに、誰も食べない。 → Mất công nấu vậy mà chẳng ai ăn.\nCác phương án khác:\n• ので: không hợp nghĩa hoặc cách nối ở câu này.\n• から: 〜からといって = không phải cứ vì ~ mà, không hợp với câu này.\n• ため: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này."
     },
-    "topic": "nhuong-bo"
+    "topic": "nhuong-bo",
+    "image": "/illust/svg/n3-3c869c57b6.svg"
    },
    {
     "id": "N3-g66",
@@ -9241,7 +9623,8 @@
      ],
      "explanation": "Câu đúng: その仕事、ぜひ私にやらせてください。\nMẫu 〜させてください (Vさせて ＋ ください): xin cho phép tôi ~.\nVí dụ: 今日は早く帰らせてください。 → Hôm nay cho phép tôi về sớm.\nCác phương án khác:\n• やらされて: không hợp nghĩa hoặc cách nối ở câu này.\n• やられて: không hợp nghĩa hoặc cách nối ở câu này.\n• やって: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-ae8fa55917.svg"
    },
    {
     "id": "N3-g68",
@@ -9260,7 +9643,8 @@
      ],
      "explanation": "Câu đúng: このことは誰にも言わないでほしい。\nMẫu 〜てもらいたい (Vて ＋ もらいたい／ほしい): muốn (ai) làm ~ cho mình.\nVí dụ: もう少し静かにしてもらいたい。 → Mong anh trật tự hơn một chút.\nCác phương án khác:\n• あげたい: không hợp nghĩa hoặc cách nối ở câu này.\n• くれたい: không hợp nghĩa hoặc cách nối ở câu này.\n• やりたい: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-a1527610c6.svg"
    },
    {
     "id": "N3-g69",
@@ -9299,7 +9683,8 @@
      ],
      "explanation": "Câu đúng: うれしいことに、第一志望に合格した。\nMẫu 〜ことに (Aい/Naな/Vた ＋ ことに): thật là ~ (cảm xúc).\nVí dụ: 残念なことに、試合は中止になった。 → Thật đáng tiếc, trận đấu bị hủy.\nCác phương án khác:\n• ことから: 〜ことから = từ việc ~ (căn cứ, nguồn gốc), không hợp với câu này.\n• ものの: 〜ものの = mặc dù ~ nhưng, không hợp với câu này.\n• くせに: 〜くせに = thế mà, vậy mà (trách móc), không hợp với câu này."
     },
-    "topic": "danh-gia"
+    "topic": "danh-gia",
+    "image": "/illust/svg/n3-b6d91666d6.svg"
    },
    {
     "id": "N3-g71",
@@ -9358,7 +9743,8 @@
      ],
      "explanation": "Câu đúng: この町の人口は減る一方だ。\nMẫu 〜一方だ (Vる ＋ 一方だ): ngày càng ~ (một chiều).\nVí dụ: 物価は上がる一方だ。 → Giá cả cứ tăng mãi.\nCác phương án khác:\n• ばかり: 〜ばかり = toàn là, chỉ toàn, không hợp với câu này.\n• ところ: 〜ところだ = sắp / đang / vừa mới (thời điểm), không hợp với câu này.\n• まま: 〜まま = giữ nguyên trạng thái, không hợp với câu này."
     },
-    "topic": "muc-do"
+    "topic": "muc-do",
+    "image": "/illust/svg/n3-89815115be.svg"
    },
    {
     "id": "N3-g74",
@@ -9377,7 +9763,8 @@
      ],
      "explanation": "Câu đúng: このままでは、川があふれるおそれがある。\nMẫu 〜おそれがある (Vる/Nの ＋ おそれがある): có nguy cơ ~.\nVí dụ: 台風が上陸するおそれがある。 → Có nguy cơ bão đổ bộ.\nCác phương án khác:\n• はずがない: 〜はずがない = không thể nào ~, không hợp với câu này.\n• ことはない: 〜ことはない = không cần phải ~, không hợp với câu này.\n• わけだ: 〜わけだ = thảo nào, hèn chi, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-8a144a62e8.svg"
    },
    {
     "id": "N3-g75",
@@ -9396,7 +9783,8 @@
      ],
      "explanation": "Câu đúng: 彼は年のわりに若く見える。\nMẫu 〜わりに (普通形/Nの ＋ わりに): so với ~ thì (không tương xứng).\nVí dụ: この店は値段のわりにおいしい。 → Quán này ngon so với giá.\nCác phương án khác:\n• せいで: 〜せいで = tại vì ~ (kết quả xấu), không hợp với câu này.\n• くせに: 〜くせに = thế mà, vậy mà (trách móc), không hợp với câu này.\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này."
     },
-    "topic": "danh-gia"
+    "topic": "danh-gia",
+    "image": "/illust/svg/n3-a1cd13ef4f.svg"
    },
    {
     "id": "N3-g76",
@@ -9415,7 +9803,8 @@
      ],
      "explanation": "Câu đúng: 一人暮らしは寂しくてしかたがない。\nMẫu 〜てしかたがない (Vて/Aくて ＋ しかたがない): ~ không chịu nổi.\nVí dụ: 試験の結果が気になってしかたがない。 → Lo về kết quả thi không chịu nổi.\nCác phương án khác:\n• はずがない: 〜はずがない = không thể nào ~, không hợp với câu này.\n• ことはない: 〜ことはない = không cần phải ~, không hợp với câu này.\n• わけがない: 〜わけがない = không đời nào ~, không hợp với câu này."
     },
-    "topic": "danh-gia"
+    "topic": "danh-gia",
+    "image": "/illust/svg/n3-6f1cee2f69.svg"
    },
    {
     "id": "N3-g77",
@@ -9454,7 +9843,8 @@
      ],
      "explanation": "Câu đúng: 辞書を使わずにこの文章を読んだ。\nMẫu 〜ずに (Vない(bỏ ない) ＋ ずに): mà không ~.\nVí dụ: 朝ご飯を食べずに学校へ行った。 → Đi học mà không ăn sáng.\nCác phương án khác:\n• なくて: không hợp nghĩa hoặc cách nối ở câu này.\n• ないで: 〜ないで済む = không cần ~ cũng xong, không hợp với câu này.\n• ないと: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-715f0f505e.svg"
    },
    {
     "id": "N3-g79",
@@ -9473,7 +9863,8 @@
      ],
      "explanation": "Câu đúng: 早く気づいたので、大きな問題にならないで済んだ。\nMẫu 〜ないで済む (Vない ＋ で済む): không cần ~ cũng xong.\nVí dụ: 友達が貸してくれたので、買わないで済んだ。 → Bạn cho mượn nên không cần mua.\nCác phương án khác:\n• ではいけない: không hợp nghĩa hoặc cách nối ở câu này.\n• でもいい: không hợp nghĩa hoặc cách nối ở câu này.\n• ようにした: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-3fca4059be.svg"
    },
    {
     "id": "N3-g80",
@@ -9492,7 +9883,8 @@
      ],
      "explanation": "Câu đúng: 寝ようとしたとき、電話が鳴った。\nMẫu 〜ようとする (Vよう ＋ とする): định ~, cố ~.\nVí dụ: 出かけようとしたら、雨が降ってきた。 → Định ra ngoài thì trời mưa.\nCác phương án khác:\n• ため: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• まま: 〜まま = giữ nguyên trạng thái, không hợp với câu này.\n• そう: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-e46cfa9929.svg"
    },
    {
     "id": "N3-g81",
@@ -9511,7 +9903,8 @@
      ],
      "explanation": "Câu đúng: 死んだつもりで頑張る。\nMẫu 〜つもりで (Vた/Vる ＋ つもりで): coi như ~, với ý định ~.\nVí dụ: 旅行したつもりで貯金する。 → Coi như đã đi du lịch để để dành tiền.\nCác phương án khác:\n• ように: 〜ように（目的） = để có thể ~ / để không ~, không hợp với câu này.\n• ために: 〜ために = để ~ (mục đích); vì ~ (nguyên nhân), không hợp với câu này.\n• はずで: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "y-chi"
+    "topic": "y-chi",
+    "image": "/illust/svg/n3-d4bae0d587.svg"
    },
    {
     "id": "N3-g82",
@@ -9530,7 +9923,8 @@
      ],
      "explanation": "Câu đúng: わからないときは、先生に聞けばいい。\nMẫu 〜たらいい／〜ばいい (Vたら ＋ いい): nên làm ~ thì tốt.\nVí dụ: どうしたらいいですか。 → Tôi nên làm thế nào?\nCác phương án khác:\n• てもいい: không hợp nghĩa hoặc cách nối ở câu này.\n• たらだめ: không hợp nghĩa hoặc cách nối ở câu này.\n• ならない: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "nguyen-nhan"
+    "topic": "nguyen-nhan",
+    "image": "/illust/svg/n3-659290555a.svg"
    },
    {
     "id": "N3-g83",
@@ -9549,7 +9943,8 @@
      ],
      "explanation": "Câu đúng: 傘を持ってくればよかった。\nMẫu 〜ば〜のに (Vば ＋ 〜のに): giá mà ~ (tiếc nuối).\nVí dụ: もっと早く来ればよかったのに。 → Giá mà đến sớm hơn thì tốt.\nCác phương án khác:\n• と: không hợp nghĩa hoặc cách nối ở câu này.\n• たら: 〜たらいい／〜ばいい = nên làm ~ thì tốt, không hợp với câu này.\n• なら: 〜ならでは = chỉ có ở ~, không hợp với câu này."
     },
-    "topic": "dieu-kien"
+    "topic": "dieu-kien",
+    "image": "/illust/svg/n3-072866ff4d.svg"
    },
    {
     "id": "N3-g84",
@@ -9588,7 +9983,8 @@
      ],
      "explanation": "Câu đúng: たとえ雨が降っても、試合は行う。\nMẫu 〜ても／〜たとえ〜ても (たとえ ＋ Vて ＋ も): cho dù ~ cũng.\nVí dụ: たとえ反対されても、留学する。 → Dù bị phản đối tôi vẫn đi du học.\nCác phương án khác:\n• もし: không hợp nghĩa hoặc cách nối ở câu này.\n• もしも: không hợp nghĩa hoặc cách nối ở câu này.\n• いくら: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "nhuong-bo"
+    "topic": "nhuong-bo",
+    "image": "/illust/svg/n3-ec74939567.svg"
    },
    {
     "id": "N3-g86",
@@ -9607,7 +10003,8 @@
      ],
      "explanation": "Câu đúng: この薬を飲みさえすれば、治りますよ。\nMẫu 〜さえ〜ば (Nさえ ＋ Vば): chỉ cần ~ là.\nVí dụ: 時間さえあれば、旅行に行きたい。 → Chỉ cần có thời gian là muốn đi du lịch.\nCác phương án khác:\n• すら: 〜すら = ngay cả ~, không hợp với câu này.\n• だけ: 〜だけでなく = không chỉ ~ mà còn, không hợp với câu này.\n• こそ: 〜こそ = chính ~, không hợp với câu này."
     },
-    "topic": "dieu-kien"
+    "topic": "dieu-kien",
+    "image": "/illust/svg/n3-d433a372b9.svg"
    },
    {
     "id": "N3-g87",
@@ -9626,7 +10023,8 @@
      ],
      "explanation": "Câu đúng: こちらこそよろしくお願いします。\nMẫu 〜こそ (N ＋ こそ): chính ~.\nVí dụ: 今年こそ合格したい。 → Chính năm nay phải đỗ.\nCác phương án khác:\n• さえ: 〜さえ〜ば = chỉ cần ~ là, không hợp với câu này.\n• だけ: 〜だけでなく = không chỉ ~ mà còn, không hợp với câu này.\n• しか: 〜しかない = chỉ còn cách ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-2ffbe42cbb.svg"
    },
    {
     "id": "N3-g88",
@@ -9665,7 +10063,8 @@
      ],
      "explanation": "Câu đúng: これは外国人向けの日本語教材だ。\nMẫu 〜向け (N ＋ 向け): dành cho ~.\nVí dụ: 子ども向けの本。 → Sách dành cho trẻ em.\nCác phương án khác:\n• 向き: 〜向き = phù hợp với ~, không hợp với câu này.\n• 用意: không hợp nghĩa hoặc cách nối ở câu này.\n• 向かい: không hợp nghĩa hoặc cách nối ở câu này."
     },
-    "topic": "pham-vi"
+    "topic": "pham-vi",
+    "image": "/illust/svg/n3-637f1d73cf.svg"
    },
    {
     "id": "N3-g90",
@@ -9704,7 +10103,8 @@
      ],
      "explanation": "Câu đúng: あの人の名前、何だったっけ？\nMẫu 〜っけ (普通形 ＋ っけ): nhỉ (hỏi lại điều quên).\nVí dụ: 会議は何時からだっけ？ → Họp từ mấy giờ nhỉ?\nCác phương án khác:\n• っぽい: 〜っぽい = có vẻ, hay ~, không hợp với câu này.\n• って: 〜って = nghe nói; cái gọi là, không hợp với câu này.\n• こそ: 〜こそ = chính ~, không hợp với câu này."
     },
-    "topic": "khac"
+    "topic": "khac",
+    "image": "/illust/svg/n3-74a1bf9de2.svg"
    },
    {
     "id": "N3-g92",
@@ -9723,7 +10123,8 @@
      ],
      "explanation": "Câu đúng: 田中さん、来られないって。\nMẫu 〜って (普通形/N ＋ って): nghe nói; cái gọi là.\nVí dụ: 明日は休みだって。 → Nghe nói mai nghỉ.\nCác phương án khác:\n• っけ: 〜っけ = nhỉ (hỏi lại điều quên), không hợp với câu này.\n• っぽい: 〜っぽい = có vẻ, hay ~, không hợp với câu này.\n• なんか: 〜なんか／〜なんて = như là ~ (coi nhẹ), không hợp với câu này."
     },
-    "topic": "phong-doan"
+    "topic": "phong-doan",
+    "image": "/illust/svg/n3-46fcd72420.svg"
    }
   ],
   "reading": [
