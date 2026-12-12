@@ -14,6 +14,7 @@ import type {TableColumn} from '@astryxdesign/core/Table';
 import {StopIcon} from '@heroicons/react/24/solid';
 import {Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis} from 'recharts';
 import {Page} from '@/components/Page';
+import {BadgeShelf, LoginCalendar} from '@/components/LoginCalendar';
 import {useProgress} from '@/lib/progress';
 import type {Progress} from '@/lib/progress';
 import {getContent} from '@/lib/content';
@@ -159,22 +160,27 @@ export default function StatsPage() {
 
   return (
     <Page title="Thống kê học tập" lead="Số liệu lấy từ tiến độ trên máy này, và từ tài khoản nếu bạn đã đăng nhập.">
-      <Grid columns={{minWidth: 180}} gap={2}>
-        <Tile value={p.streak} label={`ngày học liên tiếp (dài nhất ${Math.max(p.bestStreak ?? 0, p.streak)})`} />
-        <Tile value={totalSeen} label={`thẻ đã học, ${totalMastered} thẻ đã thuộc`} />
-        <Tile value={month[1]} label={`lượt trả lời trong ${DAYS} ngày, ${activeDays} ngày có học`} />
-        <Tile value={month[1] ? `${percent(month)}%` : '–'} label={`tỉ lệ đúng trong ${DAYS} ngày`} />
-      </Grid>
+      <Grid columns={{minWidth: 360, max: 2}} gap={6}>
+        <VStack gap={6}>
+          <Grid columns={{minWidth: 160}} gap={2}>
+            <Tile value={p.streak} label={`ngày học liên tiếp (dài nhất ${Math.max(p.bestStreak ?? 0, p.streak)})`} />
+            <Tile value={totalSeen} label={`thẻ đã học, ${totalMastered} thẻ đã thuộc`} />
+            <Tile value={month[1]} label={`lượt trả lời trong ${DAYS} ngày, ${activeDays} ngày có học`} />
+            <Tile value={month[1] ? `${percent(month)}%` : '–'} label={`tỉ lệ đúng trong ${DAYS} ngày`} />
+          </Grid>
 
-      <VStack gap={3}>
-        <HStack hAlign="between" vAlign="center" gap={3} wrap="wrap">
-          <Heading level={2}>Hoạt động {DAYS} ngày qua</Heading>
-          <Text type="supporting" color="secondary">
-            Mỗi lần chấm thẻ hoặc trả lời một câu là một lượt
-          </Text>
-        </HStack>
-        <ActivityChart data={days} />
-      </VStack>
+          <VStack gap={3}>
+            <HStack hAlign="between" vAlign="center" gap={3} wrap="wrap">
+              <Heading level={2}>Hoạt động {DAYS} ngày qua</Heading>
+              <Text type="supporting" color="secondary">
+                Mỗi lần chấm thẻ hoặc trả lời một câu là một lượt
+              </Text>
+            </HStack>
+            <ActivityChart data={days} />
+          </VStack>
+        </VStack>
+        <LoginCalendar />
+      </Grid>
 
       <Grid columns={{minWidth: 320}} gap={6}>
         <VStack gap={3}>
@@ -214,6 +220,8 @@ export default function StatsPage() {
           })}
         </VStack>
       </Grid>
+
+      <BadgeShelf />
 
       <VStack gap={3}>
         <Heading level={2}>So sánh các cấp độ</Heading>

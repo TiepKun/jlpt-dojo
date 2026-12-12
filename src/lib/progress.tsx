@@ -25,10 +25,12 @@ export type Progress = {
   bestStreak: number;
   /** Các phần hướng dẫn đã xem (đồng bộ theo tài khoản). */
   tours: Record<string, true>;
+  /** Những ngày đã mở web (theo giờ máy người học). */
+  visits: Record<string, true>;
 };
 
 const KEY = 'jlpt-dojo:v1';
-const EMPTY: Progress = {level: 'N3', cards: {}, score: {}, streak: 0, lastDay: '', days: {}, bestStreak: 0, tours: {}};
+const EMPTY: Progress = {level: 'N3', cards: {}, score: {}, streak: 0, lastDay: '', days: {}, bestStreak: 0, tours: {}, visits: {}};
 
 type Ctx = {
   p: Progress;
@@ -85,7 +87,8 @@ export function merge(a: Progress, b: Progress): Progress {
   }
   const newer = a.lastDay >= b.lastDay ? a : b;
   const tours = {...(a.tours ?? {}), ...(b.tours ?? {})};
-  return {...newer, cards, score, days, tours, bestStreak: Math.max(a.bestStreak ?? 0, b.bestStreak ?? 0, a.streak, b.streak), streak: Math.max(a.lastDay === newer.lastDay ? a.streak : 0, b.lastDay === newer.lastDay ? b.streak : 0)};
+  const visits = {...(a.visits ?? {}), ...(b.visits ?? {})};
+  return {...newer, cards, score, days, tours, visits, bestStreak: Math.max(a.bestStreak ?? 0, b.bestStreak ?? 0, a.streak, b.streak), streak: Math.max(a.lastDay === newer.lastDay ? a.streak : 0, b.lastDay === newer.lastDay ? b.streak : 0)};
 }
 
 export function ProgressProvider({children}: {children: ReactNode}) {
@@ -166,6 +169,14 @@ export function ProgressProvider({children}: {children: ReactNode}) {
     },
     [push],
   );
+
+  // Ghi nhận ngày mở web (sau khi đã gộp tiến độ từ tài khoản).
+  useEffect(() => {
+    if (!ready) return;
+    const today = localDate();
+    if (!p.visits?.[today]) update(x => ({...x, visits: {...(x.visits ?? {}), [today]: true}}));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, user]);
 
   const value: Ctx = {
     p,

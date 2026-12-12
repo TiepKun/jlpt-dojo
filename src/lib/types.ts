@@ -68,4 +68,4 @@ export const SECTION_LABEL: Record<Section, string> = {
   listen: 'Nghe hiểu',
 };
 
-export type Topic = {id: string; name: string};
+export type Topic = {id: string; name: string; image?: string};

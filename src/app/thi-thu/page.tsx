@@ -3,22 +3,24 @@
 import {useEffect, useMemo, useState} from 'react';
 import {VStack, HStack} from '@astryxdesign/core/Stack';
 import {Card} from '@astryxdesign/core/Card';
-import {Text} from '@astryxdesign/core/Text';
-import {Button} from '@astryxdesign/core/Button';
-import {Badge} from '@astryxdesign/core/Badge';
-import {ProgressBar} from '@astryxdesign/core/ProgressBar';
-import {SegmentedControl, SegmentedControlItem} from '@astryxdesign/core/SegmentedControl';
 import {Grid} from '@astryxdesign/core/Grid';
 import {Heading} from '@astryxdesign/core/Heading';
 import {Link} from '@astryxdesign/core/Link';
+import {Text} from '@astryxdesign/core/Text';
+import {Button} from '@astryxdesign/core/Button';
+import {Badge} from '@astryxdesign/core/Badge';
+import {Divider} from '@astryxdesign/core/Divider';
+import {ProgressBar} from '@astryxdesign/core/ProgressBar';
+import {Table, TableBody, TableCell, TableHeader, TableHeaderCell, TableRow} from '@astryxdesign/core/Table';
+import {SegmentedControl, SegmentedControlItem} from '@astryxdesign/core/SegmentedControl';
 import {Page} from '@/components/Page';
-import {Quiz} from '@/components/Quiz';
+import {BearSays} from '@/components/Bear';
+import {BearSummary, BearToast, Choice, ItemContext, ReviewList, fmtTime, useCountdown} from '@/components/ExamKit';
+import type {ExamItem} from '@/components/ExamKit';
 import {useProgress} from '@/lib/progress';
-import {getContent, shuffle} from '@/lib/content';
-import {AudioBar} from '@/components/AudioBar';
-import {contextQ, kanjiMeaningQ, readingQ} from '@/lib/practice';
-import {SECTION_LABEL} from '@/lib/types';
-import type {Level, Question, Section} from '@/lib/types';
+import {PASS, SCORE_LABEL, SECTION_MIN, buildJlpt, scoreParts} from '@/lib/exam-spec';
+import type {Part, ScoreKey} from '@/lib/exam-spec';
+import type {Level} from '@/lib/types';
 
 function OfficialExams({level}: {level: Level}) {
   return (
@@ -51,137 +53,194 @@ function OfficialExams({level}: {level: Level}) {
   );
 }
 
-type Item = {section: Section; q: Question; passage?: string; lines?: string[]};
+const sameCtx = (items: ExamItem[], i: number) =>
+  i > 0 && items[i - 1].passage === items[i].passage && items[i - 1].lines === items[i].lines;
 
-const SIZES: Record<string, {label: string; mins: number; k: number}> = {
-  mini: {label: 'Ngắn · 15 phút', mins: 15, k: 1},
-  std: {label: 'Vừa · 30 phút', mins: 30, k: 2},
-  long: {label: 'Dài · 60 phút', mins: 60, k: 4},
-};
-
-/** Đề tổng hợp: lấy ngẫu nhiên từ kho từ vựng, kanji, ngữ pháp, đọc, nghe của web theo cấu trúc đề JLPT. */
-function buildExam(level: Level, k: number): Item[] {
-  const c = getContent(level);
-  const items: Item[] = [];
-  const kanjiWords = c.vocab.filter(v => /\p{Script=Han}/u.test(v.word) && v.word !== v.reading);
-  // 問題1 漢字読み
-  for (const v of shuffle(kanjiWords).slice(0, 3 * k)) items.push({section: 'vocab', q: readingQ(v, c.vocab)});
-  // 文脈規定
-  for (const v of shuffle(c.vocab.filter(v => v.example?.includes(v.word))).slice(0, 3 * k)) {
-    const q = contextQ(v, c.vocab);
-    if (q) items.push({section: 'vocab', q});
-  }
-  // Kanji
-  for (const x of shuffle(c.kanji).slice(0, 2 * k)) items.push({section: 'kanji', q: kanjiMeaningQ(x, c.kanji)});
-  // 文法
-  for (const g of shuffle(c.grammar).slice(0, 5 * k)) items.push({section: 'grammar', q: g.quiz});
-  // 読解
-  for (const r of shuffle(c.reading).slice(0, k)) for (const q of r.questions) items.push({section: 'reading', q, passage: r.text});
-  // 聴解
-  for (const l of shuffle(c.listening).slice(0, Math.min(c.listening.length, 2 * k))) items.push({section: 'listen', q: l.question, lines: l.lines.map(x => x.text)});
-  return items;
+/** Một phần thi có đồng hồ riêng. */
+function PartRunner({part, index, total, answers, setAnswer, onDone}: {
+  part: Part;
+  index: number;
+  total: number;
+  answers: Record<string, string>;
+  setAnswer: (k: string, v: string) => void;
+  onDone: () => void;
+}) {
+  const {left, warn} = useCountdown(part.minutes * 60, true, onDone);
+  const doneCount = part.items.filter((_, i) => answers[`${part.id}:${i}`]).length;
+  return (
+    <Page title={part.name} lead={`Phần ${index + 1}/${total} · ${part.items.length} câu · ${part.minutes} phút. Đáp án chỉ hiện khi đã thi xong tất cả các phần.`}>
+      <VStack gap={1} style={{position: 'sticky', top: 0, zIndex: 5}}>
+        <Card elevation="low" padding={3}>
+          <HStack gap={2} vAlign="center" hAlign="between" wrap="wrap">
+            <Text type="display-3" hasTabularNumbers>{fmtTime(left)}</Text>
+            <Text type="supporting" color="secondary" hasTabularNumbers>Đã làm {doneCount}/{part.items.length}</Text>
+            <Button label={index + 1 < total ? 'Nộp phần này, sang phần sau' : 'Nộp bài'} variant="primary" onClick={onDone} />
+          </HStack>
+          <ProgressBar label="Thời gian còn lại" isLabelHidden value={left} max={part.minutes * 60} variant={left <= 600 ? 'warning' : 'accent'} />
+        </Card>
+      </VStack>
+      <VStack gap={5}>
+        {part.items.map((it, i) => (
+          <VStack key={i} gap={3}>
+            {i > 0 && <Divider />}
+            {it.kind && (!i || part.items[i - 1].kind !== it.kind) && (
+              <HStack>
+                <Badge label={`問題 · ${it.kind}`} variant="info" />
+              </HStack>
+            )}
+            {(it.passage || it.lines) && !sameCtx(part.items, i) && <ItemContext it={it} />}
+            <Choice q={it.q} n={i + 1} value={answers[`${part.id}:${i}`]} onChange={v => setAnswer(`${part.id}:${i}`, v)} />
+          </VStack>
+        ))}
+      </VStack>
+      <BearToast show={warn} ja="残り10分です！" text={`Phần ${part.name} còn 10 phút. Xem lại các câu chưa làm nhé.`} />
+    </Page>
+  );
 }
 
-const fmt = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+function Results({level, parts, answers, onAgain}: {level: Level; parts: Part[]; answers: Record<string, string>; onAgain: () => void}) {
+  const {scores} = useMemo(() => scoreParts(parts, answers), [parts, answers]);
+  const keys = (Object.keys(SCORE_LABEL) as ScoreKey[]).filter(k => scores[k] !== null);
+  const total = keys.reduce((s, k) => s + (scores[k] ?? 0), 0);
+  const allMin = keys.every(k => (scores[k] ?? 0) >= SECTION_MIN);
+  const full = keys.length === 3;
+  const pass = full && total >= PASS[level] && allMin;
+  const flat = parts.flatMap(p => p.items.map((it, i) => ({it, a: answers[`${p.id}:${i}`]})));
+  const right = flat.filter(x => x.a === x.it.q.options[0]).length;
+  const blank = flat.filter(x => !x.a).length;
+  return (
+    <Page title={`Kết quả thi thử ${level}`} lead="Điểm là ước tính: mỗi phần = tỉ lệ đúng × 60. JLPT thật dùng điểm quy đổi theo độ khó của đề.">
+      <BearSummary right={right} wrong={flat.length - right - blank} blank={blank}>
+        {full ? (
+          <Text weight="semibold">
+            {pass ? `合格ライン突破！ Tổng ${total}/180 (cần ${PASS[level]}), không phần nào dưới ${SECTION_MIN}.` : `まだ不合格… Tổng ${total}/180 (cần ${PASS[level]}${allMin ? '' : `, và phần nào cũng phải ≥ ${SECTION_MIN}`}).`}
+          </Text>
+        ) : (
+          <Text>Bạn thi một phần nên chỉ có điểm phần đó.</Text>
+        )}
+      </BearSummary>
+      <Table>
+        <TableHeader>
+          <TableRow>
+            <TableHeaderCell>Phần điểm</TableHeaderCell>
+            <TableHeaderCell>Điểm</TableHeaderCell>
+            <TableHeaderCell>Điểm liệt</TableHeaderCell>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {keys.map(k => (
+            <TableRow key={k}>
+              <TableCell>{SCORE_LABEL[k]}</TableCell>
+              <TableCell>{scores[k]}/60</TableCell>
+              <TableCell>{(scores[k] ?? 0) >= SECTION_MIN ? `Qua (≥ ${SECTION_MIN})` : `Dưới ${SECTION_MIN}`}</TableCell>
+            </TableRow>
+          ))}
+          {full && (
+            <TableRow>
+              <TableCell>Tổng</TableCell>
+              <TableCell>{total}/180</TableCell>
+              <TableCell>Cần {PASS[level]} để đỗ</TableCell>
+            </TableRow>
+          )}
+        </TableBody>
+      </Table>
+      <HStack>
+        <Button label="Thi đề khác" variant="primary" onClick={onAgain} />
+      </HStack>
+      {parts.map(p => (
+        <VStack key={p.id} gap={3}>
+          <Heading level={2}>{p.name}</Heading>
+          <ReviewList items={p.items} answers={Object.fromEntries(p.items.map((_, i) => [i, answers[`${p.id}:${i}`]]).filter(([, v]) => v)) as Record<number, string>} />
+        </VStack>
+      ))}
+    </Page>
+  );
+}
 
 export default function MockExamPage() {
   const {p, record} = useProgress();
-  const [size, setSize] = useState('mini');
-  const [exam, setExam] = useState<Item[] | null>(null);
-  const [i, setI] = useState(0);
-  const [ans, setAns] = useState<Record<number, boolean>>({});
-  const [left, setLeft] = useState(0);
-  const [done, setDone] = useState(false);
+  const [parts, setParts] = useState<Part[] | null>(null);
+  const [only, setOnly] = useState('all');
+  const [k, setK] = useState(0);
+  const [phase, setPhase] = useState<'setup' | 'run' | 'break' | 'done'>('setup');
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const preview = useMemo(() => buildJlpt(p.level), [p.level]);
+  useEffect(() => setPhase('setup'), [p.level]);
 
-  useEffect(() => {
-    if (!exam || done) return;
-    const t = setInterval(() => setLeft(s => s - 1), 1000);
-    return () => clearInterval(t);
-  }, [exam, done]);
-  useEffect(() => {
-    if (exam && !done && left <= 0) finish();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [left]);
+  const start = () => {
+    const all = buildJlpt(p.level);
+    setParts(only === 'all' ? all : all.filter(x => x.id === only));
+    setAnswers({});
+    setK(0);
+    setPhase('run');
+    window.scrollTo(0, 0);
+  };
+  const endPart = () => {
+    if (!parts) return;
+    if (k + 1 < parts.length) {
+      setPhase('break');
+    } else {
+      parts.forEach(pt => pt.items.forEach((it, i) => record(it.section, answers[`${pt.id}:${i}`] === it.q.options[0])));
+      setPhase('done');
+    }
+    window.scrollTo(0, 0);
+  };
 
-  function finish() {
-    if (!exam) return;
-    exam.forEach((it, k) => record(it.section, !!ans[k]));
-    setDone(true);
-  }
-
-  const bySection = useMemo(() => {
-    const r: Partial<Record<Section, [number, number]>> = {};
-    exam?.forEach((it, k) => {
-      const [a, b] = r[it.section] ?? [0, 0];
-      r[it.section] = [a + (ans[k] ? 1 : 0), b + 1];
-    });
-    return r;
-  }, [exam, ans]);
-
-  if (!exam)
+  if (phase === 'run' && parts)
     return (
-      <Page title={`Thi thử ${p.level}`} lead="Đề tổng hợp ngẫu nhiên theo cấu trúc JLPT, mỗi lần một đề khác, có tính giờ. Bên dưới là đề chính thức của JLPT để luyện thêm.">
-        <HStack gap={2} vAlign="end" wrap="wrap">
-          <SegmentedControl label="Độ dài đề" value={size} onChange={setSize}>
-            {Object.entries(SIZES).map(([v, x]) => (
-              <SegmentedControlItem key={v} value={v} label={x.label} />
-            ))}
-          </SegmentedControl>
-          <Button
-            label="Bắt đầu"
-            variant="primary"
-            onClick={() => {
-              setExam(buildExam(p.level, SIZES[size].k));
-              setI(0);
-              setAns({});
-              setDone(false);
-              setLeft(SIZES[size].mins * 60);
-            }}
-          />
-        </HStack>
-        <OfficialExams level={p.level} />
-      </Page>
+      <PartRunner key={parts[k].id} part={parts[k]} index={k} total={parts.length} answers={answers} setAnswer={(key, v) => setAnswers(a => ({...a, [key]: v}))} onDone={endPart} />
     );
 
-  if (done) {
-    const total = Object.values(ans).filter(Boolean).length;
+  if (phase === 'break' && parts)
     return (
-      <Page
-        title={`Kết quả: ${total}/${exam.length} câu`}
-        lead={total / exam.length >= 0.6 ? 'Đạt mức an toàn của bản thi thử.' : 'Chưa đạt 60%. Xem phần yếu nhất bên dưới để ôn tiếp.'}>
-        <VStack gap={2}>
-          {(Object.keys(bySection) as Section[]).map(s => {
-            const [a, b] = bySection[s]!;
-            return <ProgressBar key={s} label={SECTION_LABEL[s]} value={a} max={b} hasValueLabel formatValueLabel={(v, m) => `${v}/${m}`} />;
-          })}
-        </VStack>
+      <Page title="Nghỉ giữa giờ" lead={`Đã xong phần ${k + 1}/${parts.length}.`}>
+        <BearSays mood="happy" ja="お疲れさま！少し休憩しよう。">
+          <Text>Phần tiếp theo: {parts[k + 1].name}, {parts[k + 1].minutes} phút, {parts[k + 1].items.length} câu. Sẵn sàng thì bấm Bắt đầu.</Text>
+        </BearSays>
         <HStack>
-          <Button label="Làm đề khác" variant="primary" onClick={() => setExam(null)} />
+          <Button label="Bắt đầu phần tiếp theo" variant="primary" onClick={() => { setK(k + 1); setPhase('run'); }} />
         </HStack>
       </Page>
     );
-  }
 
-  const it = exam[i];
+  if (phase === 'done' && parts) return <Results level={p.level} parts={parts} answers={answers} onAgain={() => setPhase('setup')} />;
+
   return (
-    <Page title={`Câu ${i + 1}/${exam.length}`}>
-      <HStack hAlign="between" vAlign="center">
-        <Badge label={SECTION_LABEL[it.section]} />
-        <Text type="display-3" hasTabularNumbers>{fmt(Math.max(0, left))}</Text>
+    <Page title={`Thi thử ${p.level}`} lead="Thi giống JLPT thật: chia phần, mỗi phần có giờ riêng, chỉ xem đáp án sau khi thi xong. Mỗi lần là một đề mới lấy từ kho câu của web.">
+      <BearSays mood="talk" ja="模試を始めよう！">
+        <Text>
+          {p.level === 'N3' ? 'N3 gồm 3 phần: 文字・語彙 30 phút, 文法・読解 70 phút, 聴解 40 phút.' : `${p.level} gồm 2 phần: 言語知識・読解 ${p.level === 'N1' ? 110 : 105} phút, 聴解 ${p.level === 'N1' ? 55 : 50} phút.`}{' '}
+          Còn 10 phút ở mỗi phần, mình sẽ nhắc bạn. Điểm tính theo thang JLPT: 3 phần điểm, mỗi phần 60, đỗ khi tổng ≥ {PASS[p.level]} và mỗi phần ≥ {SECTION_MIN}.
+        </Text>
+      </BearSays>
+      <Table>
+        <TableHeader>
+          <TableRow>
+            <TableHeaderCell>Phần thi</TableHeaderCell>
+            <TableHeaderCell>Thời gian</TableHeaderCell>
+            <TableHeaderCell>Số câu</TableHeaderCell>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {preview.map(x => (
+            <TableRow key={x.id}>
+              <TableCell>{x.name}</TableCell>
+              <TableCell>{x.minutes} phút</TableCell>
+              <TableCell>{x.items.length}</TableCell>
+            </TableRow>
+          ))}
+        </TableBody>
+      </Table>
+      <HStack gap={2} vAlign="end" wrap="wrap">
+        <SegmentedControl label="Phạm vi thi" value={only} onChange={setOnly}>
+          <SegmentedControlItem value="all" label="Đề đầy đủ" />
+          {preview.map((x, i) => (
+            <SegmentedControlItem key={x.id} value={x.id} label={`Chỉ phần ${i + 1}`} />
+          ))}
+        </SegmentedControl>
+        <Button label="Bắt đầu" variant="primary" onClick={start} />
       </HStack>
-      {it.passage && (
-        <Card variant="muted" padding={5}>
-          <Text type="large">{it.passage}</Text>
-        </Card>
-      )}
-      {it.lines && (
-        <AudioBar key={i} lines={it.lines} label="Đoạn hội thoại" />
-      )}
-      <Quiz key={i} q={it.q} onAnswer={ok => setAns(a => ({...a, [i]: ok}))} />
-      <HStack gap={1} hAlign="end">
-        {i + 1 < exam.length && <Button label="Câu tiếp" onClick={() => setI(i + 1)} />}
-        <Button label="Nộp bài" variant="primary" onClick={finish} />
-      </HStack>
+      <OfficialExams level={p.level} />
     </Page>
   );
 }

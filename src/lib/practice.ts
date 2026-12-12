@@ -99,3 +99,16 @@ export function kanjiCharQ(k: Kanji, pool: Kanji[]): Question {
 export function kanjiPractice(items: Kanji[], n = 10): Question[] {
   return shuffle(items).slice(0, n).map((k, i) => (i % 2 ? kanjiCharQ(k, items) : kanjiMeaningQ(k, items)));
 }
+
+/** 表記: chữ hiragana → chọn cách viết kanji đúng. Phương án nhiễu ưu tiên từ có chung chữ kanji. */
+export function writingQ(v: Vocab, pool: Vocab[]): Question {
+  const chars = [...v.word].filter(c => /\p{Script=Han}/u.test(c));
+  const share = pool.filter(w => w !== v && hasKanji(w) && [...w.word].some(c => chars.includes(c)));
+  const near = pool.filter(w => hasKanji(w) && Math.abs(w.word.length - v.word.length) <= 1);
+  const others = pickOthers([...share, ...(share.length >= 3 ? [] : near)], v, 3, w => w.word);
+  return {
+    stem: `＿＿の言葉を漢字で書くとき、最もよいものを選びなさい。\n「${v.reading}」`,
+    options: [v.word, ...others.map(w => w.word)],
+    explanation: [`${desc(v)}.`, `Ví dụ: ${v.example} → ${v.exampleVi}`, 'Các phương án khác:', ...others.map(w => `• ${desc(w)}`)].join('\n'),
+  };
+}

@@ -5,7 +5,7 @@ import {Grid} from '@astryxdesign/core/Grid';
 import {Heading} from '@astryxdesign/core/Heading';
 import {Text} from '@astryxdesign/core/Text';
 import {Flashcards} from '@/components/Flashcards';
-import {Practice} from '@/components/Practice';
+import {QuizSet} from '@/components/QuizSet';
 import {vocabPractice} from '@/lib/practice';
 import {ModeSwitch, SplitCell, TopicPage, useMemoGroups} from '@/components/Topics';
 import {useProgress} from '@/lib/progress';
@@ -53,7 +53,7 @@ function VocabTopic({items, pool}: {items: Vocab[]; pool: Vocab[]}) {
       <ModeSwitch value={mode} onChange={setMode} modes={[['grid', 'Danh sách ô'], ['cards', 'Flashcard'], ['quiz', 'Luyện tập']]} />
       {mode === 'grid' && <VocabGrid items={items} />}
       {mode === 'cards' && <Flashcards items={items} section="vocab" />}
-      {mode === 'quiz' && <Practice section="vocab" make={() => vocabPractice(items, pool)} />}
+      {mode === 'quiz' && <QuizSet make={() => vocabPractice(items, pool).map(q => ({q, section: 'vocab' as const}))} />}
     </>
   );
 }

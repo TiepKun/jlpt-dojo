@@ -7,10 +7,10 @@ import {Heading} from '@astryxdesign/core/Heading';
 import {Text} from '@astryxdesign/core/Text';
 import {Divider} from '@astryxdesign/core/Divider';
 import {Flashcards} from '@/components/Flashcards';
-import {Quiz} from '@/components/Quiz';
+import {QuizSet} from '@/components/QuizSet';
 import {ModeSwitch, SplitCell, TopicPage, useMemoGroups} from '@/components/Topics';
 import {useProgress} from '@/lib/progress';
-import {getContent, GRAMMAR_TOPICS} from '@/lib/content';
+import {getContent, GRAMMAR_TOPICS, shuffle} from '@/lib/content';
 import type {Grammar} from '@/lib/types';
 
 function GrammarGrid({items}: {items: Grammar[]}) {
@@ -38,7 +38,6 @@ function GrammarGrid({items}: {items: Grammar[]}) {
 }
 
 function GrammarTopic({items}: {items: Grammar[]}) {
-  const {record} = useProgress();
   const [mode, setMode] = useState('grid');
   return (
     <>
@@ -53,16 +52,7 @@ function GrammarTopic({items}: {items: Grammar[]}) {
       />
       {mode === 'grid' && <GrammarGrid items={items} />}
       {mode === 'cards' && <Flashcards items={items} section="grammar" />}
-      {mode === 'quiz' && (
-        <VStack gap={4}>
-          {items.map((x, i) => (
-            <VStack key={x.id} gap={2}>
-              {i > 0 && <Divider />}
-              <Quiz q={x.quiz} onAnswer={ok => record('grammar', ok)} />
-            </VStack>
-          ))}
-        </VStack>
-      )}
+      {mode === 'quiz' && <QuizSet make={() => shuffle(items).map(x => ({q: x.quiz, section: 'grammar' as const}))} />}
     </>
   );
 }

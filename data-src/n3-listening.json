@@ -211,5 +211,164 @@
    ],
    "explanation": "Làm thêm xong lúc 1 giờ, nên chốt 「一時半に駅で会おう」. 3 giờ là giờ chiếu phim."
   }
+ },
+ {
+  "topic": "con-nguoi",
+  "kind": "即時応答",
+  "lines": [
+   {
+    "speaker": "女",
+    "text": "昨日はお休みでしたけど、体調はもういいんですか。"
+   }
+  ],
+  "question": {
+   "stem": "返事として最もよいものはどれですか。",
+   "options": [
+    "ええ、おかげさまで。",
+    "はい、お休みください。",
+    "いいえ、どういたしまして。"
+   ],
+   "explanation": "Người nói hỏi thăm sức khỏe → đáp 「おかげさまで」 (nhờ trời / cảm ơn đã hỏi thăm).\nお休みください là 'xin hãy nghỉ ngơi'; どういたしまして đáp lại lời cảm ơn."
+  }
+ },
+ {
+  "topic": "cong-viec",
+  "kind": "即時応答",
+  "lines": [
+   {
+    "speaker": "男",
+    "text": "この資料、明日までにコピーしておいてもらえる？"
+   }
+  ],
+  "question": {
+   "stem": "返事として最もよいものはどれですか。",
+   "options": [
+    "はい、明日の朝までにしておきます。",
+    "いえ、コピーしてもらいました。",
+    "じゃあ、コピーしておいてください。"
+   ],
+   "explanation": "〜てもらえる？ là nhờ mình làm → nhận lời: 「はい、…しておきます」.\nHai câu còn lại đảo người làm việc."
+  }
+ },
+ {
+  "topic": "an-uong",
+  "kind": "即時応答",
+  "lines": [
+   {
+    "speaker": "女",
+    "text": "よかったら、もう少し召し上がりませんか。"
+   }
+  ],
+  "question": {
+   "stem": "返事として最もよいものはどれですか。",
+   "options": [
+    "ありがとうございます。でも、もうおなかがいっぱいで。",
+    "はい、どうぞ召し上がってください。",
+    "いいえ、いただきませんでした。"
+   ],
+   "explanation": "召し上がる là kính ngữ của 食べる: chủ nhà mời ăn thêm → cảm ơn và từ chối khéo vì đã no.\nCâu 2 là lời mời ngược lại; câu 3 sai thì (quá khứ)."
+  }
+ },
+ {
+  "topic": "giao-thong",
+  "kind": "即時応答",
+  "lines": [
+   {
+    "speaker": "男",
+    "text": "すみません、この電車、空港まで行きますか。"
+   }
+  ],
+  "question": {
+   "stem": "返事として最もよいものはどれですか。",
+   "options": [
+    "いいえ、次の駅で乗り換えてください。",
+    "はい、空港から来ました。",
+    "空港へ行ってきました。"
+   ],
+   "explanation": "Hỏi tàu có đi sân bay không → trả lời có/không và chỉ cách đổi tàu (乗り換える).\nHai câu kia nói về việc của bản thân, lạc đề."
+  }
+ },
+ {
+  "topic": "hoc-tap",
+  "kind": "即時応答",
+  "lines": [
+   {
+    "speaker": "女",
+    "text": "先生、この漢字の読み方を教えていただけませんか。"
+   }
+  ],
+  "question": {
+   "stem": "返事として最もよいものはどれですか。",
+   "options": [
+    "ああ、それは「せいかつ」と読みます。",
+    "いいえ、読んでいただきました。",
+    "はい、教えてもらいたいです。"
+   ],
+   "explanation": "〜ていただけませんか là lời nhờ lịch sự → thầy trả lời cách đọc.\nCâu 2, 3 nhầm vai người cho và người nhận."
+  }
+ },
+ {
+  "topic": "tien-mua-sam",
+  "kind": "課題理解",
+  "lines": [
+   {
+    "speaker": "女",
+    "text": "すみません、このシャツ、もう少し大きいサイズはありますか。"
+   },
+   {
+    "speaker": "店員",
+    "text": "申し訳ありません、Lサイズは売り切れなんです。来週の火曜日に入荷する予定ですが、お取り置きしましょうか。"
+   },
+   {
+    "speaker": "女",
+    "text": "じゃあ、お願いします。火曜日の夕方に取りに来ます。"
+   },
+   {
+    "speaker": "店員",
+    "text": "かしこまりました。では、こちらにお名前とお電話番号をお願いします。"
+   }
+  ],
+  "question": {
+   "stem": "女の人はこのあとまず何をしますか。",
+   "options": [
+    "名前と電話番号を書く",
+    "火曜日に店に来る",
+    "別のサイズを買う",
+    "代金を払う"
+   ],
+   "explanation": "Câu cuối của nhân viên: 「こちらにお名前とお電話番号をお願いします」 → việc làm NGAY là ghi tên và số điện thoại.\nĐến lấy hàng là thứ Ba tuần sau, sau đó mới làm. Dạng 課題理解 hỏi việc làm trước tiên (まず)."
+  }
+ },
+ {
+  "topic": "nha-cua",
+  "kind": "ポイント理解",
+  "lines": [
+   {
+    "speaker": "男",
+    "text": "新しい部屋、どう？駅から近いんでしょう？"
+   },
+   {
+    "speaker": "女",
+    "text": "うん、近いのはいいんだけど、隣の部屋の音がよく聞こえるのよ。"
+   },
+   {
+    "speaker": "男",
+    "text": "それは困るね。"
+   },
+   {
+    "speaker": "女",
+    "text": "でも、一番困ってるのは日当たりかな。昼間でも電気をつけないと暗くて。"
+   }
+  ],
+  "question": {
+   "stem": "女の人が一番困っていることは何ですか。",
+   "options": [
+    "部屋が暗いこと",
+    "駅から遠いこと",
+    "隣の部屋がうるさいこと",
+    "家賃が高いこと"
+   ],
+   "explanation": "「一番困ってるのは日当たりかな。昼間でも電気をつけないと暗くて」 → phòng tối.\nTiếng ồn là chuyện phiền nhưng không phải 'nhất'. Dạng ポイント理解: nghe kỹ từ khóa 一番."
+  }
  }
 ]

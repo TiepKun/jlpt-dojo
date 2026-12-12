@@ -22,6 +22,16 @@ if (fs.existsSync(ovFile))
     if (w && t) override.set(w, t.trim());
   }
 
+// illust-loose.tsv: hình tìm theo nội dung (tools/fetch_illust_loose.py), dùng khi không có hình khớp chính xác.
+const loose = new Map();
+const looseFile = path.join(src, 'illust-loose.tsv');
+if (fs.existsSync(looseFile))
+  for (const l of fs.readFileSync(looseFile, 'utf8').split('\n')) {
+    const [w, img, , title = ''] = l.split('\t');
+    // Chỉ giữ hình có tên chứa chính từ đó (hoặc gốc từ), tránh hình lạc nghĩa.
+    const stem = (w || '').replace(/(する|な|的|に|と|い)$/, '');
+    if (w && img && (title.includes(w) || (stem.length >= 2 && title.includes(stem)))) loose.set(w, img);
+  }
 // illust.tsv: word<TAB>/illust/file<TAB>trang nguồn irasutoya (do tools/fetch_illust.py tạo)
 const illust = new Map();
 const illustFile = path.join(src, 'illust.tsv');
@@ -43,7 +53,7 @@ for (const level of ['N3', 'N2', 'N1']) {
       const key = word + '|' + reading;
       if (seen.has(key)) continue;
       seen.add(key);
-      const v = {id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, hanViet: hv(word), ...(illust.has(word) ? {image: illust.get(word)} : {})};
+      const v = {id: `${level}-v${vocab.length}`, word, reading, meaning, example, exampleVi, hanViet: hv(word), ...(illust.has(word) ? {image: illust.get(word)} : loose.has(word) ? {image: loose.get(word)} : {})};
       if (!v.hanViet) delete v.hanViet;
       v.topic = override.get(word) ?? vocabTopic(v);
       vocab.push(v);
@@ -69,8 +79,9 @@ for (const level of ['N3', 'N2', 'N1']) {
       topic: override.get(r[0]) ?? grammarTopic({meaning: r[2]}),
       // Hình minh họa: lấy hình của từ vựng (≥2 ký tự) xuất hiện trong câu ví dụ.
       ...(() => {
-        const w = [...illust.keys()].filter(k => k.length >= 2 && r[3]?.includes(k.replace(/な$/, '')))[0];
-        return w ? {image: illust.get(w)} : {};
+        const all = new Map([...loose, ...illust]);
+        const w = [...all.keys()].filter(k => k.length >= 2 && r[3]?.includes(k.replace(/(な|する)$/, ''))).sort((a, b) => b.length - a.length)[0];
+        return w ? {image: all.get(w)} : {};
       })(),
     }));
     console.log(level, 'grammar', content[level].grammar.length);
@@ -90,7 +101,15 @@ for (const level of ['N3', 'N2', 'N1']) {
   for (const [kind, key, tag] of [['reading', 'reading', 'r'], ['listening', 'listening', 'l']]) {
     const f = path.join(src, `${lv}-${kind}.json`);
     if (!fs.existsSync(f)) continue;
-    content[level][key] = JSON.parse(fs.readFileSync(f, 'utf8')).map((x, i) => ({id: `${level}-${tag}${i}`, ...x}));
+    content[level][key] = JSON.parse(fs.readFileSync(f, 'utf8')).map((x, i) => {
+      const item = {id: `${level}-${tag}${i}`, ...x};
+      // Nghe hiểu: thêm lời thoại vào cuối phần giải thích.
+      if (kind === 'listening' && item.question) {
+        const script = item.lines.map(l => `${l.speaker}：${l.text}`).join('\n');
+        item.question = {...item.question, explanation: `${item.question.explanation ?? ''}\nLời thoại:\n${script}`.trim()};
+      }
+      return item;
+    });
     console.log(level, kind, content[level][key].length);
   }
 }
@@ -114,8 +133,22 @@ for (const level of ['N3', 'N2', 'N1'])
     ];
     g.quiz.explanation = lines.join('\n');
   }
+// topic-illust.tsv: mã chủ đề<TAB>/illust/topic/x.webp (tools/fetch_topic_illust.py)
+const topicImg = new Map();
+const tiFile = path.join(src, 'topic-illust.tsv');
+if (fs.existsSync(tiFile))
+  for (const l of fs.readFileSync(tiFile, 'utf8').split('\n')) {
+    const [id, img] = l.split('\t');
+    if (id && img) topicImg.set(id, img);
+  }
+const withImg = ({id, name}) => ({id, name, ...(topicImg.has(id) ? {image: topicImg.get(id)} : {})});
 content.topics = {
-  vocab: [...VOCAB_TOPICS, ...VOCAB_FALLBACK].map(({id, name}) => ({id, name})),
-  grammar: [...GRAMMAR_TOPICS, ...GRAMMAR_FALLBACK].map(({id, name}) => ({id, name})),
+  vocab: [...VOCAB_TOPICS, ...VOCAB_FALLBACK].map(withImg),
+  grammar: [...GRAMMAR_TOPICS, ...GRAMMAR_FALLBACK].map(withImg),
 };
+// Mục chưa có hình riêng: dùng hình của chủ đề.
+for (const level of ['N3', 'N2', 'N1']) {
+  for (const v of content[level].vocab) if (!v.image && topicImg.has(v.topic)) v.image = topicImg.get(v.topic);
+  for (const g of content[level].grammar) if (!g.image && topicImg.has(g.topic)) g.image = topicImg.get(g.topic);
+}
 fs.writeFileSync(file, JSON.stringify(content, null, 1));

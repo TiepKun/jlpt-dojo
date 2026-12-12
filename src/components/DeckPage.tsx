@@ -7,7 +7,7 @@ import {TextInput} from '@astryxdesign/core/TextInput';
 import {Table, TableBody, TableCell, TableHeader, TableHeaderCell, TableRow} from '@astryxdesign/core/Table';
 import {Page} from './Page';
 import {Flashcards} from './Flashcards';
-import {Practice} from './Practice';
+import {QuizSet} from './QuizSet';
 import {ModeSwitch} from './Topics';
 import {kanjiPractice} from '@/lib/practice';
 import {useProgress} from '@/lib/progress';
@@ -31,7 +31,7 @@ export function DeckPage({kind}: {kind: 'vocab' | 'kanji'}) {
       }>
       {kind === 'kanji' && <ModeSwitch value={mode} onChange={setMode} modes={[['cards', 'Flashcard và bảng'], ['quiz', 'Luyện tập']]} />}
       {mode === 'quiz' ? (
-        <Practice key={p.level} section="kanji" make={() => kanjiPractice(c.kanji)} />
+        <QuizSet deps={[p.level]} make={() => kanjiPractice(c.kanji).map(q => ({q, section: 'kanji' as const}))} />
       ) : (
       <Grid columns={{minWidth: 340}} gap={6}>
         <Flashcards items={kind === 'vocab' ? c.vocab : c.kanji} section={kind} />

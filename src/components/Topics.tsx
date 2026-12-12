@@ -7,6 +7,7 @@ import {Grid} from '@astryxdesign/core/Grid';
 import {Card} from '@astryxdesign/core/Card';
 import {ClickableCard} from '@astryxdesign/core/ClickableCard';
 import {HStack, VStack} from '@astryxdesign/core/Stack';
+import {StackItem} from '@astryxdesign/core/Layout';
 import {Heading} from '@astryxdesign/core/Heading';
 import {Text} from '@astryxdesign/core/Text';
 import {Button} from '@astryxdesign/core/Button';
@@ -18,7 +19,7 @@ import {useProgress} from '@/lib/progress';
 import {speakJa} from '@/lib/speech';
 import type {Topic} from '@/lib/types';
 
-export type Group<T> = {id: string; name: string; items: T[]};
+export type Group<T> = {id: string; name: string; image?: string; items: T[]};
 
 const FALLBACK = new Set(['dong-tu', 'tinh-tu', 'pho-tu', 'khai-niem', 'khac']);
 const CHUNK = 50;
@@ -33,9 +34,9 @@ export function groupByTopic<T extends {topic: string}>(items: T[], topics: Topi
       const n = Math.ceil(list.length / CHUNK);
       for (let k = 0; k < n; k++) {
         const part = list.slice(Math.floor((k * list.length) / n), Math.floor(((k + 1) * list.length) / n));
-        out.push({id: `${t.id}~${k + 1}`, name: `${t.name} ${k + 1}`, items: part});
+        out.push({id: `${t.id}~${k + 1}`, name: `${t.name} ${k + 1}`, image: t.image, items: part});
       }
-    } else out.push({id: t.id, name: t.name, items: list});
+    } else out.push({id: t.id, name: t.name, image: t.image, items: list});
   }
   return out;
 }
@@ -54,25 +55,36 @@ export function TopicGrid<T extends {id: string}>({
 }) {
   const {p} = useProgress();
   return (
-    <Grid columns={{minWidth: 220}} gap={3}>
-      {groups.map(g => {
+    <VStack gap={3}>
+      {groups.map((g, n) => {
         const seen = g.items.filter(i => p.cards[i.id]).length;
         return (
-          <ClickableCard key={g.id} label={`Mở chủ đề ${g.name}`} onClick={() => onOpen(g.id)} elevation="low">
-            <VStack gap={2}>
-              <Heading level={3}>{g.name}</Heading>
-              <Text type="supporting" color="secondary">
-                {g.items.length} {unit}
-                {showProgress ? ` · đã học ${seen}` : ''}
-              </Text>
-              {showProgress && (
-                <ProgressBar label={`Tiến độ ${g.name}`} isLabelHidden value={seen} max={Math.max(1, g.items.length)} />
+          <ClickableCard key={g.id} label={`Mở chủ đề ${g.name}`} onClick={() => onOpen(g.id)} elevation="low" padding={3}>
+            <HStack gap={4} vAlign="center">
+              {g.image ? (
+                <Image src={g.image} alt="" width={88} height={88} unoptimized style={{objectFit: 'contain', flexShrink: 0}} />
+              ) : (
+                <Text type="display-2" color="secondary">
+                  {n + 1}
+                </Text>
               )}
-            </VStack>
+              <StackItem size="fill">
+              <VStack gap={1.5}>
+                <Heading level={3}>{g.name}</Heading>
+                <Text type="supporting" color="secondary">
+                  {g.items.length} {unit}
+                  {showProgress ? ` · đã học ${seen}/${g.items.length}` : ''}
+                </Text>
+                {showProgress && (
+                  <ProgressBar label={`Tiến độ ${g.name}`} isLabelHidden value={seen} max={Math.max(1, g.items.length)} />
+                )}
+              </VStack>
+              </StackItem>
+            </HStack>
           </ClickableCard>
         );
       })}
-    </Grid>
+    </VStack>
   );
 }
 

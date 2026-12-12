@@ -62,7 +62,7 @@ const PAGES: Record<string, Step[]> = {
   ],
   '/ngu-phap': [
     {at: '[aria-label^="Mở chủ đề"]', text: 'Ngữ pháp chia theo chức năng: nguyên nhân, điều kiện, nhượng bộ… Học các mẫu gần nghĩa cùng nhau để dễ phân biệt.'},
-    {text: 'Mở chủ đề rồi chọn Luyện câu: trả lời xong, mình sẽ giải thích vì sao đúng và vì sao các phương án khác sai.'},
+    {text: 'Mở chủ đề rồi chọn Luyện câu. Có 2 kiểu: Hiện đáp án ngay (mình giải thích luôn từng câu) hoặc Kiểm tra tính giờ (hết giờ mình tổng kết và giải thích tất cả).'},
   ],
   '/doc-hieu': [
     {at: '[aria-label^="Mở chủ đề"]', text: 'Chọn chủ đề. Mẹo: đọc câu hỏi trước rồi mới đọc bài.'},
@@ -72,8 +72,9 @@ const PAGES: Record<string, Step[]> = {
     {text: 'Nghe và chọn đáp án trước, sau đó mới bấm Hiện lời thoại để kiểm tra chỗ chưa nghe ra.'},
   ],
   '/thi-thu': [
-    {at: '[aria-label="Độ dài đề"]', ja: '模試の時間だ！', text: 'Chọn độ dài đề: 15, 30 hoặc 60 phút. Mỗi lần là một đề mới.'},
-    {at: byText('button', 'Bắt đầu'), text: 'Bấm Bắt đầu, đồng hồ sẽ chạy. Hết giờ thì bài tự nộp và hiện điểm từng phần.'},
+    {at: 'table', ja: '模試の時間だ！', text: 'Đề chia phần như JLPT thật, mỗi phần có giờ riêng. Còn 10 phút mình sẽ nhắc.'},
+    {at: '[aria-label="Phạm vi thi"]', text: 'Chọn thi cả đề, hoặc chỉ luyện một phần.'},
+    {at: byText('button', 'Bắt đầu'), text: 'Bấm Bắt đầu. Đáp án chỉ hiện sau khi thi xong, kèm điểm theo thang JLPT và lời giải từng câu.'},
     {at: byText('h2', 'Đề JLPT chính thức'), text: 'Muốn luyện đề thật: mở Kho đề, hoặc đề mẫu trên trang chính thức jlpt.jp.'},
   ],
   '/kho-de': [
@@ -85,7 +86,10 @@ const PAGES: Record<string, Step[]> = {
     },
     {text: 'Cách làm tốt nhất: in hoặc mở đề, bấm giờ như thi thật, làm xong mới xem đáp án, rồi ôn lại những từ và mẫu ngữ pháp bị sai.'},
   ],
-  '/thong-ke': [{text: 'Số liệu ở đây tự cập nhật mỗi khi bạn chấm thẻ hoặc trả lời câu hỏi.'}],
+  '/thong-ke': [
+    {text: 'Số liệu ở đây tự cập nhật mỗi khi bạn chấm thẻ hoặc trả lời câu hỏi.'},
+    {at: byText('h3', 'Tháng'), ja: '毎日来てね！', text: 'Lịch đánh dấu ✓ những ngày bạn vào học. Vào đủ cả tháng sẽ nhận huy hiệu riêng của tháng đó, 12 tháng có 12 huy hiệu khác nhau.'},
+  ],
   '/tai-khoan': [{text: 'Nhập email, mở thư và bấm đường link để đăng nhập. Không cần mật khẩu.'}],
 };
 
