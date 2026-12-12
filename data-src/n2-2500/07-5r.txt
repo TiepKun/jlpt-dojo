@@ -1,0 +1,9 @@
+多様な|たような|Đa dạng|多様な文化がある。|Có nhiều nền văn hóa đa dạng.|O globe flag note
+プロ||Chuyên nghiệp|プロのカメラマン。|Nhiếp ảnh gia chuyên nghiệp.|A.happy.hold camera star
+上級者|じょうきゅうしゃ|Người trình độ cao|上級者向けのコース。|Khóa học cho người trình độ cao.|O stairs star
+手品師|てじなし|Nhà ảo thuật|手品師がカードを消した。|Nhà ảo thuật làm biến mất lá bài.|A.happy.up sparkle
+撮影所|さつえいじょ|Trường quay|撮影所を見学した。|Tôi tham quan trường quay.|O camera film building
+刹那|せつな|Khoảnh khắc|刹那の美しさ。|Vẻ đẹp khoảnh khắc.|O sparkle stopwatch
+瞬き|まばたき|Chớp mắt|瞬きする間に終わった。|Kết thúc trong chớp mắt.|O eye stopwatch
+親しい|したしい|Thân thiết|親しい友達と旅行した。|Tôi du lịch với bạn thân.|D.happy.happy.give.give heart
+日常|にちじょう|Thường ngày|日常の生活を大切にする。|Trân trọng cuộc sống thường ngày.|O house calendar

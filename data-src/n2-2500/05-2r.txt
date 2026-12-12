@@ -1,0 +1,33 @@
+勉強する|べんきょうする|Học|図書館で勉強する。|Học ở thư viện.|A.think.hold book
+学業|がくぎょう|Việc học|学業とアルバイトを両立する。|Cân bằng việc học và làm thêm.|O book scale
+教材|きょうざい|Giáo trình|新しい教材を使う。|Dùng giáo trình mới.|O book doc
+一般教養|いっぱんきょうよう|Kiến thức đại cương|一年生は一般教養を学ぶ。|Sinh viên năm nhất học đại cương.|O book school
+消す|けす|Xóa; tắt|電気を消した。|Tôi tắt điện.|O bulb cross
+メモ||Ghi chú|電話番号をメモした。|Tôi ghi lại số điện thoại.|O doc pen
+文字|もじ|Chữ|大きな文字で書く。|Viết chữ to.|O doc pen
+地図|ちず|Bản đồ|地図を見て歩く。|Vừa xem bản đồ vừa đi.|A.think.hold map
+原則|げんそく|Nguyên tắc|原則として遅刻は認めない。|Theo nguyên tắc không chấp nhận đi muộn.|O doc check
+例外|れいがい|Ngoại lệ|規則には例外もある。|Quy tắc cũng có ngoại lệ.|O doc excl
+着実な|ちゃくじつな|Vững chắc|着実に進歩している。|Đang tiến bộ vững chắc.|O stairs up
+忍耐|にんたい|Nhẫn nại|この仕事は忍耐が必要だ。|Công việc này cần nhẫn nại.|A.calm.hips stopwatch
+飽きっぽい|あきっぽい|Mau chán|弟は飽きっぽい。|Em trai mau chán.|A.sleepy.down ball dots
+根気強い|こんきづよい|Kiên trì|根気強く教える。|Kiên trì dạy.|A.smile.point book stairs
+合理的な|ごうりてきな|Hợp lý|合理的な方法を選ぶ。|Chọn cách hợp lý.|O gear check
+無駄な|むだな|Lãng phí|無駄な時間を減らす。|Giảm thời gian lãng phí.|O clock trash
+効率|こうりつ|Hiệu suất|作業の効率を上げる。|Nâng hiệu suất làm việc.|O gear chartup
+土台|どだい|Nền móng|家の土台を作る。|Làm móng nhà.|O wall house
+除外する|じょがいする|Loại trừ|条件に合わない人を除外した。|Loại những người không hợp điều kiện.|O doc minus
+いい加減な|いいかげんな|Cẩu thả|いい加減な仕事はだめだ。|Làm việc cẩu thả là không được.|A.laugh.down doc cross
+丁寧な|ていねいな|Cẩn thận, lịch sự|丁寧に説明した。|Tôi giải thích cẩn thận.|A.smile.give doc
+熱心な|ねっしんな|Nhiệt tình|熱心に勉強している。|Đang học nhiệt tình.|A.angry.hold book fire
+不可能|ふかのう|Không thể|一日で終わらせるのは不可能だ。|Xong trong một ngày là không thể.|O calendar cross
+可能性|かのうせい|Khả năng|雨の可能性がある。|Có khả năng mưa.|O rain percent
+成就|じょうじゅ|Thành tựu|恋が成就した。|Tình yêu đã đơm hoa.|D.happy.happy.give.give heart sparkle
+挫折|ざせつ|Vấp ngã, thất bại|一度挫折したが立ち直った。|Từng vấp ngã nhưng đã đứng dậy.|A.sad.head down
+計画|けいかく|Kế hoạch|夏休みの計画を立てた。|Lập kế hoạch nghỉ hè.|A.think.hold calendar pen
+多数|たすう|Đa số|多数の意見に従う。|Theo ý kiến đa số.|G.smile.smile.smile check
+単独|たんどく|Đơn độc, một mình|単独で山に登った。|Một mình leo núi.|A.angry.up mountain
+複数形|ふくすうけい|Dạng số nhiều|英語の複数形を学ぶ。|Học dạng số nhiều trong tiếng Anh.|O book plus
+利用|りよう|Sử dụng|図書館を利用する。|Sử dụng thư viện.|O book building
+有効|ゆうこう|Có hiệu lực, hiệu quả|この切符は三日間有効だ。|Vé này có hiệu lực ba ngày.|O ticket check
+資源|しげん|Tài nguyên|資源を大切にする。|Trân trọng tài nguyên.|O tree water

@@ -1,0 +1,23 @@
+性格|せいかく|Tính cách|明るい性格だ。|Tính cách vui vẻ.|A.happy.up sun
+人間性|にんげんせい|Nhân cách|彼の人間性を信じる。|Tôi tin vào nhân cách anh ấy.|A.smile.down heart
+温和な|おんわな|Hiền hòa|温和な人柄。|Tính tình hiền hòa.|A.calm.down heart
+積極的な|せっきょくてきな|Tích cực|積極的に発言する。|Phát biểu tích cực.|A.happy.up speech
+消極的な|しょうきょくてきな|Thụ động|消極的な態度。|Thái độ thụ động.|A.shy.down dots
+柔軟|じゅうなん|Linh hoạt|柔軟に考える。|Suy nghĩ linh hoạt.|O gear wave
+子供|こども|Trẻ con|子供が公園で遊ぶ。|Trẻ con chơi ở công viên.|A.laugh.run ball
+邪悪|じゃあく|Độc ác|邪悪な魔法使い。|Phù thủy độc ác.|A.angry.hips moon
+控えめな|ひかえめな|Khiêm nhường|控えめに話す。|Nói chuyện khiêm nhường.|A.shy.mouth dots
+傲慢な|ごうまんな|Kiêu ngạo|傲慢な態度は嫌われる。|Thái độ kiêu ngạo bị ghét.|A.laugh.hips crown
+謙譲語|けんじょうご|Khiêm nhường ngữ|謙譲語を勉強する。|Học khiêm nhường ngữ.|O book speech
+寡黙|かもく|Ít nói|寡黙な職人。|Người thợ ít nói.|A.neutral.hold hammer
+おしゃべり||Nói nhiều|妹はおしゃべりだ。|Em gái nói nhiều.|A.laugh.mouth speech speech
+内気|うちき|E thẹn|内気な性格を直したい。|Tôi muốn sửa tính e thẹn.|A.shy.cheek
+小心|しょうしん|Nhút nhát|小心で何もできない。|Nhút nhát nên chẳng làm được gì.|A.worried.down sweat
+怖がる|こわがる|Sợ|子どもが犬を怖がる。|Đứa trẻ sợ chó.|A.cry.cheek dog
+図々しい|ずうずうしい|Trơ tráo|図々しいお願い。|Lời nhờ trơ tráo.|D.laugh.surprised.give.down sweat
+几帳面な|きちょうめんな|Cẩn thận, ngăn nắp|几帳面に整理する。|Sắp xếp ngăn nắp.|O box check
+せっかち||Hấp tấp|父はせっかちだ。|Bố tôi hấp tấp.|A.angry.run clock
+気短|きみじか|Nóng vội|気短な人。|Người nóng vội.|A.angry.hips stopwatch
+自信|じしん|Tự tin|自信を持って話す。|Nói chuyện tự tin.|A.happy.hips star
+付き合い|つきあい|Giao thiệp|付き合いが広い。|Giao thiệp rộng.|G.happy.happy.happy handshake
+半面|はんめん|Một mặt|便利な半面、危険もある。|Một mặt tiện lợi, mặt khác cũng nguy hiểm.|O check warning

@@ -1,0 +1,23 @@
+休養（する）|きゅうよう（する）|Nghỉ dưỡng|医者に休養をとるように言われた。|Bác sĩ bảo tôi nghỉ dưỡng.|A.calm.down bed
+疲労（する）|ひろう（する）|Mệt mỏi|疲労がたまっている。|Mệt mỏi tích tụ.|A.sleepy.down batterylow
+不調（な）|ふちょう（な）|Không khỏe, trục trặc|最近体が不調だ。|Gần đây cơ thể không khỏe.|A.worried.down thermo
+体調|たいちょう|Thể trạng|体調が悪いので休みます。|Tôi không khỏe nên xin nghỉ.|A.sad.down thermo bed
+やや||Hơi|やや熱がある。|Hơi sốt.|O thermo up
+寝心地|ねごこち|Cảm giác khi ngủ|このベッドは寝心地がいい。|Giường này nằm rất dễ chịu.|O bed heart
+大した|たいした|Đáng kể|大したけがではない。|Không phải vết thương đáng kể.|O bandage minus
+念のため|ねんのため|Để cho chắc|念のため病院に行った。|Để cho chắc tôi đi bệnh viện.|A.worried.down hospital check
+通院（する）|つういん（する）|Đi viện định kỳ|週に一回通院している。|Mỗi tuần tôi đi viện một lần.|A.smile.run hospital calendar
+レントゲン||X-quang|胸のレントゲンを撮った。|Tôi chụp X-quang ngực.|O hospital camera
+さらに||Hơn nữa|さらに検査が必要だ。|Cần kiểm tra thêm nữa.|O plus magnifier
+おとろえる||Suy yếu|年をとって体力がおとろえた。|Có tuổi thể lực suy yếu.|O batterylow chartdown
+きたえる||Rèn luyện|毎朝走って体をきたえている。|Mỗi sáng chạy bộ rèn luyện cơ thể.|A.angry.run dumbbell
+適度な|てきどな|Vừa phải|適度な運動が大切だ。|Vận động vừa phải là quan trọng.|A.happy.run scale
+予防（する）|よぼう（する）|Phòng ngừa|手洗いで風邪を予防する。|Rửa tay để phòng cảm.|O water hand shield
+補給（する）|ほきゅう（する）|Bổ sung|運動中は水分を補給しよう。|Khi vận động hãy bổ sung nước.|A.happy.mouth water
+不足（する）|ふそく（する）|Thiếu|最近、睡眠が不足している。|Gần đây tôi thiếu ngủ.|A.sleepy.down bed minus
+サプリメント||Thực phẩm chức năng|毎朝サプリメントを飲む。|Mỗi sáng tôi uống thực phẩm chức năng.|O pill water
+取り戻す|とりもどす|Lấy lại|健康を取り戻した。|Tôi đã lấy lại sức khỏe.|A.happy.up heart battery
+ワクチン||Vắc-xin|インフルエンザのワクチンを打った。|Tôi tiêm vắc-xin cúm.|O medicine shield
+加入（する）|かにゅう（する）|Tham gia|保険に加入した。|Tôi tham gia bảo hiểm.|A.smile.hold doc shield
+医師|いし|Bác sĩ|医師の診察を受けた。|Tôi được bác sĩ khám.|D.smile.worried.point.down hospital
+くれぐれも||Nhất thiết, mong (dặn)|くれぐれもお大事に。|Mong anh giữ gìn sức khỏe.|D.smile.sad.give.down heart

@@ -1,0 +1,14 @@
+持ち家|もちいえ|Nhà riêng (sở hữu)|三十歳で持ち家を買った。|Năm 30 tuổi tôi mua nhà riêng.|O house key
+解約する|かいやくする|Hủy hợp đồng|スマホの契約を解約した。|Tôi hủy hợp đồng điện thoại.|O phone doc cross
+規則|きそく|Quy tắc|寮の規則を守る。|Tuân thủ nội quy ký túc xá.|O doc check
+ルール||Luật lệ|ゲームのルールを説明した。|Tôi giải thích luật chơi.|O doc ball
+家庭|かてい|Gia đình|温かい家庭を作りたい。|Tôi muốn xây dựng gia đình ấm áp.|O house heart
+建物|たてもの|Tòa nhà|古い建物が多い町だ。|Thị trấn có nhiều tòa nhà cũ.|O building building
+浴室|よくしつ|Phòng tắm|浴室を掃除した。|Tôi lau dọn phòng tắm.|O water sparkle
+場所|ばしょ|Nơi chốn|待ち合わせの場所を決めた。|Chúng tôi chọn chỗ hẹn gặp.|O map flag
+丈夫な|じょうぶな|Bền, khỏe|このかばんは丈夫だ。|Cái túi này bền.|O bag shield
+検査する|けんさする|Kiểm tra|水質を検査した。|Đã kiểm tra chất lượng nước.|O water magnifier
+確認する|かくにんする|Xác nhận|予約を確認した。|Tôi xác nhận đặt chỗ.|A.smile.hold phone check
+静けさ|しずけさ|Sự yên tĩnh|夜の静けさが好きだ。|Tôi thích sự yên tĩnh về đêm.|O moon dots
+防災|ぼうさい|Phòng chống thiên tai|防災グッズを用意した。|Tôi chuẩn bị đồ phòng chống thiên tai.|O box shield quake
+恐ろしい|おそろしい|Đáng sợ|恐ろしい夢を見た。|Tôi mơ một giấc đáng sợ.|A.cry.cheek moon

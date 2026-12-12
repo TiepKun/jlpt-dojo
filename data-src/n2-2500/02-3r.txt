@@ -1,0 +1,16 @@
+好み|このみ|Sở thích|好みの味を見つけた。|Tôi đã tìm ra vị mình thích.|A.happy.hold bowl heart
+夢中になる|むちゅうになる|Say mê|ゲームに夢中になった。|Tôi say mê trò chơi.|A.happy.hold phone heart
+十分な|じゅうぶんな|Đầy đủ|十分な睡眠をとる。|Ngủ đủ giấc.|O bed check
+足りない|たりない|Không đủ|お金が足りない。|Không đủ tiền.|A.worried.hold wallet minus
+一度|いちど|Một lần|一度行ってみたい。|Tôi muốn đi thử một lần.|O num1 map
+おいしい||Ngon|このケーキはおいしい。|Bánh này ngon.|A.happy.mouth cake
+上手な|じょうずな|Giỏi|彼女は料理が上手だ。|Cô ấy nấu ăn giỏi.|A.happy.hold pot star
+得意|とくい|Sở trường|数学が得意だ。|Tôi giỏi toán.|A.happy.hips book star
+派手な|はでな|Sặc sỡ|派手な服を着ている。|Mặc quần áo sặc sỡ.|A.happy.hips shirt sparkle
+注文（する）|ちゅうもん（する）|Đặt hàng, gọi món|ネットで本を注文した。|Tôi đặt sách qua mạng.|A.smile.hold pc book
+促す|うながす|Thúc giục|早く帰るよう促した。|Tôi giục về sớm.|D.neutral.worried.point.down clock
+お盆|おぼん|Khay; lễ Obon|お盆にお茶をのせて運んだ。|Tôi đặt trà lên khay bưng đi.|A.smile.carry cup
+食器|しょっき|Bát đĩa|食器を洗った。|Tôi rửa bát đĩa.|O bowl water
+繰り返す|くりかえす|Lặp lại|同じ失敗を繰り返さない。|Không lặp lại thất bại cũ.|O circle right
+新鮮な|しんせんな|Tươi|新鮮な野菜を買った。|Tôi mua rau tươi.|O veg sparkle
+自家製|じかせい|Nhà làm|自家製のジャムをもらった。|Tôi được cho mứt nhà làm.|O bowl house

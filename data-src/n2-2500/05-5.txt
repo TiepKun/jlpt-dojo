@@ -1,0 +1,23 @@
+起動（する）|きどう（する）|Khởi động|パソコンを起動した。|Tôi khởi động máy tính.|O pc up
+本体|ほんたい|Thân máy|本体の電源ボタンを押す。|Nhấn nút nguồn trên thân máy.|O pc gear
+キーボード||Bàn phím|キーボードで文字を打つ。|Gõ chữ bằng bàn phím.|O pc hand
+ディスプレイ||Màn hình|大きいディスプレイがほしい。|Tôi muốn màn hình lớn.|O pc sparkle
+接続（する）|せつぞく（する）|Kết nối|ネットに接続できない。|Không kết nối được mạng.|O pc globe cross
+検索（する）|けんさく（する）|Tìm kiếm|わからない言葉をネットで検索した。|Tôi tra từ không hiểu trên mạng.|O pc magnifier
+転送（する）|てんそう（する）|Chuyển tiếp|メールを上司に転送した。|Tôi chuyển tiếp email cho cấp trên.|O mail right pc
+文書|ぶんしょ|Văn bản|会議の文書を作成した。|Tôi soạn văn bản cho cuộc họp.|O doc pc
+設定（する）|せってい（する）|Cài đặt|スマホの言語を設定した。|Tôi cài đặt ngôn ngữ cho điện thoại.|O phone gear
+余白|よはく|Lề, chỗ trống|余白にメモを書いた。|Tôi ghi chú vào chỗ trống.|O doc pen
+フォント||Phông chữ|フォントを大きくした。|Tôi làm to phông chữ.|O pc up
+カーソル||Con trỏ|カーソルを文の最後に移動した。|Tôi di chuyển con trỏ tới cuối câu.|O pc right
+改行（する）|かいぎょう（する）|Xuống dòng|ここで改行してください。|Hãy xuống dòng ở đây.|O doc down
+区切る|くぎる|Ngăn, chia|文章を三つに区切った。|Tôi chia đoạn văn thành ba phần.|O doc scissors
+貼り付ける|はりつける|Dán|写真を文書に貼り付けた。|Tôi dán ảnh vào văn bản.|O camera right doc
+強調（する）|きょうちょう（する）|Nhấn mạnh|大事な所を太字で強調した。|Tôi in đậm để nhấn mạnh chỗ quan trọng.|O doc excl
+拡大（する）|かくだい（する）|Phóng to, mở rộng|地図を拡大して見た。|Tôi phóng to bản đồ để xem.|O map magnifier
+消去（する）|しょうきょ（する）|Xóa|間違えてデータを消去した。|Tôi lỡ xóa dữ liệu.|O pc trash
+上書き保存（する）|うわがきほぞん（する）|Lưu đè|ファイルを上書き保存した。|Tôi lưu đè tệp.|O doc down pc
+順序|じゅんじょ|Thứ tự|順序よく説明する。|Giải thích theo thứ tự.|O num1 stairs
+印刷（する）|いんさつ（する）|In ấn|資料を十部印刷した。|Tôi in mười bản tài liệu.|O doc doc pc
+プリンター||Máy in|プリンターの紙がなくなった。|Máy in hết giấy.|O pc doc
+インク||Mực|インクが切れて印刷できない。|Hết mực nên không in được.|O water pen

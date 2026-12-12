@@ -1,0 +1,12 @@
+他方|たほう|Mặt khác|他方の意見も聞く。|Cũng nghe ý kiến phía bên kia.|D.think.smile.cheek.mouth speech
+衝突する|しょうとつする|Va chạm, xung đột|車が壁に衝突した。|Ô tô đâm vào tường.|O car wall excl
+拒絶する|きょぜつする|Cự tuyệt|申し出を拒絶した。|Cự tuyệt lời đề nghị.|A.angry.hips cross
+訴訟|そしょう|Vụ kiện|会社を相手に訴訟を起こした。|Khởi kiện công ty.|O scale doc
+おとなしい||Hiền lành|この犬はおとなしい。|Con chó này hiền.|O dog heart
+非暴力|ひぼうりょく|Phi bạo lực|非暴力で抗議する。|Phản đối bằng phi bạo lực.|O hand heart
+無理|むり|Quá sức, không thể|無理をしないで。|Đừng gắng quá sức.|A.sleepy.down sweat
+捜索する|そうさくする|Tìm kiếm, lục soát|行方不明者を捜索する。|Tìm kiếm người mất tích.|A.think.hold magnifier map
+一貫する|いっかんする|Nhất quán|彼の意見は一貫している。|Ý kiến anh ấy nhất quán.|O equal right
+本当に|ほんとうに|Thật sự|本当にありがとう。|Thật sự cảm ơn.|A.happy.down heart
+やっと||Cuối cùng|やっと着いた。|Cuối cùng cũng đến nơi.|A.happy.up flag
+辛うじて|かろうじて|Suýt soát|辛うじて間に合った。|Suýt soát kịp giờ.|A.worried.run clock sweat

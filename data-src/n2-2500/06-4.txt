@@ -1,0 +1,24 @@
+地位|ちい|Địa vị|社会的な地位が高い。|Có địa vị xã hội cao.|O stairs crown
+目上|めうえ|Người trên|目上の人には敬語を使う。|Dùng kính ngữ với người trên.|D.calm.smile.down.hips tie
+敬意|けいい|Sự kính trọng|先生に敬意を表した。|Tôi bày tỏ sự kính trọng với thầy.|D.calm.smile.down.down star
+敬う|うやまう|Kính trọng|お年寄りを敬う。|Kính trọng người già.|D.calm.happy.down.down heart
+的確な|てきかくな|Chính xác, xác đáng|上司の的確な指示で助かった。|Nhờ chỉ thị chính xác của cấp trên mà xong việc.|A.smile.point check bulb
+忠告（する）|ちゅうこく（する）|Khuyên nhủ|先輩の忠告を聞いた。|Tôi nghe lời khuyên của tiền bối.|D.neutral.calm.point.down speech
+サポート（する）||Hỗ trợ|新人をサポートする。|Hỗ trợ người mới.|D.smile.happy.give.down hand
+いばる||Hống hách|彼は部下にいばっている。|Anh ta hống hách với cấp dưới.|D.angry.sad.hips.down crown
+押し付ける|おしつける|Áp đặt, đùn đẩy|嫌な仕事を押し付けられた。|Tôi bị đùn cho việc khó chịu.|D.laugh.cry.give.down box
+ご無沙汰（する）|ごぶさた（する）|Lâu không liên lạc|ご無沙汰しております。|Lâu rồi tôi không liên lạc với anh.|A.shy.down mail calendar
+恐縮（する）|きょうしゅく（する）|Áy náy, ngại|お忙しいところ恐縮ですが…|Thật áy náy khi làm phiền lúc anh bận…|A.shy.down sweat
+信頼（する）|しんらい（する）|Tin cậy|部下を信頼して仕事を任せた。|Tôi tin cấp dưới và giao việc.|D.smile.happy.give.down handshake
+従う|したがう|Tuân theo|上司の指示に従う。|Tuân theo chỉ thị của cấp trên.|D.neutral.calm.point.down check
+うなずく||Gật đầu|彼は黙ってうなずいた。|Anh ấy im lặng gật đầu.|A.calm.down check
+反論（する）|はんろん（する）|Phản bác|部長の意見に反論した。|Tôi phản bác ý kiến trưởng phòng.|D.angry.neutral.point.hips cross
+わびる||Xin lỗi|ミスを客にわびた。|Tôi xin lỗi khách vì sai sót.|D.sad.neutral.down.hips sweat
+やる気|やるき|Động lực|今日はやる気が出ない。|Hôm nay tôi không có động lực.|A.sleepy.down batterylow
+お世辞|おせじ|Lời khen xã giao|お世辞を言われてもうれしくない。|Được khen xã giao cũng chẳng vui.|D.happy.neutral.give.hips sparkle speech
+ごまをする||Xu nịnh|彼は部長にごまをすっている。|Anh ta đang nịnh trưởng phòng.|D.happy.smile.give.hips sparkle
+上等な|じょうとうな|Hảo hạng|上等な着物をいただいた。|Tôi được tặng bộ kimono hảo hạng.|O shirt star
+苦痛|くつう|Đau khổ|満員電車は苦痛だ。|Tàu đông nghẹt thật khổ sở.|A.cry.down train sweat
+夫人|ふじん|Phu nhân|社長夫人がパーティーに来た。|Phu nhân giám đốc đến dự tiệc.|A.smile.down ring sparkle
+ベテラン||Người kỳ cựu|彼女はこの道三十年のベテランだ。|Bà ấy là người kỳ cựu 30 năm trong nghề.|A.calm.hips medal star
+平社員|ひらしゃいん|Nhân viên thường|私はまだ平社員だ。|Tôi vẫn là nhân viên thường.|A.smile.down tie building

@@ -1,0 +1,29 @@
+気候|きこう|Khí hậu|日本の気候は地域によって違う。|Khí hậu Nhật Bản khác nhau theo vùng.|O sun snow globe
+シーズン||Mùa|スキーのシーズンが始まった。|Mùa trượt tuyết đã bắt đầu.|O snow mountain
+四季|しき|Bốn mùa|日本は四季がはっきりしている。|Nhật Bản bốn mùa rõ rệt.|O flower sun leaf snow
+ふくらむ||Phồng lên|春になって桜のつぼみがふくらんだ。|Sang xuân nụ hoa anh đào căng phồng.|O flower up
+梅雨|つゆ|Mùa mưa|六月は梅雨で雨が多い。|Tháng sáu là mùa mưa nên mưa nhiều.|O rain umbrella
+初夏|しょか|Đầu hè|初夏の風が気持ちいい。|Gió đầu hè thật dễ chịu.|O sun leaf wind
+温帯|おんたい|Vùng ôn đới|日本は温帯に属している。|Nhật Bản thuộc vùng ôn đới.|O globe thermo
+属する|ぞくする|Thuộc về|私はテニス部に属している。|Tôi thuộc câu lạc bộ tennis.|G.happy.happy.happy ball
+確率|かくりつ|Xác suất|明日の降水確率は八十パーセントだ。|Xác suất mưa ngày mai là 80%.|O rain percent
+夕立|ゆうだち|Mưa rào buổi chiều|夕立にあってぬれてしまった。|Gặp mưa rào chiều nên bị ướt.|A.surprised.head rain
+にわかな||Đột ngột|にわか雨が降ってきた。|Trời đổ mưa bất chợt.|O rain excl
+覆う|おおう|Che phủ|空が黒い雲に覆われた。|Bầu trời bị mây đen bao phủ.|O cloud cloud
+びしょびしょな||Ướt sũng|雨で服がびしょびしょになった。|Quần áo ướt sũng vì mưa.|A.cry.down rain water
+あいにく（な）||Không may|あいにくの雨で花見が中止になった。|Không may trời mưa nên hủy ngắm hoa.|A.sad.down rain flower
+吹雪|ふぶき|Bão tuyết|吹雪で前が見えない。|Bão tuyết nên không thấy phía trước.|O snow wind
+凍える|こごえる|Lạnh cóng|寒さで手が凍えた。|Tay cóng vì lạnh.|A.cry.cheek snow
+冷え込む|ひえこむ|Trở lạnh|今朝はぐっと冷え込んだ。|Sáng nay trời trở lạnh hẳn.|O thermo down snow
+陽気（な）|ようき（な）|Tiết trời; vui tươi|春らしい陽気になった。|Tiết trời đã đúng chất mùa xuân.|O sun flower
+日和|ひより|Tiết trời đẹp|今日は洗濯日和だ。|Hôm nay trời đẹp để giặt đồ.|O sun laundry
+日差し|ひざし|Ánh nắng|夏の日差しが強い。|Nắng hè gay gắt.|O sun umbrella
+いっそう||Càng thêm|雨が降って、いっそう寒くなった。|Trời mưa nên càng lạnh thêm.|O thermo down
+一段と|いちだんと|Hơn hẳn|今日は一段と寒い。|Hôm nay lạnh hơn hẳn.|O snow thermo
+急速な|きゅうそくな|Nhanh chóng|台風が急速に近づいている。|Bão đang tiến lại nhanh chóng.|O typhoon motion
+ぐんぐん[と]||Vùn vụt|気温がぐんぐん上がった。|Nhiệt độ tăng vùn vụt.|O thermo up
+いくぶん||Phần nào|今日はいくぶん暖かい。|Hôm nay phần nào ấm hơn.|O sun thermo
+めっきり||Rõ rệt|最近めっきり寒くなった。|Dạo này trời lạnh hẳn.|O leaf snow
+あまりに[も]||Quá|あまりにも暑くて外に出られない。|Nóng quá không ra ngoài được.|A.cry.down sun sweat
+差|さ|Chênh lệch|昼と夜の気温の差が大きい。|Nhiệt độ ngày và đêm chênh lệch lớn.|O sun moon thermo
+本来|ほんらい|Vốn dĩ|本来この時期は雪が多い。|Vốn dĩ thời điểm này tuyết nhiều.|O snow calendar

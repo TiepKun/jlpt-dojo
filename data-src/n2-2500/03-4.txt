@@ -1,0 +1,29 @@
+もれる||Rò rỉ; bị lộ|水道の水がもれている。|Nước máy đang bị rò.|O water sweat
+ごちゃごちゃ（な・する）||Lộn xộn|引き出しの中がごちゃごちゃだ。|Trong ngăn kéo lộn xộn quá.|O box pen scissors key
+元|もと|Chỗ cũ, ban đầu|使った物は元の場所に戻してね。|Đồ dùng xong để lại chỗ cũ nhé.|O box left
+自動的な|じどうてきな|Tự động|ドアが自動的に開いた。|Cửa tự động mở.|O door gear
+さっと||Nhanh gọn|テーブルをさっとふいた。|Tôi lau nhanh mặt bàn.|A.smile.hold motion sparkle
+清掃（する）|せいそう（する）|Dọn dẹp vệ sinh|毎朝、公園の清掃をしている。|Mỗi sáng tôi dọn vệ sinh công viên.|A.smile.hold trash tree
+取り除く|とりのぞく|Loại bỏ|野菜の泥を取り除いた。|Tôi loại bỏ bùn đất trên rau.|A.smile.hold carrot water
+素材|そざい|Chất liệu|この服は自然の素材でできている。|Bộ đồ này làm từ chất liệu tự nhiên.|O shirt leaf
+表示（する）|ひょうじ（する）|Hiển thị, ghi|洗濯の表示を確認した。|Tôi xem ký hiệu giặt trên nhãn.|O shirt doc
+分類（する）|ぶんるい（する）|Phân loại|本をジャンルごとに分類した。|Tôi phân loại sách theo thể loại.|O book book box
+すすぐ||Xả, súc|洗剤を水でよくすすいだ。|Tôi xả kỹ xà phòng bằng nước.|O shirt water
+ネット||Túi lưới; mạng|セーターをネットに入れて洗う。|Cho áo len vào túi lưới để giặt.|O shirt circle
+吸収（する）|きゅうしゅう（する）|Hấp thụ|このタオルは水をよく吸収する。|Khăn này thấm nước tốt.|O water down
+泥|どろ|Bùn|靴が泥だらけになった。|Giày dính đầy bùn.|O shoe sweat
+知恵|ちえ|Trí tuệ, mẹo|おばあちゃんの知恵で汚れが落ちた。|Nhờ mẹo của bà mà vết bẩn sạch.|A.smile.point bulb sparkle
+可燃ごみ|かねんごみ|Rác đốt được|可燃ごみは火曜日に出す。|Rác đốt được đổ vào thứ Ba.|O trash fire
+資源ごみ|しげんごみ|Rác tái chế|ペットボトルは資源ごみだ。|Chai nhựa là rác tái chế.|O trash right sprout
+粗大ごみ|そだいごみ|Rác cỡ lớn|古いソファを粗大ごみに出した。|Tôi bỏ sofa cũ làm rác cỡ lớn.|O sofa trash
+古新聞|ふるしんぶん|Báo cũ|古新聞をひもでしばった。|Tôi buộc báo cũ bằng dây.|O newspaper newspaper
+分別（する）|ぶんべつ（する）|Phân loại (rác)|ごみはきちんと分別してください。|Hãy phân loại rác cẩn thận.|O trash trash check
+ごみ袋|ごみぶくろ|Túi rác|ごみ袋がいっぱいになった。|Túi rác đã đầy.|O bag trash
+生臭い|なまぐさい|Mùi tanh|魚をさばいた手が生臭い。|Tay làm cá còn mùi tanh.|O fish wind
+大小|だいしょう|Lớn nhỏ|大小さまざまな箱がある。|Có đủ loại hộp lớn nhỏ.|O box box
+しゃぶる||Mút, ngậm|赤ちゃんが指をしゃぶっている。|Em bé đang mút tay.|O baby hand
+おむつ||Tã|赤ちゃんのおむつを替えた。|Tôi thay tã cho em bé.|A.smile.hold baby
+双子|ふたご|Song sinh|あの二人は双子だ。|Hai người đó là anh em sinh đôi.|D.happy.happy.wave.wave equal
+衣類|いるい|Quần áo|冬の衣類を片付けた。|Tôi cất quần áo mùa đông.|O shirt box snow
+入れ替える|いれかえる|Thay, hoán đổi|夏服と冬服を入れ替えた。|Tôi đổi đồ hè sang đồ đông.|O shirt right shirt
+狂う|くるう|Rối loạn, trục trặc|時計が狂って遅刻した。|Đồng hồ chạy sai nên tôi đến muộn.|O clock q sweat

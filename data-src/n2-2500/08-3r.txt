@@ -1,0 +1,8 @@
+大陸|たいりく|Lục địa|アフリカ大陸を旅した。|Tôi du lịch lục địa châu Phi.|O globe map
+膨大な|ぼうだいな|Khổng lồ|膨大な資料を読んだ。|Tôi đọc lượng tài liệu khổng lồ.|O doc doc doc
+乾燥|かんそう|Khô hanh|冬は空気が乾燥する。|Mùa đông không khí khô.|O sun wind
+海岸|かいがん|Bờ biển|海岸を歩いた。|Tôi đi dọc bờ biển.|O wave sun
+動物|どうぶつ|Động vật|動物園に行った。|Tôi đi sở thú.|O dog cat
+草木|くさき|Cây cỏ|春は草木が芽吹く。|Mùa xuân cây cỏ đâm chồi.|O sprout tree
+自然|しぜん|Thiên nhiên|自然を守ろう。|Hãy bảo vệ thiên nhiên.|O tree mountain
+沈む|しずむ|Chìm; lặn|夕日が海に沈む。|Mặt trời lặn xuống biển.|O sun wave down

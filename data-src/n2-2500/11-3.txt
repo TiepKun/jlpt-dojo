@@ -1,0 +1,22 @@
+ゆううつ（な）||U uất|雨の日はゆううつだ。|Ngày mưa thật u uất.|A.sad.down rain
+みじめな||Thảm hại|みじめな気持ちになった。|Tôi cảm thấy thảm hại.|A.cry.down brokenheart
+つらい||Khổ sở|別れはつらい。|Chia tay thật đau khổ.|A.cry.down brokenheart
+心細い|こころぼそい|Trơ trọi, bất an|一人で外国にいるのは心細い。|Một mình ở nước ngoài thấy trơ trọi.|A.worried.down globe
+弱気（な）|よわき（な）|Nhút nhát, yếu lòng|試験の前に弱気になった。|Trước kỳ thi tôi thấy yếu lòng.|A.worried.down doc batterylow
+落ち込む|おちこむ|Suy sụp|試験に落ちて落ち込んだ。|Thi trượt nên tôi suy sụp.|A.cry.head down
+失望（する）|しつぼう（する）|Thất vọng|結果に失望した。|Tôi thất vọng về kết quả.|A.sad.down chartdown
+絶望（する）|ぜつぼう（する）|Tuyệt vọng|彼は絶望していた。|Anh ấy đã tuyệt vọng.|A.cry.head brokenheart
+傷つく|きずつく|Bị tổn thương|彼の言葉に傷ついた。|Tôi bị tổn thương vì lời anh ta.|A.cry.down brokenheart speech
+わずらわしい||Phiền toái|手続きがわずらわしい。|Thủ tục phiền toái.|A.angry.hold doc doc
+うんざり（する）||Chán ngấy|毎日の残業にうんざりだ。|Chán ngấy với việc tăng ca hằng ngày.|A.sleepy.down pc dots
+戸惑う|とまどう|Bối rối|急な質問に戸惑った。|Tôi bối rối trước câu hỏi bất ngờ.|A.worried.head q
+ためらう||Do dự|告白をためらった。|Tôi do dự không dám tỏ tình.|A.shy.think heart q
+申し訳ない|もうしわけない|Thật có lỗi|遅れて申し訳ない。|Thật có lỗi vì đến muộn.|A.sad.head clock sweat
+すまない||Xin lỗi|手伝えなくてすまない。|Xin lỗi vì không giúp được.|A.sad.head sweat
+仕方[が]ない|しかた[が]ない|Đành chịu|雨だから仕方がない。|Trời mưa nên đành chịu.|A.neutral.down rain
+しまった||Chết rồi!|しまった、財布を忘れた。|Chết rồi, quên ví!|A.surprised.head wallet excl
+恐れる|おそれる|Sợ|失敗を恐れないで。|Đừng sợ thất bại.|A.cry.cheek warning
+情けない|なさけない|Thảm hại, đáng buồn|こんな問題もできないなんて情けない。|Bài thế này cũng không làm được thật đáng buồn.|A.sad.head doc cross
+恥|はじ|Xấu hổ|人前で恥をかいた。|Tôi bị bẽ mặt trước mọi người.|A.shy.cheek sweat
+別に（〜ない）|べつに（〜ない）|Không có gì đặc biệt|別に問題はない。|Chẳng có vấn đề gì.|A.neutral.down dots
+構わない|かまわない|Không sao|窓を開けても構わない。|Mở cửa sổ cũng không sao.|A.smile.wave window check

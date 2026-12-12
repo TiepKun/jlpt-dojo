@@ -1,0 +1,22 @@
+処分（する）|しょぶん（する）|Xử lý, vứt bỏ|使わない家具を処分した。|Tôi vứt bỏ đồ nội thất không dùng.|O chair trash
+不用品|ふようひん|Đồ không cần|不用品をリサイクルに出した。|Tôi mang đồ không cần đi tái chế.|O box sprout
+はがす||Bóc, gỡ|壁のポスターをはがした。|Tôi gỡ tấm áp phích trên tường.|A.smile.up doc wall
+束|たば|Bó|手紙の束が出てきた。|Lòi ra một bó thư.|O mail mail
+しばる||Buộc, trói|雑誌をひもでしばった。|Tôi buộc tạp chí bằng dây.|O book box
+段ボール|だんボール|Thùng các-tông|荷物を段ボールに詰めた。|Tôi đóng đồ vào thùng các-tông.|O box box
+ガムテープ||Băng keo|段ボールをガムテープでとめた。|Tôi dán thùng bằng băng keo.|O box scissors
+押し込む|おしこむ|Nhét vào|服を全部かばんに押し込んだ。|Tôi nhét hết quần áo vào túi.|A.angry.hold suitcase shirt
+リスト||Danh sách|引っ越しの準備リストを作った。|Tôi lập danh sách chuẩn bị chuyển nhà.|O doc check pen
+引っ掛かる|ひっかかる|Mắc, vướng|服がくぎに引っ掛かった。|Áo bị mắc vào đinh.|O shirt excl
+持ち上げる|もちあげる|Nhấc lên|重い箱を持ち上げた。|Tôi nhấc chiếc hộp nặng.|A.angry.up box sweat
+担ぐ|かつぐ|Vác|冷蔵庫を二人で担いだ。|Hai người vác tủ lạnh.|D.angry.angry.carry.carry box
+くたびれる||Mệt nhoài|一日中荷物を運んでくたびれた。|Khuân đồ cả ngày nên mệt nhoài.|A.sleepy.down box sweat
+すき間|すきま|Khe hở|窓のすき間から風が入る。|Gió lùa qua khe cửa sổ.|O window wind
+中身|なかみ|Đồ bên trong|箱の中身を確認した。|Tôi kiểm tra đồ trong hộp.|A.think.hold box magnifier
+さっさと（する）||Nhanh nhanh|さっさと片付けよう。|Mau dọn dẹp thôi.|A.hips.angry motion box
+吊るす|つるす|Treo|カーテンを吊るした。|Tôi treo rèm.|A.smile.up window
+まさに||Đúng là|まさに理想の部屋だ。|Đúng là căn phòng lý tưởng.|A.happy.up house star
+居心地|いごこち|Cảm giác dễ chịu (khi ở)|新しい部屋は居心地がいい。|Phòng mới ở rất dễ chịu.|A.calm.down sofa heart
+一変（する）|いっぺん（する）|Thay đổi hoàn toàn|家具を変えたら部屋が一変した。|Đổi đồ nội thất thì căn phòng khác hẳn.|O house right sparkle
+アンテナ||Ăng-ten|屋根にアンテナを付けた。|Tôi lắp ăng-ten trên mái nhà.|O house tv
+いっそ||Thà… luôn|直すより、いっそ新しく買おう。|Thà mua mới luôn còn hơn sửa.|A.think.hips tool box

@@ -1,0 +1,23 @@
+接近（する）|せっきん（する）|Tiến gần|台風が九州に接近している。|Bão đang tiến gần Kyushu.|O typhoon map
+備える|そなえる|Phòng bị|地震に備えて水を買っておく。|Mua sẵn nước để phòng động đất.|O water box shield
+砂|すな|Cát|子どもが砂で遊んでいる。|Trẻ con đang chơi cát.|O sun wave
+あふれる||Tràn|大雨で川の水があふれた。|Mưa lớn làm nước sông tràn bờ.|O river rain
+降水量|こうすいりょう|Lượng mưa|今年は降水量が少ない。|Năm nay lượng mưa ít.|O rain chartdown
+観測（する）|かんそく（する）|Quan trắc|地震の揺れを観測した。|Đã quan trắc được rung lắc của động đất.|O quake chartup
+大気|たいき|Khí quyển|大気が汚れている。|Không khí bị ô nhiễm.|O cloud factory
+荒れる|あれる|Động (biển), nứt nẻ|台風で海が荒れている。|Biển động vì bão.|O wave wind
+傾く|かたむく|Nghiêng|地震で家が傾いた。|Ngôi nhà bị nghiêng vì động đất.|O house quake
+またぐ||Bước qua|水たまりをまたいだ。|Tôi bước qua vũng nước.|A.happy.run water
+応答（する）|おうとう（する）|Hồi đáp|呼びかけに応答がない。|Gọi mà không có hồi đáp.|O phone q
+静まる|しずまる|Lắng xuống|風が静まった。|Gió đã lặng.|O wind dots
+もたらす||Mang lại, gây ra|台風が大きな被害をもたらした。|Cơn bão gây ra thiệt hại lớn.|O typhoon house
+及ぼす|およぼす|Gây (ảnh hưởng)|天気は作物に影響を及ぼす。|Thời tiết ảnh hưởng đến cây trồng.|O cloud right sprout
+及ぶ|およぶ|Lan đến, đạt tới|被害は広い範囲に及んだ。|Thiệt hại lan ra phạm vi rộng.|O map circle
+去る|さる|Rời đi|台風が去って晴れた。|Bão đi qua rồi trời nắng.|O typhoon right sun
+ひとまず||Tạm thời|ひとまず安心した。|Tạm thời yên tâm.|A.calm.down check
+直後|ちょくご|Ngay sau|地震の直後に停電した。|Mất điện ngay sau động đất.|O quake bulb
+行動（する）|こうどう（する）|Hành động|落ち着いて行動しよう。|Hãy hành động bình tĩnh.|A.calm.run right
+万一|まんいち|Vạn nhất|万一の時のために準備する。|Chuẩn bị cho trường hợp vạn nhất.|O warning box
+傾向|けいこう|Xu hướng|最近、夏が暑くなる傾向がある。|Gần đây có xu hướng mùa hè nóng hơn.|O thermo chartup
+達する|たっする|Đạt đến|気温が四十度に達した。|Nhiệt độ lên tới 40 độ.|O thermo flag
+災害|さいがい|Thảm họa|災害に強い町を作る。|Xây dựng thành phố chống chịu thảm họa.|O quake typhoon shield

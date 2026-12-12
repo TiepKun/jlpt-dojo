@@ -1,0 +1,11 @@
+荷物|にもつ|Hành lý|荷物が重い。|Hành lý nặng.|A.worried.carry suitcase
+格好悪い|かっこうわるい|Xấu, quê|転んで格好悪かった。|Bị ngã thật quê.|A.shy.down sweat
+格好いい|かっこういい|Ngầu, đẹp|兄は格好いい。|Anh trai thật ngầu.|A.happy.hips sparkle
+地味な|じみな|Giản dị, nhạt|地味な色の服。|Quần áo màu giản dị.|O shirt dots
+地面|じめん|Mặt đất|地面に座った。|Tôi ngồi xuống đất.|O down mountain
+注目|ちゅうもく|Chú ý|新しい商品が注目されている。|Sản phẩm mới đang được chú ý.|O box eye star
+配色|はいしょく|Phối màu|部屋の配色を考える。|Suy nghĩ phối màu căn phòng.|O brush house
+明るい|あかるい|Sáng; vui|明るい部屋が好きだ。|Tôi thích phòng sáng sủa.|O window sun
+鮮明な|せんめいな|Rõ nét|鮮明な写真。|Bức ảnh rõ nét.|O camera sparkle
+ぴったり||Vừa vặn|この靴はぴったりだ。|Đôi giày này vừa khít.|O shoe check
+着物|きもの|Kimono|お正月に着物を着た。|Tết tôi mặc kimono.|A.happy.down flower

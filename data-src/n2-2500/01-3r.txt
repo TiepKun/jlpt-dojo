@@ -1,0 +1,14 @@
+挨拶|あいさつ|Lời chào|朝、元気に挨拶をした。|Buổi sáng tôi chào hỏi vui vẻ.|D.happy.happy.wave.wave sun
+交流|こうりゅう|Giao lưu|留学生と交流した。|Tôi giao lưu với du học sinh.|D.happy.happy.give.give globe
+記憶|きおく|Ký ức, trí nhớ|子どものころの記憶がない。|Tôi không có ký ức thời nhỏ.|A.think.think thought q
+疑う|うたがう|Nghi ngờ|彼の話を疑った。|Tôi nghi ngờ lời anh ta.|A.think.hips magnifier q
+人脈|じんみゃく|Mạng lưới quan hệ|仕事で人脈が広がった。|Nhờ công việc quan hệ được mở rộng.|G.smile.happy.smile handshake
+間接|かんせつ|Gián tiếp|間接的に聞いた話だ。|Đó là chuyện tôi nghe gián tiếp.|O speech right speech
+触れる|ふれる|Chạm|展示品に触れないでください。|Đừng chạm vào hiện vật.|O hand cross
+招待する|しょうたいする|Mời|結婚式に招待された。|Tôi được mời dự đám cưới.|A.happy.hold mail ring
+先輩|せんぱい|Tiền bối|先輩に仕事を教わった。|Tôi được tiền bối chỉ việc.|D.smile.happy.point.hold doc
+同僚|どうりょう|Đồng nghiệp|同僚と昼ご飯を食べた。|Tôi ăn trưa với đồng nghiệp.|D.happy.happy.down.down rice
+不満|ふまん|Bất mãn|給料に不満がある。|Tôi bất mãn về lương.|A.angry.hips bill
+非常に|ひじょうに|Vô cùng|非常に難しい問題だ。|Vấn đề vô cùng khó.|A.worried.head q excl
+大変|たいへん|Rất; vất vả|大変お世話になりました。|Tôi đã được giúp đỡ rất nhiều.|A.calm.down heart
+少し|すこし|Một chút|少し休みましょう。|Nghỉ một chút nào.|O cup minus

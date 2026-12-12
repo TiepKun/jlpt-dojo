@@ -1,0 +1,21 @@
+夜明け|よあけ|Rạng đông, bình minh|夜明け前に家を出た。|Tôi ra khỏi nhà trước lúc rạng đông.|O sun mountain
+起床（する）|きしょう（する）|Thức dậy|毎朝六時に起床する。|Mỗi sáng tôi dậy lúc 6 giờ.|A.sleepy.up bed clock
+もたれる||Dựa vào; đầy bụng|壁にもたれて電車を待った。|Tôi dựa vào tường chờ tàu.|A.sleepy.down wall train
+フレッシュな||Tươi mới|朝はフレッシュなジュースを飲む。|Buổi sáng tôi uống nước ép tươi.|A.happy.hold cup sparkle
+乳製品|にゅうせいひん|Sản phẩm từ sữa|乳製品はカルシウムが多い。|Sản phẩm từ sữa nhiều canxi.|O milk cup
+洗い物|あらいもの|Đồ cần rửa, rửa bát|朝食の後、洗い物をした。|Ăn sáng xong tôi rửa bát.|A.smile.hold bowl water
+欠かす|かかす|Bỏ sót, thiếu|毎朝の散歩は欠かさない。|Tôi không bỏ buổi đi dạo sáng nào.|A.happy.run sun check
+配達（する）|はいたつ（する）|Giao hàng|新聞は毎朝五時に配達される。|Báo được giao lúc 5 giờ sáng mỗi ngày.|A.happy.carry newspaper bike
+見出し|みだし|Tiêu đề|新聞の見出しだけ読んだ。|Tôi chỉ đọc tiêu đề trên báo.|A.think.hold newspaper eye
+一切（〜ない）|いっさい（〜ない）|Hoàn toàn (không)|朝はお酒を一切飲まない。|Buổi sáng tôi tuyệt đối không uống rượu.|O cup cross
+合間|あいま|Lúc rảnh xen giữa|仕事の合間にコーヒーを飲む。|Tôi uống cà phê lúc rảnh giữa giờ làm.|A.calm.hold cup pc
+てきぱき[と]（する）||Nhanh nhẹn, gọn gàng|彼女はてきぱきと朝食を作った。|Cô ấy nhanh nhẹn nấu bữa sáng.|A.happy.run pot motion
+間|ま|Khoảng thời gian|出かけるまで少し間がある。|Còn chút thời gian trước khi đi.|O clock dots
+周辺|しゅうへん|Xung quanh, lân cận|駅の周辺は朝から混んでいる。|Khu quanh ga đông người từ sáng.|O train city
+周囲|しゅうい|Xung quanh|周囲に迷惑をかけないように。|Đừng làm phiền những người xung quanh.|G.neutral.smile.neutral circle
+あと||Còn; sau|出発まであと十分だ。|Còn mười phút nữa là xuất phát.|O clock stopwatch
+すれ違う|すれちがう|Đi lướt qua nhau|駅で先生とすれ違った。|Tôi đi lướt qua thầy ở ga.|D.surprised.smile.run.run left right
+はう||Bò, trườn|赤ちゃんが床をはっている。|Em bé đang bò trên sàn.|O baby right
+替える|かえる|Thay, đổi|シーツを新しいのに替えた。|Tôi thay ga trải giường mới.|A.smile.carry bed sparkle
+整える|ととのえる|Chỉnh trang, sắp xếp|鏡の前で髪を整えた。|Tôi chải chuốt tóc trước gương.|A.smile.head mirror
+ろくに（〜ない）||(Không) ra hồn|忙しくて朝ご飯もろくに食べていない。|Bận quá nên bữa sáng cũng không ăn ra hồn.|A.worried.run rice clock

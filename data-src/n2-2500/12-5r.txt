@@ -1,0 +1,11 @@
+だから||Vì vậy|雨だ。だから家にいる。|Trời mưa. Vì vậy tôi ở nhà.|O rain right house
+そのため||Do đó|事故があった。そのため遅れた。|Có tai nạn. Do đó tôi đến muộn.|O car right clock
+おまけに||Thêm vào đó|寒くて、おまけに雨も降ってきた。|Lạnh, thêm vào đó trời còn mưa.|O snow plus rain
+加えて|くわえて|Thêm vào|加えて注意点があります。|Thêm vào đó có điểm lưu ý.|O plus excl
+あるいは||Hoặc|電話あるいはメールで連絡して。|Liên lạc bằng điện thoại hoặc email.|O phone q mail
+けれども||Tuy nhiên|高いけれども買った。|Đắt nhưng vẫn mua.|O coin right bag
+でも||Nhưng|行きたい。でも時間がない。|Muốn đi. Nhưng không có thời gian.|O heart right clock
+とはいえ||Dù nói vậy|春とはいえ、まだ寒い。|Dù là mùa xuân nhưng vẫn lạnh.|O flower snow
+ちなみに||Nhân tiện|ちなみに私は東京出身です。|Nhân tiện, tôi người Tokyo.|A.smile.point city
+話題|わだい|Chủ đề (câu chuyện)|話題を変えよう。|Đổi chủ đề đi.|D.smile.smile.mouth.mouth speech
+では||Vậy thì|では、始めましょう。|Vậy thì bắt đầu nhé.|A.smile.wave flag

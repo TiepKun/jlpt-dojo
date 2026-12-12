@@ -1,0 +1,21 @@
+仲間|なかま|Bạn bè, đồng đội|仲間と山に登った。|Tôi leo núi cùng đồng đội.|G.happy.happy.happy mountain
+親友|しんゆう|Bạn thân|彼は小学校からの親友だ。|Cậu ấy là bạn thân từ tiểu học.|D.laugh.laugh.give.give heart
+友達|ともだち|Bạn bè|友達と映画を見た。|Tôi xem phim với bạn.|D.happy.happy.down.down film
+関係|かんけい|Quan hệ|二人はどんな関係ですか。|Hai người có quan hệ gì?|D.smile.smile.down.down q
+本名|ほんみょう|Tên thật|歌手の本名を知らない。|Tôi không biết tên thật ca sĩ.|A.think.hold microphone q
+大部分|だいぶぶん|Phần lớn|仕事の大部分が終わった。|Phần lớn công việc đã xong.|O percent check
+ほとんど||Hầu hết|宿題はほとんど終わった。|Bài tập gần như xong.|O book check
+過半数|かはんすう|Quá bán|過半数が賛成した。|Quá nửa số người tán thành.|O ballot percent
+幸運な|こううんな|May mắn|幸運なことにけがはなかった。|May mắn là không bị thương.|A.happy.up star
+頼りない|たよりない|Không đáng tin|新人はまだ頼りない。|Người mới còn chưa đáng tin cậy.|A.worried.down batterylow
+相談する|そうだんする|Bàn bạc, hỏi ý|先生に進路を相談した。|Tôi hỏi ý thầy về hướng đi.|D.worried.smile.mouth.down speech
+応援する|おうえんする|Cổ vũ|好きなチームを応援する。|Cổ vũ đội mình thích.|A.laugh.up flag
+気遣い|きづかい|Sự quan tâm|温かい気遣いに感謝します。|Cảm ơn sự quan tâm ấm áp.|D.smile.happy.give.down heart
+意図的な|いとてきな|Có chủ ý|それは意図的なミスだ。|Đó là lỗi có chủ ý.|A.laugh.hips cross
+無意識|むいしき|Vô thức|無意識に髪を触っていた。|Tôi vô thức chạm vào tóc.|A.calm.head dots
+世話役|せわやく|Người lo liệu|町内会の世話役を務める。|Tôi làm người lo liệu hội khu phố.|A.smile.hold doc house
+にぎやかな||Nhộn nhịp|祭りでにぎやかだ。|Lễ hội rất nhộn nhịp.|G.laugh.laugh.laugh note
+感心する|かんしんする|Khâm phục|彼の努力に感心した。|Tôi khâm phục nỗ lực của anh ấy.|D.surprised.happy.up.hips star
+がっかりする||Thất vọng|雨で遠足が中止になってがっかりした。|Mưa nên dã ngoại bị hủy, tôi thất vọng.|A.sad.down rain
+真面目な|まじめな|Nghiêm túc|彼は真面目な学生だ。|Cậu ấy là sinh viên nghiêm túc.|A.neutral.hold book pen
+久しぶり|ひさしぶり|Lâu rồi mới|久しぶりに母に会った。|Lâu lắm mới gặp mẹ.|D.happy.cry.up.up heart

@@ -1,0 +1,25 @@
+退職（する）|たいしょく（する）|Nghỉ việc|父は今年定年退職した。|Năm nay bố tôi nghỉ hưu.|A.happy.wave building flower
+転職（する）|てんしょく（する）|Chuyển việc|三十歳で転職した。|Tôi chuyển việc năm 30 tuổi.|A.smile.hold building right
+首になる|くびになる|Bị đuổi việc|遅刻が多くて首になった。|Đến muộn nhiều nên bị đuổi việc.|A.cry.head building cross
+リストラ（する）||Cắt giảm nhân sự|不景気で多くの人がリストラされた。|Kinh tế khó khăn nhiều người bị cắt giảm.|G.cry.sad.worried chartdown
+独立（する）|どくりつ（する）|Độc lập, tự lập|会社を辞めて独立した。|Tôi nghỉ công ty để tự mở doanh nghiệp.|A.happy.hips building flag
+着々[と]|ちゃくちゃく[と]|Đều đặn, vững vàng|準備は着々と進んでいる。|Chuẩn bị đang tiến triển vững vàng.|O stairs check
+フリー（な）||Tự do|フリーのカメラマンとして働く。|Làm nhiếp ảnh gia tự do.|A.happy.hold camera
+不平|ふへい|Bất bình|彼は不平ばかり言う。|Anh ta toàn than phiền.|A.angry.mouth anger speech
+満足（な/する）|まんぞく（な/する）|Hài lòng|今の仕事に満足している。|Tôi hài lòng với công việc hiện tại.|A.happy.hips check heart
+辛抱（する）|しんぼう（する）|Chịu đựng|もう少し辛抱すれば楽になる。|Chịu thêm chút nữa là sẽ dễ chịu.|A.worried.hips sweat stopwatch
+ぐっと||Cố nén; nhiều hơn hẳn|怒りをぐっとこらえた。|Tôi cố nén cơn giận.|A.angry.hips anger
+負う|おう|Gánh chịu|すべての責任を負う。|Gánh chịu mọi trách nhiệm.|A.worried.carry box
+溶け込む|とけこむ|Hòa nhập|新しい職場に溶け込んだ。|Tôi đã hòa nhập với chỗ làm mới.|G.happy.happy.happy building
+やむを得ず|やむをえず|Bất đắc dĩ|やむを得ず会社を辞めた。|Bất đắc dĩ tôi phải nghỉ công ty.|A.sad.down building
+立ち上げる|たちあげる|Thành lập, khởi động|新しい会社を立ち上げた。|Tôi thành lập công ty mới.|A.happy.up rocket building
+試みる|こころみる|Thử|新しい方法を試みた。|Tôi thử cách mới.|A.think.hold gear q
+専念（する）|せんねん（する）|Chuyên tâm|仕事を辞めて勉強に専念した。|Tôi nghỉ việc để chuyên tâm học.|A.angry.hold book
+悔やむ|くやむ|Hối tiếc|会社を辞めたことを悔やんでいる。|Tôi hối tiếc vì đã nghỉ công ty.|A.cry.head brokenheart
+見送る|みおくる|Tiễn; gác lại|今回の転職は見送った。|Lần này tôi gác lại chuyện chuyển việc.|A.neutral.wave right stopwatch
+逃す|のがす|Bỏ lỡ|昇進のチャンスを逃した。|Tôi bỏ lỡ cơ hội thăng chức.|A.cry.head star
+重なる|かさなる|Chồng chất, trùng|仕事と用事が重なった。|Công việc và việc riêng trùng nhau.|O doc doc calendar
+引き止める|ひきとめる|Giữ lại|辞めようとしたら上司に引き止められた。|Định nghỉ thì bị cấp trên giữ lại.|D.worried.sad.give.run hand
+特殊（な）|とくしゅ（な）|Đặc thù|特殊な技術が必要な仕事だ。|Đây là việc cần kỹ thuật đặc thù.|O gear star
+身の回り|みのまわり|Đồ cá nhân, xung quanh mình|身の回りの物をかばんに入れた。|Tôi cho đồ cá nhân vào túi.|O bag key phone
+状況|じょうきょう|Tình hình|今の状況を説明してください。|Hãy giải thích tình hình hiện tại.|A.think.point chartup

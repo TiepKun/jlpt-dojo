@@ -1,0 +1,36 @@
+国旗|こっき|Quốc kỳ|各国の国旗が並んでいる。|Quốc kỳ các nước xếp thành hàng.|O flag flag flag
+様々な|さまざまな|Đa dạng|様々な国の人が集まった。|Người từ nhiều nước tụ họp.|G.happy.smile.happy globe
+国籍|こくせき|Quốc tịch|彼は日本国籍を持っている。|Anh ấy có quốc tịch Nhật.|A.smile.hold doc flag
+先進国|せんしんこく|Nước phát triển|先進国の会議が開かれた。|Hội nghị các nước phát triển được tổ chức.|O globe chartup
+呼称|こしょう|Cách gọi|国によって呼称が違う。|Cách gọi khác nhau tùy nước.|O speech globe
+宗教|しゅうきょう|Tôn giáo|宗教の自由を尊重する。|Tôn trọng tự do tôn giáo.|O house sparkle
+異文化|いぶんか|Văn hóa khác|異文化を理解することは大切だ。|Hiểu văn hóa khác là điều quan trọng.|D.smile.smile.give.give globe
+否定（する）|ひてい（する）|Phủ định|彼はうわさを否定した。|Anh ấy phủ nhận tin đồn.|A.neutral.hips cross
+移民（する）|いみん（する）|Di dân|祖父はブラジルに移民した。|Ông tôi di cư sang Brazil.|A.smile.hold suitcase ship
+見方|みかた|Cách nhìn|見方を変えると答えが見える。|Thay đổi cách nhìn thì thấy câu trả lời.|A.think.hold magnifier eye
+権利|けんり|Quyền lợi|誰にでも学ぶ権利がある。|Ai cũng có quyền được học.|O scale book
+支援（する）|しえん（する）|Hỗ trợ|被災地を支援する。|Hỗ trợ vùng bị thiên tai.|D.smile.sad.give.down box heart
+飢える|うえる|Đói khát|世界には飢えている人がいる。|Trên thế giới có những người đang đói.|A.sad.down bowl
+占める|しめる|Chiếm|女性が社員の半分を占める。|Nữ chiếm một nửa nhân viên.|O percent circle
+かつて||Từng, trước đây|ここはかつて海だった。|Nơi này từng là biển.|O wave left
+主張（する）|しゅちょう（する）|Chủ trương, khẳng định|彼は自分の無実を主張した。|Anh ấy khẳng định mình vô tội.|A.angry.point speech
+交渉（する）|こうしょう（する）|Đàm phán|値段を交渉した。|Tôi mặc cả giá.|D.think.think.give.give coin speech
+比較（する）|ひかく（する）|So sánh|二つの国を比較した。|Tôi so sánh hai nước.|O scale globe
+危機|きき|Khủng hoảng|会社は経営の危機にある。|Công ty đang khủng hoảng kinh doanh.|O chartdown warning
+テロ||Khủng bố|テロを防ぐため警備を強化した。|Tăng cường an ninh để phòng khủng bố.|O bomb shield
+悲劇|ひげき|Bi kịch|戦争は悲劇を生む。|Chiến tranh sinh ra bi kịch.|A.cry.down brokenheart
+現に|げんに|Thực tế là|現に私は見た。|Thực tế là tôi đã nhìn thấy.|A.surprised.point eye
+少子化|しょうしか|Giảm sinh|少子化が進んでいる。|Tình trạng giảm sinh đang gia tăng.|O baby chartdown
+主に|おもに|Chủ yếu|主に週末に働いている。|Tôi làm việc chủ yếu vào cuối tuần.|O calendar star
+環境|かんきょう|Môi trường|環境を守ることが大切だ。|Bảo vệ môi trường là điều quan trọng.|O globe tree
+温暖化|おんだんか|Ấm lên toàn cầu|地球温暖化が進んでいる。|Trái đất đang nóng lên.|O globe thermo up
+開発（する）|かいはつ（する）|Phát triển, khai thác|新しい薬を開発した。|Đã phát triển thuốc mới.|A.think.hold medicine gear
+調査（する）|ちょうさ（する）|Điều tra, khảo sát|川の水質を調査した。|Tôi khảo sát chất lượng nước sông.|A.think.hold magnifier river
+エネルギー||Năng lượng|太陽のエネルギーを利用する。|Tận dụng năng lượng mặt trời.|O sun battery
+無限（な）|むげん（な）|Vô hạn|子どもの可能性は無限だ。|Khả năng của trẻ em là vô hạn.|O baby star sparkle
+節電（する）|せつでん（する）|Tiết kiệm điện|夏は節電を心がけよう。|Mùa hè hãy chú ý tiết kiệm điện.|O bulb minus
+エコ||Thân thiện môi trường|エコバッグを持って買い物に行く。|Mang túi sinh thái đi mua sắm.|O bag leaf
+省エネ|しょうエネ|Tiết kiệm năng lượng|省エネの家電を選ぶ。|Chọn đồ điện tiết kiệm năng lượng.|O bulb leaf battery
+汚染（する）|おせん（する）|Ô nhiễm|工場の排水で川が汚染された。|Sông bị ô nhiễm do nước thải nhà máy.|O factory river warning
+面積|めんせき|Diện tích|この部屋の面積は二十平方メートルだ。|Diện tích phòng này là 20 mét vuông.|O map ruler
+守る|まもる|Bảo vệ; tuân thủ|約束を守る。|Giữ lời hứa.|A.smile.hips shield

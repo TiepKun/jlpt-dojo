@@ -1,0 +1,32 @@
+大企業|だいきぎょう|Doanh nghiệp lớn|大企業に就職した。|Tôi vào làm ở doanh nghiệp lớn.|O building building
+大手|おおて|Hàng đầu, lớn|大手の銀行に勤めている。|Tôi làm ở ngân hàng lớn.|O building crown
+代表（する）|だいひょう（する）|Đại diện|会社を代表してあいさつした。|Tôi đại diện công ty phát biểu.|A.smile.hold microphone building
+民間|みんかん|Tư nhân|民間の会社で働いている。|Tôi làm ở công ty tư nhân.|O building flag
+組織|そしき|Tổ chức|大きな組織で働く。|Làm việc trong tổ chức lớn.|G.smile.smile.smile building
+従業員|じゅうぎょういん|Nhân viên|この工場には従業員が百人いる。|Nhà máy này có 100 nhân viên.|G.smile.happy.smile factory
+新入社員|しんにゅうしゃいん|Nhân viên mới|新入社員の研修が始まった。|Khóa đào tạo nhân viên mới đã bắt đầu.|A.happy.down tie flower
+派遣社員|はけんしゃいん|Nhân viên phái cử|派遣社員として働いている。|Tôi làm nhân viên phái cử.|A.smile.hold bag building
+オーナー||Chủ|この店のオーナーは若い。|Chủ cửa hàng này còn trẻ.|A.happy.hips key building
+重役|じゅうやく|Lãnh đạo cấp cao|重役会議が開かれた。|Cuộc họp ban lãnh đạo đã diễn ra.|G.neutral.neutral.neutral tie
+オフィス||Văn phòng|オフィスは駅の近くにある。|Văn phòng ở gần ga.|O building pc
+支給（する）|しきゅう（する）|Chi trả, cấp|交通費が支給される。|Được trả tiền đi lại.|D.smile.happy.give.hold bill
+出世（する）|しゅっせ（する）|Thăng tiến, thành đạt|彼は若くして出世した。|Anh ấy thành đạt khi còn trẻ.|A.happy.up stairs star
+昇進（する）|しょうしん（する）|Thăng chức|課長に昇進した。|Tôi được thăng lên trưởng nhóm.|A.happy.up stairs up
+転勤（する）|てんきん（する）|Chuyển công tác|来月、大阪に転勤する。|Tháng sau tôi chuyển công tác đến Osaka.|A.smile.hold suitcase building
+赴任（する）|ふにん（する）|Nhận nhiệm sở|海外に赴任することになった。|Tôi được cử đi làm ở nước ngoài.|A.smile.hold suitcase plane
+有給休暇|ゆうきゅうきゅうか|Nghỉ phép có lương|有給休暇を使って旅行した。|Tôi dùng phép có lương để đi du lịch.|A.happy.up suitcase sun
+人事|じんじ|Nhân sự|人事部に配属された。|Tôi được phân về phòng nhân sự.|O doc building
+人材|じんざい|Nhân tài|優秀な人材を育てる。|Đào tạo nhân tài ưu tú.|G.happy.happy.happy star
+人手|ひとで|Nhân lực|人手が足りなくて忙しい。|Thiếu người nên bận rộn.|A.worried.carry box sweat
+モニター||Màn hình; người dùng thử|新商品のモニターに選ばれた。|Tôi được chọn dùng thử sản phẩm mới.|A.happy.hold box tv
+業績|ぎょうせき|Thành tích kinh doanh|会社の業績が伸びた。|Thành tích kinh doanh của công ty tăng.|O chartup building
+資本|しほん|Vốn|少ない資本で会社を作った。|Tôi lập công ty với ít vốn.|O coin building
+方針|ほうしん|Phương châm|会社の方針が変わった。|Phương châm công ty đã thay đổi.|O flag map
+我々|われわれ|Chúng ta|我々の目標は世界一だ。|Mục tiêu của chúng ta là số một thế giới.|G.happy.happy.happy trophy
+製品|せいひん|Sản phẩm|新しい製品を開発した。|Đã phát triển sản phẩm mới.|O box star
+売れ行き|うれゆき|Tình hình bán|新商品の売れ行きがいい。|Sản phẩm mới bán chạy.|O box chartup
+売り上げ|うりあげ|Doanh thu|今月の売り上げが増えた。|Doanh thu tháng này tăng.|O coin chartup
+コスト||Chi phí|コストを下げる工夫をした。|Tôi nghĩ cách giảm chi phí.|O coin down
+果たす|はたす|Hoàn thành (vai trò)|責任を果たした。|Tôi đã hoàn thành trách nhiệm.|A.happy.hips check flag
+得る|える|Đạt được|経験から多くのことを得た。|Tôi học được nhiều điều từ kinh nghiệm.|A.happy.hold star
+認める|みとめる|Công nhận|上司に努力を認められた。|Nỗ lực của tôi được cấp trên công nhận.|D.smile.happy.give.down medal

@@ -1,0 +1,5 @@
+何やかや|なにやかや|Chuyện này chuyện nọ|何やかやで忙しい。|Bận chuyện này chuyện nọ.|A.worried.carry doc box
+結局|けっきょく|Rốt cuộc|結局、行かなかった。|Rốt cuộc tôi không đi.|A.neutral.down cross
+なんとなく||Không biết sao|なんとなく寂しい。|Không biết sao thấy buồn.|A.sad.down dots
+いずれにしても||Dù gì thì|いずれにしても連絡します。|Dù gì tôi cũng sẽ liên lạc.|A.smile.hold phone
+らしい||Có vẻ|明日は雨らしい。|Mai có vẻ mưa.|O rain q

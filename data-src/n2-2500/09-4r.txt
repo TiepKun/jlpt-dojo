@@ -1,0 +1,10 @@
+重傷|じゅうしょう|Vết thương nặng|事故で重傷を負った。|Bị thương nặng do tai nạn.|O ambulance bandage
+重篤|じゅうとく|Nguy kịch|患者は重篤な状態だ。|Bệnh nhân đang nguy kịch.|O hospital warning
+治療|ちりょう|Điều trị|歯の治療を受けた。|Tôi được chữa răng.|O tooth hospital
+医学|いがく|Y học|大学で医学を学ぶ。|Học y ở đại học.|O book hospital
+薬|くすり|Thuốc|薬を飲んだ。|Tôi uống thuốc.|O pill water
+医薬品|いやくひん|Dược phẩm|医薬品を開発する。|Phát triển dược phẩm.|O medicine gear
+基準|きじゅん|Tiêu chuẩn|安全基準を守る。|Tuân thủ tiêu chuẩn an toàn.|O ruler shield
+指圧|しあつ|Bấm huyệt|指圧で肩こりが治った。|Bấm huyệt khỏi mỏi vai.|O hand sparkle
+決断する|けつだんする|Ra quyết định|留学を決断した。|Tôi quyết định đi du học.|A.angry.hips plane
+世話する|せわする|Chăm sóc|犬の世話をする。|Chăm sóc con chó.|A.happy.hold dog

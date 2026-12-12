@@ -1,0 +1,26 @@
+一家|いっか|Một nhà, cả gia đình|週末は一家そろって山へ出かけた。|Cuối tuần cả nhà cùng nhau đi lên núi.|G.happy.laugh.smile house
+ありがたい||Biết ơn, đáng quý|忙しいときに手伝ってもらえて、本当にありがたい。|Được giúp lúc bận rộn, thật sự rất biết ơn.|D.happy.shy.give.down gift heart
+向き合う|むきあう|Đối diện, đối mặt|親子でじっくり向き合って話した。|Cha mẹ và con cái ngồi đối diện nói chuyện kỹ càng.|D.calm.calm speech
+つくづく[と]||Sâu sắc, thấm thía|親のありがたさをつくづく感じた。|Tôi cảm nhận thấm thía công ơn của cha mẹ.|A.calm.think heart thought
+養う|やしなう|Nuôi, nuôi dưỡng|父は働いて家族五人を養っている。|Bố làm việc nuôi cả gia đình năm người.|A.smile.carry house rice
+役目|やくめ|Vai trò, nhiệm vụ|ごみ出しは弟の役目だ。|Đổ rác là nhiệm vụ của em trai.|A.smile.carry trash check
+甘える|あまえる|Làm nũng, nhõng nhẽo|娘は父親にばかり甘えている。|Con gái chỉ toàn làm nũng với bố.|D.happy.shy.down.cheek heart
+世間知らず|せけんしらず|Khờ khạo, thiếu hiểu biết xã hội|彼は世間知らずで、すぐ人を信じてしまう。|Anh ấy ngây thơ, dễ tin người ngay.|A.surprised.think globe q
+しつけ||Sự dạy dỗ nề nếp|この家は子どものしつけが厳しい。|Nhà này dạy con nề nếp rất nghiêm.|D.angry.sad.point.down excl
+言いつける|いいつける|Mách, méc|妹がいたずらを母に言いつけた。|Em gái mách mẹ trò nghịch của tôi.|D.shout.worried.mouth.down speech sweat
+自立（する）|じりつ（する）|Tự lập|就職したら親から自立したい。|Đi làm rồi tôi muốn tự lập khỏi bố mẹ.|A.happy.hips house up
+言い出す|いいだす|Nói ra, ngỏ ý|留学したいとなかなか言い出せなかった。|Mãi tôi không dám nói ra là muốn đi du học.|A.worried.mouth speech dots
+意思|いし|Ý định, ý muốn|本人の意思を確かめてから決めよう。|Hãy xác nhận ý muốn của chính người đó rồi quyết định.|A.calm.hips thought check
+尊重（する）|そんちょう（する）|Tôn trọng|お互いの意見を尊重しましょう。|Hãy tôn trọng ý kiến của nhau.|D.smile.smile.give.give handshake heart
+説得（する）|せっとく（する）|Thuyết phục|父を説得して、やっと許してもらった。|Thuyết phục bố mãi mới được cho phép.|D.worried.neutral.give.hips speech check
+納得（する）|なっとく（する）|Chấp nhận, đồng ý (hiểu ra)|説明を聞いて、ようやく納得した。|Nghe giải thích xong tôi mới chịu.|A.calm.think bulb check
+逆らう|さからう|Chống đối, làm trái|子どものころは親に逆らってばかりいた。|Hồi nhỏ tôi toàn cãi lời bố mẹ.|D.angry.angry.hips.point anger
+反省（する）|はんせい（する）|Tự kiểm điểm, suy nghĩ lại|遅刻したことを深く反省している。|Tôi rất hối lỗi vì đã đến muộn.|A.sad.head clock sweat
+放っておく|ほうっておく|Bỏ mặc, để yên|泣いている子を放っておけなかった。|Tôi không thể bỏ mặc đứa trẻ đang khóc.|D.cry.worried.head.give sweat
+介護（する）|かいご（する）|Chăm sóc, điều dưỡng|祖母の介護のために仕事を休んだ。|Tôi nghỉ làm để chăm sóc bà.|D.smile.calm.give.down heart bed
+ホームヘルパー||Người giúp việc chăm sóc tại nhà|週に二回ホームヘルパーが来てくれる。|Mỗi tuần người chăm sóc tại nhà đến hai lần.|D.happy.smile.carry.down house heart
+世代|せだい|Thế hệ|三つの世代が一緒に暮らしている。|Ba thế hệ sống cùng nhau.|G.smile.happy.calm house
+継ぐ|つぐ|Kế thừa, nối nghiệp|長男が父の店を継いだ。|Con trai cả đã nối nghiệp cửa hàng của bố.|D.smile.happy.give.hold key building
+妊娠（する）|にんしん（する）|Mang thai|姉が妊娠したと聞いて家族で喜んだ。|Nghe tin chị gái có thai, cả nhà mừng rỡ.|A.happy.hold baby heart
+出産（する）|しゅっさん（する）|Sinh con|妻は先月、元気な男の子を出産した。|Tháng trước vợ tôi sinh một bé trai khỏe mạnh.|A.happy.hold baby hospital
+産む|うむ|Sinh, đẻ|猫が子猫を四匹産んだ。|Con mèo đã đẻ bốn mèo con.|O cat heart

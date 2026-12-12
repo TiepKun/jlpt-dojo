@@ -1,0 +1,36 @@
+反映（する）|はんえい（する）|Phản ánh|国民の意見を政治に反映させる。|Đưa ý kiến người dân vào chính trị.|O speech right building
+貢献（する）|こうけん（する）|Cống hiến|地域社会に貢献したい。|Tôi muốn cống hiến cho cộng đồng.|A.happy.give heart city
+寄付（する）|きふ（する）|Quyên góp|災害地にお金を寄付した。|Tôi quyên góp tiền cho vùng thiên tai.|A.smile.give coin heart
+平等（な）|びょうどう（な）|Bình đẳng|すべての人は平等だ。|Mọi người đều bình đẳng.|O scale equal
+復興（する）|ふっこう（する）|Phục hưng, tái thiết|町は震災から復興した。|Thị trấn đã hồi sinh sau động đất.|O house sprout up
+義務|ぎむ|Nghĩa vụ|納税は国民の義務だ。|Nộp thuế là nghĩa vụ công dân.|O doc coin
+制度|せいど|Chế độ|新しい制度が始まった。|Chế độ mới đã bắt đầu.|O doc gear
+景気|けいき|Tình hình kinh tế|景気が回復してきた。|Kinh tế đã hồi phục.|O chartup coin
+インフレ||Lạm phát|インフレで物価が上がった。|Lạm phát làm giá cả tăng.|O coin up up
+加速（する）|かそく（する）|Tăng tốc|少子化が加速している。|Tình trạng ít con đang tăng tốc.|O chartdown motion
+上回る|うわまわる|Vượt quá|売り上げが予想を上回った。|Doanh thu vượt dự đoán.|O chartup star
+予測（する）|よそく（する）|Dự đoán|来年の景気を予測する。|Dự đoán kinh tế năm sau.|O chartup q
+見解|けんかい|Quan điểm|専門家の見解を聞いた。|Tôi nghe quan điểm của chuyên gia.|A.calm.point speech book
+増す|ます|Tăng|人口が年々増している。|Dân số tăng qua từng năm.|O chartup plus
+水準|すいじゅん|Mức, tiêu chuẩn|生活水準が高くなった。|Mức sống đã cao hơn.|O ruler up
+深刻な|しんこくな|Nghiêm trọng|水不足が深刻だ。|Thiếu nước đang nghiêm trọng.|O water warning
+呼びかける|よびかける|Kêu gọi|節電を呼びかけた。|Đã kêu gọi tiết kiệm điện.|A.shout.mouth speaker bulb
+世間|せけん|Xã hội, dư luận|世間の目が気になる。|Tôi để ý ánh mắt dư luận.|G.neutral.neutral.neutral eye
+驚かす|おどろかす|Làm ngạc nhiên|ニュースが世界を驚かせた。|Tin tức làm cả thế giới ngạc nhiên.|O globe excl
+ニーズ||Nhu cầu|お客様のニーズに応える。|Đáp ứng nhu cầu khách hàng.|D.smile.happy.give.up check
+了承（する）|りょうしょう（する）|Chấp thuận|ご了承ください。|Mong quý khách thông cảm.|D.calm.smile.down.down check
+個人情報|こじんじょうほう|Thông tin cá nhân|個人情報の管理に注意する。|Chú ý quản lý thông tin cá nhân.|O doc lock
+プライバシー||Riêng tư|プライバシーを守る。|Bảo vệ sự riêng tư.|O lock house
+定着（する）|ていちゃく（する）|Bén rễ, phổ biến|テレワークが定着した。|Làm việc từ xa đã trở nên phổ biến.|O pc house check
+両立（する）|りょうりつ（する）|Cân bằng cả hai|仕事と子育てを両立する。|Cân bằng công việc và nuôi con.|O pc scale baby
+システム||Hệ thống|新しいシステムを導入した。|Đưa vào hệ thống mới.|O gear pc
+煙|けむり|Khói|窓から煙が出ている。|Khói bốc ra từ cửa sổ.|O cloud fire
+公|おおやけ|Công khai, công cộng|事件が公になった。|Sự việc đã bị công khai.|O speaker newspaper
+マスコミ||Truyền thông đại chúng|マスコミが大きく報道した。|Truyền thông đưa tin rầm rộ.|O tv newspaper
+メディア||Phương tiện truyền thông|メディアの影響は大きい。|Ảnh hưởng của truyền thông rất lớn.|O tv phone
+取材（する）|しゅざい（する）|Lấy tin, phỏng vấn|記者が選手を取材した。|Phóng viên phỏng vấn tuyển thủ.|D.smile.happy.hold.down microphone
+報道（する）|ほうどう（する）|Đưa tin|事故がテレビで報道された。|Tai nạn được đưa tin trên TV.|O tv car
+中継（する）|ちゅうけい（する）|Truyền hình trực tiếp|試合を生中継で見た。|Tôi xem trận đấu truyền hình trực tiếp.|O tv soccer
+訂正（する）|ていせい（する）|Đính chính|記事の誤りを訂正した。|Đã đính chính lỗi trong bài báo.|O newspaper pen
+ただちに||Ngay lập tức|ただちに避難してください。|Hãy sơ tán ngay lập tức.|A.surprised.run excl
+コマーシャル||Quảng cáo (TV)|テレビのコマーシャルを見た。|Tôi xem quảng cáo trên TV.|O tv speaker

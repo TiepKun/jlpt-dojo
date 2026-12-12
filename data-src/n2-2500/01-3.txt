@@ -1,0 +1,26 @@
+初対面|しょたいめん|Lần gặp đầu tiên|初対面の人と話すのは緊張する。|Nói chuyện với người mới gặp lần đầu thì hồi hộp.|D.shy.smile.down.wave sweat
+自己紹介|じこしょうかい|Tự giới thiệu|新しいクラスで自己紹介をした。|Tôi tự giới thiệu ở lớp mới.|A.happy.wave speech star
+おじぎ（する）||Cúi chào|日本ではあいさつのときにおじぎをする。|Ở Nhật khi chào hỏi người ta cúi chào.|D.calm.calm.down.down sparkle
+近所付き合い|きんじょづきあい|Quan hệ láng giềng|近所付き合いを大切にしている。|Tôi coi trọng quan hệ với hàng xóm.|D.happy.happy.wave.wave house
+大家|おおや|Chủ nhà (cho thuê)|家賃は毎月大家さんに払っている。|Mỗi tháng tôi trả tiền nhà cho chủ nhà.|D.smile.smile.give.hold house key
+飼い主|かいぬし|Chủ (vật nuôi)|犬が飼い主の後ろを歩いている。|Con chó đi sau lưng chủ.|A.happy.down dog heart
+交わす|かわす|Trao đổi, qua lại|朝、隣の人とあいさつを交わした。|Buổi sáng tôi chào hỏi qua lại với hàng xóm.|D.happy.happy.wave.wave speech
+呼び止める|よびとめる|Gọi giật lại|駅で知らない人に呼び止められた。|Tôi bị một người lạ gọi lại ở ga.|D.surprised.wave.down.wave excl train
+振り返る|ふりかえる|Ngoảnh lại, nhìn lại|名前を呼ばれて振り返った。|Bị gọi tên, tôi quay lại.|A.surprised.down left q
+再会（する）|さいかい（する）|Gặp lại|十年ぶりに恩師と再会した。|Mười năm sau tôi mới gặp lại thầy cũ.|D.cry.happy.up.up sparkle heart
+覚え|おぼえ|Trí nhớ, ký ức|そんなことを言った覚えはない。|Tôi không nhớ đã nói điều như thế.|A.worried.think thought q
+心当たり|こころあたり|Manh mối, biết qua|彼の行き先に心当たりはありませんか。|Bạn có manh mối gì về nơi anh ấy đi không?|A.think.think magnifier map
+結びつく|むすびつく|Liên kết, gắn liền|努力は必ず結果に結びつく。|Nỗ lực chắc chắn gắn liền với kết quả.|O jigsaw right trophy
+とっさ[に]||Ngay lập tức, phản xạ|ボールが飛んできて、とっさによけた。|Quả bóng bay tới, tôi né theo phản xạ.|A.surprised.up ball motion
+てっきり||Cứ tưởng là|てっきり休みだと思っていた。|Tôi cứ tưởng là ngày nghỉ.|A.surprised.head calendar q
+思い込む|おもいこむ|Tin chắc, đinh ninh|彼は自分が正しいと思い込んでいる。|Anh ta đinh ninh mình đúng.|A.hips.neutral thought check
+コミュニケーション||Giao tiếp|職場ではコミュニケーションが大切だ。|Ở nơi làm việc giao tiếp rất quan trọng.|D.happy.smile.mouth.down speech speech
+ネットワーク||Mạng lưới|趣味を通じて人のネットワークが広がった。|Nhờ sở thích mà mạng lưới quen biết mở rộng.|G.happy.smile.happy globe
+直接|ちょくせつ|Trực tiếp|会って直接話したほうがいい。|Gặp mặt nói chuyện trực tiếp thì hơn.|D.calm.calm.mouth.down speech
+接する|せっする|Tiếp xúc, đối xử|お客様には笑顔で接してください。|Hãy tiếp khách bằng nụ cười.|D.happy.smile.give.down heart
+招く|まねく|Mời; dẫn đến|友人を新居に招いた。|Tôi mời bạn đến nhà mới.|D.happy.happy.wave.down house
+気配り（する）|きくばり（する）|Chu đáo, quan tâm|彼女は周りへの気配りができる人だ。|Cô ấy là người chu đáo với mọi người xung quanh.|D.smile.happy.give.down cup sparkle
+込める|こめる|Gửi gắm (tình cảm)|心を込めて手紙を書いた。|Tôi viết thư bằng cả tấm lòng.|A.calm.hold mail heart
+同期|どうき|Đồng nghiệp cùng khóa|同期の仲間と飲みに行った。|Tôi đi nhậu với đồng nghiệp cùng đợt vào công ty.|G.happy.laugh.happy building
+ぐち||Lời than vãn|彼は会うたびに仕事のぐちを言う。|Cứ gặp là anh ta than thở về công việc.|D.angry.worried.mouth.down speech anger
+大いに|おおいに|Rất nhiều, hết sức|今夜は大いに楽しみましょう。|Tối nay hãy vui hết mình nhé.|G.laugh.laugh.happy sparkle

@@ -1,0 +1,12 @@
+舞台|ぶたい|Sân khấu|舞台に立つ。|Đứng trên sân khấu.|O stage
+感動|かんどう|Cảm động|映画に感動した。|Tôi cảm động vì bộ phim.|A.cry.down film heart
+芝居|しばい|Vở kịch|芝居を見に行った。|Tôi đi xem kịch.|O stage ticket
+女優|じょゆう|Nữ diễn viên|有名な女優に会った。|Tôi gặp nữ diễn viên nổi tiếng.|A.happy.wave star film
+演出|えんしゅつ|Dàn dựng|舞台の演出がすばらしい。|Phần dàn dựng sân khấu tuyệt vời.|O stage sparkle
+拍子|ひょうし|Nhịp|手で拍子をとる。|Vỗ tay giữ nhịp.|O hand note
+暇|ひま|Rảnh rỗi|今日は暇だ。|Hôm nay rảnh.|A.calm.down sofa
+登場人物|とうじょうじんぶつ|Nhân vật|登場人物が多い小説。|Tiểu thuyết có nhiều nhân vật.|O book dots
+発展する|はってんする|Phát triển|町が発展した。|Thị trấn đã phát triển.|O city chartup
+速度|そくど|Tốc độ|速度を落とす。|Giảm tốc độ.|O car stopwatch
+判定する|はんていする|Phán định|審判が判定した。|Trọng tài đã phán quyết.|A.neutral.up flag
+査定する|さていする|Thẩm định|車の価格を査定する。|Thẩm định giá xe.|O car magnifier coin

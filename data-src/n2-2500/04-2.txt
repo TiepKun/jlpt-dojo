@@ -1,0 +1,23 @@
+自治体|じちたい|Chính quyền địa phương|各自治体がごみの出し方を決めている。|Mỗi chính quyền địa phương quy định cách đổ rác.|O building flag
+知事|ちじ|Tỉnh trưởng|新しい知事が選ばれた。|Tỉnh trưởng mới đã được bầu.|A.smile.wave flag ballot
+応える|こたえる|Đáp ứng|住民の声に応える政策が必要だ。|Cần chính sách đáp ứng tiếng nói người dân.|D.smile.happy.give.up check speech
+住民|じゅうみん|Cư dân|住民が集まって話し合った。|Cư dân tụ họp bàn bạc.|G.smile.think.smile house
+身分証明書|みぶんしょうめいしょ|Giấy tờ tùy thân|窓口で身分証明書を見せた。|Tôi đưa giấy tờ tùy thân ở quầy.|A.smile.give doc check
+生年月日|せいねんがっぴ|Ngày tháng năm sinh|書類に生年月日を書いた。|Tôi ghi ngày tháng năm sinh vào hồ sơ.|O doc cake calendar
+署名（する）|しょめい（する）|Ký tên|契約書に署名した。|Tôi ký vào hợp đồng.|A.smile.hold doc pen
+修正（する）|しゅうせい（する）|Chỉnh sửa|書類の間違いを修正した。|Tôi sửa lỗi sai trên hồ sơ.|O doc pen check
+年金|ねんきん|Lương hưu|祖父は年金で生活している。|Ông tôi sống bằng lương hưu.|A.calm.hold bill house
+施設|しせつ|Cơ sở, công trình|市の施設を無料で使える。|Có thể dùng miễn phí cơ sở của thành phố.|O building check
+ロッカー||Tủ khóa|荷物を駅のロッカーに預けた。|Tôi gửi hành lý ở tủ khóa nhà ga.|O lock suitcase
+建築（する）|けんちく（する）|Xây dựng, kiến trúc|駅前に新しいビルを建築中だ。|Trước ga đang xây tòa nhà mới.|O building hammer
+リニューアル（する）||Làm mới, cải tạo|図書館がリニューアルされた。|Thư viện đã được làm mới.|O book building sparkle
+近づける|ちかづける|Đưa lại gần|顔を近づけて地図を見た。|Tôi ghé sát mặt để xem bản đồ.|A.think.hold map eye
+福祉|ふくし|Phúc lợi|市は福祉に力を入れている。|Thành phố chú trọng phúc lợi.|O heart hand house
+年度|ねんど|Năm tài khóa|日本の年度は四月から始まる。|Năm tài khóa ở Nhật bắt đầu từ tháng 4.|O calendar flower
+交替（する）|こうたい（する）|Thay phiên|窓口の担当者が交替した。|Người phụ trách quầy đã thay ca.|D.smile.smile.wave.wave left right
+収集（する）|しゅうしゅう（する）|Thu gom, sưu tầm|ごみの収集は朝八時までだ。|Thu gom rác đến 8 giờ sáng.|O trash car clock
+配布（する）|はいふ（する）|Phân phát|駅前でチラシを配布した。|Tôi phát tờ rơi trước ga.|A.happy.give newspaper
+処理（する）|しょり（する）|Xử lý|この書類は今日中に処理してください。|Hãy xử lý hồ sơ này trong hôm nay.|A.neutral.hold doc gear
+需要|じゅよう|Nhu cầu|夏はエアコンの需要が増える。|Mùa hè nhu cầu điều hòa tăng.|O sun up chartup
+提供（する）|ていきょう（する）|Cung cấp|市が無料で情報を提供している。|Thành phố cung cấp thông tin miễn phí.|D.smile.happy.give.hold doc
+用途|ようと|Công dụng|この部屋はいろいろな用途に使える。|Phòng này dùng được cho nhiều mục đích.|O tool gear q

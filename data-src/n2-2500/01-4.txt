@@ -1,0 +1,27 @@
+カップル||Cặp đôi|公園にはカップルがたくさんいた。|Trong công viên có rất nhiều cặp đôi.|D.happy.shy.give.give heart tree
+愛|あい|Tình yêu|親の愛は何よりも深い。|Tình yêu của cha mẹ sâu nặng hơn tất cả.|D.happy.happy.give.give heart sparkle
+同士|どうし|Giữa ~ với nhau|好きな者同士で旅行に行った。|Những người thích nhau cùng đi du lịch.|G.happy.happy.laugh suitcase
+[お]互い[に]|[お]たがい[に]|Lẫn nhau|二人はお互いに助け合って生きてきた。|Hai người đã sống bằng cách giúp đỡ lẫn nhau.|D.smile.smile.give.give handshake
+つり合う|つりあう|Cân xứng, xứng đôi|二人は年齢もつり合っている。|Hai người xứng đôi cả về tuổi tác.|D.happy.happy scale heart
+むしろ||Đúng hơn là, thà|休むより、むしろ働いていたほうが楽だ。|Thà làm việc còn thấy dễ chịu hơn là nghỉ.|A.think.think bed pc
+いわば||Có thể nói là|彼は私にとって、いわば兄のような存在だ。|Anh ấy có thể nói như một người anh đối với tôi.|D.happy.smile.down.hips equal heart
+視線|しせん|Ánh mắt, tầm nhìn|周りの視線が気になった。|Tôi để ý ánh mắt của những người xung quanh.|A.worried.down eye eye
+見つめる|みつめる|Nhìn chằm chằm|彼女はじっと私を見つめた。|Cô ấy nhìn chăm chăm vào tôi.|D.shy.surprised eye heart
+そらす||Lảng (ánh mắt), đánh trống lảng|目が合うと、彼はすぐ目をそらした。|Vừa chạm mắt, anh ấy liền nhìn đi chỗ khác.|D.shy.smile eye right
+ちらっと||Liếc nhìn thoáng qua|時計をちらっと見た。|Tôi liếc nhìn đồng hồ.|A.neutral.down clock eye
+もしかすると||Biết đâu, có lẽ|もしかすると彼は来ないかもしれない。|Biết đâu anh ấy không đến.|A.worried.think q clock
+探る|さぐる|Thăm dò, lục tìm|相手の気持ちを探ってみた。|Tôi thử dò xem cảm xúc của đối phương.|A.think.think magnifier heart
+示す|しめす|Thể hiện, chỉ ra|データで根拠を示した。|Tôi đưa ra căn cứ bằng số liệu.|A.smile.point chartup
+口実|こうじつ|Cái cớ|仕事を口実に誘いを断った。|Tôi lấy công việc làm cớ từ chối lời rủ.|A.worried.mouth speech sweat
+うつむく||Cúi gằm mặt|彼女は恥ずかしそうにうつむいた。|Cô ấy cúi mặt như ngượng ngùng.|A.shy.down down sweat
+こそこそ（する）||Lén lút, thì thào|二人で何をこそこそ話しているの？|Hai người đang thì thầm gì vậy?|D.shy.shy.mouth.mouth dots
+ささやく||Thì thầm|彼は耳元で「好きだ」とささやいた。|Anh ấy thì thầm bên tai "anh thích em".|D.smile.shy.mouth.down heart speech
+禁物|きんもつ|Điều cấm kỵ|ダイエット中に甘い物は禁物だ。|Đang ăn kiêng thì đồ ngọt là cấm kỵ.|O cake cross
+許す|ゆるす|Tha thứ, cho phép|一度だけなら許してあげる。|Chỉ một lần thôi thì tôi tha cho.|D.calm.sad.give.head heart
+合コン|ごうコン|Tiệc làm quen nam nữ|週末、友達に合コンに誘われた。|Cuối tuần bạn rủ tôi đi tiệc làm quen.|G.happy.shy.happy cup heart
+アプローチ（する）||Tiếp cận|気になる人に積極的にアプローチした。|Tôi chủ động tiếp cận người mình để ý.|D.happy.surprised.give.down gift right
+運命|うんめい|Định mệnh, số phận|二人の出会いは運命だった。|Cuộc gặp của hai người là định mệnh.|D.shy.happy star heart
+決意（する）|けつい（する）|Quyết tâm|海外で働くことを決意した。|Tôi quyết tâm làm việc ở nước ngoài.|A.angry.hips globe flag
+プロポーズ（する）||Cầu hôn|夜景の見えるレストランでプロポーズした。|Tôi cầu hôn ở nhà hàng ngắm cảnh đêm.|D.happy.surprised.give.cheek ring heart
+誓う|ちかう|Thề, thề nguyện|二人は永遠の愛を誓った。|Hai người thề nguyện yêu nhau mãi mãi.|D.calm.calm.up.up ring sparkle
+花嫁|はなよめ|Cô dâu|花嫁がとても美しかった。|Cô dâu thật xinh đẹp.|A.happy.hold flower ring

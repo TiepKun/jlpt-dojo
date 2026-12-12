@@ -1,0 +1,26 @@
+現在|げんざい|Hiện tại|現在の時刻は午後三時です。|Hiện tại là 3 giờ chiều.|O clock check
+過去|かこ|Quá khứ|過去のことは忘れよう。|Hãy quên những chuyện quá khứ.|A.calm.think left calendar
+年月|ねんげつ|Năm tháng|長い年月をかけて完成した。|Mất bao năm tháng mới hoàn thành.|O calendar tree
+月日|つきひ|Ngày tháng|月日がたつのは早い。|Ngày tháng trôi qua thật nhanh.|O moon sun calendar
+日時|にちじ|Ngày giờ|会議の日時を教えてください。|Hãy cho tôi biết ngày giờ họp.|O calendar clock
+今日|こんにち|Ngày nay|今日ではスマホが欠かせない。|Ngày nay không thể thiếu điện thoại thông minh.|A.happy.hold phone
+年代|ねんだい|Thập niên, thế hệ|八十年代の音楽が好きだ。|Tôi thích âm nhạc thập niên 80.|O note calendar
+年間|ねんかん|Trong một năm|年間百万人が訪れる。|Mỗi năm có một triệu người ghé thăm.|O calendar chartup
+年中|ねんじゅう|Quanh năm|この店は年中無休だ。|Cửa hàng này mở quanh năm.|O calendar check
+本年|ほんねん|Năm nay (trang trọng)|本年もよろしくお願いいたします。|Năm nay cũng mong được giúp đỡ.|A.calm.down calendar sparkle
+日中|にっちゅう|Ban ngày|日中は暑いが、夜は涼しい。|Ban ngày nóng nhưng đêm mát.|O sun thermo
+夜間|やかん|Ban đêm|夜間の外出は控えてください。|Hãy hạn chế ra ngoài ban đêm.|O moon city
+ただ今|ただいま|Bây giờ; tôi về rồi|ただ今、会議中です。|Bây giờ đang họp.|A.smile.wave clock door
+先ほど|さきほど|Lúc nãy|先ほどお電話した田中です。|Tôi là Tanaka vừa gọi lúc nãy.|A.smile.hold phone left
+近々|ちかぢか|Sắp tới|近々引っ越す予定だ。|Sắp tới tôi định chuyển nhà.|O calendar right box
+後日|ごじつ|Ngày khác, hôm sau|結果は後日お知らせします。|Kết quả sẽ báo vào hôm khác.|O calendar mail
+やがて||Chẳng bao lâu|やがて雨もやむだろう。|Chẳng bao lâu nữa mưa sẽ tạnh.|O rain right sun
+いずれ||Rồi sẽ, một ngày nào đó|いずれまた会いましょう。|Rồi ta sẽ gặp lại nhau.|D.smile.smile.wave.wave calendar
+今後|こんご|Từ nay về sau|今後ともよろしくお願いします。|Từ nay về sau mong được giúp đỡ.|A.smile.down right star
+すでに||Đã… rồi|着いたときには、すでに始まっていた。|Khi tôi đến thì đã bắt đầu rồi.|A.surprised.head clock check
+あらかじめ||Trước, sẵn|あらかじめ予約しておいた。|Tôi đã đặt trước.|A.smile.hold phone calendar
+従来|じゅうらい|Từ trước tới nay|従来の方法を見直す。|Xem xét lại cách làm từ trước tới nay.|O doc left gear
+あくる||(Ngày) hôm sau|あくる日、彼から電話が来た。|Ngày hôm sau anh ấy gọi điện.|O sun calendar phone
+一時|いちじ|Tạm thời, nhất thời|雨は一時やんだ。|Mưa tạm tạnh.|O rain stopwatch
+一生|いっしょう|Cả đời|この日のことは一生忘れない。|Ngày này tôi sẽ không quên cả đời.|A.happy.cheek heart star
+永遠に|えいえんに|Mãi mãi|この思い出は永遠に残る。|Kỷ niệm này sẽ còn mãi.|O heart sparkle star

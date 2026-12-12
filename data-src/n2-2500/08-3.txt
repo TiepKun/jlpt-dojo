@@ -1,0 +1,22 @@
+大地|だいち|Mặt đất|雨が大地をうるおした。|Mưa làm mặt đất ẩm mát.|O mountain rain
+広大な|こうだいな|Bao la|北海道には広大な土地がある。|Hokkaido có đất đai bao la.|O mountain tree
+砂漠|さばく|Sa mạc|砂漠には雨がほとんど降らない。|Ở sa mạc hầu như không mưa.|O sun slope
+谷|たに|Thung lũng|谷に川が流れている。|Có dòng sông chảy qua thung lũng.|O mountain river
+滝|たき|Thác nước|大きな滝を見に行った。|Tôi đi xem thác nước lớn.|O mountain water
+岸|きし|Bờ|ボートを岸につけた。|Tôi cập thuyền vào bờ.|O ship wave
+海辺|うみべ|Bờ biển|海辺を散歩した。|Tôi đi dạo ven biển.|O wave sun
+透明な|とうめいな|Trong suốt|海の水が透明できれいだ。|Nước biển trong vắt.|O water sparkle
+底|そこ|Đáy|川の底に魚が見える。|Thấy cá dưới đáy sông.|O river fish
+生き物|いきもの|Sinh vật|森にはいろいろな生き物がいる。|Trong rừng có nhiều loài sinh vật.|O cat fish dog
+生物|せいぶつ|Sinh vật|海の生物を研究している。|Tôi nghiên cứu sinh vật biển.|O fish magnifier
+植物|しょくぶつ|Thực vật|植物に水をやる。|Tưới nước cho cây.|O sprout water
+芽|め|Mầm|春になって芽が出た。|Sang xuân mầm đã nhú.|O sprout sun
+人間|にんげん|Con người|人間は自然の一部だ。|Con người là một phần của tự nhiên.|D.smile.smile.down.down tree
+天然|てんねん|Thiên nhiên|天然の温泉に入った。|Tôi tắm suối nước nóng thiên nhiên.|O water mountain
+日光|にっこう|Ánh nắng|植物は日光が必要だ。|Cây cần ánh nắng.|O sun sprout
+昇る|のぼる|Mọc lên|太陽が東から昇る。|Mặt trời mọc ở phía đông.|O sun up mountain
+日陰|ひかげ|Bóng râm|暑いので日陰で休んだ。|Nóng quá nên nghỉ trong bóng râm.|A.calm.down tree sun
+夕焼け|ゆうやけ|Hoàng hôn đỏ|夕焼けがとてもきれいだ。|Ráng chiều rất đẹp.|O sun mountain
+飛び回る|とびまわる|Bay lượn khắp|ちょうが花の周りを飛び回っている。|Bướm bay lượn quanh hoa.|O flower motion
+鳴く|なく|Kêu, hót|鳥が鳴いている。|Chim đang hót.|O tree note
+し[い]んと（する）||Lặng như tờ|教室はしんと静まり返った。|Lớp học lặng như tờ.|O school dots

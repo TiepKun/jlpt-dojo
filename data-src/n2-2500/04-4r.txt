@@ -1,0 +1,27 @@
+目的地|もくてきち|Điểm đến|目的地に着いた。|Đã tới điểm đến.|O map flag
+方向|ほうこう|Phương hướng|駅の方向に歩いた。|Tôi đi về hướng ga.|O right train
+通勤|つうきん|Đi làm|電車で通勤している。|Tôi đi làm bằng tàu điện.|A.smile.hold bag train
+横断歩道|おうだんほどう|Vạch sang đường|横断歩道を渡る。|Đi qua vạch sang đường.|A.happy.run car
+ずっと||Suốt, mãi|ずっと待っていた。|Tôi đã đợi suốt.|A.sleepy.down clock
+方法|ほうほう|Phương pháp|いい方法を考えた。|Tôi nghĩ ra cách hay.|A.happy.think bulb
+共同|きょうどう|Chung, cùng nhau|共同で研究する。|Cùng nhau nghiên cứu.|D.happy.happy.hold.hold book
+個人|こじん|Cá nhân|個人の意見を尊重する。|Tôn trọng ý kiến cá nhân.|A.smile.point speech
+公共交通|こうきょうこうつう|Giao thông công cộng|公共交通を使って通学する。|Đi học bằng phương tiện công cộng.|O bus train
+放送|ほうそう|Phát sóng|ニュースが放送された。|Tin tức được phát sóng.|O tv speaker
+運転|うんてん|Lái xe; vận hành|父は運転が上手だ。|Bố lái xe giỏi.|A.happy.hold car
+混乱する|こんらんする|Hỗn loạn|事故で道路が混乱した。|Tai nạn làm đường phố hỗn loạn.|O car q warning
+復旧|ふっきゅう|Khôi phục|電気が復旧した。|Điện đã được khôi phục.|O bulb check
+改札|かいさつ|Cửa soát vé|改札で待ち合わせよう。|Hẹn gặp ở cửa soát vé nhé.|O ticket train
+資格|しかく|Chứng chỉ, tư cách|看護師の資格を取った。|Tôi lấy chứng chỉ y tá.|A.happy.hold doc medal
+試験|しけん|Kỳ thi|明日は試験がある。|Mai có kỳ thi.|O doc pen clock
+緩やかな|ゆるやかな|Thoai thoải, chậm|緩やかな坂道。|Con dốc thoai thoải.|O slope
+急な|きゅうな|Gấp; dốc đứng|急な用事ができた。|Có việc gấp.|A.surprised.run excl
+一定|いってい|Nhất định, cố định|一定の速さで走る。|Chạy với tốc độ đều.|O stopwatch equal
+渋滞|じゅうたい|Tắc đường|朝は道が渋滞する。|Buổi sáng đường tắc.|O car car car
+進む|すすむ|Tiến lên|前に進もう。|Hãy tiến về phía trước.|A.happy.run right
+回る|まわる|Quay, đi vòng|風車が回っている。|Cối xay gió đang quay.|O wind circle
+破裂|はれつ|Vỡ, nổ|水道管が破裂した。|Ống nước bị vỡ.|O water excl
+故障|こしょう|Hỏng hóc|エレベーターが故障した。|Thang máy bị hỏng.|O gear cross
+軽率な|けいそつな|Khinh suất|軽率な行動はやめよう。|Đừng hành động khinh suất.|A.laugh.run warning
+集中する|しゅうちゅうする|Tập trung|勉強に集中する。|Tập trung học.|A.angry.hold book
+緊張|きんちょう|Căng thẳng|面接で緊張した。|Tôi hồi hộp khi phỏng vấn.|A.worried.down sweat

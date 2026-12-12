@@ -1,0 +1,29 @@
+ささいな||Nhỏ nhặt, vụn vặt|ささいなことでけんかになった。|Cãi nhau vì chuyện vụn vặt.|D.angry.angry.point.point dots
+避ける|さける|Né tránh|最近、彼に避けられている気がする。|Dạo này tôi có cảm giác bị anh ấy né tránh.|D.sad.neutral.down.down right
+誤解（する）|ごかい（する）|Hiểu lầm|説明が足りなくて誤解された。|Giải thích chưa đủ nên tôi bị hiểu lầm.|D.worried.angry.give.hips q excl
+勘違い（する）|かんちがい（する）|Nhầm lẫn|約束の日を勘違いしていた。|Tôi đã nhầm ngày hẹn.|A.surprised.head calendar sweat
+言い訳（する）|いいわけ（する）|Bào chữa, viện cớ|遅刻の言い訳はもう聞きたくない。|Tôi không muốn nghe lời bào chữa cho việc đến muộn nữa.|D.worried.angry.mouth.hips sweat clock
+きっぱり[と]||Dứt khoát|誘いをきっぱりと断った。|Tôi đã dứt khoát từ chối lời mời.|A.neutral.hips cross
+ばかにする||Coi thường, chế giễu|人の失敗をばかにしてはいけない。|Không được chế giễu thất bại của người khác.|D.laugh.cry.point.down anger
+いやみ（な）||Mỉa mai|課長はいつもいやみを言う。|Trưởng nhóm lúc nào cũng nói mỉa.|D.neutral.sad.mouth.down speech anger
+責める|せめる|Trách móc, đổ lỗi|失敗した部下を責めるのはやめよう。|Đừng trách cấp dưới đã thất bại.|D.angry.cry.point.head excl
+けなす||Chê bai|彼は人の作品をけなしてばかりいる。|Anh ta suốt ngày chê bai tác phẩm người khác.|D.angry.sad.point.hold doc cross
+だまる||Im lặng|叱られて彼は黙ってしまった。|Bị mắng, cậu ấy im lặng luôn.|A.neutral.down dots
+にらむ||Lườm, trừng mắt|うるさくして、隣の人ににらまれた。|Làm ồn nên tôi bị người bên cạnh lườm.|D.angry.worried eye anger
+裏切る|うらぎる|Phản bội|信じていた友人に裏切られた。|Tôi bị người bạn mình tin tưởng phản bội.|D.cry.laugh.down.hips brokenheart
+だます||Lừa gạt|うまい話にだまされないように。|Hãy cẩn thận đừng để bị lừa bởi lời ngon ngọt.|D.laugh.happy.give.down bill warning
+せい||Tại, do (lý do xấu)|雨のせいで試合が中止になった。|Do mưa mà trận đấu bị hủy.|A.sad.down rain cross
+行為|こうい|Hành vi|それは法律違反の行為だ。|Đó là hành vi vi phạm pháp luật.|A.angry.point scale cross
+口論（する）|こうろん（する）|Cãi vã|店の前で客と店員が口論していた。|Khách và nhân viên cãi nhau trước cửa hàng.|D.shout.shout.point.point anger
+怒鳴る|どなる|Quát tháo|父は大声で怒鳴った。|Bố quát rất to.|A.shout.hips anger speaker
+殴る|なぐる|Đấm, đánh|けんかで人を殴ってはいけない。|Không được đánh người khi cãi nhau.|D.angry.surprised.point.down excl motion
+貸し借り（する）|かしかり（する）|Vay mượn qua lại|友達とのお金の貸し借りはしない。|Tôi không vay mượn tiền với bạn bè.|D.neutral.neutral.give.give coin cross
+ばらす||Tiết lộ; tháo rời|秘密をばらさないでね。|Đừng tiết lộ bí mật nhé.|D.laugh.surprised.mouth.down lock speech
+気まずい|きまずい|Khó xử, ngượng|けんかの後で、気まずい空気になった。|Sau trận cãi, không khí trở nên ngượng ngùng.|D.worried.worried.down.down sweat dots
+今さら|いまさら|Giờ này mới…|今さら謝っても遅い。|Giờ này mới xin lỗi thì đã muộn.|D.angry.sad.hips.head clock cross
+台無し|だいなし|Hỏng hết, công cốc|雨で旅行が台無しになった。|Chuyến đi hỏng hết vì mưa.|A.cry.down rain suitcase
+うらむ||Oán hận|彼はまだ昔のことをうらんでいる。|Anh ta vẫn còn oán chuyện cũ.|A.angry.hips anger brokenheart
+追い出す|おいだす|Đuổi ra|家賃を払わずに部屋を追い出された。|Không trả tiền nhà nên bị đuổi khỏi phòng.|D.angry.cry.point.run door
+仲間外れ|なかまはずれ|Bị cô lập, ra rìa|一人だけ仲間外れにされた。|Chỉ mình tôi bị cho ra rìa.|G.laugh.laugh.cry dots
+あいつ||Thằng đó, nó|あいつはいつも約束を破る。|Thằng đó lúc nào cũng thất hứa.|D.angry.laugh.point.down anger
+他人|たにん|Người dưng, người khác|他人の物を勝手に使わないでください。|Đừng tự tiện dùng đồ của người khác.|D.neutral.neutral.down.down neq

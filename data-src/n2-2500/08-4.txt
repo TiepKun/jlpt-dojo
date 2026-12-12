@@ -1,0 +1,28 @@
+休息（する）|きゅうそく（する）|Nghỉ ngơi|疲れたら休息をとろう。|Mệt thì hãy nghỉ ngơi.|A.calm.down cup zzz
+ゆっくり（する）||Thong thả|週末は家でゆっくりした。|Cuối tuần tôi thư thả ở nhà.|A.calm.down sofa
+ごろごろ（する）||Nằm ườn; ầm ầm|休みの日は一日中ごろごろしている。|Ngày nghỉ tôi nằm ườn cả ngày.|O bed zzz
+だらだら[と]（する）||Uể oải, lê thê|だらだら過ごしてしまった。|Tôi đã sống uể oải cả ngày.|A.sleepy.down sofa dots
+のびのび（する）||Thoải mái, tự do|子どもが公園でのびのび遊ぶ。|Trẻ con chơi thoải mái ở công viên.|A.laugh.up tree sun
+くつろぐ||Thư giãn|ソファでくつろいだ。|Tôi thư giãn trên sofa.|A.calm.down sofa cup
+こもる||Ru rú; đọng lại|雨の日は部屋にこもる。|Ngày mưa tôi ru rú trong phòng.|A.sleepy.down house rain
+ぐうぐう||Khò khò; sôi bụng|父はぐうぐう寝ている。|Bố đang ngủ khò khò.|O bed zzz
+どっと||Ồ lên; ập đến|旅行から帰って疲れがどっと出た。|Đi du lịch về mệt mỏi ập đến.|A.sleepy.down suitcase sweat
+切り替える|きりかえる|Chuyển đổi|気持ちを切り替えて頑張ろう。|Hãy đổi tâm trạng mà cố gắng.|A.happy.hips right star
+あれこれ||Đủ thứ|あれこれ考えて眠れなかった。|Nghĩ đủ thứ nên không ngủ được.|A.worried.think thought q
+芝生|しばふ|Bãi cỏ|芝生に寝転んだ。|Tôi nằm lăn trên bãi cỏ.|A.happy.down leaf sun
+転がる|ころがる|Lăn|ボールが坂を転がっていった。|Quả bóng lăn xuống dốc.|O ball slope
+うなる||Gầm gừ; rên|犬がうなっている。|Con chó đang gầm gừ.|O dog anger
+ボート||Thuyền|湖でボートに乗った。|Tôi đi thuyền trên hồ.|O ship wave
+こぐ||Chèo; đạp|ボートをこいで島へ行った。|Tôi chèo thuyền ra đảo.|A.happy.hold ship
+展覧会|てんらんかい|Triển lãm|絵の展覧会に行った。|Tôi đi xem triển lãm tranh.|O film film ticket
+ばったり||Tình cờ (gặp); (ngã) sầm|駅で先生にばったり会った。|Tôi tình cờ gặp thầy ở ga.|D.surprised.surprised.up.up excl
+はらはら（する）||Hồi hộp, thấp thỏm|試合をはらはらしながら見た。|Tôi xem trận đấu mà hồi hộp.|A.worried.cheek tv sweat
+[お]墓|[お]はか|Mộ|お盆にお墓参りをした。|Dịp Obon tôi đi viếng mộ.|A.calm.down grave flower
+突っ込む|つっこむ|Lao vào; nhét vào|車が店に突っ込んだ。|Ô tô lao vào cửa hàng.|O car building excl
+見渡す|みわたす|Nhìn bao quát|山の上から町を見渡した。|Từ trên núi tôi nhìn bao quát thị trấn.|A.happy.hips city mountain
+眺める|ながめる|Ngắm nhìn|窓から海を眺めた。|Tôi ngắm biển từ cửa sổ.|A.calm.down window wave
+眺め|ながめ|Cảnh nhìn|この部屋は眺めがいい。|Phòng này view đẹp.|O window mountain
+かすかな||Mờ nhạt|かすかに音が聞こえた。|Nghe thấy âm thanh mờ nhạt.|A.think.cheek speaker dots
+おぶう||Cõng|母が赤ちゃんをおぶっている。|Mẹ đang cõng em bé.|A.smile.carry baby
+最適な|さいてきな|Tối ưu|ここはキャンプに最適な場所だ。|Đây là nơi lý tưởng để cắm trại.|O tent check
+余裕|よゆう|Dư dả, thong thả|時間に余裕を持って出かけよう。|Hãy đi sớm để dư thời gian.|A.calm.hips clock check

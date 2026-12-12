@@ -1,0 +1,21 @@
+手がふさがる|てがふさがる|Bận tay|今、手がふさがっているので後でね。|Giờ đang bận tay, để sau nhé.|A.worried.carry box box
+手が空く|てがあく|Rảnh tay|手が空いたら手伝って。|Rảnh tay thì giúp tôi nhé.|A.happy.wave hand
+手がかかる|てがかかる|Tốn công|この料理は手がかかる。|Món này tốn công.|A.worried.hold pot clock
+手が離せない|てがはなせない|Đang dở tay|料理中で手が離せない。|Đang nấu dở tay không rời được.|A.worried.hold pot fire
+手に入れる|てにいれる|Có được|やっとチケットを手に入れた。|Cuối cùng tôi có được vé.|A.happy.up ticket
+手にする|てにする|Cầm lấy, giành được|優勝トロフィーを手にした。|Đã giành được cúp vô địch.|A.happy.up trophy
+手につかない|てにつかない|Không tập trung được|心配で仕事が手につかない。|Lo lắng nên không tập trung làm việc được.|A.worried.think pc
+手をつける|てをつける|Bắt tay vào|宿題にまだ手をつけていない。|Chưa động tay vào bài tập.|A.sleepy.down book
+手を貸す|てをかす|Giúp một tay|荷物を運ぶのに手を貸して。|Giúp tôi một tay khiêng đồ.|D.angry.happy.carry.carry box
+手を休める|てをやすめる|Nghỉ tay|少し手を休めてお茶を飲もう。|Nghỉ tay uống trà chút nào.|A.calm.hold cup
+手を抜く|てをぬく|Làm qua loa|掃除の手を抜いた。|Tôi dọn dẹp qua loa.|A.laugh.down trash dots
+腕がいい|うでがいい|Tay nghề giỏi|あの店のシェフは腕がいい。|Đầu bếp quán đó tay nghề giỏi.|A.happy.hold pot star
+腕を磨く|うでをみがく|Rèn tay nghề|料理の腕を磨いている。|Tôi đang rèn tay nghề nấu ăn.|A.angry.hold knife stairs
+腕が上がる|うでがあがる|Tay nghề lên|毎日練習して腕が上がった。|Tập mỗi ngày nên tay nghề lên.|A.happy.up brush up
+肩を落とす|かたをおとす|Rũ vai thất vọng|試合に負けて肩を落とした。|Thua trận nên rũ vai thất vọng.|A.sad.down soccer
+腹が立つ|はらがたつ|Tức giận|うそをつかれて腹が立った。|Bị nói dối nên tức giận.|A.angry.hips anger
+腹を抱える|はらをかかえる|Ôm bụng cười|漫才を見て腹を抱えて笑った。|Xem hài mà ôm bụng cười.|A.laugh.hold tv sparkle
+足が出る|あしがでる|Vượt ngân sách|旅行で足が出てしまった。|Đi du lịch bị vượt ngân sách.|A.worried.hold wallet down
+足を伸ばす|あしをのばす|Đi xa thêm|京都から奈良まで足を伸ばした。|Từ Kyoto tôi đi thêm đến Nara.|A.happy.run map right
+足を運ぶ|あしをはこぶ|Đích thân tới|何度も店に足を運んだ。|Tôi đích thân tới cửa hàng nhiều lần.|A.smile.run building
+足を引っ張る|あしをひっぱる|Kéo chân, cản trở|チームの足を引っ張ってしまった。|Tôi đã kéo chân cả đội.|G.angry.sad.cry down

@@ -1,0 +1,32 @@
+求人|きゅうじん|Tuyển người|求人広告を見て応募した。|Xem quảng cáo tuyển người rồi tôi ứng tuyển.|O newspaper magnifier
+志望（する）|しぼう（する）|Nguyện vọng|志望の会社に合格した。|Tôi đỗ vào công ty mình mong muốn.|A.happy.up building star
+エントリー（する）||Đăng ký ứng tuyển|五社にエントリーした。|Tôi đăng ký ứng tuyển năm công ty.|A.smile.hold pc doc
+携わる|たずさわる|Tham gia, làm (lĩnh vực)|教育に携わる仕事がしたい。|Tôi muốn làm công việc liên quan đến giáo dục.|A.smile.hold book school
+生かす|いかす|Phát huy|語学力を生かして働きたい。|Tôi muốn làm việc phát huy khả năng ngoại ngữ.|A.happy.hips speech globe
+貴社|きしゃ|Quý công ty|貴社で働きたいと考えております。|Tôi mong được làm việc tại quý công ty.|A.calm.down building
+御中|おんちゅう|Kính gửi (tổ chức)|封筒に「人事部御中」と書いた。|Tôi ghi "Kính gửi phòng nhân sự" lên phong bì.|O mail pen
+動機|どうき|Động cơ|志望動機を聞かれた。|Tôi được hỏi lý do ứng tuyển.|D.neutral.smile.point.mouth q speech
+熱意|ねつい|Nhiệt huyết|面接で熱意を伝えた。|Tôi thể hiện nhiệt huyết trong buổi phỏng vấn.|A.happy.hips fire
+学歴|がくれき|Trình độ học vấn|この会社は学歴を重視しない。|Công ty này không nặng về bằng cấp.|O school doc
+不問|ふもん|Không đòi hỏi|年齢・経験不問。|Không yêu cầu tuổi tác và kinh nghiệm.|O doc check
+制限（する）|せいげん（する）|Giới hạn|応募には年齢制限がある。|Ứng tuyển có giới hạn độ tuổi.|O doc minus
+特技|とくぎ|Sở trường|私の特技はピアノだ。|Sở trường của tôi là piano.|A.happy.hold note star
+協調（する）|きょうちょう（する）|Hợp tác|チームで協調して働く。|Làm việc hợp tác trong nhóm.|G.happy.happy.happy handshake
+肝心な|かんじんな|Quan trọng, cốt yếu|肝心なときに失敗した。|Lúc quan trọng tôi lại thất bại.|A.cry.head excl
+精一杯|せいいっぱい|Hết sức mình|精一杯がんばります。|Tôi sẽ cố gắng hết sức.|A.angry.up fire
+アピール（する）||Giới thiệu bản thân, thể hiện|自分の強みをアピールした。|Tôi thể hiện thế mạnh của mình.|A.happy.hips star speech
+対応（する）|たいおう（する）|Ứng phó, xử lý|お客様の苦情に対応した。|Tôi xử lý khiếu nại của khách.|D.smile.angry.give.point phone
+合同（する）|ごうどう（する）|Chung, liên hợp|合同説明会に参加した。|Tôi tham gia buổi giới thiệu chung.|G.smile.smile.smile building
+望ましい|のぞましい|Mong muốn|経験者が望ましい。|Người có kinh nghiệm là tốt nhất.|O star check
+好ましい|このましい|Đáng ưa, tốt|笑顔は好ましい印象を与える。|Nụ cười tạo ấn tượng tốt.|A.happy.down heart
+公平（な）|こうへい（な）|Công bằng|全員を公平に評価する。|Đánh giá mọi người công bằng.|O scale check
+せめて||Ít nhất|せめて一社は受かりたい。|Ít nhất tôi muốn đỗ một công ty.|A.worried.think num1
+受け取る|うけとる|Nhận|内定の通知を受け取った。|Tôi nhận được thông báo trúng tuyển.|A.happy.hold mail
+内定（する）|ないてい（する）|Trúng tuyển (chưa chính thức)|大手企業から内定をもらった。|Tôi nhận được thư trúng tuyển từ công ty lớn.|A.happy.up mail sparkle
+辞退（する）|じたい（する）|Từ chối, rút lui|内定を辞退した。|Tôi từ chối lời mời làm việc.|A.worried.give mail cross
+契約（する）|けいやく（する）|Hợp đồng|一年の契約で働いている。|Tôi làm việc theo hợp đồng một năm.|D.smile.smile.give.hold doc pen
+入社（する）|にゅうしゃ（する）|Vào công ty|四月に入社した。|Tôi vào công ty tháng tư.|A.happy.wave building flower
+心得る|こころえる|Thấu hiểu, nắm rõ|マナーを心得ている。|Tôi nắm rõ phép lịch sự.|A.calm.hips book check
+社会人|しゃかいじん|Người đi làm|社会人になって一年がたった。|Đã một năm kể từ khi tôi đi làm.|A.smile.down building tie
+自覚（する）|じかく（する）|Tự giác, ý thức|責任を自覚して行動する。|Hành động với ý thức trách nhiệm.|A.calm.hips shield
+いよいよ||Cuối cùng thì, sắp|いよいよ明日から仕事が始まる。|Cuối cùng ngày mai bắt đầu đi làm.|A.happy.up calendar excl

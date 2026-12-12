@@ -1,0 +1,22 @@
+教わる|おそわる|Được dạy|祖母に料理を教わった。|Tôi được bà dạy nấu ăn.|D.smile.happy.point.hold pot
+願書|がんしょ|Đơn đăng ký (dự thi)|大学に願書を出した。|Tôi nộp đơn vào đại học.|A.smile.give doc school
+推薦（する）|すいせん（する）|Tiến cử|先生の推薦で大学に入った。|Tôi vào đại học nhờ thầy tiến cử.|D.smile.happy.give.hold mail star
+狙う|ねらう|Nhắm tới|今年こそ優勝を狙っている。|Năm nay nhất định nhắm chức vô địch.|A.angry.point trophy
+意志|いし|Ý chí|彼は意志が強い。|Anh ấy có ý chí mạnh mẽ.|A.angry.hips flag
+開始（する）|かいし（する）|Bắt đầu|授業は九時に開始する。|Giờ học bắt đầu lúc 9 giờ.|O school clock
+通常|つうじょう|Thông thường|通常は八時に登校する。|Thông thường tôi đến trường lúc 8 giờ.|O school check
+担任（する）|たんにん（する）|Chủ nhiệm|担任の先生はとても優しい。|Cô chủ nhiệm rất hiền.|A.smile.point book school
+受け持つ|うけもつ|Phụ trách|彼は三年生のクラスを受け持っている。|Thầy ấy phụ trách lớp năm ba.|A.smile.hold book school
+委員|いいん|Ủy viên, cán sự|学級委員に選ばれた。|Tôi được chọn làm cán sự lớp.|A.happy.up ballot star
+なじむ||Quen, hòa nhập|新しい学校にもうなじんだ。|Tôi đã quen trường mới.|G.happy.happy.smile school
+充実（する）|じゅうじつ（する）|Đầy đủ, trọn vẹn|毎日が充実している。|Mỗi ngày đều trọn vẹn.|A.happy.up star sparkle
+高等（な）|こうとう（な）|Cao cấp, trung học phổ thông|高等学校を卒業した。|Tôi đã tốt nghiệp trường THPT.|O school medal
+ステップ||Bước|次のステップに進もう。|Hãy tiến tới bước tiếp theo.|O stairs up
+過程|かてい|Quá trình|結果だけでなく過程も大切だ。|Không chỉ kết quả mà quá trình cũng quan trọng.|O stairs right trophy
+取り上げる|とりあげる|Tịch thu; nêu lên|授業中にゲームを取り上げられた。|Tôi bị tịch thu máy chơi game trong giờ học.|D.angry.cry.hold.down phone
+欠ける|かける|Thiếu; sứt|彼には協調性が欠けている。|Anh ấy thiếu tinh thần hợp tác.|O jigsaw minus
+優秀な|ゆうしゅうな|Ưu tú|彼女はクラスで最も優秀な学生だ。|Cô ấy là học sinh ưu tú nhất lớp.|A.happy.hips medal star
+修了（する）|しゅうりょう（する）|Hoàn thành (khóa học)|日本語コースを修了した。|Tôi đã hoàn thành khóa tiếng Nhật.|A.happy.hold doc check
+ふさわしい||Xứng đáng, phù hợp|彼はリーダーにふさわしい。|Anh ấy xứng đáng làm trưởng nhóm.|A.happy.hips crown
+認識（する）|にんしき（する）|Nhận thức|問題の大きさを認識した。|Tôi nhận thức được độ lớn của vấn đề.|A.surprised.think bulb excl
+語学学校|ごがくがっこう|Trường ngoại ngữ|語学学校で日本語を学んだ。|Tôi học tiếng Nhật ở trường ngoại ngữ.|O school speech

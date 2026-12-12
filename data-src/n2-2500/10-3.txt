@@ -1,0 +1,32 @@
+政策|せいさく|Chính sách|新しい経済政策が発表された。|Chính sách kinh tế mới được công bố.|O doc flag
+治める|おさめる|Cai trị|昔、この国は王が治めていた。|Ngày xưa đất nước này do vua cai trị.|A.calm.hips crown
+政党|せいとう|Đảng chính trị|新しい政党ができた。|Một đảng chính trị mới ra đời.|G.smile.smile.smile flag
+掲げる|かかげる|Giương cao, nêu ra|目標を掲げて選挙に出た。|Nêu cao mục tiêu khi ra tranh cử.|A.happy.up flag
+外交|がいこう|Ngoại giao|外交で問題を解決する。|Giải quyết vấn đề bằng ngoại giao.|D.smile.smile.give.give handshake globe
+コメント（する）||Bình luận|大臣が事件についてコメントした。|Bộ trưởng bình luận về sự việc.|A.neutral.mouth microphone
+発言（する）|はつげん（する）|Phát ngôn|会議で積極的に発言した。|Tôi phát biểu tích cực trong cuộc họp.|A.happy.up speech
+国会|こっかい|Quốc hội|国会で法案が議論された。|Dự luật được thảo luận ở Quốc hội.|O building flag
+議論（する）|ぎろん（する）|Thảo luận|夜遅くまで議論した。|Thảo luận đến khuya.|D.think.angry.mouth.point speech
+延びる|のびる|Kéo dài; hoãn|会議が一時間延びた。|Cuộc họp kéo dài thêm một tiếng.|O clock plus
+大臣|だいじん|Bộ trưởng|新しい大臣が決まった。|Đã quyết định bộ trưởng mới.|A.calm.hips tie flag
+議員|ぎいん|Nghị sĩ|議員が演説している。|Nghị sĩ đang diễn thuyết.|A.happy.wave microphone
+選挙（する）|せんきょ（する）|Bầu cử|日曜日に選挙がある。|Chủ nhật có bầu cử.|O ballot calendar
+演説（する）|えんぜつ（する）|Diễn thuyết|駅前で候補者が演説した。|Ứng viên diễn thuyết trước ga.|A.shout.up microphone
+支持（する）|しじ（する）|Ủng hộ|多くの人が彼を支持している。|Nhiều người ủng hộ ông ấy.|G.happy.happy.happy up
+各々|おのおの|Mỗi người|各々が意見を出した。|Mỗi người đều đưa ra ý kiến.|G.smile.think.smile speech
+莫大な|ばくだいな|Khổng lồ|莫大な費用がかかった。|Tốn chi phí khổng lồ.|O coin bill up
+不正（な）|ふせい（な）|Gian lận|選挙で不正があった。|Có gian lận trong bầu cử.|O ballot cross
+思想|しそう|Tư tưởng|自由な思想を持つ。|Có tư tưởng tự do.|A.think.think thought bulb
+改正（する）|かいせい（する）|Sửa đổi (luật)|法律が改正された。|Luật đã được sửa đổi.|O doc pen check
+実施（する）|じっし（する）|Thực thi|新しい制度を実施する。|Thực thi chế độ mới.|O doc gear check
+要素|ようそ|Yếu tố|成功にはいくつかの要素がある。|Thành công có vài yếu tố.|O jigsaw jigsaw
+成立（する）|せいりつ（する）|Thông qua, thành lập|法案が成立した。|Dự luật đã được thông qua.|O doc check
+事実|じじつ|Sự thật|事実を正しく伝える。|Truyền đạt đúng sự thật.|O newspaper check
+隠す|かくす|Giấu|彼は何か隠している。|Anh ta đang giấu gì đó.|A.shy.hold box q
+抱える|かかえる|Ôm; gánh (vấn đề)|多くの問題を抱えている。|Đang gánh nhiều vấn đề.|A.worried.carry box sweat
+支配（する）|しはい（する）|Chi phối, thống trị|大国が市場を支配している。|Cường quốc đang chi phối thị trường.|A.angry.hips crown globe
+非難（する）|ひなん（する）|Chỉ trích|政府の対応が非難された。|Cách xử lý của chính phủ bị chỉ trích.|G.angry.angry.angry anger
+要求（する）|ようきゅう（する）|Yêu cầu|給料アップを要求した。|Yêu cầu tăng lương.|A.angry.point bill up
+デモ（する）||Biểu tình|駅前でデモが行われた。|Có cuộc biểu tình trước ga.|G.shout.shout.shout flag
+およそ||Khoảng|およそ千人が集まった。|Khoảng một nghìn người đã tụ tập.|O dots percent
+関連（する）|かんれん（する）|Liên quan|事件に関連するニュース。|Tin tức liên quan đến vụ việc.|O newspaper jigsaw

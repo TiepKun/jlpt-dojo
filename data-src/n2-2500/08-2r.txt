@@ -1,0 +1,5 @@
+用意する|よういする|Chuẩn bị|お弁当を用意した。|Tôi chuẩn bị cơm hộp.|A.smile.hold box
+砂浜|すなはま|Bãi cát|砂浜を散歩した。|Tôi đi dạo trên bãi cát.|O wave sun
+返答する|へんとうする|Hồi đáp|質問に返答した。|Tôi trả lời câu hỏi.|A.smile.mouth speech
+影響|えいきょう|Ảnh hưởng|台風の影響で電車が止まった。|Tàu ngừng do ảnh hưởng của bão.|O typhoon train
+一応|いちおう|Tạm, sơ bộ|一応確認しておく。|Tôi kiểm tra sơ bộ trước.|O check dots

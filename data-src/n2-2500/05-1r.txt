@@ -1,0 +1,25 @@
+習う|ならう|Học (theo thầy)|ピアノを習っている。|Tôi đang học piano.|A.happy.hold note
+教える|おしえる|Dạy|子どもに数学を教える。|Dạy toán cho trẻ.|D.smile.happy.point.hold book
+先生|せんせい|Giáo viên|先生に質問した。|Tôi hỏi thầy.|D.smile.think.point.up book
+出願|しゅつがん|Nộp đơn|大学に出願した。|Tôi nộp đơn vào đại học.|A.smile.give doc school
+目指す|めざす|Nhắm tới|合格を目指す。|Nhắm tới đỗ đạt.|A.angry.point flag
+チャンス||Cơ hội|チャンスを逃さない。|Không bỏ lỡ cơ hội.|A.happy.up star
+着手|ちゃくしゅ|Bắt tay vào|工事に着手した。|Đã bắt tay vào thi công.|O hammer building
+普通|ふつう|Bình thường|普通の生活が一番だ。|Cuộc sống bình thường là nhất.|O house check
+通常営業|つうじょうえいぎょう|Mở cửa bình thường|明日から通常営業です。|Từ mai mở cửa bình thường.|O building check
+担当|たんとう|Phụ trách|私が担当です。|Tôi là người phụ trách.|A.smile.hips doc
+クラス||Lớp|クラスで一番背が高い。|Cao nhất lớp.|G.happy.happy.happy school
+役員|やくいん|Cán bộ, ban điều hành|会社の役員になった。|Tôi trở thành thành viên ban điều hành.|A.calm.hips tie crown
+新しい|あたらしい|Mới|新しい靴を買った。|Tôi mua đôi giày mới.|O shoe sparkle
+満ちる|みちる|Tràn đầy|自信に満ちた顔。|Gương mặt tràn đầy tự tin.|A.happy.hips sparkle
+充足|じゅうそく|Đầy đủ|必要な条件を充足した。|Đã đáp ứng đủ điều kiện cần.|O check check
+充実感|じゅうじつかん|Cảm giác viên mãn|仕事に充実感がある。|Tôi thấy viên mãn với công việc.|A.happy.up heart
+高等学校|こうとうがっこう|Trường THPT|高等学校に入学した。|Tôi vào trường THPT.|O school flower
+段階|だんかい|Giai đoạn|計画は最終段階だ。|Kế hoạch ở giai đoạn cuối.|O stairs flag
+結果|けっか|Kết quả|試験の結果が出た。|Có kết quả thi.|O doc check
+成績|せいせき|Thành tích|成績が上がった。|Thành tích tăng.|O doc chartup
+卒業|そつぎょう|Tốt nghiệp|大学を卒業した。|Tôi tốt nghiệp đại học.|A.happy.hold doc flower
+適切な|てきせつな|Thích hợp|適切な答えを選ぶ。|Chọn câu trả lời thích hợp.|O check star
+不適切な|ふてきせつな|Không thích hợp|不適切な発言をした。|Đã phát ngôn không thích hợp.|O speech cross
+条件|じょうけん|Điều kiện|条件がいい仕事。|Công việc có điều kiện tốt.|O doc check
+留学|りゅうがく|Du học|日本に留学した。|Tôi du học Nhật Bản.|A.happy.hold suitcase plane

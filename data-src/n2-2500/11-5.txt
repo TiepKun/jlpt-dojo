@@ -1,0 +1,20 @@
+憎らしい|にくらしい|Đáng ghét|弟が憎らしいことを言う。|Em trai nói điều đáng ghét.|D.laugh.angry.point.hips anger
+強引な|ごういんな|Ép buộc|強引に誘われた。|Tôi bị rủ một cách ép buộc.|D.laugh.worried.give.down sweat
+うっとうしい||Khó chịu, u ám|雨が続いてうっとうしい。|Mưa mãi khó chịu.|A.angry.down rain cloud
+やっかい（な）||Phiền phức|やっかいな問題が起きた。|Có vấn đề rắc rối xảy ra.|A.worried.head q warning
+とんでもない||Không đời nào|とんでもない値段だ。|Giá cả không tưởng nổi.|A.surprised.cheek coin excl
+安易な|あんいな|Dễ dãi|安易に決めてはいけない。|Không nên quyết định dễ dãi.|A.laugh.wave check cross
+無難な|ぶなんな|An toàn|無難な色を選んだ。|Tôi chọn màu an toàn.|O shirt check
+平凡な|へいぼんな|Bình thường|平凡な毎日を送っている。|Tôi sống những ngày bình thường.|O calendar dots
+みっともない||Khó coi|人前で泣くのはみっともない。|Khóc trước mặt người khác thật khó coi.|A.cry.down sweat
+見苦しい|みぐるしい|Chướng mắt|言い訳は見苦しい。|Bào chữa thật khó coi.|A.worried.mouth sweat speech
+みにくい||Xấu xí|みにくいアヒルの子。|Chú vịt con xấu xí.|A.sad.down mirror
+ぼろぼろな||Rách nát|靴がぼろぼろになった。|Giày rách nát.|O shoe sweat
+あわれな||Đáng thương|あわれな子犬を拾った。|Tôi nhặt chú chó con đáng thương.|A.sad.hold dog
+乏しい|とぼしい|Thiếu thốn|経験が乏しい。|Kinh nghiệm còn ít ỏi.|O batterylow minus
+中途半端（な）|ちゅうとはんぱ（な）|Nửa vời|中途半端にやめてはいけない。|Không được bỏ dở nửa chừng.|O jigsaw stairs
+まごまご（する）||Lúng túng|駅で出口がわからずまごまごした。|Ở ga không biết lối ra nên lúng túng.|A.worried.head map q
+矛盾（する）|むじゅん（する）|Mâu thuẫn|彼の話は矛盾している。|Lời anh ta mâu thuẫn.|O speech neq
+にやにや（する）||Cười nhăn nhở|何をにやにやしているの？|Cười nhăn nhở gì đấy?|A.laugh.cheek heart
+でこぼこ（な/する）||Gồ ghề|でこぼこの道を歩いた。|Đi trên con đường gồ ghề.|O slope mountain
+それなり||Tương xứng|それなりに努力した。|Tôi cũng đã cố gắng tương xứng.|A.smile.hips check

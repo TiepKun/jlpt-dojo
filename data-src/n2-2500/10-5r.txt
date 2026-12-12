@@ -1,0 +1,12 @@
+国家|こっか|Quốc gia|国家の安全を守る。|Bảo vệ an ninh quốc gia.|O flag shield
+いろいろな||Nhiều loại|いろいろな国に行った。|Tôi đã đến nhiều nước.|O globe plane
+外国人|がいこくじん|Người nước ngoài|外国人の友達が多い。|Tôi có nhiều bạn người nước ngoài.|G.happy.happy.happy globe
+敬称|けいしょう|Kính xưng|名前に敬称をつける。|Thêm kính xưng vào tên.|O doc star
+移住|いじゅう|Di cư|田舎に移住した。|Tôi chuyển về quê sống.|A.happy.hold suitcase house
+食糧不足|しょくりょうぶそく|Thiếu lương thực|食糧不足が問題だ。|Thiếu lương thực là vấn đề.|O rice minus warning
+対照|たいしょう|Đối chiếu, tương phản|二人の性格は対照的だ。|Tính cách hai người tương phản.|D.laugh.calm.up.down neq
+悲しみ|かなしみ|Nỗi buồn|悲しみを乗り越えた。|Vượt qua nỗi buồn.|A.cry.down brokenheart
+高齢化|こうれいか|Già hóa dân số|日本は高齢化が進んでいる。|Nhật Bản đang già hóa.|O chartup house
+石油|せきゆ|Dầu mỏ|石油の値段が上がった。|Giá dầu tăng.|O fire up
+無数|むすう|Vô số|空に無数の星がある。|Trên trời có vô số ngôi sao.|O star star star
+浪費|ろうひ|Lãng phí|お金を浪費した。|Lãng phí tiền bạc.|O coin trash

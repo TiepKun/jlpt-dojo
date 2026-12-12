@@ -1,0 +1,28 @@
+イベント||Sự kiện|週末に音楽のイベントがある。|Cuối tuần có sự kiện âm nhạc.|G.happy.laugh.happy note stage
+アイドル||Thần tượng|妹はアイドルが大好きだ。|Em gái rất thích thần tượng.|A.happy.hold microphone heart
+ステージ||Sân khấu|歌手がステージに立った。|Ca sĩ bước lên sân khấu.|O stage microphone
+興奮（する）|こうふん（する）|Phấn khích|試合を見て興奮した。|Xem trận đấu tôi phấn khích.|A.laugh.up excl sparkle
+続々[と]|ぞくぞく[と]|Lần lượt|客が続々と会場に入った。|Khách lần lượt vào hội trường.|G.happy.smile.happy right
+演劇|えんげき|Kịch|大学で演劇を学んでいる。|Tôi học kịch ở đại học.|O stage film
+劇場|げきじょう|Nhà hát|劇場でミュージカルを見た。|Tôi xem nhạc kịch ở nhà hát.|O stage ticket
+役者|やくしゃ|Diễn viên|彼は有名な役者だ。|Anh ấy là diễn viên nổi tiếng.|A.happy.up stage star
+主役|しゅやく|Vai chính|劇で主役を演じた。|Tôi đóng vai chính trong vở kịch.|A.happy.up stage crown
+セリフ||Lời thoại|セリフを全部覚えた。|Tôi thuộc hết lời thoại.|A.smile.hold doc speech
+演技（する）|えんぎ（する）|Diễn xuất|彼女の演技に感動した。|Tôi xúc động trước diễn xuất của cô ấy.|A.cry.up stage heart
+オーケストラ||Dàn nhạc giao hưởng|オーケストラの演奏を聞いた。|Tôi nghe dàn nhạc giao hưởng biểu diễn.|O note stage
+リズム||Nhịp điệu|音楽のリズムに合わせて踊る。|Nhảy theo nhịp nhạc.|A.happy.up note motion
+鑑賞（する）|かんしょう（する）|Thưởng thức|美術館で絵を鑑賞した。|Tôi thưởng thức tranh ở bảo tàng mỹ thuật.|A.calm.down film eye
+芸術家|げいじゅつか|Nghệ sĩ|祖父は芸術家だった。|Ông tôi là nghệ sĩ.|A.happy.hold brush star
+監督（する）|かんとく（する）|Đạo diễn, HLV|有名な監督の映画を見た。|Tôi xem phim của đạo diễn nổi tiếng.|A.smile.point camera film
+あらすじ||Tóm tắt nội dung|映画のあらすじを読んだ。|Tôi đọc tóm tắt nội dung phim.|O film doc
+ありふれた||Tầm thường|ありふれた話でつまらない。|Câu chuyện tầm thường, nhàm chán.|A.sleepy.down book dots
+ばかばかしい||Ngớ ngẩn|ばかばかしい話に笑った。|Tôi cười vì câu chuyện ngớ ngẩn.|A.laugh.cheek speech
+退屈（な/する）|たいくつ（な/する）|Nhàm chán|映画が退屈で眠くなった。|Phim chán nên tôi buồn ngủ.|A.sleepy.down tv zzz
+人物|じんぶつ|Nhân vật|物語の人物を紹介する。|Giới thiệu nhân vật trong truyện.|C.smile.hold book star
+場面|ばめん|Cảnh|最後の場面で泣いた。|Tôi khóc ở cảnh cuối.|A.cry.down film
+展開（する）|てんかい（する）|Diễn biến|話の展開が早い。|Diễn biến câu chuyện nhanh.|O film right motion
+テンポ||Nhịp độ|この映画はテンポがいい。|Phim này nhịp độ tốt.|O film note
+評判|ひょうばん|Tiếng tăm, đánh giá|あの店は評判がいい。|Quán đó được đánh giá tốt.|O star star star
+評価（する）|ひょうか（する）|Đánh giá|作品が高く評価された。|Tác phẩm được đánh giá cao.|O doc star up
+感想|かんそう|Cảm tưởng|映画の感想を書いた。|Tôi viết cảm tưởng về bộ phim.|A.smile.hold doc film
+賞|しょう|Giải thưởng|コンテストで賞をもらった。|Tôi nhận giải ở cuộc thi.|A.happy.up trophy

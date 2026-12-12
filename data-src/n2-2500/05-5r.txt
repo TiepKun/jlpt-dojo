@@ -1,0 +1,12 @@
+パソコン||Máy tính|パソコンで仕事をする。|Làm việc bằng máy tính.|A.smile.hold pc
+画面|がめん|Màn hình|画面が暗い。|Màn hình tối.|O pc moon
+マウス||Chuột máy tính|マウスをクリックする。|Nhấp chuột.|O pc hand
+入力|にゅうりょく|Nhập liệu|名前を入力してください。|Hãy nhập tên.|O pc pen
+つなぐ||Nối|手をつないで歩く。|Nắm tay nhau đi.|D.happy.happy.give.give heart
+インターネット||Internet|インターネットで調べる。|Tra trên internet.|O pc globe
+送る|おくる|Gửi|荷物を送った。|Tôi gửi hàng.|O box right
+メール||Email|メールを送った。|Tôi gửi email.|O mail pc
+ファイル||Tệp|ファイルを開く。|Mở tệp.|O doc pc
+書体|しょたい|Kiểu chữ|美しい書体だ。|Kiểu chữ đẹp.|O pen sparkle
+順番|じゅんばん|Thứ tự, lượt|順番を待つ。|Chờ đến lượt.|G.smile.smile.smile num1
+番号|ばんごう|Số|電話番号を教えて。|Cho tôi số điện thoại.|O phone num1

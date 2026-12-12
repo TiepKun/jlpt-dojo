@@ -1,0 +1,22 @@
+めりはり||Nhịp nhàng, rõ ràng|勉強と遊びにめりはりをつけよう。|Hãy tách bạch rõ giữa học và chơi.|O book ball scale
+何度も|なんども|Nhiều lần|何度も同じミスをしてしまった。|Tôi đã mắc cùng một lỗi nhiều lần.|A.worried.head cross cross
+ほぼ||Hầu như|仕事はほぼ終わった。|Công việc hầu như đã xong.|O check percent
+寄り道（する）|よりみち（する）|Ghé qua (trên đường)|帰りに本屋に寄り道した。|Trên đường về tôi ghé hiệu sách.|A.happy.point book right
+食物|しょくもつ|Thức ăn|食物アレルギーがある。|Tôi bị dị ứng thức ăn.|O egg milk fish
+換気（する）|かんき（する）|Thông gió|窓を開けて部屋を換気した。|Tôi mở cửa sổ cho phòng thoáng khí.|O window wind
+いったん||Tạm thời; một khi|いったん家に帰ってから出かけよう。|Về nhà một lát rồi hãy đi.|O house left right
+物干し|ものほし|Chỗ phơi đồ|ベランダの物干しに洗濯物を干した。|Tôi phơi đồ ở giàn phơi ngoài ban công.|O laundry sun
+食卓|しょくたく|Bàn ăn|家族で食卓を囲んだ。|Cả nhà quây quần bên bàn ăn.|G.happy.happy.happy rice
+後回し|あとまわし|Để sau, hoãn lại|面倒な仕事を後回しにした。|Tôi để việc phiền phức lại sau.|A.neutral.give doc right
+削る|けずる|Gọt; cắt giảm|睡眠時間を削って勉強した。|Tôi bớt giờ ngủ để học.|A.sleepy.hold book clock
+かなえる||Thực hiện (ước mơ)|子どものころの夢をかなえた。|Tôi đã thực hiện ước mơ thời thơ ấu.|A.happy.up star sparkle
+調節（する）|ちょうせつ（する）|Điều chỉnh|エアコンの温度を調節した。|Tôi chỉnh nhiệt độ điều hòa.|A.think.point thermo gear
+ゆったり[と]（する）||Thong thả, thoải mái|休日は家でゆったり過ごす。|Ngày nghỉ tôi thong thả ở nhà.|A.calm.down sofa cup
+売り買い（する）|うりかい（する）|Mua bán|ネットで中古品を売り買いする。|Tôi mua bán đồ cũ trên mạng.|D.smile.smile.give.give box bill
+思い浮かべる|おもいうかべる|Hình dung, nhớ lại|故郷の景色を思い浮かべた。|Tôi hình dung cảnh quê hương.|A.calm.think thought mountain
+独り言|ひとりごと|Nói một mình|祖父はよく独り言を言っている。|Ông tôi hay nói một mình.|A.neutral.mouth speech dots
+風呂場|ふろば|Phòng tắm|風呂場をきれいに掃除した。|Tôi dọn sạch phòng tắm.|O water sparkle
+かぐ||Ngửi|花のにおいをかいだ。|Tôi ngửi mùi hoa.|A.happy.hold flower
+寝つき|ねつき|Sự vào giấc|最近、寝つきが悪い。|Dạo này tôi khó ngủ.|A.worried.down bed moon
+用心（する）|ようじん（する）|Cẩn thận, đề phòng|火の用心をしてください。|Hãy cẩn thận với lửa.|O fire warning
+メッセージ||Tin nhắn|友達にメッセージを送った。|Tôi gửi tin nhắn cho bạn.|A.happy.hold phone mail

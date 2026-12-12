@@ -1,0 +1,11 @@
+疲れ|つかれ|Sự mệt mỏi|温泉で疲れをとった。|Tôi giải tỏa mệt mỏi ở suối nước nóng.|A.calm.down water
+好調|こうちょう|Thuận lợi, phong độ tốt|チームは好調だ。|Đội đang phong độ tốt.|O chartup flag
+受診|じゅしん|Đi khám|病院で受診した。|Tôi đi khám ở bệnh viện.|A.worried.run hospital
+もっと||Hơn nữa|もっと勉強したい。|Tôi muốn học nhiều hơn.|A.happy.hold book plus
+衰退する|すいたいする|Suy thoái|産業が衰退した。|Ngành công nghiệp suy thoái.|O factory chartdown
+防ぐ|ふせぐ|Phòng ngừa|風邪を防ぐ。|Phòng cảm cúm.|O mask shield
+欠乏|けつぼう|Thiếu hụt|ビタミンが欠乏している。|Thiếu vitamin.|O pill minus
+回復する|かいふくする|Hồi phục|体力が回復した。|Thể lực đã hồi phục.|A.happy.up battery
+参加する|さんかする|Tham gia|ボランティアに参加した。|Tôi tham gia tình nguyện.|G.happy.happy.happy heart
+入会する|にゅうかいする|Gia nhập hội|ジムに入会した。|Tôi đăng ký phòng gym.|A.happy.hold dumbbell
+看護師|かんごし|Y tá|看護師が熱を測った。|Y tá đo nhiệt độ.|A.smile.hold thermo hospital

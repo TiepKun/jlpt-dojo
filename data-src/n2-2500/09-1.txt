@@ -1,0 +1,21 @@
+測定（する）|そくてい（する）|Đo|体重を測定した。|Tôi đo cân nặng.|A.smile.down weight ruler
+定期的な|ていきてきな|Định kỳ|定期的に健康診断を受ける。|Tôi khám sức khỏe định kỳ.|O hospital calendar
+血圧|けつあつ|Huyết áp|祖父は血圧が高い。|Ông tôi huyết áp cao.|O heart thermo up
+体力|たいりょく|Thể lực|毎日走って体力をつける。|Chạy mỗi ngày để tăng thể lực.|A.happy.run dumbbell
+心身|しんしん|Thân tâm|ヨガで心身ともに元気になる。|Tập yoga để khỏe cả thân lẫn tâm.|A.calm.up heart sparkle
+健やかな|すこやかな|Khỏe mạnh|子どもの健やかな成長を願う。|Mong con lớn lên khỏe mạnh.|O baby sprout
+かたよる||Lệch, thiên lệch|食事がかたよらないように気をつける。|Chú ý ăn uống không bị lệch.|O scale veg burger
+小柄な|こがらな|Nhỏ người|彼女は小柄だが力が強い。|Cô ấy nhỏ người nhưng khỏe.|A.happy.up dumbbell
+寿命|じゅみょう|Tuổi thọ|日本人の平均寿命は長い。|Tuổi thọ trung bình của người Nhật cao.|O heart clock
+一般に|いっぱんに|Nói chung|一般に女性の方が長生きだ。|Nói chung phụ nữ sống lâu hơn.|O chartup percent
+手首|てくび|Cổ tay|テニスで手首を痛めた。|Tôi đau cổ tay vì chơi tennis.|O hand bandage
+かかと||Gót chân|新しい靴でかかとが痛い。|Giày mới làm đau gót chân.|O shoe sweat
+つま先|つまさき|Mũi chân|つま先で立った。|Tôi đứng bằng mũi chân.|O shoe up
+血管|けっかん|Mạch máu|運動は血管にいい。|Vận động tốt cho mạch máu.|O heart river
+さらさら（な/する）||Trơn tru, mềm mượt|血液をさらさらにする食べ物。|Thực phẩm làm máu lưu thông tốt.|O water heart
+筋肉|きんにく|Cơ bắp|筋肉をつけるために運動する。|Tập thể dục để có cơ bắp.|A.angry.up dumbbell
+障がい|しょうがい|Khuyết tật|障がいのある人も働きやすい職場だ。|Nơi làm việc dễ dàng cho cả người khuyết tật.|O hand heart building
+乗り越える|のりこえる|Vượt qua|けがを乗り越えて復帰した。|Vượt qua chấn thương để trở lại.|A.happy.up wall star
+傷跡|きずあと|Vết sẹo|腕に古い傷跡がある。|Trên tay có vết sẹo cũ.|O bandage hand
+いびき||Tiếng ngáy|父のいびきがうるさい。|Tiếng ngáy của bố ồn quá.|O bed zzz speaker
+体が持つ|からだがもつ|Cơ thể chịu nổi|毎日残業では体が持たない。|Ngày nào cũng tăng ca thì cơ thể không chịu nổi.|A.sleepy.down batterylow clock

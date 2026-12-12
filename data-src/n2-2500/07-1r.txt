@@ -1,0 +1,17 @@
+争う|あらそう|Tranh giành|一位を争う。|Tranh vị trí số một.|D.angry.angry.run.run trophy
+敗北|はいぼく|Thất bại|チームは敗北した。|Đội đã thất bại.|G.cry.sad.cry flag
+勝つ|かつ|Thắng|試合に勝った。|Thắng trận.|A.laugh.up trophy
+優勝|ゆうしょう|Vô địch|大会で優勝した。|Vô địch giải đấu.|A.happy.up trophy crown
+打ち負かす|うちまかす|Đánh bại|強い相手を打ち負かした。|Đánh bại đối thủ mạnh.|D.happy.cry.up.down star
+攻撃する|こうげきする|Tấn công|敵を攻撃する。|Tấn công kẻ địch.|A.angry.point right excl
+勇敢な|ゆうかんな|Dũng cảm|勇敢な消防士。|Người lính cứu hỏa dũng cảm.|A.angry.hips fire shield
+臆病な|おくびょうな|Nhát gan|臆病な犬がほえる。|Con chó nhát gan sủa.|O dog sweat
+勇気|ゆうき|Dũng khí|勇気を出して話しかけた。|Lấy can đảm bắt chuyện.|A.angry.wave heart
+力|ちから|Sức mạnh|力を合わせる。|Hợp sức.|G.angry.angry.angry dumbbell
+やはり||Quả nhiên|やはり彼が勝った。|Quả nhiên anh ấy thắng.|A.happy.hips trophy
+指導者|しどうしゃ|Người lãnh đạo|優れた指導者が必要だ。|Cần một người lãnh đạo giỏi.|A.smile.point flag
+厳しい|きびしい|Nghiêm khắc|父は厳しい。|Bố nghiêm khắc.|A.angry.hips excl
+きつい||Vất vả; chật|この仕事はきつい。|Công việc này vất vả.|A.sleepy.carry box sweat
+楽な|らくな|Dễ dàng, thoải mái|楽な服を着る。|Mặc đồ thoải mái.|A.calm.down shirt
+技術|ぎじゅつ|Kỹ thuật|日本の技術はすごい。|Kỹ thuật Nhật Bản rất giỏi.|O gear robot
+腕前|うでまえ|Tay nghề|料理の腕前を見せた。|Thể hiện tay nghề nấu ăn.|A.happy.hold pot star

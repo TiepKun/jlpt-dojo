@@ -1,0 +1,27 @@
+単調|たんちょう|Đơn điệu|単調な毎日に飽きた。|Tôi chán những ngày đơn điệu.|A.sleepy.down calendar
+繰り返し|くりかえし|Sự lặp đi lặp lại|繰り返し練習した。|Luyện tập lặp đi lặp lại.|A.angry.hold book circle
+たびたび||Thường xuyên|たびたび遅刻する。|Hay đến muộn.|A.worried.run clock
+約|やく|Khoảng|約一時間かかる。|Mất khoảng một tiếng.|O clock dots
+立ち寄る|たちよる|Ghé qua|帰りにスーパーに立ち寄った。|Lúc về tôi ghé siêu thị.|A.smile.hold bag
+道草|みちくさ|La cà|道草をしないで帰りなさい。|Đừng la cà, về nhà đi.|A.laugh.run flower
+栄養|えいよう|Dinh dưỡng|栄養のある食事をとる。|Ăn những bữa giàu dinh dưỡng.|O veg egg milk
+とりあえず||Trước mắt, tạm thời|とりあえずビールをください。|Trước mắt cho tôi bia.|A.happy.up cup
+まず||Trước hết|まず手を洗おう。|Trước hết hãy rửa tay.|O hand water
+延期|えんき|Hoãn|試合は来週に延期された。|Trận đấu bị hoãn sang tuần sau.|O calendar right
+優先|ゆうせん|Ưu tiên|安全を優先する。|Ưu tiên an toàn.|O num1 shield
+先送り|さきおくり|Gác lại|問題を先送りにした。|Gác vấn đề lại.|O doc right
+節約|せつやく|Tiết kiệm|水を節約する。|Tiết kiệm nước.|O water minus
+夢|ゆめ|Giấc mơ|面白い夢を見た。|Tôi mơ giấc mơ thú vị.|A.sleepy.down thought
+リラックス||Thư giãn|お風呂でリラックスする。|Thư giãn trong bồn tắm.|A.calm.down water
+売買|ばいばい|Mua bán|土地の売買をする。|Mua bán đất.|O map coin
+商売|しょうばい|Buôn bán|父は商売をしている。|Bố tôi buôn bán.|A.happy.hold box coin
+思い出す|おもいだす|Nhớ ra|名前を思い出した。|Tôi nhớ ra tên.|A.surprised.up bulb
+忘れる|わすれる|Quên|傘を忘れた。|Tôi quên ô.|A.surprised.head umbrella
+匂い|におい|Mùi|いい匂いがする。|Có mùi thơm.|A.happy.cheek wind
+睡眠|すいみん|Giấc ngủ|睡眠は大切だ。|Giấc ngủ rất quan trọng.|O bed zzz
+入眠|にゅうみん|Vào giấc|入眠しやすい部屋。|Căn phòng dễ đi vào giấc ngủ.|O bed moon
+注意する|ちゅういする|Chú ý|車に注意する。|Chú ý xe cộ.|O car warning
+警戒する|けいかいする|Cảnh giác|台風を警戒する。|Cảnh giác với bão.|O typhoon warning
+油断する|ゆだんする|Mất cảnh giác|油断して負けた。|Mất cảnh giác nên thua.|A.sleepy.down cross
+連絡|れんらく|Liên lạc|連絡を待っています。|Tôi đang chờ liên lạc.|A.smile.hold phone
+手紙|てがみ|Thư|祖母に手紙を書いた。|Tôi viết thư cho bà.|A.smile.hold mail pen

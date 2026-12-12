@@ -1,0 +1,27 @@
+書物|しょもつ|Sách vở|古い書物を研究している。|Tôi nghiên cứu sách cổ.|O book book
+絵本|えほん|Sách tranh|子どもに絵本を読んであげた。|Tôi đọc sách tranh cho con.|D.smile.happy.hold.down book
+作品|さくひん|Tác phẩm|この作家の作品が好きだ。|Tôi thích tác phẩm của nhà văn này.|O book star
+著者|ちょしゃ|Tác giả|著者のサインをもらった。|Tôi xin được chữ ký của tác giả.|D.happy.smile.hold.give book pen
+書き手|かきて|Người viết|書き手の気持ちを考える。|Suy nghĩ về tâm trạng người viết.|A.think.hold pen doc
+ペンネーム||Bút danh|彼はペンネームで小説を書いている。|Anh ấy viết tiểu thuyết dưới bút danh.|A.shy.hold pen book
+主人公|しゅじんこう|Nhân vật chính|主人公は高校生だ。|Nhân vật chính là học sinh cấp ba.|A.happy.hips book star
+ロマン||Lãng mạn, mộng mơ|宇宙にはロマンがある。|Vũ trụ thật lãng mạn.|O rocket moon star
+伝記|でんき|Tiểu sử|偉人の伝記を読んだ。|Tôi đọc tiểu sử vĩ nhân.|O book crown
+人生|じんせい|Cuộc đời|この本で人生が変わった。|Cuốn sách này đã thay đổi cuộc đời tôi.|A.happy.hold book sparkle
+神話|しんわ|Thần thoại|ギリシャ神話が好きだ。|Tôi thích thần thoại Hy Lạp.|O book sparkle cloud
+中世|ちゅうせい|Thời trung cổ|中世のヨーロッパについて調べた。|Tôi tìm hiểu châu Âu thời trung cổ.|O crown shield
+文明|ぶんめい|Văn minh|古代文明の本を読んだ。|Tôi đọc sách về các nền văn minh cổ đại.|O globe book
+忠実な|ちゅうじつな|Trung thành, trung thực|原作に忠実な映画だ。|Bộ phim trung thành với nguyên tác.|O book equal film
+奇妙な|きみょうな|Kỳ lạ|奇妙な夢を見た。|Tôi mơ một giấc mơ kỳ lạ.|A.surprised.think thought q
+背景|はいけい|Bối cảnh|事件の背景を調べる。|Tìm hiểu bối cảnh vụ việc.|O mountain magnifier
+実際|じっさい|Thực tế|実際に行ってみると違った。|Thực tế đi thử thì khác hẳn.|A.surprised.point map excl
+文句|もんく|Câu văn; lời phàn nàn|彼は文句ばかり言う。|Anh ta toàn phàn nàn.|A.angry.mouth speech anger
+果たして|はたして|Liệu rằng, rốt cuộc|果たして彼は来るだろうか。|Liệu anh ấy có đến không?|A.worried.think q
+発想（する）|はっそう（する）|Ý tưởng|子どもの発想は面白い。|Ý tưởng của trẻ con thật thú vị.|A.happy.up bulb
+由来（する）|ゆらい（する）|Nguồn gốc|地名の由来を調べた。|Tôi tìm hiểu nguồn gốc địa danh.|O map book magnifier
+空想（する）|くうそう（する）|Tưởng tượng|空を飛ぶことを空想した。|Tôi tưởng tượng mình bay trên trời.|A.happy.think thought cloud
+連想（する）|れんそう（する）|Liên tưởng|夏といえば海を連想する。|Nói đến mùa hè là liên tưởng tới biển.|A.happy.think sun wave
+解釈（する）|かいしゃく（する）|Giải thích, diễn giải|この文は二通りに解釈できる。|Câu này có thể hiểu theo hai cách.|A.think.think doc q
+発行（する）|はっこう（する）|Phát hành|雑誌は毎月発行される。|Tạp chí được phát hành hằng tháng.|O book calendar
+生み出す|うみだす|Tạo ra|新しい作品を生み出した。|Tạo ra tác phẩm mới.|A.happy.up book sparkle
+読書家|どくしょか|Người mê đọc sách|父は大の読書家だ。|Bố tôi là người rất mê đọc sách.|A.calm.hold book book

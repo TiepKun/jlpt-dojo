@@ -1,0 +1,34 @@
+旅|たび|Chuyến đi|一人で旅に出た。|Tôi lên đường đi một mình.|A.happy.hold suitcase map
+レジャー||Giải trí|夏はレジャーを楽しむ。|Mùa hè tận hưởng giải trí.|O tent ball sun
+訪れる|おとずれる|Ghé thăm|京都を訪れた。|Tôi đã ghé thăm Kyoto.|A.happy.wave house map
+体験（する）|たいけん（する）|Trải nghiệm|田舎で農業を体験した。|Tôi trải nghiệm làm nông ở quê.|A.happy.hold sprout carrot
+冒険（する）|ぼうけん（する）|Phiêu lưu|子どものころは冒険が好きだった。|Hồi nhỏ tôi thích phiêu lưu.|A.happy.point map mountain
+見聞き（する）|みきき（する）|Mắt thấy tai nghe|旅で見聞きしたことを書く。|Viết những điều mắt thấy tai nghe khi đi du lịch.|A.happy.hold eye book
+巡る|めぐる|Đi vòng quanh|お寺を巡る旅をした。|Tôi đi tour vòng quanh các ngôi chùa.|O house map circle
+プラン||Kế hoạch|旅行のプランを立てた。|Tôi lập kế hoạch du lịch.|A.think.hold map pen
+思い立つ|おもいたつ|Chợt nảy ý|思い立って温泉に行った。|Chợt nảy ý nên tôi đi suối nước nóng.|A.surprised.up bulb water
+豪華な|ごうかな|Sang trọng|豪華なホテルに泊まった。|Tôi ở khách sạn sang trọng.|O building crown sparkle
+手配（する）|てはい（する）|Sắp xếp, chuẩn bị|ホテルとチケットを手配した。|Tôi đặt khách sạn và vé.|A.smile.hold ticket phone
+前もって|まえもって|Trước|前もって予約しておいた。|Tôi đã đặt chỗ trước.|O calendar check
+便|びん|Chuyến (bay)|朝の便で大阪へ行く。|Đi Osaka chuyến bay buổi sáng.|O plane clock
+空席|くうせき|Ghế trống|電車に空席がなかった。|Trên tàu không có ghế trống.|O chair cross
+超過（する）|ちょうか（する）|Vượt quá|荷物の重さが超過した。|Hành lý quá cân.|O suitcase weight excl
+飛ぶ|とぶ|Bay|飛行機が空を飛んでいる。|Máy bay đang bay trên trời.|O plane cloud
+思いがけず|おもいがけず|Không ngờ|思いがけず昔の友達に会った。|Không ngờ gặp lại bạn cũ.|D.surprised.happy.up.up excl
+引き返す|ひきかえす|Quay lại|忘れ物に気づいて引き返した。|Nhận ra quên đồ nên tôi quay lại.|A.surprised.run left house
+間もなく|まもなく|Sắp sửa|間もなく電車が参ります。|Tàu sắp đến.|O train clock
+宿泊（する）|しゅくはく（する）|Lưu trú|旅館に二泊宿泊した。|Tôi ở nhà trọ hai đêm.|O bed moon
+大幅な|おおはばな|Lớn, đáng kể|飛行機が大幅に遅れた。|Máy bay trễ rất nhiều.|O plane clock down
+旅先|たびさき|Nơi du lịch|旅先で写真をたくさん撮った。|Tôi chụp nhiều ảnh ở nơi du lịch.|A.happy.hold camera suitcase
+各地|かくち|Các nơi|日本各地を旅行した。|Tôi du lịch khắp nơi ở Nhật.|O map flag
+名所|めいしょ|Danh lam|京都の名所を回った。|Tôi đi khắp các danh lam ở Kyoto.|O house star camera
+市場|いちば|Chợ|朝の市場で魚を買った。|Tôi mua cá ở chợ sáng.|O fish veg coin
+免税店|めんぜいてん|Cửa hàng miễn thuế|空港の免税店で買い物した。|Tôi mua sắm ở cửa hàng miễn thuế sân bay.|O bag plane percent
+風景|ふうけい|Phong cảnh|美しい風景を写真に撮った。|Tôi chụp phong cảnh đẹp.|O mountain camera
+海水浴|かいすいよく|Tắm biển|夏休みに海水浴に行った。|Kỳ nghỉ hè tôi đi tắm biển.|A.laugh.up wave sun
+もぐる||Lặn|海にもぐって魚を見た。|Tôi lặn xuống biển xem cá.|O wave fish
+跡|あと|Dấu vết|古い城の跡を見学した。|Tôi tham quan di tích thành cổ.|O wall flag
+位置|いち|Vị trí|地図で今の位置を確認した。|Tôi kiểm tra vị trí hiện tại trên bản đồ.|O map flag
+めいめい||Mỗi người|めいめいが自分の荷物を持つ。|Mỗi người tự cầm hành lý.|G.smile.smile.smile bag
+しばしば||Thường xuyên|この道はしばしば渋滞する。|Con đường này thường xuyên tắc.|O car car calendar
+出来事|できごと|Sự việc|旅行中の出来事を日記に書いた。|Tôi ghi lại những chuyện trong chuyến đi vào nhật ký.|A.smile.hold book pen

@@ -1,0 +1,28 @@
+遠ざかる|とおざかる|Xa dần|船が港から遠ざかる。|Con tàu xa dần bến cảng.|O ship right
+距離|きょり|Khoảng cách|家から駅までの距離は一キロだ。|Khoảng cách từ nhà đến ga là 1 km.|O house ruler train
+手|て|Tay|手を洗ってください。|Hãy rửa tay.|O hand water
+交通|こうつう|Giao thông|この町は交通が便利だ。|Thị trấn này giao thông thuận tiện.|O bus train car
+問題|もんだい|Vấn đề|問題を解決した。|Đã giải quyết vấn đề.|O q check
+対策|たいさく|Biện pháp đối phó|暑さ対策をする。|Áp dụng biện pháp chống nóng.|O sun shield
+催し|もよおし|Sự kiện|公園で催しがある。|Ở công viên có sự kiện.|O flag tree
+近い|ちかい|Gần|駅に近い家を探す。|Tìm nhà gần ga.|O house train
+遠方|えんぽう|Phương xa|遠方から友達が来た。|Bạn từ phương xa đến.|A.happy.wave suitcase plane
+自尊心|じそんしん|Lòng tự trọng|自尊心が傷ついた。|Lòng tự trọng bị tổn thương.|A.sad.hips brokenheart
+新聞|しんぶん|Báo|毎朝新聞を読む。|Mỗi sáng tôi đọc báo.|A.calm.hold newspaper
+雑誌|ざっし|Tạp chí|雑誌を買った。|Tôi mua tạp chí.|O book star
+PR|ピーアール|Quảng bá|新商品をPRする。|Quảng bá sản phẩm mới.|A.happy.hold speaker box
+商品|しょうひん|Sản phẩm, hàng hóa|新しい商品が並んでいる。|Sản phẩm mới được bày bán.|O box box sparkle
+削除|さくじょ|Xóa bỏ|写真を削除した。|Tôi xóa ảnh.|O camera trash
+書類|しょるい|Giấy tờ|書類に記入した。|Tôi điền vào giấy tờ.|O doc pen
+資料|しりょう|Tài liệu|会議の資料を作った。|Tôi làm tài liệu họp.|O doc chartup
+慣れる|なれる|Quen|新しい生活に慣れた。|Tôi đã quen cuộc sống mới.|A.happy.down house check
+表現する|ひょうげんする|Thể hiện|気持ちを絵で表現する。|Thể hiện cảm xúc bằng tranh.|A.happy.hold brush heart
+写す|うつす|Chép; chụp|黒板の字をノートに写した。|Tôi chép chữ trên bảng vào vở.|A.think.hold book pen
+イメージ||Hình ảnh, ấn tượng|会社のイメージがよくなった。|Hình ảnh công ty đã tốt lên.|O building star
+青年|せいねん|Thanh niên|青年たちがボランティアに参加した。|Thanh niên tham gia tình nguyện.|G.happy.happy.happy heart
+老人|ろうじん|Người già|老人に席を譲った。|Tôi nhường ghế cho người già.|D.smile.happy.give.down chair
+戻る|もどる|Quay về|席に戻った。|Tôi quay về chỗ ngồi.|A.smile.run left chair
+就職|しゅうしょく|Tìm được việc|兄は銀行に就職した。|Anh trai tôi vào làm ngân hàng.|A.happy.wave building
+往来|おうらい|Qua lại|この道は人の往来が多い。|Đường này nhiều người qua lại.|G.smile.smile.smile left
+往復|おうふく|Khứ hồi|往復の切符を買った。|Tôi mua vé khứ hồi.|O ticket left right
+通う|かよう|Đi lại (thường xuyên)|毎日学校に通う。|Ngày nào cũng đến trường.|A.happy.run school

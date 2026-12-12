@@ -1,0 +1,8 @@
+レベル||Trình độ|日本語のレベルが上がった。|Trình độ tiếng Nhật đã tăng.|O stairs up
+ぼんやり||Lơ mơ|ぼんやり外を見ていた。|Tôi lơ mơ nhìn ra ngoài.|A.sleepy.down window
+うっかり||Sơ ý|うっかり財布を忘れた。|Sơ ý quên ví.|A.surprised.head wallet
+しっかり||Chắc chắn|しっかり勉強する。|Học chăm chỉ chắc chắn.|A.angry.hold book
+視点|してん|Góc nhìn|違う視点から考える。|Nghĩ từ góc nhìn khác.|O eye magnifier
+深呼吸|しんこきゅう|Hít thở sâu|深呼吸して落ち着いた。|Hít sâu để bình tĩnh.|A.calm.up wind
+炎症|えんしょう|Viêm|のどに炎症がある。|Họng bị viêm.|O fire medicine
+感染する|かんせんする|Lây nhiễm|ウイルスに感染した。|Tôi bị nhiễm virus.|O microbe mask

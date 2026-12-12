@@ -1,0 +1,22 @@
+生産（する）|せいさん（する）|Sản xuất|この工場では車を生産している。|Nhà máy này sản xuất ô tô.|O factory car
+供給（する）|きょうきゅう（する）|Cung cấp, cung ứng|電気の供給が止まった。|Nguồn cung điện bị ngừng.|O bulb right house
+栽培（する）|さいばい（する）|Trồng trọt|庭でトマトを栽培している。|Tôi trồng cà chua ngoài vườn.|A.happy.hold sprout veg
+農家|のうか|Nhà nông|祖父は米を作る農家だ。|Ông tôi là nông dân trồng lúa.|A.happy.carry rice sprout
+作物|さくもつ|Cây trồng, hoa màu|台風で作物が被害を受けた。|Hoa màu bị thiệt hại vì bão.|O carrot veg typhoon
+漁業|ぎょぎょう|Ngư nghiệp|この町は漁業が盛んだ。|Thị trấn này phát triển nghề cá.|O ship fish
+栄える|さかえる|Phồn vinh|昔、この港町は栄えていた。|Ngày xưa thị trấn cảng này rất phồn vinh.|O city chartup sparkle
+普及（する）|ふきゅう（する）|Phổ biến|スマホが急速に普及した。|Điện thoại thông minh phổ biến nhanh chóng.|O phone globe
+急増（する）|きゅうぞう（する）|Tăng vọt|外国人観光客が急増している。|Khách du lịch nước ngoài tăng vọt.|O plane chartup
+情緒|じょうちょ|Nét thơ mộng, cảm xúc|この町には昔の情緒が残っている。|Thị trấn này còn giữ nét thơ mộng xưa.|O house tree moon
+向上（する）|こうじょう（する）|Nâng cao|製品の品質が向上した。|Chất lượng sản phẩm được nâng cao.|O box up star
+構成（する）|こうせい（する）|Cấu thành|この会社は三つの部門で構成されている。|Công ty này gồm ba bộ phận.|O jigsaw building
+重視（する）|じゅうし（する）|Coi trọng|わが社は安全を重視している。|Công ty chúng tôi coi trọng sự an toàn.|O shield star
+提案（する）|ていあん（する）|Đề xuất|会議で新しい企画を提案した。|Tôi đề xuất kế hoạch mới trong cuộc họp.|A.happy.point bulb doc
+検討（する）|けんとう（する）|Cân nhắc, xem xét|その件は前向きに検討します。|Việc đó chúng tôi sẽ xem xét tích cực.|A.think.think doc magnifier
+不可欠な|ふかけつな|Không thể thiếu|水は生活に不可欠だ。|Nước không thể thiếu trong cuộc sống.|O water excl
+妨げる|さまたげる|Cản trở|騒音が睡眠を妨げる。|Tiếng ồn cản trở giấc ngủ.|A.angry.head bed speaker
+生える|はえる|Mọc|庭に雑草が生えてきた。|Cỏ dại mọc trong vườn.|O sprout sprout
+著しい|いちじるしい|Đáng kể, rõ rệt|この地域の発展は著しい。|Sự phát triển của vùng này rất rõ rệt.|O city chartup
+参考|さんこう|Tham khảo|先輩の意見を参考にした。|Tôi tham khảo ý kiến tiền bối.|D.smile.think.point.hold book bulb
+リスク||Rủi ro|投資にはリスクがある。|Đầu tư có rủi ro.|O coin warning
+現地|げんち|Tại chỗ, địa phương|現地の人に道を聞いた。|Tôi hỏi đường người dân bản địa.|D.think.smile.hold.point map

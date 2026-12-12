@@ -1,0 +1,15 @@
+天気|てんき|Thời tiết|今日はいい天気だ。|Hôm nay trời đẹp.|O sun cloud
+季節|きせつ|Mùa|好きな季節は秋だ。|Mùa tôi thích là mùa thu.|O leaf flower
+春夏秋冬|しゅんかしゅうとう|Xuân hạ thu đông|春夏秋冬それぞれ美しい。|Xuân hạ thu đông mùa nào cũng đẹp.|O flower sun leaf snow
+所属する|しょぞくする|Trực thuộc|サッカー部に所属している。|Tôi thuộc câu lạc bộ bóng đá.|A.happy.hold soccer
+割合|わりあい|Tỷ lệ|女性の割合が高い。|Tỷ lệ nữ cao.|O percent chartup
+しっとり||Ẩm mượt|しっとりした肌。|Làn da ẩm mượt.|O water sparkle
+不運な|ふうんな|Không may|不運な事故だった。|Đó là tai nạn không may.|A.cry.down car
+陰気な|いんきな|U ám|陰気な天気が続く。|Thời tiết u ám kéo dài.|O cloud cloud
+陽光|ようこう|Ánh dương|陽光がまぶしい。|Ánh nắng chói chang.|O sun sparkle
+なおさら||Càng hơn|雨ならなおさら行きたくない。|Mưa thì càng không muốn đi.|A.sleepy.down rain
+多少|たしょう|Ít nhiều|多少の雨なら平気だ。|Mưa chút ít thì không sao.|O rain check
+わずかに||Một chút|わずかに暖かくなった。|Ấm lên chút ít.|O thermo up
+急に|きゅうに|Đột nhiên|急に雨が降ってきた。|Đột nhiên trời mưa.|A.surprised.head rain
+違い|ちがい|Sự khác biệt|二つの違いを説明する。|Giải thích sự khác biệt giữa hai cái.|O neq q
+差別|さべつ|Phân biệt đối xử|差別をなくそう。|Hãy xóa bỏ phân biệt đối xử.|O scale cross

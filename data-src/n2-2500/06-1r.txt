@@ -1,0 +1,35 @@
+採用|さいよう|Tuyển dụng|新しい社員を採用した。|Đã tuyển nhân viên mới.|D.smile.happy.give.down handshake
+応募|おうぼ|Ứng tuyển|コンテストに応募した。|Tôi đăng ký dự thi.|A.happy.give doc
+希望|きぼう|Hy vọng, nguyện vọng|希望の会社に入った。|Vào được công ty mong muốn.|A.happy.up star
+志望動機|しぼうどうき|Lý do ứng tuyển|志望動機を書いた。|Tôi viết lý do ứng tuyển.|A.think.hold doc pen
+第一志望|だいいちしぼう|Nguyện vọng 1|第一志望に合格した。|Tôi đỗ nguyện vọng 1.|A.happy.up num1
+登録|とうろく|Đăng ký|会員に登録した。|Tôi đăng ký thành viên.|O pc check
+就職活動|しゅうしょくかつどう|Tìm việc|就職活動で忙しい。|Bận rộn tìm việc.|A.worried.run tie doc
+従事する|じゅうじする|Làm (nghề)|医療に従事している。|Làm trong ngành y.|A.smile.hips hospital
+業務|ぎょうむ|Nghiệp vụ, công việc|業務の内容を説明する。|Giải thích nội dung công việc.|O doc gear
+経験|けいけん|Kinh nghiệm|海外で働いた経験がある。|Tôi có kinh nghiệm làm ở nước ngoài.|A.happy.hips globe star
+会社|かいしゃ|Công ty|会社に行く。|Đi đến công ty.|O building tie
+履歴書|りれきしょ|Sơ yếu lý lịch|履歴書を書いた。|Tôi viết sơ yếu lý lịch.|A.think.hold doc pen
+無関心|むかんしん|Thờ ơ|政治に無関心な若者。|Người trẻ thờ ơ với chính trị.|A.sleepy.down dots
+規制|きせい|Quy định hạn chế|新しい規制ができた。|Có quy định hạn chế mới.|O doc cross
+自由|じゆう|Tự do|自由に使ってください。|Hãy sử dụng tự do.|A.laugh.up sparkle
+解除|かいじょ|Gỡ bỏ|警報が解除された。|Cảnh báo đã được gỡ bỏ.|O warning check
+苦手|にがて|Kém, không giỏi|私は数学が苦手だ。|Tôi kém toán.|A.worried.head book cross
+趣味|しゅみ|Sở thích|趣味は写真です。|Sở thích của tôi là chụp ảnh.|A.happy.hold camera
+協力|きょうりょく|Hợp tác|みんなで協力した。|Mọi người hợp tác.|G.happy.happy.happy handshake
+チームワーク||Tinh thần đồng đội|チームワークが大切だ。|Tinh thần đồng đội rất quan trọng.|G.happy.laugh.happy soccer
+大切な|たいせつな|Quan trọng|大切な人に会う。|Gặp người quan trọng.|A.happy.hold heart
+ポイント||Điểm chính|説明のポイントをまとめた。|Tôi tóm tắt các điểm chính.|O doc star
+長所|ちょうしょ|Ưu điểm|あなたの長所は何ですか。|Ưu điểm của bạn là gì?|A.happy.hips star
+放置|ほうち|Bỏ mặc|自転車を放置しないで。|Đừng vứt xe đạp bừa bãi.|O bike cross
+個別|こべつ|Riêng lẻ|個別に面談する。|Gặp riêng từng người.|D.smile.smile.mouth.down doc
+印象|いんしょう|Ấn tượng|第一印象が大切だ。|Ấn tượng đầu tiên quan trọng.|A.happy.wave star
+公正|こうせい|Công chính|公正な判断をする。|Phán quyết công chính.|O scale check
+もらう||Nhận|誕生日にプレゼントをもらった。|Sinh nhật tôi được tặng quà.|A.happy.hold gift
+遠慮|えんりょ|Ngại, khách sáo|遠慮しないで食べて。|Đừng ngại, ăn đi.|D.happy.shy.give.down bowl
+承諾|しょうだく|Đồng ý|親の承諾を得た。|Đã được bố mẹ đồng ý.|D.smile.happy.down.up check
+契約書|けいやくしょ|Bản hợp đồng|契約書にサインした。|Tôi ký hợp đồng.|A.smile.hold doc pen
+退社|たいしゃ|Rời công ty; tan làm|六時に退社する。|Tôi tan làm lúc 6 giờ.|A.happy.wave building moon
+社会|しゃかい|Xã hội|社会に出て働く。|Bước ra xã hội làm việc.|O city building
+ついに||Rốt cuộc|ついに完成した。|Rốt cuộc đã hoàn thành.|A.happy.up check sparkle
+ますます||Ngày càng|ますます寒くなる。|Ngày càng lạnh.|O thermo down

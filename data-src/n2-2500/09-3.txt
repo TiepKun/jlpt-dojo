@@ -1,0 +1,22 @@
+具体的な|ぐたいてきな|Cụ thể|具体的な症状を教えてください。|Hãy cho biết triệu chứng cụ thể.|D.smile.worried.point.mouth doc
+程度|ていど|Mức độ|痛みの程度はどのくらいですか。|Mức độ đau thế nào?|O thermo chartup
+ぼうっと（する）||Lơ mơ, thẫn thờ|熱で頭がぼうっとする。|Sốt nên đầu óc lơ mơ.|A.sleepy.head thermo dots
+ふらふら＜な/する＞||Lảo đảo|疲れてふらふらする。|Mệt nên lảo đảo.|A.sleepy.down motion sweat
+意識|いしき|Ý thức|事故で意識を失った。|Tôi bất tỉnh vì tai nạn.|O ambulance zzz
+しゃがむ||Ngồi xổm|気分が悪くてしゃがみこんだ。|Thấy khó chịu nên tôi ngồi thụp xuống.|A.sad.head down sweat
+視野|しや|Tầm nhìn|目の病気で視野が狭くなった。|Bệnh mắt làm tầm nhìn hẹp lại.|O eye circle
+呼吸（する）|こきゅう（する）|Hô hấp|深く呼吸してください。|Hãy hít thở sâu.|A.calm.up wind
+詰まる|つまる|Tắc, nghẹt|鼻が詰まって苦しい。|Nghẹt mũi khó chịu.|A.sad.cheek mask
+耐える|たえる|Chịu đựng|痛みに耐えた。|Tôi chịu đựng cơn đau.|A.angry.hips sweat
+便秘（する）|べんぴ（する）|Táo bón|野菜不足で便秘になった。|Thiếu rau nên bị táo bón.|A.worried.down carrot minus
+〜気味|〜ぎみ|Hơi có vẻ|今日は風邪気味だ。|Hôm nay tôi hơi cảm.|A.worried.down mask thermo
+寒気|さむけ|Ớn lạnh|寒気がして熱を測った。|Thấy ớn lạnh nên tôi đo nhiệt độ.|A.cry.cheek snow thermo
+ねじる||Vặn; trẹo|足首をねじってしまった。|Tôi bị trẹo cổ chân.|O shoe bandage
+しっしん||Phát ban|腕にしっしんができた。|Tay nổi mẩn.|O hand microbe
+はれる||Sưng|虫に刺されて腕がはれた。|Bị côn trùng đốt nên tay sưng.|O hand up
+しきりに||Liên tục|彼はしきりに時計を見ている。|Anh ấy liên tục nhìn đồng hồ.|A.worried.down clock eye
+異常（な）|いじょう（な）|Bất thường|検査で異常は見つからなかった。|Kiểm tra không thấy gì bất thường.|O hospital check
+伴う|ともなう|Kèm theo|熱を伴うせきが続く。|Ho kèm sốt kéo dài.|O thermo plus mask
+単なる|たんなる|Chỉ là|単なる風邪だと思う。|Tôi nghĩ chỉ là cảm thường.|O mask check
+伝染（する）|でんせん（する）|Lây nhiễm|この病気は伝染する。|Bệnh này lây.|O microbe right
+反応（する）|はんのう（する）|Phản ứng|薬に体が反応した。|Cơ thể phản ứng với thuốc.|O pill excl

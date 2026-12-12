@@ -1,0 +1,24 @@
+収入|しゅうにゅう|Thu nhập|転職して収入が増えた。|Chuyển việc xong thu nhập tăng lên.|A.happy.hold bill up
+ごく||Cực kỳ|それはごく一部の人の意見だ。|Đó chỉ là ý kiến của một phần cực nhỏ.|O percent minus
+せいぜい||Nhiều lắm là|旅行の予算はせいぜい五万円だ。|Ngân sách đi du lịch nhiều lắm là 5 vạn yên.|A.worried.hold coin suitcase
+出費（する）|しゅっぴ（する）|Chi tiêu, khoản chi|今月は出費が多かった。|Tháng này chi tiêu nhiều.|A.worried.give bill down
+赤字|あかじ|Thâm hụt, lỗ|今月は家計が赤字だ。|Tháng này chi tiêu gia đình bị âm.|A.cry.head chartdown
+大金|たいきん|Khoản tiền lớn|宝くじで大金が当たった。|Tôi trúng xổ số một khoản tiền lớn.|A.surprised.up bill coin
+税金|ぜいきん|Tiền thuế|税金を納めるのは国民の義務だ。|Nộp thuế là nghĩa vụ của công dân.|A.neutral.give coin doc
+納める|おさめる|Nộp, đóng|期限までに授業料を納めた。|Tôi đã nộp học phí trước hạn.|A.smile.give bill check
+含む|ふくむ|Bao gồm|料金には税金が含まれている。|Giá đã bao gồm thuế.|O bill plus percent
+公共料金|こうきょうりょうきん|Phí điện, nước, ga|公共料金をコンビニで払った。|Tôi trả tiền điện nước ở cửa hàng tiện lợi.|O bulb water fire bill
+払い込む|はらいこむ|Nộp tiền vào|銀行で会費を払い込んだ。|Tôi nộp hội phí ở ngân hàng.|A.smile.give bill building
+引き落とし|ひきおとし|Trích tiền tự động|家賃は毎月口座から引き落としだ。|Tiền nhà được trích tự động từ tài khoản hằng tháng.|O wallet right house
+手数料|てすうりょう|Phí dịch vụ|夜間は手数料がかかる。|Ban đêm thì mất phí dịch vụ.|O coin moon
+出し入れ（する）|だしいれ（する）|Rút và gửi (tiền)|ＡＴＭでお金を出し入れする。|Rút và gửi tiền ở máy ATM.|A.smile.hold bill wallet
+高くつく|たかくつく|Tốn kém hơn|安い物を何度も買うと、結局高くつく。|Mua đồ rẻ nhiều lần rốt cuộc lại tốn hơn.|A.worried.head coin up
+残高|ざんだか|Số dư|通帳の残高を確認した。|Tôi kiểm tra số dư trong sổ tiết kiệm.|A.worried.hold book magnifier
+せっせと||Chăm chỉ, cần mẫn|将来のためにせっせと貯金している。|Tôi chăm chỉ tiết kiệm cho tương lai.|A.happy.hold coin sprout
+大まかな|おおまかな|Đại khái|大まかな予算を立てた。|Tôi lập ngân sách đại khái.|A.think.hold doc dots
+差し引く|さしひく|Trừ đi|給料から税金が差し引かれる。|Thuế bị trừ vào lương.|O bill minus coin
+努める|つとめる|Nỗ lực|節約に努めている。|Tôi đang cố gắng tiết kiệm.|A.angry.hips coin up
+立て替える|たてかえる|Trả trước giùm|昼ご飯代を友達が立て替えてくれた。|Bạn trả giùm tiền ăn trưa cho tôi.|D.smile.happy.give.down bill rice
+援助（する）|えんじょ（する）|Viện trợ, hỗ trợ|留学の費用を親が援助してくれた。|Bố mẹ hỗ trợ chi phí du học cho tôi.|D.smile.happy.give.hold bill plane
+返済（する）|へんさい（する）|Hoàn trả (nợ)|借りたお金を少しずつ返済している。|Tôi đang trả dần số tiền đã vay.|D.smile.smile.give.hold coin check
+安定（する）|あんてい（する）|Ổn định|安定した収入がほしい。|Tôi muốn có thu nhập ổn định.|A.calm.hips scale bill

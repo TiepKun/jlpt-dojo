@@ -1,0 +1,16 @@
+何かと|なにかと|Đủ chuyện, kiểu gì cũng|年末は何かと忙しい。|Cuối năm đủ chuyện bận rộn.|A.worried.carry calendar doc
+何だかんだ|なんだかんだ|Chuyện này chuyện nọ|何だかんだで十年たった。|Chuyện này chuyện nọ mà đã mười năm.|O calendar dots
+なぜか||Chẳng hiểu sao|なぜか今日は眠い。|Chẳng hiểu sao hôm nay buồn ngủ.|A.sleepy.down q zzz
+何だか|なんだか|Không hiểu sao, có gì đó|何だか寂しい。|Không hiểu sao thấy cô đơn.|A.sad.down q
+何しろ|なにしろ|Dù sao thì|何しろ初めてなので緊張する。|Dù sao cũng là lần đầu nên hồi hộp.|A.worried.down num1 sweat
+何とも（〜ない）|なんとも（〜ない）|Hoàn toàn không|何とも言えない。|Không thể nói được gì.|A.think.think dots
+どうか||Xin hãy|どうかよろしくお願いします。|Xin hãy giúp đỡ tôi.|A.calm.down heart
+どうにか||Bằng cách nào đó|どうにか間に合った。|Bằng cách nào đó cũng kịp.|A.happy.run clock check
+どうしても||Bằng mọi giá|どうしても行きたい。|Tôi nhất định muốn đi.|A.angry.hips flag
+どうせ||Đằng nào cũng|どうせ間に合わない。|Đằng nào cũng không kịp.|A.sleepy.down clock cross
+どうやら||Có vẻ như|どうやら雨が降りそうだ。|Có vẻ trời sắp mưa.|A.think.up cloud rain
+とにかく||Dù sao, tóm lại|とにかくやってみよう。|Dù sao cũng thử làm xem.|A.happy.up right
+とても（〜ない）||Hoàn toàn không thể|一日では、とても終わらない。|Một ngày thì không thể nào xong.|A.cry.carry doc cross
+より||Hơn nữa|より良い社会を作ろう。|Hãy xây dựng xã hội tốt đẹp hơn.|O city up
+いかに||Biết bao, như thế nào|健康がいかに大切かわかった。|Tôi hiểu sức khỏe quan trọng biết bao.|A.surprised.up heart
+いかにも||Đúng là, quả thật|いかにも彼らしい答えだ。|Đúng là câu trả lời rất giống anh ấy.|A.laugh.point check
