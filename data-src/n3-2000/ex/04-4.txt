@@ -1,0 +1,23 @@
+1|バス停で十分待った。|Tôi đợi mười phút ở bến xe buýt.|A.neutral.down bus clock
+2|乗車口は後ろです。|Cửa lên xe ở phía sau.|O bus door left
+3|このバスは乗客が少ない。|Chiếc xe buýt này ít hành khách.|O bus chair dots
+4|乗車するときは、カードをタッチしてください。|Khi lên xe hãy chạm thẻ.|A.smile.hold ticket bus
+5|バスがもうすぐ発車します。|Xe buýt sắp xuất phát.|O bus clock motion
+6|急行はこの駅を通過する。|Tàu tốc hành chạy qua ga này.|O train motion right
+7|バスが急に停車した。|Xe buýt dừng đột ngột.|A.surprised.head bus excl
+8|途中下車して、町を見物した。|Tôi xuống xe giữa đường để ngắm phố.|A.happy.wave train camera
+9|会社から交通費が出る。|Công ty trả tiền đi lại.|O train coin building
+10|バス代は二百円だ。|Tiền xe buýt là hai trăm yên.|O bus coin num1
+11|料金を払い戻す。|Hoàn lại tiền phí.|@/illust/svg/n2-e680700afe.svg
+12|このエレベーターの定員は十人だ。|Thang máy này chở tối đa mười người.|O door num1 warning
+13|奥へつめてください。|Xin hãy dồn vào bên trong.|G.worried.smile.smile bus dots
+14|朝早いので、電車はがらがらだ。|Sáng sớm nên tàu vắng tanh.|A.calm.down train chair
+15|休日の電車はすいている。|Tàu ngày nghỉ vắng.|A.happy.down train chair
+16|朝の電車は満員だ。|Tàu buổi sáng chật kín.|G.worried.worried.worried train sweat
+17|箱にお菓子がぎっしり入っている。|Hộp bánh kẹo chật ních.|O box cake dots
+18|バスの時刻を調べる。|Tra giờ xe buýt.|A.calm.hold phone bus
+19|優先席に座らないでください。|Xin đừng ngồi ghế ưu tiên.|O chair warning heart
+20|いすから立ち上がる。|Đứng dậy khỏi ghế.|@/illust/svg/n2-9a35916fdb.svg
+21|お年寄りに席をゆずった。|Tôi nhường ghế cho người già.|D.smile.happy.point.down chair heart
+22|学校まで三十分かかる。|Đến trường mất ba mươi phút.|A.smile.run school clock
+23|ブレーキをかける。|Phanh lại.|@/illust/v/a16f8a20ea03.webp

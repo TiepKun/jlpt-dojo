@@ -1,0 +1,34 @@
+1|祖父は肺炎で入院した。|Ông tôi nhập viện vì viêm phổi.|C.sad.down hospital bed
+2|風邪から気管支炎になった。|Từ cảm chuyển sang viêm phế quản.|C.sad.mouth hospital thermo
+3|子どもの頃からぜん息がある。|Tôi bị hen suyễn từ nhỏ.|C.worried.mouth medicine wind
+4|手に皮膚炎ができた。|Tay tôi bị viêm da.|A.worried.hold hand bandage
+5|アトピーで肌がかゆい。|Bị viêm da cơ địa nên da ngứa.|C.worried.cheek medicine dots
+6|仕事のストレスでうつ病になった。|Tôi bị trầm cảm vì căng thẳng công việc.|C.sad.down cloud brokenheart
+7|祖母は認知症の治療を受けている。|Bà tôi đang điều trị chứng sa sút trí tuệ.|D.calm.surprised.give.think hospital q
+8|彼は三十歳で発病した。|Anh ấy phát bệnh năm ba mươi tuổi.|A.sad.down hospital calendar
+9|慢性の頭痛に悩んでいる。|Tôi khổ sở vì đau đầu mãn tính.|C.cry.head pill calendar
+10|食中毒で入院した。|Nhập viện vì ngộ độc thực phẩm.|C.sad.down fish hospital
+11|けが人に応急手当てをする。|Sơ cứu cho người bị thương.|D.calm.cry.give.down bandage ambulance
+12|こんな例はまれだ。|Trường hợp này hiếm gặp.|@/illust/svg/n1-6bceba611b.svg
+13|うつぶせになって寝る。|Nằm sấp ngủ.|O bed down zzz
+14|医者がカルテに書き込む。|Bác sĩ ghi vào bệnh án.|A.calm.hold doc hospital
+15|やけどしたら、すぐ水で冷却する。|Bị bỏng thì làm lạnh ngay bằng nước.|A.worried.hold water fire
+16|緊張を和らげる。|Làm dịu căng thẳng.|@/illust/svg/n1-1e795bbc7c.svg
+17|歯並びを矯正する。|Nắn chỉnh răng.|C.smile.mouth tooth tool
+18|医者が患者に病名を告知した。|Bác sĩ báo tên bệnh cho bệnh nhân.|D.calm.sad.mouth.down hospital doc
+19|提案に同意する。|Đồng ý với đề xuất.|@/illust/svg/n2-9ef89de15e.svg
+20|病院の面会時間は夜八時までだ。|Giờ thăm bệnh viện đến 8 giờ tối.|@/illust/v/ace8b5711da5.webp
+21|母が入院中の父に付き添っている。|Mẹ túc trực bên bố đang nằm viện.|D.worried.sad.give.down bed hospital
+22|熱が下がるまで安静にしてください。|Hãy nghỉ ngơi tĩnh dưỡng đến khi hạ sốt.|C.sleepy.down bed thermo
+23|全力を尽くす。|Dốc hết sức.|@/illust/svg/n1-dfa01ef2b4.svg
+24|医者は手術に踏み切った。|Bác sĩ quyết định tiến hành phẫu thuật.|A.angry.hold hospital tool
+25|早く病院に行かないと手遅れになる。|Không đi viện sớm thì sẽ quá muộn.|A.worried.run hospital clock
+26|手術後の経過は順調だ。|Diễn biến sau phẫu thuật tốt đẹp.|@/illust/svg/n1-293e7a70fd.svg
+27|彼は自分の健康を二の次にして働いた。|Anh ấy làm việc, coi sức khỏe bản thân là thứ yếu.|A.worried.hold doc heart
+28|大事故だったが、奇跡的に助かった。|Tai nạn lớn nhưng tôi được cứu một cách kỳ diệu.|C.happy.up ambulance sparkle
+29|ドアがひとりでに閉まった。|Cánh cửa tự động đóng lại.|O door motion q
+30|病気が全快した。|Tôi đã hồi phục hoàn toàn.|C.happy.up hospital check
+31|薬局で薬をもらう。|Nhận thuốc ở hiệu thuốc.|A.smile.hold pill building
+32|処方せんを薬局に持って行く。|Mang đơn thuốc đến hiệu thuốc.|A.calm.hold doc pill
+33|傷口にガーゼを当てる。|Đặt băng gạc lên vết thương.|O bandage hand check
+34|薬剤師に薬の飲み方を聞いた。|Tôi hỏi dược sĩ cách uống thuốc.|D.smile.calm.mouth.hold pill speech

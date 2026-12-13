@@ -20,6 +20,8 @@ export type Vocab = {
   source?: string;
   /** Bộ 2500 từ N2: từ mở rộng đi kèm một từ chính. */
   related?: boolean;
+  /** Bộ từ theo sách N3/N1: từ đồng nghĩa (syn), trái nghĩa (ant), liên quan (rel): [loại, từ, cách đọc, nghĩa]. */
+  rel?: [string, string, string, string][];
 };
 
 export type Kanji = {
@@ -44,11 +46,12 @@ export type Grammar = {
   topic: string;
 };
 
-export type Reading = {id: string; topic: string; text: string; questions: Question[]};
+export type Reading = {id: string; topic: string; kind?: string; text: string; questions: Question[]};
 
 export type Listening = {
   id: string;
   topic: string;
+  kind?: string;
   lines: {speaker: string; text: string}[];
   question: Question;
 };

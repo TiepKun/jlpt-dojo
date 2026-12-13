@@ -1,0 +1,20 @@
+1|本日は終日禁煙です。|Hôm nay cấm hút thuốc cả ngày.|@/illust/svg/n1-602350e92d.svg
+2|彼は四六時中仕事のことを考えている。|Anh ấy suốt ngày đêm nghĩ về công việc.|A.worried.think doc clock
+3|医者は日夜患者のために働いている。|Bác sĩ làm việc ngày đêm vì bệnh nhân.|A.calm.hold hospital moon
+4|日々の努力が大切だ。|Nỗ lực hàng ngày rất quan trọng.|A.smile.hold book calendar
+5|夕闇の中を家へ急いだ。|Tôi vội về nhà trong bóng tối chạng vạng.|A.worried.run moon house
+6|日が暮れる前に帰ろう。|Về trước khi mặt trời lặn thôi.|A.smile.run sun house
+7|日没は午後五時ごろだ。|Mặt trời lặn khoảng năm giờ chiều.|O sun mountain clock
+8|夜分に失礼します。|Xin lỗi vì làm phiền lúc đêm khuya.|A.shy.mouth phone moon
+9|夜更けまで本を読んだ。|Tôi đọc sách đến đêm khuya.|A.sleepy.hold book moon
+10|話しているうちに夜が更けた。|Mải nói chuyện mà đêm đã khuya.|D.happy.sleepy.mouth.down moon speech
+11|今日未明に地震があった。|Rạng sáng hôm nay có động đất.|O quake moon clock
+12|先頃、新しい駅ができた。|Mới đây có một nhà ga mới.|O train sparkle calendar
+13|時折、鳥の声が聞こえる。|Thỉnh thoảng nghe tiếng chim.|O tree note sun
+14|出かけようとした矢先に電話が鳴った。|Đúng lúc định ra ngoài thì điện thoại reo.|A.surprised.head phone door
+15|校長先生の話は長々と続いた。|Bài nói của thầy hiệu trưởng kéo dài lê thê.|G.sleepy.sleepy.sleepy microphone zzz
+16|この雑誌は隔月で発行される。|Tạp chí này phát hành hai tháng một lần.|O book calendar num1
+17|会議は隔週の月曜日に開かれる。|Cuộc họp tổ chức vào thứ Hai cách tuần.|O calendar doc clock
+18|隔日で病院に通っている。|Tôi đến bệnh viện cách ngày.|A.calm.run hospital calendar
+19|きたる十日に説明会を行います。|Buổi giới thiệu sẽ được tổ chức vào ngày mười sắp tới.|O calendar microphone flag
+20|故郷を去る。|Rời quê hương.|@/illust/svg/n2-3e5d8cf756.svg

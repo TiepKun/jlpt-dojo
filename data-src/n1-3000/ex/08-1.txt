@@ -1,0 +1,37 @@
+1|世界記録に挑む。|Thử thách kỷ lục thế giới.|@/illust/svg/n1-c75b5ae525.svg
+2|意見がまとまった。|Ý kiến đã thống nhất.|@/illust/svg/n3-b14211250b.svg
+3|次の試合の作戦を立てる。|Lập chiến lược cho trận đấu tới.|G.calm.think.calm soccer doc
+4|エースのけがで戦力が落ちた。|Vì cầu thủ chủ lực bị thương nên sức chiến đấu giảm.|O soccer bandage chartdown
+5|ついにライバルを負かした。|Cuối cùng đã đánh bại đối thủ.|@/illust/svg/n1-63c1dbb1ad.svg
+6|クラス対抗リレーで一位になった。|Lớp tôi đứng nhất trong cuộc chạy tiếp sức giữa các lớp.|G.happy.happy.happy flag medal
+7|日本は金メダルを三つ獲得した。|Nhật Bản giành được ba huy chương vàng.|@/illust/svg/n1-2a91ebeb7f.svg
+8|チームは相手を圧倒して勝った。|Đội áp đảo đối thủ và chiến thắng.|D.happy.sad.up.down trophy cross
+9|最後に一挙に三点を取った。|Cuối cùng ghi ba điểm trong một lần.|C.happy.up soccer num1
+10|今年こそ優勝すると意気込んでいる。|Đội hăng hái quyết vô địch năm nay.|A.angry.up trophy fire
+11|無我夢中で走った。|Tôi chạy miệt mài quên mình.|A.angry.run motion sweat
+12|彼は負けず嫌いで、何でも一番になりたがる。|Anh ấy hiếu thắng, việc gì cũng muốn đứng nhất.|A.angry.hips trophy fire
+13|相手チームはしぶとかった。|Đội đối thủ rất ngoan cường.|D.angry.angry.hips.hips soccer shield
+14|彼は真剣な顔つきで話を聞いていた。|Anh ấy lắng nghe với vẻ mặt nghiêm túc.|@/illust/svg/n1-73ec19d77b.svg
+15|負けたが、選手たちはよく健闘した。|Tuy thua nhưng các cầu thủ đã chiến đấu hết mình.|G.sad.smile.sad soccer star
+16|子ども相手でも手加減しない。|Dù đối thủ là trẻ con tôi cũng không nương tay.|D.angry.surprised.hold.down ball baby
+17|コピー用紙を補充する。|Bổ sung giấy photocopy.|A.smile.carry doc box
+18|反則で退場になった。|Bị đuổi khỏi sân vì phạm luật.|@/illust/svg/n1-200ac80f8c.svg
+19|住民は工場の建設に抗議した。|Cư dân phản đối việc xây nhà máy.|@/illust/ba2fa54b8d16.png
+20|事故で記憶を喪失した。|Tôi mất trí nhớ vì tai nạn.|A.surprised.think q thought
+21|こんな難しい問題はお手上げだ。|Bài khó thế này thì tôi bó tay.|A.worried.up doc sweat
+22|選手たちが入場行進をした。|Các vận động viên diễu hành vào sân.|G.happy.happy.happy flag motion
+23|彼のポジションはゴールキーパーだ。|Vị trí của anh ấy là thủ môn.|A.angry.hold soccer shield
+24|職人の技に感動した。|Cảm phục tay nghề của người thợ.|@/illust/v/795b45327695.webp
+25|雨の日は屋内で遊ぶ。|Ngày mưa thì chơi trong nhà.|G.happy.happy.happy house rain
+26|スタジアムで野球を観戦した。|Tôi xem bóng chày ở sân vận động.|G.happy.shout.happy ball flag
+27|大きな声援を送った。|Cổ vũ nhiệt tình.|@/illust/svg/n1-dd3f057ea9.svg
+28|突然の知らせにぼうぜんとした。|Tôi chết lặng trước tin bất ngờ.|C.surprised.down mail excl
+29|この試合に人生をかける。|Đặt cược cả đời vào trận đấu này.|A.angry.hips trophy fire
+30|キツネが人に化ける話。|Chuyện cáo hóa thành người.|@/illust/svg/n1-878de19150.svg
+31|若い選手を育成する。|Đào tạo cầu thủ trẻ.|D.calm.happy.point.hold soccer sprout
+32|彼は人知れず努力を続けた。|Anh ấy âm thầm tiếp tục nỗ lực.|A.calm.hold dumbbell moon
+33|努力が実る。|Nỗ lực đơm hoa kết trái.|@/illust/svg/n2-ad92152eeb.svg
+34|その歌手は一躍有名になった。|Ca sĩ đó bỗng chốc nổi tiếng.|A.happy.up microphone star
+35|チームは最下位に転落した。|Đội tụt xuống hạng chót.|O flag chartdown down
+36|オリンピックの栄光をつかむ。|Giành lấy vinh quang Olympic.|A.happy.up medal sparkle
+37|彼は野球界の伝説だ。|Ông ấy là huyền thoại của làng bóng chày.|A.happy.hips ball crown

@@ -1,0 +1,22 @@
+1|受付で名前を言ってください。|Hãy nói tên ở quầy lễ tân.|D.smile.smile.mouth.down building doc
+2|毎朝九時からミーティングがある。|Sáng nào cũng có cuộc họp từ chín giờ.|G.calm.calm.calm clock doc
+3|問題を話し合う。|Thảo luận vấn đề.|@/illust/v/cb2a47c959e3.webp
+4|日程を調整する。|Điều chỉnh lịch.|@/illust/v/d5410528a910.webp
+5|能力を伸ばす。|Phát triển năng lực.|@/illust/v/45ef7605ea7c.webp
+6|大切な役割を果たす。|Đóng vai trò quan trọng.|@/illust/svg/n2-c09b6439c0.svg
+7|この商売はよくもうかる。|Việc buôn bán này rất có lời.|C.happy.up coin chartup
+8|電車で通勤している。|Tôi đi làm bằng tàu điện.|@/illust/da8bdb288655.png
+9|熱があったので早退した。|Bị sốt nên tôi về sớm.|A.sad.down thermo house
+10|無断で休む。|Tự ý nghỉ.|@/illust/v/597dc50d6825.webp
+11|社会人になって、生活が変わった。|Đi làm rồi, cuộc sống thay đổi.|A.smile.wave tie building
+12|一人ひとりの意見を大切にする。|Coi trọng ý kiến của từng người.|G.smile.smile.smile speech heart
+13|書類に印鑑を押してください。|Hãy đóng dấu vào giấy tờ.|O doc circle hand
+14|選手にインタビューする。|Phỏng vấn cầu thủ.|@/illust/073eafeb0c95.png
+15|客にアンケートを書いてもらった。|Tôi nhờ khách điền phiếu khảo sát.|D.smile.smile.give.hold doc pen
+16|質問に回答する。|Trả lời câu hỏi.|A.calm.hold doc q
+17|ドアをノックしてから入る。|Gõ cửa rồi mới vào.|A.smile.hold door hand
+18|月末は仕事が忙しい。|Cuối tháng công việc bận.|A.worried.run calendar doc
+19|答えを確かめる。|Kiểm tra lại đáp án.|@/illust/svg/n3-c05333d6b0.svg
+20|確かにお金を受け取りました。|Tôi đã nhận được tiền rồi, chắc chắn.|A.smile.hold coin check
+21|彼はとっくに帰ったよ。|Anh ấy đã về từ lâu rồi.|O door clock right
+22|会社が倒産して失業した。|Công ty phá sản nên tôi thất nghiệp.|@/illust/ec9ba47c251f.png

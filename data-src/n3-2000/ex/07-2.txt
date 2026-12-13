@@ -1,0 +1,28 @@
+1|兄弟で成績を競争した。|Anh em thi đua nhau về thành tích học tập.|D.angry.angry.run.run trophy chartup
+2|試合で大活躍した。|Tỏa sáng trong trận đấu.|@/illust/svg/n3-46512ca87e.svg
+3|新しいスポーツウェアを買った。|Tôi mua bộ đồ thể thao mới.|A.happy.hold shirt shoe
+4|ボールを強くけった。|Tôi đá mạnh quả bóng.|A.angry.run soccer motion
+5|試合でホームランを打った。|Tôi đánh được cú home run trong trận.|A.happy.up ball star
+6|バットでボールを打つ。|Đánh bóng bằng gậy.|A.angry.hold ball motion
+7|試合の前半が終わった。|Hiệp một của trận đấu đã kết thúc.|@/illust/svg/n3-8555aaf0cc.svg
+8|ポイントをまとめる。|Tóm tắt ý chính.|@/illust/v/8e26610dabf8.webp
+9|試合は引き分けに終わった。|Trận đấu kết thúc với tỉ số hòa.|D.neutral.neutral.down.down soccer equal
+10|秋に小学校の運動会がある。|Mùa thu có ngày hội thể thao ở trường tiểu học.|G.happy.laugh.happy flag school
+11|大声で選手を応援した。|Tôi cổ vũ cầu thủ bằng giọng hét to.|C.shout.up flag microphone
+12|思い切りボールを投げた。|Tôi ném bóng hết sức.|A.angry.up ball motion
+13|自分のペースで走る。|Chạy theo tốc độ của mình.|A.calm.run shoe clock
+14|一位でゴールした。|Tôi về đích đầu tiên.|A.happy.run flag medal
+15|大きな拍手が起きた。|Tiếng vỗ tay vang lên.|@/illust/5aa76a672ede.png
+16|彼は私のライバルだ。|Anh ấy là đối thủ của tôi.|D.angry.angry.hips.hips trophy excl
+17|選手と握手した。|Tôi đã bắt tay cầu thủ.|@/illust/5052e6da7a55.jpg
+18|あと少しで勝てたのに、惜しかった。|Chỉ chút nữa là thắng, thật đáng tiếc.|C.sad.head soccer cross
+19|猫はすばやく逃げた。|Con mèo chạy trốn rất nhanh.|O cat motion right
+20|毎朝ラジオ体操をする。|Sáng nào tôi cũng tập thể dục theo radio.|A.happy.up speaker sun
+21|毎朝トレーニングする。|Tập luyện mỗi sáng.|@/illust/svg/n3-d34cf836c3.svg
+22|散歩が祖父の日課だ。|Đi dạo là việc thường ngày của ông tôi.|A.calm.run tree sun
+23|彼はサッカー部のキャプテンだ。|Anh ấy là đội trưởng câu lạc bộ bóng đá.|A.happy.hips soccer crown
+24|プロの選手になりたい。|Muốn trở thành cầu thủ chuyên nghiệp.|@/illust/v/fe54087787a4.webp
+25|いいプレーにみんなが拍手した。|Mọi người vỗ tay vì pha thi đấu đẹp.|G.happy.happy.happy soccer star
+26|あの歌手の大ファンだ。|Tôi là fan lớn của ca sĩ đó.|A.happy.up microphone heart
+27|その選手は三十五歳で引退した。|Cầu thủ đó giải nghệ năm ba mươi lăm tuổi.|A.calm.wave medal flower
+28|水着を持ってプールへ行く。|Mang đồ bơi đi bể bơi.|A.happy.carry bag water

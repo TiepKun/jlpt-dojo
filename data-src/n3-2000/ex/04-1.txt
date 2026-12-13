@@ -1,0 +1,32 @@
+1|駅前の商店街はいつもにぎやかだ。|Phố buôn bán trước ga lúc nào cũng nhộn nhịp.|G.happy.laugh.happy building bag
+2|お祭りで町がにぎやかになった。|Thành phố nhộn nhịp hẳn vì lễ hội.|G.happy.laugh.happy flag note
+3|駅の周りに高層ビルが増えた。|Quanh ga các tòa nhà cao tầng tăng lên.|O building city up
+4|家の前に新しいマンションが建った。|Trước nhà mới xây một tòa chung cư.|O building house sparkle
+5|子どもと水族館で魚を見た。|Tôi cùng con ngắm cá ở thủy cung.|D.happy.happy.point.point fish water
+6|博物館で恐竜の骨を見た。|Tôi xem xương khủng long ở bảo tàng.|A.surprised.point building star
+7|出入り口に車を止めないでください。|Đừng đỗ xe ở lối ra vào.|O door car cross
+8|この店は自動ドアだ。|Cửa hàng này có cửa tự động.|O door motion building
+9|入館料は大人五百円だ。|Phí vào cửa người lớn là năm trăm yên.|O ticket coin building
+10|駅が混雑している。|Nhà ga đông đúc.|@/illust/91ab7202ce7b.png
+11|人気のラーメン屋の前に行列ができている。|Trước quán ramen nổi tiếng có hàng dài người.|G.smile.smile.smile bowl dots
+12|月曜日は美術館の休館日だ。|Thứ Hai là ngày đóng cửa của bảo tàng mỹ thuật.|O building calendar cross
+13|市民ホールでコンサートがある。|Có buổi hòa nhạc ở hội trường thành phố.|O stage note building
+14|会議室の使用料は一時間千円だ。|Phí sử dụng phòng họp là một nghìn yên một giờ.|O door coin clock
+15|入場無料。|Vào cửa miễn phí.|@/illust/v/27cb9b2a6718.webp
+16|祖母は老人ホームに住んでいる。|Bà tôi sống ở nhà dưỡng lão.|A.calm.down building heart
+17|赤い屋根の家が目印です。|Ngôi nhà mái đỏ là dấu hiệu nhận biết.|A.smile.point house map
+18|歩道橋を渡って駅へ行く。|Đi qua cầu vượt bộ hành để đến ga.|A.smile.run stairs train
+19|東京タワーに上った。|Tôi đã lên tháp Tokyo.|O building up star
+20|夜になると、橋のライトがきれいだ。|Về đêm đèn trên cầu rất đẹp.|O bulb moon sparkle
+21|仕事の後、居酒屋で一杯飲んだ。|Sau giờ làm tôi làm một ly ở quán nhậu.|G.happy.laugh.happy cup moon
+22|八百屋で野菜を買った。|Tôi mua rau ở cửa hàng rau quả.|A.smile.carry veg carrot
+23|駅の正面に銀行がある。|Ngay trước mặt ga có ngân hàng.|O building train coin
+24|学校のそばに公園がある。|Gần trường có công viên.|O school tree flower
+25|コンクリートの建物。|Tòa nhà bê tông.|@/illust/v/7873649a6c0a.webp
+26|地方の小さな町で育った。|Tôi lớn lên ở một thị trấn nhỏ ở địa phương.|O house mountain tree
+27|この地域は雪が多い。|Khu vực này nhiều tuyết.|O snow house map
+28|郊外に家を買った。|Tôi mua nhà ở ngoại ô.|A.happy.hold key house
+29|町の中心。|Trung tâm thị trấn.|@/illust/svg/n3-073bb411d3.svg
+30|会社が新しいビルに移転した。|Công ty chuyển sang tòa nhà mới.|O building box right
+31|駅の前で道路工事をしている。|Trước ga đang thi công đường.|O tool warning building
+32|空き地で子どもが遊んでいる。|Trẻ con chơi ở khu đất trống.|G.happy.laugh.happy ball tree

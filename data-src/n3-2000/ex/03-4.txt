@@ -1,0 +1,25 @@
+1|目を覚ます。|Tỉnh giấc.|@/illust/svg/n3-119effeeed.svg
+2|夜中に目が覚めて、眠れなくなった。|Nửa đêm tỉnh giấc rồi không ngủ lại được.|C.worried.down bed moon
+3|夜が明けた。|Trời đã sáng.|@/illust/svg/n3-8f4cd893c5.svg
+4|出かける支度をする。|Chuẩn bị đi ra ngoài.|@/illust/svg/n2-85b08eb6a2.svg
+5|両手を合わせて、お祈りする。|Chắp hai tay cầu nguyện.|A.calm.down hand star
+6|服をたんすにしまう。|Cất quần áo vào tủ.|A.smile.carry shirt box
+7|毎朝ひげをそる。|Sáng nào cũng cạo râu.|A.smile.head mirror sparkle
+8|鏡の前で髪をとかす。|Chải tóc trước gương.|A.smile.head mirror brush
+9|靴をそろえる。|Xếp giày ngay ngắn.|@/illust/svg/n3-a4e2a5335d.svg
+10|日曜日は昼寝をする。|Chủ nhật tôi ngủ trưa.|C.sleepy.down sofa zzz
+11|ベンチに腰かけて休む。|Ngồi xuống ghế dài nghỉ.|A.calm.down chair tree
+12|冬は日が暮れるのが早い。|Mùa đông trời tối sớm.|O sun moon clock
+13|友達とおしゃべりする。|Tán gẫu với bạn bè.|@/illust/671626714d1d.png
+14|お風呂に入ってリラックスする。|Tắm bồn để thư giãn.|C.calm.down water sparkle
+15|ふだんは七時に起きる。|Bình thường tôi dậy lúc bảy giờ.|A.smile.up clock sun
+16|家ではふだん着で過ごす。|Ở nhà tôi mặc quần áo thường ngày.|A.calm.down shirt sofa
+17|相変わらず忙しい。|Vẫn bận như mọi khi.|@/illust/v/5bac31c9086d.webp
+18|週末はたいてい家にいる。|Cuối tuần thường ở nhà.|@/illust/svg/n3-658eef479e.svg
+19|夜ふかしして、朝起きられなかった。|Thức khuya nên sáng không dậy được.|C.sleepy.down moon bed
+20|出かける前にパソコンの電源を切る。|Tắt nguồn máy tính trước khi ra ngoài.|O pc battery cross
+21|スマホを充電する。|Sạc điện thoại.|O phone battery up
+22|ランチセット。|Suất ăn trưa.|@/illust/v/51b88ac4bc40.webp
+23|猫の頭をなでる。|Vuốt đầu con mèo.|@/illust/v/d1beda796c08.webp
+24|ぐっすり眠った。|Ngủ say.|@/illust/svg/n3-101c16b457.svg
+25|宝くじが当たるなんて、運がいい。|Trúng xổ số, thật là may mắn.|C.happy.up ticket star

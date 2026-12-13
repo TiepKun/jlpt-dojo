@@ -1,0 +1,26 @@
+1|父親は毎朝早く会社へ行く。|Bố tôi sáng nào cũng đi làm sớm.|A.smile.wave bag building
+2|母親に似ているとよく言われる。|Tôi hay bị nói là giống mẹ.|D.smile.happy.down.cheek heart
+3|長女は今年大学に入った。|Con gái cả năm nay vào đại học.|C.happy.up school sparkle
+4|長男が家の仕事を継ぐことになった。|Con trai cả sẽ nối nghiệp gia đình.|A.calm.hips house tool
+5|次女はピアノが得意だ。|Con gái thứ hai giỏi piano.|A.happy.hold note
+6|次男はまだ小学生だ。|Con trai thứ hai vẫn còn là học sinh tiểu học.|A.smile.wave school bag
+7|三女が生まれて、家がにぎやかになった。|Con gái thứ ba ra đời, nhà rộn ràng hẳn.|C.happy.carry baby heart
+8|三男は家族の中で一番背が高い。|Con trai thứ ba cao nhất nhà.|G.smile.happy.smile up ruler
+9|末っ子なので、みんなにかわいがられた。|Vì là con út nên được mọi người cưng chiều.|G.happy.laugh.smile heart baby
+10|一人っ子なので、兄弟がほしかった。|Vì là con một nên tôi từng muốn có anh chị em.|A.sad.think house thought
+11|あの姉妹はとても仲がいい。|Hai chị em gái đó rất thân nhau.|D.happy.happy.wave.wave heart
+12|一人娘を遠くへお嫁に出すのは寂しい。|Gả con gái duy nhất đi xa thật buồn.|D.sad.happy.down.wave ring heart
+13|親子で同じ趣味を楽しんでいる。|Cha mẹ và con cái cùng tận hưởng một sở thích.|D.happy.happy.hold.hold ball soccer
+14|仲のいい夫婦。|Cặp vợ chồng hòa thuận.|@/illust/v/1896355037dd.webp
+15|田中さんご夫妻がパーティーに来られた。|Vợ chồng ông Tanaka đã đến dự tiệc.|D.smile.smile.wave.wave ring cake
+16|正月には親類が集まる。|Ngày Tết họ hàng tụ họp.|G.happy.happy.laugh house rice
+17|お盆には先祖のお墓参りをする。|Dịp Obon tôi đi viếng mộ tổ tiên.|A.calm.down grave flower
+18|父を尊敬している。|Tôi kính trọng bố.|@/illust/svg/n2-35ab2b67aa.svg
+19|おじは駅の近くで店をやっている。|Chú tôi mở cửa hàng gần ga.|A.smile.wave building train
+20|おばから手紙が届いた。|Thư của cô tôi đã đến.|A.happy.hold mail heart
+21|夏休みにいとこと海へ行った。|Kỳ nghỉ hè tôi đi biển với anh em họ.|D.happy.laugh.wave.wave wave sun
+22|おいの誕生日にプレゼントを買った。|Tôi mua quà sinh nhật cho cháu trai.|A.happy.give gift cake
+23|めいはもうすぐ三歳になる。|Cháu gái sắp lên ba tuổi.|C.happy.wave baby cake
+24|犬を連れて散歩する。|Dắt chó đi dạo.|A.happy.run dog tree
+25|母に似ている。|Giống mẹ.|@/illust/svg/n3-c2d2997c81.svg
+26|父にそっくりだ。|Giống hệt bố.|@/illust/svg/n3-76b3e40dcb.svg

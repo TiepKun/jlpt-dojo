@@ -1,0 +1,36 @@
+1|結婚式は身内だけで行った。|Đám cưới chỉ tổ chức với người thân trong nhà.|G.happy.happy.happy ring house
+2|彼には肉親と呼べる人がいない。|Anh ấy không còn người thân ruột thịt nào.|A.sad.down house brokenheart
+3|書類に配偶者の名前を書く。|Ghi tên vợ/chồng vào giấy tờ.|A.calm.hold doc ring
+4|うちは医者の家系だ。|Nhà tôi là dòng dõi bác sĩ.|G.calm.calm.calm hospital tree
+5|お袋の味が恋しい。|Tôi nhớ hương vị món mẹ nấu.|A.sad.think pot heart
+6|親父は頑固な人だ。|Bố tôi là người cứng đầu.|A.angry.hips house anger
+7|息子が手紙を寄越した。|Con trai gửi thư cho tôi.|A.happy.hold mail heart
+8|女房には頭が上がらない。|Tôi không ngẩng đầu lên nổi trước vợ.|D.angry.worried.hips.down ring sweat
+9|うちの亭主は料理が得意だ。|Chồng tôi giỏi nấu ăn.|A.happy.hold pot star
+10|母の手の温もりを今も覚えている。|Tôi vẫn nhớ hơi ấm bàn tay mẹ.|D.happy.happy.give.give hand heart
+11|結婚五年目で子どもを授かった。|Năm thứ năm sau cưới chúng tôi được trời ban một đứa con.|D.happy.happy.carry.down baby sparkle
+12|祖父が孫を名付けた。|Ông đặt tên cho cháu.|A.happy.hold doc baby
+13|赤ちゃんがすやすや眠っている。|Em bé đang ngủ say.|O baby bed zzz
+14|子どものしぐさがかわいい。|Cử chỉ của đứa trẻ thật đáng yêu.|C.happy.wave baby heart
+15|愛しいわが子を抱きしめる。|Ôm chặt đứa con yêu dấu.|A.happy.carry baby heart
+16|その犬はすぐ子どもに懐いた。|Con chó đó nhanh chóng quấn quýt bọn trẻ.|D.happy.happy.down.down dog heart
+17|子どもにおもちゃをねだられた。|Bị con vòi đồ chơi.|@/illust/v/b3ea19a29f7a.webp
+18|弟はおもちゃを買ってもらえず、すねている。|Em trai không được mua đồ chơi nên dỗi.|C.angry.down box anger
+19|人に指図されるのは嫌いだ。|Tôi ghét bị người khác sai khiến.|D.angry.angry.point.hips anger excl
+20|兄にケーキを横取りされた。|Tôi bị anh trai giành mất miếng bánh.|D.laugh.cry.hold.down cake motion
+21|息子は親に反発してばかりいる。|Con trai suốt ngày chống đối bố mẹ.|D.angry.angry.shout.point anger excl
+22|息子が家出して、家族は心配した。|Con trai bỏ nhà đi khiến gia đình lo lắng.|@/illust/v/8994845366d6.webp
+23|けんか以来、二人の関係はぎくしゃくしている。|Từ sau trận cãi nhau, quan hệ hai người trở nên gượng gạo.|D.worried.neutral.down.down brokenheart dots
+24|親に言い返す。|Cãi lại bố mẹ.|@/illust/svg/n1-c808c8adcf.svg
+25|弟は自分は悪くないと言い張った。|Em trai khăng khăng mình không sai.|C.angry.shout speech cross
+26|うちの門限は十時だ。|Giờ giới nghiêm nhà tôi là mười giờ.|A.worried.run clock house
+27|さんざん待たされた。|Bị bắt chờ rất lâu.|@/illust/svg/n1-a00409992e.svg
+28|自分の行動を省みる。|Tự xem xét lại hành động của mình.|@/illust/svg/n1-006559e1bb.svg
+29|彼はさも知っているように話した。|Anh ta nói như thể biết rõ.|@/illust/svg/n1-b30006c374.svg
+30|行きたいのはやまやまだが、時間がない。|Muốn đi lắm nhưng không có thời gian.|A.sad.think suitcase clock
+31|母は十年前に再婚した。|Mẹ tôi tái hôn mười năm trước.|D.happy.happy.down.down ring flower
+32|祖父母は二人とも健在だ。|Ông bà tôi đều vẫn khỏe mạnh.|D.happy.happy.wave.wave heart sun
+33|お年寄りをいたわる。|Quan tâm chăm sóc người già.|D.smile.happy.give.down heart hand
+34|祖父は昨年他界した。|Ông tôi qua đời năm ngoái.|O grave flower calendar
+35|父の店を受け継いだ。|Tôi kế nghiệp cửa hàng của bố.|A.smile.hips building key
+36|祖父の遺産で家を建てた。|Tôi xây nhà bằng di sản của ông.|O house coin grave

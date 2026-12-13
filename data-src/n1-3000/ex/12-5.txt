@@ -1,0 +1,26 @@
+1|ネガティブな考えをやめよう。|Hãy bỏ suy nghĩ tiêu cực.|A.sad.think minus
+2|言い訳は見苦しい。|Bào chữa thật khó coi.|A.worried.mouth speech
+3|ややこしい話はやめよう。|Thôi chuyện rắc rối đi.|@/illust/svg/n1-10a1846518.svg
+4|悲惨な事故が起きた。|Một vụ tai nạn thảm khốc đã xảy ra.|@/illust/svg/n1-1c305f57da.svg
+5|みすぼらしい服を着ている。|Mặc quần áo tồi tàn.|O shirt warning
+6|この国は資源に乏しい。|Đất nước này nghèo tài nguyên.|O globe down
+7|語彙が貧弱だと言われた。|Bị nói là vốn từ nghèo nàn.|@/illust/svg/n1-845e082db0.svg
+8|汚らわしいお金は受け取らない。|Không nhận đồng tiền bẩn thỉu.|A.angry.hips coin
+9|いやらしい目で見るな。|Đừng nhìn bằng ánh mắt thô tục.|A.angry.point eye
+10|卑しい行為をしてはいけない。|Không được làm hành vi đê tiện.|A.angry.point cross
+11|近所づきあいが希薄になった。|Quan hệ hàng xóm trở nên nhạt nhòa.|@/illust/svg/n1-72d576669e.svg
+12|つきなみな表現では心に響かない。|Cách diễn đạt nhàm chán không chạm đến lòng người.|A.sleepy.hold doc
+13|彼はぶっきらぼうに答えた。|Anh ta trả lời cộc cằn.|A.neutral.hips speech
+14|父はむっつりと黙っている。|Bố lầm lì im lặng.|A.neutral.down dots
+15|不細工だけど味はいいパンだ。|Bánh mì trông xấu nhưng vị ngon.|O egg check
+16|彼女につれない返事をされた。|Bị cô ấy trả lời thờ ơ.|A.sad.down mail
+17|風船がしぼんだ。|Bóng bay xẹp đi.|@/illust/svg/n1-5e7c3bbce0.svg
+18|あやふやな返事をしないで。|Đừng trả lời mập mờ.|@/illust/svg/n1-b41af35cbd.svg
+19|生ぬるい対策では効果がない。|Biện pháp nửa vời thì không hiệu quả.|@/illust/svg/n1-2e6fe844d5.svg
+20|無礼な態度をとってはいけない。|Không được có thái độ vô lễ.|A.angry.point cross
+21|彼は気取った話し方をする。|Anh ta nói chuyện làm bộ làm tịch.|A.smile.hips crown
+22|社長は近寄りがたい雰囲気だ。|Giám đốc có vẻ khó gần.|A.neutral.hips tie wall
+23|彼は周りからちやほやされている。|Anh ấy được mọi người tâng bốc.|A.happy.up crown star
+24|このスーツは窮屈だ。|Bộ vest này chật.|A.worried.down shirt
+25|寝坊した、ヤバい！|Ngủ quên rồi, toi!|A.surprised.head clock
+26|どん底から立ち直った。|Đã gượng dậy từ tận đáy.|A.happy.up chartup

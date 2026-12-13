@@ -1,0 +1,25 @@
+1|彼の経歴はすばらしい。|Lý lịch làm việc của anh ấy rất tuyệt.|A.happy.hold doc star
+2|海外でキャリアを積みたい。|Tôi muốn tích lũy kinh nghiệm ở nước ngoài.|A.angry.up globe stairs
+3|留学の経験を仕事に生かす。|Phát huy kinh nghiệm du học trong công việc.|A.happy.hold globe tie
+4|問題の解決を図る。|Tìm cách giải quyết vấn đề.|@/illust/svg/n1-5c595f1f63.svg
+5|父は新しい事業を始めた。|Bố tôi bắt đầu một công việc kinh doanh mới.|A.happy.point building flag
+6|大学を出てすぐに起業した。|Ra trường là tôi khởi nghiệp ngay.|A.angry.up rocket building
+7|起業のための資金を集める。|Gom vốn để khởi nghiệp.|A.smile.hold coin building
+8|彼女は成功した実業家だ。|Cô ấy là nữ doanh nhân thành đạt.|A.happy.hips tie coin
+9|二社が共同で開発した。|Hai công ty cùng phát triển.|@/illust/svg/n1-1a7685f049.svg
+10|彼は社長になるという野心を持っている。|Anh ta có tham vọng trở thành giám đốc.|A.angry.hips crown fire
+11|コネで就職した。|Tôi xin được việc nhờ quen biết.|D.smile.happy.give.down handshake building
+12|一か八か、やってみよう。|Liều một phen, làm thử xem.|A.angry.up ticket star
+13|承知しました。|Tôi đã rõ.|@/illust/svg/n2-cdb15a879e.svg
+14|身分証明書を提示してください。|Xin xuất trình giấy tờ tùy thân.|D.calm.smile.point.hold doc check
+15|週末にサイドビジネスをしている。|Cuối tuần tôi làm nghề tay trái.|A.smile.hold pc coin
+16|兄が家業を継いだ。|Anh trai kế nghiệp gia đình.|A.smile.hips house tool
+17|最後まで仕事をやり遂げた。|Tôi đã hoàn thành công việc đến cùng.|C.happy.up doc flag
+18|部長に宛てて手紙を書いた。|Tôi viết thư gửi trưởng phòng.|A.calm.hold mail pen
+19|タイミングを見計らって話しかけた。|Tôi chọn thời điểm thích hợp để bắt chuyện.|A.calm.think clock speech
+20|会社を円満に退職した。|Tôi nghỉ việc ở công ty một cách êm đẹp.|D.happy.happy.wave.wave flower building
+21|家族の後押しで留学を決めた。|Nhờ gia đình ủng hộ, tôi quyết định đi du học.|G.happy.happy.happy plane heart
+22|前任者から仕事を引き継いだ。|Tôi tiếp nhận công việc từ người tiền nhiệm.|D.smile.smile.give.hold doc right
+23|大事な商談をしくじった。|Tôi làm hỏng cuộc đàm phán quan trọng.|A.cry.head handshake cross
+24|会社の業績が悪化して、多くの社員が解雇された。|Kết quả kinh doanh xấu đi nên nhiều nhân viên bị sa thải.|G.sad.sad.sad building chartdown
+25|彼は大学を出てからニートになった。|Ra trường xong cậu ấy trở thành người không đi học cũng không đi làm.|C.sleepy.down sofa tv

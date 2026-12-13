@@ -1,0 +1,21 @@
+1|苦情を言う。|Phàn nàn.|@/illust/svg/n2-3ff67148dc.svg
+2|年末はあわただしい。|Cuối năm thật tất bật.|A.worried.run calendar clock
+3|寝坊して、あわてて家を出た。|Ngủ quên nên cuống cuồng ra khỏi nhà.|A.surprised.run clock house
+4|いきなり怒り出した。|Đột nhiên nổi giận.|@/illust/svg/n2-1e7ea52d5d.svg
+5|学校でのいじめが問題になっている。|Bắt nạt ở trường đang là vấn đề.|G.laugh.sad.laugh school warning
+6|弱い者をいじめるな。|Đừng bắt nạt kẻ yếu.|@/illust/svg/n3-a4ad4dcd63.svg
+7|デパートで迷子になった。|Bị lạc ở trung tâm thương mại.|@/illust/v/bfbc0bc4b127.webp
+8|雨の場合、試合は中止です。|Trường hợp mưa thì trận đấu hủy.|O rain soccer cross
+9|駅で財布を落とした。|Tôi đánh rơi ví ở ga.|A.worried.head wallet train
+10|鍵をなくした。|Tôi làm mất chìa khóa.|@/illust/v/da2dcb71f3e9.webp
+11|車を買うために借金をした。|Tôi vay tiền để mua xe.|A.worried.hold coin car
+12|ずるいやり方。|Cách làm gian xảo.|@/illust/svg/n2-2aaa31bb46.svg
+13|強い風で木が倒れた。|Cây bị đổ vì gió mạnh.|@/illust/gen/n3-taoreru.webp
+14|階段で転んだ。|Ngã ở cầu thang.|@/illust/v/be8ea358bdf0.webp
+15|会社がつぶれた。|Công ty phá sản.|@/illust/svg/n2-d2f97da74f.svg
+16|新しい問題が次々に起こる。|Vấn đề mới liên tiếp xảy ra.|O warning excl excl
+17|雷で停電した。|Mất điện do sét.|@/illust/022934f1a6f0.jpg
+18|工事のため、今日は断水する。|Hôm nay cúp nước để thi công.|O water cross tool
+19|地震で家がゆれた。|Nhà rung lắc vì động đất.|O house quake motion
+20|このいすはぐらぐらしている。|Chiếc ghế này lung lay.|O chair motion warning
+21|非常口はあちらです。|Lối thoát hiểm ở đằng kia.|O door warning right

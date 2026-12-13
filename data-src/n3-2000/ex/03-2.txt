@@ -1,0 +1,26 @@
+1|一万円札しか持っていない。|Tôi chỉ có tờ một vạn yên.|A.worried.hold bill wallet
+2|自動販売機にコインを入れる。|Bỏ đồng xu vào máy bán hàng tự động.|O coin cup hand
+3|小銭がない。|Tôi không có tiền lẻ.|@/illust/svg/n3-86497bf329.svg
+4|東京は生活費が高い。|Ở Tokyo chi phí sinh hoạt cao.|O city coin up
+5|食費を節約したい。|Tôi muốn tiết kiệm tiền ăn.|A.worried.think rice coin
+6|冬は光熱費が上がる。|Mùa đông tiền điện nước ga tăng.|O bulb fire chartup
+7|今月は交際費がかかった。|Tháng này tốn nhiều tiền tiếp khách.|G.happy.laugh.happy cup coin
+8|公共料金はコンビニで払える。|Phí dịch vụ công cộng có thể trả ở cửa hàng tiện lợi.|O bill building check
+9|毎月千円のこづかいをもらう。|Mỗi tháng được một nghìn yên tiền tiêu vặt.|D.smile.happy.give.hold coin heart
+10|電気を節約する。|Tiết kiệm điện.|@/illust/svg/n3-98bc85d7c6.svg
+11|たまにはぜいたくな食事をしたい。|Thỉnh thoảng muốn ăn một bữa sang trọng.|A.happy.hold cake crown
+12|飲み会の代金は割り勘にした。|Tiền buổi nhậu chúng tôi chia nhau trả.|G.smile.smile.smile coin bill
+13|旅行でレンタカーを借りた。|Tôi thuê ô tô khi đi du lịch.|A.happy.point car key
+14|料金を支払う。|Trả phí.|@/illust/v/2282a9760e3a.webp
+15|支払いはカードでお願いします。|Xin thanh toán bằng thẻ.|D.smile.smile.give.hold wallet bill
+16|お勘定をお願いします。|Cho tôi thanh toán.|@/illust/svg/n2-e21a781fd9.svg
+17|銀行で口座を作った。|Tôi mở tài khoản ở ngân hàng.|A.smile.hold doc building
+18|キャッシュカードをなくしてしまった。|Tôi làm mất thẻ rút tiền.|A.worried.head wallet q
+19|暗証番号を忘れないでください。|Đừng quên mã PIN.|O lock num1 warning
+20|毎月少しずつ預金している。|Mỗi tháng tôi gửi tiết kiệm một ít.|A.smile.hold coin building
+21|お金をためる。|Tích tiền.|@/illust/svg/n3-29e92900aa.svg
+22|ストレスがたまる。|Căng thẳng tích tụ.|@/illust/svg/n3-0f9dc1ce55.svg
+23|ATMでお金を引き出す。|Rút tiền ở ATM.|@/illust/svg/n2-ee7e766c99.svg
+24|授業料を銀行で振り込んだ。|Tôi chuyển khoản học phí ở ngân hàng.|A.calm.hold bill building
+25|国の家族に送金する。|Gửi tiền cho gia đình ở quê.|A.smile.give coin globe
+26|ATMで通帳記入をした。|Tôi cập nhật sổ ngân hàng ở máy ATM.|A.smile.hold book building

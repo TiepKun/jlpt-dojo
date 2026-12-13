@@ -1,0 +1,18 @@
+1|五月五日は祝日だ。|Ngày mùng năm tháng năm là ngày lễ.|O calendar flag star
+2|年末年始は実家で過ごす。|Dịp cuối năm đầu năm tôi ở nhà bố mẹ.|G.happy.happy.happy house calendar
+3|元日に家族で神社へ行った。|Ngày mùng một cả nhà đi đền.|G.calm.calm.calm calendar sun
+4|新しい年を迎える。|Đón năm mới.|G.happy.laugh.happy sun sparkle
+5|友達に年賀状を出した。|Tôi gửi thiếp chúc Tết cho bạn.|A.happy.hold mail sparkle
+6|子どもたちはお年玉をもらって喜んだ。|Bọn trẻ vui mừng khi được lì xì.|D.happy.happy.give.hold coin heart
+7|成人の日に着物を着た。|Ngày lễ Thành nhân tôi mặc kimono.|A.happy.hips shirt flower
+8|三月三日はひな祭りだ。|Ngày ba tháng ba là lễ hội búp bê.|O flower calendar crown
+9|ゴールデンウィークは旅行に行く。|Tuần lễ vàng tôi đi du lịch.|A.happy.carry suitcase sun
+10|子どもの日にこいのぼりを飾る。|Ngày Trẻ em treo cờ cá chép.|O fish flag wind
+11|母の日にカーネーションを贈った。|Ngày của Mẹ tôi tặng hoa cẩm chướng.|D.happy.happy.give.hold flower heart
+12|父の日にネクタイをあげた。|Ngày của Bố tôi tặng cà vạt.|D.happy.happy.give.hold tie gift
+13|海の日に海水浴に行った。|Ngày của Biển tôi đi tắm biển.|A.happy.run wave sun
+14|敬老の日に祖父母に電話した。|Ngày Kính lão tôi gọi điện cho ông bà.|A.happy.mouth phone heart
+15|体育の日に運動会があった。|Ngày Thể thao có hội thao.|G.happy.happy.happy flag soccer
+16|この家はもともと祖父の家だった。|Ngôi nhà này vốn dĩ là của ông tôi.|O house calendar heart
+17|七五三で娘が着物を着た。|Lễ Thất Ngũ Tam con gái tôi mặc kimono.|C.happy.wave baby flower
+18|大みそかにそばを食べる。|Đêm giao thừa ăn mì soba.|G.happy.happy.happy bowl moon

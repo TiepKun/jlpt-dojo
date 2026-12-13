@@ -1,0 +1,27 @@
+1|料理の手順を説明する。|Giải thích quy trình nấu ăn.|A.calm.point pot doc
+2|カレーには香辛料をたくさん使う。|Cà ri dùng nhiều gia vị.|O bowl fire dots
+3|ノートにシールを貼る。|Dán nhãn lên vở.|O book star hand
+4|材料を吟味して選ぶ。|Chọn nguyên liệu kỹ lưỡng.|A.calm.hold magnifier veg
+5|水は生命に不可欠だ。|Nước không thể thiếu cho sự sống.|@/illust/svg/n1-4a0afc4ae7.svg
+6|バターの代わりに油で代用した。|Tôi dùng dầu thay cho bơ.|O pot right equal
+7|牛乳をチーズに加工する。|Chế biến sữa thành phô mai.|O milk factory right
+8|タオルを水に浸す。|Ngâm khăn vào nước.|@/illust/svg/n1-b1087fc1c7.svg
+9|鶏肉を手でむしる。|Xé thịt gà bằng tay.|A.smile.hold hand fish
+10|野菜を炒めて、しんなりさせる。|Xào rau cho mềm.|O pot veg fire
+11|すしのねたが新鮮だ。|Nguyên liệu sushi tươi.|O sushi fish sparkle
+12|計画を練る。|Trau chuốt kế hoạch.|@/illust/svg/n2-7f6c905291.svg
+13|肉を丸めて焼く。|Vo tròn thịt rồi nướng.|A.smile.hold hand circle
+14|魚を丸ごと焼いた。|Nướng nguyên con cá.|O fish fire check
+15|口の中でチョコがとろけた。|Sô-cô-la tan chảy trong miệng.|C.happy.cheek cake sparkle
+16|お湯が沸騰したら火を止めて。|Nước sôi thì tắt bếp nhé.|@/illust/v/23ed8248ba66.webp
+17|スープをよくかき回してください。|Hãy khuấy đều súp.|@/illust/svg/n1-471b46308c.svg
+18|母の料理の腕前はプロ並みだ。|Tay nghề nấu ăn của mẹ ngang dân chuyên nghiệp.|A.happy.hold pot medal
+19|彼女は料理しながら歌を口ずさんでいる。|Cô ấy vừa nấu ăn vừa hát nhẩm.|A.happy.hold pot note
+20|彼女は手際よく料理を作った。|Cô ấy nấu ăn rất khéo léo nhanh gọn.|@/illust/svg/n1-5a94752950.svg
+21|いいにおいが漂っている。|Mùi thơm thoang thoảng.|@/illust/svg/n1-05cf601b43.svg
+22|台所から焦げ臭いにおいがする。|Từ bếp có mùi khét.|A.surprised.head fire cloud
+23|今日はうんと遊ぼう。|Hôm nay chơi thật nhiều nhé.|G.happy.laugh.happy ball sun
+24|このスープは味が濃厚だ。|Món súp này vị đậm đà.|A.happy.hold bowl star
+25|お菓子を一つつまんだ。|Tôi nhón một cái bánh.|@/illust/v/83c620dbe9fc.webp
+26|彼は口が肥えていて、安い店では満足しない。|Anh ấy sành ăn, không hài lòng với quán rẻ.|A.neutral.hips sushi crown
+27|料理をきれいに盛り付ける。|Bày biện món ăn đẹp mắt.|A.smile.hold bowl sparkle

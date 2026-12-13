@@ -1,0 +1,38 @@
+1|ナイフで脅す。|Đe dọa bằng dao.|@/illust/svg/n2-ef9e091681.svg
+2|不審な人物を見かけた。|Đã thấy một người khả nghi.|A.worried.point eye q
+3|詐欺の手口が巧妙になっている。|Thủ đoạn lừa đảo ngày càng tinh vi.|O phone warning
+4|巧妙なうそにだまされた。|Bị lừa bởi lời nói dối tinh vi.|A.sad.head speech
+5|紙幣を偽造した疑いで逮捕された。|Bị bắt vì nghi làm giả tiền giấy.|O bill police
+6|会社の乗っ取りをもくろむ。|Âm mưu chiếm đoạt công ty.|A.angry.think building
+7|あくどい商売で金をもうける。|Kiếm tiền bằng cách buôn bán vô lương tâm.|A.angry.hold coin
+8|人の物を盗むとは浅ましい。|Ăn cắp đồ của người khác thật hèn hạ.|A.angry.point bag
+9|責任を逃れることはできない。|Không thể trốn tránh trách nhiệm.|@/illust/svg/n1-65f1c40217.svg
+10|途中で逃げ出す。|Bỏ chạy giữa chừng.|@/illust/svg/n2-6798991e9b.svg
+11|チャンスを逃した。|Bỏ lỡ cơ hội.|@/illust/svg/n1-a43b61c995.svg
+12|今さらあがいても遅い。|Bây giờ có vùng vẫy cũng đã muộn.|A.worried.up clock
+13|一連の事件は同じ犯人だ。|Một loạt vụ án là cùng một hung thủ.|O doc doc doc
+14|問題の根底には貧困がある。|Gốc rễ của vấn đề là sự nghèo đói.|O tree wallet
+15|二つの事件は同一人物の犯行だ。|Hai vụ án là do cùng một người gây ra.|O equal police
+16|真実を話してください。|Hãy nói sự thật.|A.worried.mouth speech
+17|事件の真相が明らかになった。|Chân tướng vụ án đã được làm sáng tỏ.|A.surprised.hold magnifier bulb
+18|新聞が事件を大きく報じた。|Báo chí đưa tin lớn về vụ án.|O newspaper excl
+19|小さなことを騒ぎ立てるな。|Đừng làm ầm ĩ chuyện nhỏ.|A.shout.hips speaker
+20|その事件は社会を揺るがした。|Vụ án đó đã làm rung chuyển xã hội.|O city quake
+21|不注意が事故を引き起こす。|Sự bất cẩn gây ra tai nạn.|O car warning
+22|子どもがさらわれる事件があった。|Đã có vụ trẻ em bị bắt cóc.|O baby police warning
+23|電話の詐欺に気をつけて。|Hãy cẩn thận với lừa đảo qua điện thoại.|O phone warning
+24|散々迷ったあげくの果てに、やめてしまった。|Phân vân mãi, rốt cuộc lại bỏ.|A.sad.think q
+25|状況から犯人を推測する。|Suy đoán hung thủ từ tình huống.|A.think.think magnifier
+26|彼が犯人だとは断定できない。|Không thể khẳng định anh ta là hung thủ.|A.think.hips q
+27|故障の原因を突き止めた。|Đã tìm ra nguyên nhân hỏng hóc.|@/illust/svg/n1-92760093ac.svg
+28|子どもが空を指差した。|Đứa trẻ chỉ tay lên trời.|A.surprised.point plane
+29|不当な扱いを受けた。|Bị đối xử bất công.|A.angry.hips scale
+30|ずさんな管理で事故が起きた。|Tai nạn xảy ra do quản lý cẩu thả.|O doc trash warning
+31|事件の手がかりが見つかった。|Đã tìm ra manh mối vụ án.|@/illust/svg/n1-215a21a9ea.svg
+32|容疑者の取り調べが続いている。|Việc thẩm vấn nghi phạm vẫn đang tiếp diễn.|O police chair speech
+33|犯人を追い詰めた。|Đã dồn hung thủ vào chân tường.|A.angry.run police wall
+34|研究が行き詰まった。|Nghiên cứu bế tắc.|@/illust/svg/n1-e6722aeb29.svg
+35|法によって人を裁く。|Xét xử con người bằng luật pháp.|O scale hammer
+36|被告に有罪の判決が下った。|Bị cáo bị tuyên có tội.|O hammer scale cross
+37|電話もしくはメールで連絡してください。|Hãy liên lạc bằng điện thoại hoặc email.|@/illust/svg/n1-da144a5b99.svg
+38|刑務所に入る。|Vào tù.|O wall lock

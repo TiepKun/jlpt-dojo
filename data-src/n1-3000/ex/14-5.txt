@@ -1,0 +1,15 @@
+1|毎朝七時に子どもを起こす。|Mỗi sáng đánh thức con lúc bảy giờ.|A.smile.point bed sun
+2|生地を一晩寝かす。|Ủ bột qua đêm.|O bowl moon
+3|あの芸人は若者に受けている。|Nghệ sĩ hài đó được giới trẻ yêu thích.|A.laugh.wave stage heart
+4|雪の道で滑った。|Tôi trượt chân trên đường tuyết.|@/illust/v/0638c74f039a.webp
+5|電池が切れた。|Hết pin.|@/illust/v/c0d90e3241a5.webp
+6|最近ゲームにはまっている。|Dạo này nghiện game.|A.happy.hold pc
+7|締め切りが迫る。|Hạn chót đến gần.|@/illust/svg/n2-63f6db4a2b.svg
+8|企画が会議で通った。|Kế hoạch đã được thông qua trong cuộc họp.|A.happy.up doc check
+9|鳥が飛んでいる。|Chim đang bay.|@/illust/v/e80489c17f93.webp
+10|最後の一周で前の選手を抜いた。|Vòng cuối đã vượt qua tuyển thủ phía trước.|A.happy.run flag
+11|友達の相談に乗る。|Lắng nghe tư vấn cho bạn.|A.calm.down speech heart
+12|話が弾んだ。|Câu chuyện rôm rả.|@/illust/svg/n1-d90d1b504f.svg
+13|試験を明日に控えている。|Kỳ thi sắp diễn ra ngày mai.|@/illust/svg/n1-2f1be0aeeb.svg
+14|辞書を引いて意味を調べる。|Tra từ điển để tìm nghĩa.|A.think.hold book magnifier
+15|ハンドルを回す。|Xoay tay lái.|@/illust/v/f5329c0756b5.webp

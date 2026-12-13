@@ -1,0 +1,22 @@
+1|帰り道で事故にあった。|Trên đường về tôi gặp tai nạn.|O car warning ambulance
+2|事故が発生した。|Xảy ra tai nạn.|@/illust/svg/n2-b5efb986c8.svg
+3|命を大切にする。|Trân trọng sinh mạng.|@/illust/svg/n3-681db18c64.svg
+4|医者はたくさんの命を救った。|Bác sĩ đã cứu rất nhiều mạng người.|A.happy.hold hospital heart
+5|隣の部屋がそうぞうしい。|Phòng bên cạnh ồn ào.|C.angry.head speaker excl
+6|教室でさわいではいけない。|Không được làm ồn trong lớp học.|G.laugh.laugh.laugh school excl
+7|事故の現場に警察が来た。|Cảnh sát đến hiện trường tai nạn.|O police car warning
+8|情報が混乱している。|Thông tin hỗn loạn.|@/illust/3216abca99d9.png
+9|地震で人々がパニックになった。|Mọi người hoảng loạn vì động đất.|G.surprised.worried.surprised quake excl
+10|家族が無事でよかった。|May mà gia đình bình an.|G.happy.happy.happy heart check
+11|事故を防ぐ。|Phòng tránh tai nạn.|@/illust/v/f9c397c0e7b7.webp
+12|再び訪れる。|Lại đến thăm.|@/illust/svg/n2-b363590d24.svg
+13|わざと負ける。|Cố tình thua.|@/illust/v/c25cf0cc3f8f.webp
+14|事故の被害者に話を聞いた。|Tôi hỏi chuyện nạn nhân vụ tai nạn.|D.calm.sad.hold.down bandage speech
+15|互いに助け合う。|Giúp đỡ lẫn nhau.|@/illust/svg/n3-1232c49dfd.svg
+16|疑問に思う。|Thấy nghi ngờ.|@/illust/8d3c1cd950c2.jpg
+17|プールに飛び込む。|Nhảy xuống hồ bơi.|@/illust/v/0428914a5eff.webp
+18|川でおぼれる。|Chết đuối ở sông.|@/illust/svg/n2-c39cd70beb.svg
+19|子どもが急に道に飛び出した。|Đứa trẻ đột nhiên lao ra đường.|A.surprised.run car excl
+20|山で行方不明になった人が見つかった。|Người mất tích trên núi đã được tìm thấy.|A.worried.hold mountain magnifier
+21|祖父が亡くなった。|Ông tôi đã qua đời.|@/illust/svg/n3-6bf0e66979.svg
+22|偶然会った。|Tình cờ gặp.|@/illust/svg/n2-5f69eaea5f.svg

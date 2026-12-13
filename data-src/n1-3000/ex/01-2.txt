@@ -1,0 +1,25 @@
+1|かけがえのない友人。|Người bạn không thể thay thế.|@/illust/svg/n1-2c72836e87.svg
+2|彼とは気が置けない仲だ。|Tôi và anh ấy thân thiết không cần khách sáo.|D.laugh.laugh.wave.wave cup heart
+3|気心の知れた仲間と旅行する。|Đi du lịch với những người bạn hiểu tính nhau.|G.happy.laugh.happy suitcase heart
+4|悩みを友達に打ち明けた。|Tôi thổ lộ nỗi lòng với bạn.|@/illust/svg/n1-e860e0e108.svg
+5|お気持ちはお察しします。|Tôi hiểu cảm giác của anh.|@/illust/svg/n1-6c5daa7d5f.svg
+6|彼女とは同い年だ。|Tôi và cô ấy cùng tuổi.|D.smile.smile.wave.wave equal cake
+7|あの連中とは付き合わないほうがいい。|Tốt nhất đừng giao du với đám đó.|G.laugh.angry.laugh cross dots
+8|先輩を呼び捨てにしてはいけない。|Không được gọi trống không tên tiền bối.|D.angry.laugh.point.mouth speech cross
+9|彼女は自分の身の上を語った。|Cô ấy kể về hoàn cảnh của mình.|D.sad.calm.mouth.down speech heart
+10|裏方に徹する。|Hết mình làm hậu trường.|@/illust/svg/n1-50f55d5c42.svg
+11|人の気持ちを踏みにじるようなことはするな。|Đừng làm điều chà đạp lên cảm xúc người khác.|A.angry.down brokenheart shoe
+12|何か気に障ることを言ったかな。|Không biết tôi có nói gì làm mất lòng không.|A.worried.think speech q
+13|名前を間違えて、きまりが悪かった。|Gọi nhầm tên nên tôi ngượng ngùng.|C.shy.cheek sweat speech
+14|たかが試験で、そんなに悩むな。|Chỉ là một bài thi thôi, đừng phiền muộn thế.|D.smile.worried.wave.head doc dots
+15|兄は弟をかばった。|Anh trai bênh vực em.|@/illust/v/aa1800e376bc.webp
+16|あえて反対意見を言う。|Dám nói ý kiến phản đối.|@/illust/svg/n1-5b37640e13.svg
+17|二人は頻繁にメールをやり取りしている。|Hai người thường xuyên trao đổi email.|D.happy.happy.hold.hold mail phone
+18|話すタイミングを逃した。|Lỡ mất thời điểm để nói.|@/illust/svg/n1-5e86e4979e.svg
+19|じゃんけんで順番を決めよう。|Hãy oẳn tù tì để quyết định thứ tự.|D.happy.happy.hold.hold hand num1
+20|じゃんけんはあいこが続いた。|Oẳn tù tì cứ hòa mãi.|D.surprised.surprised.hold.hold hand equal
+21|この努力が成功につながる。|Nỗ lực này sẽ dẫn đến thành công.|A.smile.run stairs trophy
+22|やたら疲れる。|Mệt quá mức.|@/illust/svg/n1-409ba15f6b.svg
+23|一人で引っ越しなんて、さぞ大変だったでしょう。|Chuyển nhà một mình chắc hẳn vất vả lắm.|A.worried.carry box sweat
+24|そもそも計画に無理があった。|Vốn dĩ kế hoạch đã không khả thi.|A.worried.hold doc cross
+25|よもや彼が負けるとは思わなかった。|Không ngờ anh ấy lại thua.|C.surprised.head trophy cross

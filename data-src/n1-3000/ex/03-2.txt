@@ -1,0 +1,23 @@
+1|てきぱきと仕事を片付ける。|Giải quyết công việc nhanh gọn.|@/illust/svg/n1-d33b507be8.svg
+2|机の上に書類が山積みになっている。|Giấy tờ chất đống trên bàn.|O doc doc up
+3|古い材料を寄せ集めて本棚を作った。|Tôi gom vật liệu cũ làm giá sách.|A.smile.carry box tool
+4|服をかばんに放り込んだ。|Tôi quăng quần áo vào túi.|A.surprised.run shirt bag
+5|宿題を途中で放り出した。|Tôi bỏ dở bài tập giữa chừng.|A.laugh.run book cross
+6|客が来るので、あたふたと掃除した。|Có khách đến nên tôi cuống cuồng dọn dẹp.|A.worried.run brush clock
+7|不意の客に慌てた。|Khách đến bất ngờ làm tôi lúng túng.|A.surprised.head door excl
+8|鍋の底をさらう。|Vét đáy nồi.|O pot hand dots
+9|床をごしごしみがいた。|Tôi cọ sàn kỹ càng.|A.angry.hold brush water
+10|油が跳ねて、やけどした。|Dầu bắn lên làm tôi bị bỏng.|O pot fire sweat
+11|失恋をいつまでも引きずっている。|Mãi chưa quên được thất tình.|@/illust/v/9e003f1c7d37.webp
+12|ファイルを圧縮して送る。|Nén tệp rồi gửi.|O pc box down
+13|鍵がどこにも見当たらない。|Chẳng thấy chìa khóa đâu cả.|A.worried.hold magnifier key
+14|父は仕事が忙しいとぼやいている。|Bố càu nhàu vì công việc bận rộn.|A.angry.mouth doc speech
+15|弟はしぶしぶ部屋を片付けた。|Em trai miễn cưỡng dọn phòng.|A.sad.carry box brush
+16|雨の日は出かけるのがおっくうだ。|Ngày mưa tôi ngại ra ngoài.|C.sleepy.down rain sofa
+17|エアコンのフィルターを掃除する。|Vệ sinh bộ lọc điều hòa.|@/illust/v/8393989d59ee.webp
+18|彼は丹念に資料を調べた。|Anh ấy tra tài liệu tỉ mỉ.|A.calm.hold magnifier doc
+19|雑な仕事はやり直しになる。|Làm qua loa thì phải làm lại.|A.angry.point doc cross
+20|大きな家具を運ぶのは一苦労だ。|Khiêng đồ nội thất lớn thật vất vả.|D.worried.worried.carry.carry sofa sweat
+21|台所のゴキブリを退治した。|Tôi diệt gián trong bếp.|A.angry.hold shield microbe
+22|使い終わった油をきちんと始末する。|Xử lý dầu đã dùng cẩn thận.|A.smile.hold pot trash
+23|雨で服がびっしょりぬれた。|Quần áo ướt sũng vì mưa.|C.cry.down rain shirt

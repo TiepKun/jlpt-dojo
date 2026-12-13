@@ -1,0 +1,29 @@
+1|片言の英語で道を聞いた。|Tôi hỏi đường bằng tiếng Anh bập bẹ.|D.worried.smile.mouth.point speech map
+2|身振り手振りで気持ちを伝えた。|Tôi truyền đạt cảm xúc bằng cử chỉ điệu bộ.|D.happy.surprised.wave.wave hand heart
+3|言葉が違っても意思の疎通はできる。|Khác ngôn ngữ vẫn có thể thông hiểu nhau.|D.happy.happy.mouth.mouth handshake globe
+4|先入観を持たずに見てほしい。|Mong bạn xem mà không có định kiến.|@/illust/svg/n1-52dd19be78.svg
+5|客を手料理でもてなした。|Tiếp đãi khách bằng món tự nấu.|@/illust/svg/n1-384bf9524d.svg
+6|田舎の人情に触れた。|Tôi cảm nhận tình người ở vùng quê.|D.happy.happy.give.down heart house
+7|事故を目の当たりにした。|Tôi tận mắt chứng kiến vụ tai nạn.|A.surprised.point car warning
+8|健康に勝るものはない。|Không gì hơn sức khỏe.|@/illust/svg/n1-f75b4aad8f.svg
+9|異国の地で暮らす。|Sống ở xứ lạ.|A.calm.wave globe house
+10|この町は東洋と西洋の文化が融合している。|Thị trấn này có sự hòa quyện văn hóa Đông Tây.|O globe handshake city
+11|ホテルの予約に手違いがあった。|Có nhầm lẫn trong việc đặt khách sạn.|A.worried.hold doc building
+12|初めての空港でまごついた。|Tôi lúng túng ở sân bay lần đầu đến.|A.worried.head plane q
+13|乗り場がわからず右往左往した。|Không biết bến lên xe nên chạy ngược chạy xuôi.|A.worried.run bus q
+14|知らない町をさまよった。|Tôi lang thang ở một thị trấn xa lạ.|A.worried.run city map
+15|映画を撮影する。|Quay phim.|@/illust/v/baf04c55ed4c.webp
+16|記憶にとどめる。|Ghi nhớ trong lòng.|@/illust/svg/n1-6d2e1e9c7c.svg
+17|その景色は今も鮮明に覚えている。|Cảnh sắc đó tôi vẫn nhớ rõ nét đến giờ.|A.happy.think mountain sparkle
+18|北欧でオーロラを見た。|Tôi đã ngắm cực quang ở Bắc Âu.|A.surprised.point star snow
+19|きらびやかな衣装で踊る。|Nhảy múa trong bộ trang phục lộng lẫy.|A.happy.up shirt sparkle
+20|夢がかなって感無量だ。|Ước mơ thành hiện thực, tôi vô cùng xúc động.|C.cry.up star sparkle
+21|夏休みを満喫した。|Tôi tận hưởng trọn vẹn kỳ nghỉ hè.|C.happy.up sun wave
+22|湖でボートをこぐ。|Chèo thuyền trên hồ.|A.happy.hold ship water
+23|海に潜る。|Lặn xuống biển.|@/illust/svg/n2-ab832dada8.svg
+24|彼は用心深い性格だ。|Anh ấy có tính cẩn trọng.|A.worried.hold lock magnifier
+25|隣がうるさくて、おちおち眠れない。|Nhà bên ồn quá không yên tâm mà ngủ được.|C.sleepy.head speaker bed
+26|いっそやめてしまおう。|Thà bỏ luôn cho xong.|@/illust/svg/n1-d682fcbbca.svg
+27|彼は日本に永住するつもりだ。|Anh ấy định định cư vĩnh viễn ở Nhật.|A.happy.wave house flag
+28|夏は山の別荘で過ごす。|Mùa hè tôi nghỉ ở biệt thự trên núi.|O house mountain sun
+29|一度失敗して懲りた。|Thất bại một lần là chừa.|@/illust/svg/n1-b60bc02a4b.svg

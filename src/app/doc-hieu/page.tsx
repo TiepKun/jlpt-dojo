@@ -1,19 +1,20 @@
 'use client';
 
 import {QuizSet} from '@/components/QuizSet';
-import {TopicPage, useMemoGroups} from '@/components/Topics';
+import {TopicPage, useGroupBy} from '@/components/Topics';
 import {useProgress} from '@/lib/progress';
 import {getContent, VOCAB_TOPICS} from '@/lib/content';
 
 export default function ReadingPage() {
   const {p} = useProgress();
   const r = getContent(p.level).reading;
-  const groups = useMemoGroups(r, VOCAB_TOPICS);
+  const {groups, header} = useGroupBy(r, VOCAB_TOPICS);
   return (
     <TopicPage
       title={`Đọc hiểu ${p.level}`}
-      lead="Chọn một chủ đề, đọc đoạn văn rồi trả lời câu hỏi. Có thể chọn hiện đáp án ngay hoặc làm kiểm tra tính giờ."
+      lead="Chọn một chủ đề hoặc dạng đề, đọc đoạn văn rồi trả lời câu hỏi. Có thể chọn hiện đáp án ngay hoặc làm kiểm tra tính giờ."
       groups={groups}
+      header={header}
       unit="bài"
       showProgress={false}
       renderTopic={g => (

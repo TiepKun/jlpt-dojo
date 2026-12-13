@@ -1,0 +1,23 @@
+1|スポーツ用品の店。|Cửa hàng đồ dùng thể thao.|O ball shoe
+2|デパートの洋品売り場。|Quầy đồ Tây ở trung tâm thương mại.|O shirt tie
+3|酒を断つことにした。|Quyết định cai rượu.|A.calm.hips cup cross
+4|彼とは連絡を絶った。|Đã cắt đứt liên lạc với anh ta.|A.neutral.hips phone scissors
+5|木に名前を彫る。|Khắc tên lên cây.|O tree knife
+6|穴を掘る。|Đào hố.|@/illust/v/fcf2eca81f13.webp
+7|人を見下してはいけない。|Không được coi thường người khác.|A.angry.hips down
+8|山の上から町を見下ろす。|Nhìn xuống thị trấn từ đỉnh núi.|@/illust/svg/n2-76345cdde6.svg
+9|事故のため遠回りした。|Vì tai nạn nên phải đi đường vòng.|O car map
+10|遠回しに断られた。|Bị từ chối một cách vòng vo.|A.sad.down speech
+11|電話の声が途切れた。|Tiếng điện thoại bị ngắt quãng.|@/illust/svg/n1-59fd807eaa.svg
+12|彼からの連絡が途絶えた。|Liên lạc từ anh ấy đã đứt.|@/illust/svg/n1-d1cf039cc9.svg
+13|小さなミスを見過ごした。|Đã bỏ sót một lỗi nhỏ.|A.surprised.head doc magnifier
+14|今回だけは見逃してやる。|Lần này tha cho đấy.|@/illust/v/8898ccde6fb4.webp
+15|二本の線が交わる点を求めよ。|Tìm giao điểm của hai đường thẳng.|@/illust/svg/n1-08cfc0d45b.svg
+16|冗談を交えて説明した。|Giải thích có xen lẫn câu đùa.|@/illust/svg/n1-8faab4906a.svg
+17|この冬を越すのは大変だ。|Vượt qua mùa đông này thật vất vả.|A.sad.down snow
+18|気温が35度を超した。|Nhiệt độ vượt quá 35 độ.|O thermo sun up
+19|時計の針は三時を指している。|Kim đồng hồ chỉ ba giờ.|O clock
+20|雨なので傘を差す。|Trời mưa nên che ô.|A.calm.hold umbrella rain
+21|蚊に刺された。|Bị muỗi đốt.|A.sad.cheek bandage
+22|父は無口な人だ。|Bố là người ít nói.|A.neutral.down dots
+23|彼は無言で部屋を出た。|Anh ấy im lặng rời phòng.|A.neutral.run door

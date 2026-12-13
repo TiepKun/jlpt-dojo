@@ -1,0 +1,24 @@
+1|駅に近い住まいを探している。|Tôi đang tìm chỗ ở gần ga.|A.smile.think house train
+2|家族はリビングでテレビを見ている。|Cả nhà đang xem tivi ở phòng khách.|G.happy.laugh.smile tv sofa
+3|祖父は居間でお茶を飲んでいる。|Ông tôi đang uống trà ở phòng khách.|A.calm.hold cup house
+4|新しい家電を買いそろえた。|Tôi đã mua sắm đủ đồ điện gia dụng mới.|O tv pc bulb
+5|暑いのでエアコンをつけた。|Nóng quá nên tôi bật điều hòa.|A.happy.up wind sun
+6|クーラーが壊れて、部屋が暑い。|Máy lạnh hỏng nên phòng nóng.|C.worried.head sweat thermo
+7|ストーブで部屋を暖める。|Sưởi ấm phòng bằng lò sưởi.|A.happy.hold fire snow
+8|この部屋は天井が高い。|Căn phòng này trần cao.|O house up ruler
+9|床にコップを落としてしまった。|Tôi làm rơi cốc xuống sàn.|A.surprised.head cup down
+10|リビングに新しいカーペットを敷いた。|Tôi trải thảm mới ở phòng khách.|O sofa house sparkle
+11|お客さんにざぶとんを出す。|Đưa đệm ngồi cho khách.|D.smile.smile.give.down chair cup
+12|ソファーに座って本を読む。|Ngồi trên sofa đọc sách.|A.calm.hold sofa book
+13|クッションを抱いてテレビを見る。|Ôm gối tựa xem tivi.|A.happy.hold sofa tv
+14|机をどかして、掃除をした。|Tôi dời bàn ra để dọn dẹp.|A.smile.carry chair brush
+15|コンセントにプラグを差す。|Cắm phích vào ổ điện.|O battery hand bulb
+16|部屋の電気のスイッチを切る。|Tắt công tắc đèn trong phòng.|O bulb hand cross
+17|ドライヤーで髪を乾かす。|Sấy tóc bằng máy sấy.|A.smile.head wind sparkle
+18|蛇口から水が漏れている。|Nước rỉ ra từ vòi.|O water warning tool
+19|足首をひねってしまった。|Tôi bị trẹo cổ chân.|@/illust/svg/n1-576f59b96a.svg
+20|正月は実家に帰る。|Tết tôi về nhà bố mẹ.|A.happy.wave house train
+21|今月の家賃をまだ払っていない。|Tôi vẫn chưa trả tiền nhà tháng này.|A.worried.hold coin house
+22|古い自転車を物置にしまった。|Tôi cất chiếc xe đạp cũ vào nhà kho.|O bike house box
+23|この部屋は日当たりがいい。|Căn phòng này nhiều nắng.|O house sun window
+24|箱の内側に名前を書いた。|Tôi viết tên vào mặt trong của hộp.|O box pen check

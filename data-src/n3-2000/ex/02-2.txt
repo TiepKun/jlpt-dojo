@@ -1,0 +1,27 @@
+1|朝食はパンとコーヒーだ。|Bữa sáng là bánh mì và cà phê.|O cup egg sun
+2|この喫茶店のモーニングは安い。|Set ăn sáng ở quán này rẻ.|O cup egg coin
+3|昼食は社員食堂で食べる。|Bữa trưa tôi ăn ở căng tin công ty.|A.happy.hold bowl building
+4|駅前の店でランチを食べた。|Tôi ăn trưa ở quán trước ga.|A.happy.hold burger sun
+5|夕食の準備をする。|Chuẩn bị bữa tối.|A.smile.hold pot moon
+6|ホテルでディナーを楽しんだ。|Chúng tôi thưởng thức bữa tối ở khách sạn.|D.happy.happy.hold.hold cup cake
+7|デザートにアイスを食べた。|Tôi ăn kem tráng miệng.|C.happy.cheek cake sparkle
+8|子どもたちは三時におやつを食べる。|Bọn trẻ ăn bữa phụ lúc ba giờ.|G.happy.happy.laugh cake clock
+9|今日のおかずは魚だ。|Món ăn kèm hôm nay là cá.|O rice fish bowl
+10|毎日お弁当を作って会社に持って行く。|Ngày nào tôi cũng làm cơm hộp mang đi làm.|A.smile.hold box rice
+11|お金がないので、自炊している。|Vì không có tiền nên tôi tự nấu ăn.|A.smile.hold pot coin
+12|週に一度外食する。|Mỗi tuần ăn ngoài một lần.|@/illust/7ebfc70f4b0e.png
+13|彼はグルメで、おいしい店をよく知っている。|Anh ấy sành ăn, biết nhiều quán ngon.|A.happy.cheek sushi star
+14|今日は私がおごるよ。|Hôm nay tôi mời nhé.|D.happy.happy.give.down wallet cup
+15|食欲がない。|Không thấy thèm ăn.|@/illust/209a60bbe5d3.png
+16|コーヒーを注文した。|Tôi đã gọi cà phê.|@/illust/v/8d6041d24373.webp
+17|みんなで乾杯した。|Mọi người cùng nâng ly.|G.happy.laugh.happy cup sparkle
+18|よくかんで食べなさい。|Hãy nhai kỹ khi ăn.|A.smile.mouth rice tooth
+19|料理を味わう。|Thưởng thức món ăn.|@/illust/svg/n2-f15233d050.svg
+20|ご飯をお代わりした。|Tôi ăn thêm một bát cơm nữa.|A.happy.hold rice bowl
+21|メモを残す。|Để lại lời nhắn.|@/illust/svg/n3-f871cd3a93.svg
+22|夕べの残り物で昼ご飯を作った。|Tôi nấu bữa trưa bằng đồ ăn thừa tối qua.|A.smile.hold pot bowl
+23|捨てるのはもったいない。|Vứt đi thì phí.|@/illust/svg/n3-f2238f9449.svg
+24|昼ご飯はパン一つで済ませた。|Bữa trưa tôi giải quyết đơn giản bằng một cái bánh mì.|A.neutral.hold burger clock
+25|手続きは十分で済んだ。|Thủ tục xong trong mười phút.|A.happy.hold doc check
+26|この店は量が多くて安い。|Quán này nhiều đồ ăn mà rẻ.|O bowl rice coin
+27|栄養のバランス。|Cân bằng dinh dưỡng.|@/illust/v/ab61defe7951.webp

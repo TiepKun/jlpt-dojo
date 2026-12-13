@@ -1,0 +1,27 @@
+1|毎日単語を十個覚える。|Mỗi ngày tôi nhớ mười từ vựng.|A.smile.hold book num1
+2|この言葉はアクセントが難しい。|Từ này trọng âm khó.|A.worried.mouth speech note
+3|詩を暗記した。|Tôi học thuộc lòng bài thơ.|A.calm.think book thought
+4|記憶にない。|Không nhớ.|@/illust/svg/n2-b7e27a6ae2.svg
+5|同じ失敗をくり返さないようにする。|Cố gắng không lặp lại sai lầm cũ.|A.worried.think cross motion
+6|先生の話を聞き取るのが難しい。|Nghe hiểu lời thầy thật khó.|A.worried.head speaker speech
+7|聞き取れなくて聞き返した。|Nghe không rõ nên hỏi lại.|@/illust/svg/n1-5346d903ca.svg
+8|もう一度聞き直す。|Hỏi lại một lần nữa.|@/illust/svg/n2-86f7fc84d0.svg
+9|間違えたので、言い直した。|Vì nói nhầm nên tôi nói lại.|A.shy.mouth speech check
+10|週に一回、英会話を習っている。|Mỗi tuần tôi học hội thoại tiếng Anh một lần.|D.smile.smile.mouth.mouth speech globe
+11|日本語入門のクラスに入った。|Tôi vào lớp nhập môn tiếng Nhật.|A.happy.hold book school
+12|作文の下書きをする。|Viết nháp bài văn.|A.calm.hold doc pen
+13|下書きを清書して出した。|Tôi chép sạch bản nháp rồi nộp.|A.smile.hold doc check
+14|気持ちが顔に表れる。|Cảm xúc thể hiện ra trên mặt.|C.shy.cheek heart sparkle
+15|この物語は子どもに人気がある。|Câu chuyện này được trẻ em yêu thích.|D.smile.happy.hold.down book star
+16|好きな教科は数学だ。|Môn học tôi thích là toán.|A.happy.hold book num1
+17|試験の科目は三つある。|Có ba môn thi.|O doc num1 pen
+18|足し算と引き算を習う。|Học phép cộng và phép trừ.|O plus minus num1
+19|一足す一イコール二。|Một cộng một bằng hai.|O num1 plus equal
+20|売り上げをグラフにまとめる。|Tóm tắt doanh thu thành biểu đồ.|O chartup doc pc
+21|紙に三角形をかく。|Vẽ hình tam giác lên giấy.|O ruler pen doc
+22|定規で線を引く。|Kẻ đường thẳng bằng thước.|O ruler pen doc
+23|この机は幅が百二十センチだ。|Chiếc bàn này rộng một trăm hai mươi cm.|O ruler chair num1
+24|図書館で自習する。|Tự học ở thư viện.|A.calm.hold book building
+25|名前をローマ字で書いてください。|Hãy viết tên bằng chữ La-tinh.|A.smile.hold pen doc
+26|先生が病気だったので、土曜日に補講がある。|Vì thầy ốm nên thứ Bảy có buổi học bù.|O school calendar book
+27|ナイフでえんぴつをけずる。|Gọt bút chì bằng dao.|O pen knife dots

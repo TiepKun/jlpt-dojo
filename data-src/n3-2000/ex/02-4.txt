@@ -1,0 +1,30 @@
+1|玉ねぎを細かく刻む。|Thái nhỏ hành tây.|O knife veg dots
+2|皿を割ってしまった。|Lỡ làm vỡ đĩa.|@/illust/v/2b03aadb6c60.webp
+3|りんごの皮をむく。|Gọt vỏ táo.|A.smile.hold knife veg
+4|塩を加える。|Thêm muối.|@/illust/svg/n2-66485ba1d7.svg
+5|塩を少々入れてください。|Hãy cho một chút muối.|O bowl dots minus
+6|天ぷらを揚げる。|Chiên tempura.|O pot fire fish
+7|野菜を煮る。|Ninh rau.|@/illust/b44c0f4c268b.png
+8|卵をゆでる。|Luộc trứng.|@/illust/svg/n3-84832d828e.svg
+9|まんじゅうを蒸す。|Hấp bánh bao.|@/illust/3eac2b41a72f.png
+10|ご飯をのりでくるむ。|Cuộn cơm bằng rong biển.|O rice sushi hand
+11|おにぎりをにぎる。|Nắm cơm nắm.|A.smile.hold rice hand
+12|フライパンを熱してから油を入れる。|Làm nóng chảo rồi mới cho dầu.|O pot fire thermo
+13|話をしていたら、パンがこげてしまった。|Mải nói chuyện nên bánh mì bị cháy.|A.surprised.head fire burger
+14|冷蔵庫から牛乳を取り出す。|Lấy sữa ra khỏi tủ lạnh.|A.smile.hold milk door
+15|パンにバターを塗る。|Phết bơ lên bánh mì.|O burger knife sparkle
+16|スープを温める。|Hâm nóng súp.|O pot fire bowl
+17|スイカを冷やす。|Làm lạnh dưa hấu.|@/illust/7e226b5194d0.png
+18|お茶がぬるくなった。|Trà nguội rồi.|@/illust/v/7b2bafe92783.webp
+19|野菜の水分をよく切る。|Để ráo nước rau thật kỹ.|O veg water down
+20|お湯を沸かす。|Đun nước sôi.|@/illust/301b8d2527b5.png
+21|お茶を注ぐ。|Rót trà.|@/illust/v/6310a1d7c274.webp
+22|料理の途中で味見をする。|Nếm thử giữa chừng khi nấu.|A.smile.mouth pot bowl
+23|手間がかかる。|Tốn công.|@/illust/svg/n2-b1e4e6bec7.svg
+24|このレシピは手軽に作れる。|Công thức này làm rất dễ.|A.happy.hold doc pot
+25|料理のでき上がりを写真に撮った。|Tôi chụp ảnh món ăn đã hoàn thành.|A.happy.hold camera cake
+26|ケーキを四つに分ける。|Chia bánh thành bốn phần.|O cake knife num1
+27|お菓子を一つつまんだ。|Tôi nhón một cái bánh.|@/illust/v/83c620dbe9fc.webp
+28|このスープは塩辛い。|Món súp này mặn.|C.worried.mouth bowl sweat
+29|このみかんはすっぱい。|Quả quýt này chua.|C.surprised.mouth veg sweat
+30|肉を冷凍しておく。|Để sẵn thịt trong ngăn đông.|O box snow fish

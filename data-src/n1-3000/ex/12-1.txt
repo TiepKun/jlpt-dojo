@@ -1,0 +1,32 @@
+1|大らかな人と一緒にいると楽だ。|Ở cạnh người phóng khoáng thấy thoải mái.|@/illust/svg/n1-187075c71c.svg
+2|彼女はいつも朗らかに笑っている。|Cô ấy lúc nào cũng cười rạng rỡ.|A.laugh.wave sun
+3|人懐こい犬が近寄ってきた。|Một chú chó thân thiện tiến lại gần.|A.happy.down dog heart
+4|彼は生真面目すぎて冗談が通じない。|Anh ấy quá nghiêm túc nên không hiểu đùa.|A.neutral.hips tie
+5|几帳面な人で机の上がいつもきれいだ。|Là người ngăn nắp nên bàn lúc nào cũng gọn.|A.smile.point pen ruler book
+6|誠実な対応で信頼を得た。|Nhận được sự tin tưởng nhờ cách ứng xử chân thành.|A.smile.give handshake
+7|社長は気さくな人だ。|Giám đốc là người cởi mở dễ gần.|A.laugh.wave tie
+8|彼はシャイで人前で話すのが苦手だ。|Anh ấy nhút nhát nên ngại nói trước đám đông.|A.shy.cheek microphone
+9|負けを潔く認めた。|Đã dứt khoát thừa nhận thất bại.|A.calm.down trophy
+10|彼はまめに連絡をくれる。|Anh ấy chu đáo liên lạc thường xuyên.|@/illust/svg/n1-9e14e580d6.svg
+11|彼女は気立てのいい娘だ。|Cô ấy là cô gái có tính tình tốt.|A.smile.down heart
+12|彼は人当たりがいい。|Anh ấy đối xử với mọi người rất dễ chịu.|A.smile.wave handshake
+13|情け深い人に助けられた。|Được một người nhân từ giúp đỡ.|A.smile.give heart
+14|純粋な気持ち。|Tấm lòng trong sáng.|@/illust/svg/n2-358b66f816.svg
+15|彼はクールに見えるが優しい。|Anh ấy trông lạnh lùng nhưng hiền.|A.neutral.hips heart
+16|彼は人間関係がドライだ。|Anh ấy khô khan trong các mối quan hệ.|A.neutral.down cross
+17|この業界の評価はシビアだ。|Đánh giá trong ngành này rất khắt khe.|A.angry.point doc
+18|彼女は繊細な心の持ち主だ。|Cô ấy có tâm hồn nhạy cảm.|A.shy.cheek flower
+19|意地っ張りでなかなか謝らない。|Bướng bỉnh nên mãi không chịu xin lỗi.|A.angry.hips anger
+20|彼は強情で人の意見を聞かない。|Anh ấy cứng đầu không nghe ý kiến người khác.|A.angry.hips speech cross
+21|おっちょこちょいで忘れ物が多い。|Hấp tấp nên hay quên đồ.|A.surprised.head bag q
+22|おせっかいな隣人に困っている。|Khổ vì người hàng xóm hay xen vào chuyện người khác.|A.worried.down house speech
+23|出しゃばりな人は嫌われる。|Người hay xía vào bị ghét.|A.shout.point speech
+24|ドアを荒っぽく閉めた。|Đóng cửa một cách thô bạo.|A.angry.give door
+25|彼はすぐキレる。|Anh ta dễ nổi cáu.|A.angry.hips anger fire
+26|店員の横柄な態度に腹が立った。|Bực mình vì thái độ ngạo mạn của nhân viên.|A.angry.hips anger
+27|彼は困っている人に冷淡だ。|Anh ta lạnh lùng với người đang gặp khó khăn.|A.neutral.hips snow
+28|無神経な一言で彼女を傷つけた。|Một câu vô tâm đã làm cô ấy tổn thương.|A.sad.cheek speech brokenheart
+29|軽率な発言で人を傷つけた。|Phát ngôn khinh suất làm tổn thương người khác.|@/illust/svg/n1-de5e459a16.svg
+30|うちの父はおっかない。|Bố tôi đáng sợ lắm.|A.angry.hips excl
+31|陰気な雰囲気の部屋だ。|Căn phòng có bầu không khí u ám.|O window cloud moon
+32|十円をけちるなんてせこい。|Tiếc cả mười yên thật là keo kiệt.|A.angry.hold coin

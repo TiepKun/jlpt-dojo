@@ -1,0 +1,25 @@
+1|豊かな自然。|Thiên nhiên phong phú.|@/illust/svg/n3-9387d62dab.svg
+2|資源を大切にする。|Trân trọng tài nguyên.|@/illust/v/e2b5f29eb4cc.webp
+3|いろいろな種類の花。|Nhiều loại hoa.|@/illust/v/2e996c2836f9.webp
+4|花が枯れた。|Hoa đã héo.|@/illust/svg/n2-7ceeaed239.svg
+5|桜が散る。|Hoa anh đào rụng.|@/illust/v/3d6fbe091920.webp
+6|庭の草が伸びた。|Cỏ trong vườn đã mọc dài.|O leaf sprout house
+7|悩みの種が尽きない。|Mối phiền muộn không bao giờ hết.|@/illust/v/7ea77e3f3c8f.webp
+8|いい考えが浮かぶ。|Nảy ra ý hay.|@/illust/v/e07e33f1cfd4.webp
+9|太陽が沈む。|Mặt trời lặn.|@/illust/v/6e66ad7d4ffa.webp
+10|雲の間から太陽が現れた。|Mặt trời ló ra giữa những đám mây.|O sun cloud sparkle
+11|船が沈んだ。|Tàu bị chìm.|@/illust/v/76981539db97.webp
+12|夕方の薄暗い道を歩く。|Đi trên con đường nhập nhoạng tối lúc chiều.|A.worried.run moon tree
+13|靴下に穴があいた。|Tất bị thủng lỗ.|O shoe circle dots
+14|犬が庭に穴をほっている。|Con chó đang đào hố trong vườn.|O dog sprout down
+15|木の下に宝物をうめた。|Tôi chôn kho báu dưới gốc cây.|A.smile.hold box tree
+16|花の種を土に植える。|Gieo hạt hoa xuống đất.|A.smile.down sprout flower
+17|大きな岩の上に座った。|Tôi ngồi lên tảng đá lớn.|A.happy.down mountain sun
+18|丘の上から町が見える。|Từ trên đồi có thể nhìn thấy thị trấn.|A.happy.point mountain city
+19|日本には火山が多い。|Nhật Bản có nhiều núi lửa.|O mountain fire cloud
+20|10年後の自分を想像する。|Tưởng tượng về bản thân 10 năm sau.|@/illust/v/4c9e62307bbb.webp
+21|空を見上げる。|Ngước nhìn bầu trời.|@/illust/v/0dbf378b7275.webp
+22|山の上から町を見下ろす。|Nhìn xuống thị trấn từ đỉnh núi.|@/illust/svg/n2-76345cdde6.svg
+23|隣の犬が夜中にほえる。|Con chó nhà bên sủa lúc nửa đêm.|O dog moon excl
+24|犬がしっぽを振っている。|Con chó đang vẫy đuôi.|O dog heart motion
+25|雨にぬれて、自転車がさびた。|Xe đạp bị mưa ướt nên han gỉ.|O bike rain dots

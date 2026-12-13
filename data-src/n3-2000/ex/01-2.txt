@@ -1,0 +1,20 @@
+1|親友には何でも話せる。|Với bạn thân thì cái gì tôi cũng nói được.|D.happy.laugh.mouth.mouth heart speech
+2|サークルの仲間とキャンプに行った。|Tôi đi cắm trại với bạn trong câu lạc bộ.|G.happy.laugh.happy tent tree
+3|あの二人は子どもの頃から仲良しだ。|Hai người đó thân nhau từ hồi nhỏ.|D.happy.happy.wave.wave heart
+4|幼なじみと二十年ぶりに会った。|Tôi gặp lại bạn thuở bé sau hai mươi năm.|D.surprised.happy.wave.wave sparkle calendar
+5|この映画は友情がテーマだ。|Bộ phim này có chủ đề là tình bạn.|D.happy.happy.give.give handshake film
+6|彼とは親しい友達だ。|Tôi và anh ấy là bạn thân thiết.|D.smile.happy.down.down heart handshake
+7|知人の紹介で今の会社に入った。|Tôi vào công ty hiện tại nhờ người quen giới thiệu.|D.smile.smile.point.down building handshake
+8|チームのメンバーは全部で十人だ。|Thành viên của đội tổng cộng mười người.|G.smile.happy.smile flag num1
+9|手をつなぐ。|Nắm tay nhau.|@/illust/v/4bb48950896f.webp
+10|何度かけても電話がつながらない。|Gọi mấy lần cũng không được.|A.worried.mouth phone cross
+11|当時は学生だった。|Hồi đó tôi là sinh viên.|@/illust/svg/n2-e069d79f89.svg
+12|みんなで友達の誕生日を祝った。|Mọi người cùng mừng sinh nhật bạn.|G.happy.laugh.happy cake gift
+13|遠慮しないで食べてください。|Đừng ngại, cứ ăn đi.|@/illust/6fc1284a2453.png
+14|しょっちゅう遅刻する。|Thường xuyên đi muộn.|@/illust/svg/n2-361a0c872a.svg
+15|たびたびお邪魔します。|Làm phiền nhiều lần.|@/illust/svg/n2-c773d02d07.svg
+16|たまに昔の友達から連絡が来る。|Thi thoảng bạn cũ liên lạc với tôi.|A.happy.hold phone mail
+17|たまたま通りかかった。|Tình cờ đi qua.|@/illust/svg/n2-c77d38bb44.svg
+18|めったに怒らない。|Hiếm khi giận.|@/illust/svg/n2-8ab7ecd4da.svg
+19|しばらくお待ちください。|Xin vui lòng đợi một lát.|@/illust/svg/n3-8b31c8ba5d.svg
+20|会計は別々にお願いします。|Cho chúng tôi thanh toán riêng.|D.smile.smile.hold.hold bill wallet

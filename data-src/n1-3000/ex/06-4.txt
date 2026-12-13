@@ -1,0 +1,22 @@
+1|この国は石油を産出する。|Đất nước này khai thác dầu mỏ.|O factory globe water
+2|部品を製造する。|Chế tạo linh kiện.|@/illust/svg/n2-3740ee1813.svg
+3|この時計は精巧に作られている。|Chiếc đồng hồ này được làm tinh xảo.|O clock gear sparkle
+4|彼は巧みに言い訳をした。|Anh ta khéo léo bào chữa.|A.laugh.mouth speech sparkle
+5|新しい品種の米を作る。|Trồng giống lúa mới.|A.smile.hold rice sprout
+6|製品を改良する。|Cải tiến sản phẩm.|A.calm.hold tool box
+7|港町として栄えた。|Thịnh vượng như một thành phố cảng.|@/illust/svg/n1-c671fcdd00.svg
+8|記憶がよみがえる。|Ký ức sống lại.|@/illust/svg/n1-490c220ee5.svg
+9|みんなで力を合わせて不況を乗り切った。|Mọi người góp sức vượt qua suy thoái.|G.angry.angry.angry chartdown handshake
+10|売り上げが予想を上回った。|Doanh thu vượt quá dự kiến.|C.happy.up chartup coin
+11|台風が大きな被害をもたらした。|Cơn bão đã gây ra thiệt hại lớn.|O typhoon house warning
+12|各自に仕事を割り当てた。|Phân công việc cho từng người.|@/illust/svg/n1-ba41c38f07.svg
+13|急速な経済成長を遂げた。|Đạt tăng trưởng kinh tế nhanh chóng.|@/illust/svg/n1-108f9ce772.svg
+14|大阪は東京に次ぐ大都市だ。|Osaka là thành phố lớn đứng sau Tokyo.|O city num1 down
+15|製品の欠陥。|Lỗi sản phẩm.|@/illust/v/426b18dce6a5.webp
+16|値段の高さがネックになっている。|Giá cao đang là trở ngại.|O coin up lock
+17|スマホの使いすぎには弊害もある。|Dùng điện thoại quá nhiều cũng có tác hại.|A.sleepy.hold phone warning
+18|楽しい話に水をさすようで悪いけど。|Xin lỗi vì làm mất hứng câu chuyện vui.|D.worried.laugh.mouth.mouth water speech
+19|東京と大阪の文化を対比する。|So sánh văn hóa Tokyo và Osaka.|O city scale city
+20|彼の実力はプロに匹敵する。|Thực lực của anh ấy ngang tầm dân chuyên nghiệp.|D.happy.happy.hips.hips equal trophy
+21|夏は電力の消費が増える。|Mùa hè tiêu thụ điện tăng.|O bulb sun up
+22|成功の下地ができた。|Nền tảng cho thành công đã được tạo dựng.|O wall stairs trophy

@@ -1,0 +1,29 @@
+1|桜の下で入学式が行われた。|Lễ nhập học diễn ra dưới hoa anh đào.|G.happy.happy.happy school flower
+2|卒業式で泣いてしまった。|Tôi đã khóc ở lễ tốt nghiệp.|C.cry.down school flower
+3|自転車で通学している。|Tôi đi học bằng xe đạp.|A.happy.run bike school
+4|弟は私より二学年下だ。|Em trai kém tôi hai lớp.|D.smile.happy.down.wave school num1
+5|二学期から日本語のクラスが増える。|Từ học kỳ hai lớp tiếng Nhật tăng lên.|O school calendar plus
+6|風邪で授業を欠席した。|Bị cảm nên tôi vắng buổi học.|@/illust/svg/n3-46a16e711f.svg
+7|寝坊して学校に遅れた。|Ngủ quên nên đến trường muộn.|A.worried.run school clock
+8|寝坊して遅刻した。|Ngủ quên nên tôi đến muộn.|@/illust/v/0fd44541f7dd.webp
+9|授業をサボってはいけない。|Không được trốn học.|A.laugh.run school cross
+10|勉強に集中する。|Tập trung học.|@/illust/v/0094e7b1239e.webp
+11|授業中にうとうとしてしまった。|Tôi ngủ gà gật trong giờ học.|C.sleepy.down book zzz
+12|電車で居眠りをした。|Tôi ngủ gật trên tàu.|C.sleepy.down train zzz
+13|寝不足で頭が痛い。|Thiếu ngủ nên đau đầu.|C.sleepy.head moon sweat
+14|セールの期間。|Thời gian giảm giá.|@/illust/v/beb6a6ad9d4d.webp
+15|期限が切れる。|Hết hạn.|@/illust/svg/n2-2ad78b6704.svg
+16|新しい時間割をもらった。|Tôi nhận thời khóa biểu mới.|A.smile.hold doc clock
+17|アンケートの項目に答える。|Trả lời các mục trong phiếu khảo sát.|A.calm.hold doc check
+18|座席の番号を確認する。|Kiểm tra số ghế.|O chair num1 ticket
+19|締め切りに間に合わない。|Không kịp hạn chót.|@/illust/9bea72ff31ed.png
+20|本を開く。|Mở sách.|@/illust/v/d7523668f9ed.webp
+21|一応確認しておく。|Tạm kiểm tra cho chắc.|@/illust/svg/n1-211836b243.svg
+22|机の上をきちんと片付ける。|Dọn mặt bàn ngăn nắp.|A.smile.hold book check
+23|留学がきっかけで料理を始めた。|Du học là cơ duyên để tôi bắt đầu nấu ăn.|@/illust/svg/n2-23af43d927.svg
+24|うちの犬はとてもかしこい。|Con chó nhà tôi rất khôn.|O dog bulb star
+25|図書館の本の貸し出しは二週間だ。|Sách thư viện được cho mượn hai tuần.|A.smile.hold book calendar
+26|本は二週間以内に返却してください。|Hãy trả sách trong vòng hai tuần.|@/illust/v/a67ad2fd63a5.webp
+27|胸に名札をつける。|Đeo thẻ tên trên ngực.|A.smile.point doc tie
+28|小学校の給食はおいしかった。|Bữa trưa ở trường tiểu học rất ngon.|G.happy.happy.laugh bowl school
+29|体育の時間にサッカーをした。|Giờ thể dục chúng tôi chơi bóng đá.|A.happy.run soccer school

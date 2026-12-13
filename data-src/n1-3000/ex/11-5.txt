@@ -1,0 +1,29 @@
+1|国の財政が赤字だ。|Tài chính quốc gia đang thâm hụt.|O building chartdown coin
+2|金融市場が混乱している。|Thị trường tài chính đang hỗn loạn.|O coin chartdown warning
+3|規制が緩和された。|Quy chế được nới lỏng.|@/illust/svg/n1-8713312157.svg
+4|景気が好転してきた。|Tình hình kinh tế đã chuyển biến tốt.|O chartup sun
+5|パニックに陥った。|Rơi vào hoảng loạn.|@/illust/svg/n1-dfcb61ad6d.svg
+6|物価の上昇を抑制する。|Kiềm chế giá cả tăng.|O coin hand down
+7|バブルがはじけて不景気になった。|Bong bóng vỡ, kinh tế suy thoái.|O chartdown circle
+8|工事が終わる見通しが立たない。|Chưa thấy triển vọng kết thúc công trình.|A.worried.think building calendar
+9|景気回復の兆しが見える。|Thấy dấu hiệu phục hồi kinh tế.|@/illust/svg/n1-43fa67ff4e.svg
+10|対策を立てる。|Đưa ra đối sách.|@/illust/svg/n2-5392f8178b.svg
+11|人形を操る。|Điều khiển con rối.|@/illust/v/003138fca841.webp
+12|駅前でチラシをばらまいた。|Rải tờ rơi trước ga.|@/illust/v/d53b73c13a96.webp
+13|調査結果を公表する。|Công bố kết quả điều tra.|A.calm.mouth doc microphone
+14|人口の推移をグラフにする。|Vẽ biểu đồ diễn biến dân số.|O chartup chartdown
+15|気温が上昇する。|Nhiệt độ tăng.|@/illust/5681ddcd7d16.png
+16|技術が飛躍的に進歩した。|Kỹ thuật đã tiến bộ vượt bậc.|O robot rocket chartup
+17|目的を遂げる。|Đạt được mục đích.|@/illust/svg/n1-48bd6d5bd0.svg
+18|資産を運用する。|Quản lý vận hành tài sản.|A.think.hold coin chartup
+19|銀行から融資を受けた。|Đã nhận khoản vay từ ngân hàng.|A.happy.hold building coin
+20|外貨を両替する。|Đổi ngoại tệ.|O bill coin globe
+21|日本有数の観光地だ。|Đây là địa điểm du lịch hàng đầu Nhật Bản.|O mountain flag medal
+22|商品の流通コストを下げる。|Hạ chi phí lưu thông hàng hóa.|@/illust/svg/n1-89e8d294bf.svg
+23|売り上げが頭打ちになった。|Doanh số đã chạm trần.|O chartup wall
+24|アカウントが乗っ取られた。|Tài khoản bị chiếm đoạt.|@/illust/svg/n1-01da7bc2bf.svg
+25|彼の責任は明白だ。|Trách nhiệm của anh ta là rõ ràng.|@/illust/svg/n1-24f196e035.svg
+26|二人は笑顔で挨拶を交わした。|Hai người mỉm cười chào nhau.|@/illust/v/bd466368ce91.webp
+27|有益な情報をありがとう。|Cảm ơn thông tin hữu ích.|A.happy.hold doc bulb
+28|答案用紙を空白のまま出した。|Nộp giấy thi để trắng.|@/illust/svg/n1-19c87dd8db.svg
+29|個人の成長がひいては社会の発展につながる。|Sự trưởng thành cá nhân rộng ra dẫn tới phát triển xã hội.|@/illust/svg/n1-86e5fde55f.svg

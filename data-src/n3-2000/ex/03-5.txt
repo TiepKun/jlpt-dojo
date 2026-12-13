@@ -1,0 +1,20 @@
+1|日常生活。|Cuộc sống thường ngày.|@/illust/svg/n2-e509a3dfd6.svg
+2|彼は常に笑顔だ。|Anh ấy lúc nào cũng tươi cười.|C.happy.wave sun sparkle
+3|空港で友達の出迎えをした。|Tôi ra sân bay đón bạn.|D.happy.happy.wave.wave plane suitcase
+4|家族が駅で出迎えてくれた。|Gia đình ra ga đón tôi.|G.happy.happy.happy train heart
+5|友達の見送りに空港へ行った。|Tôi ra sân bay tiễn bạn.|D.sad.smile.wave.wave plane suitcase
+6|友達を見送る。|Tiễn bạn.|@/illust/v/09ac67f6a730.webp
+7|書類を郵送してください。|Hãy gửi giấy tờ qua bưu điện.|O mail doc check
+8|母から小包が届いた。|Bưu kiện từ mẹ đã đến.|A.happy.hold box heart
+9|送料は無料です。|Phí gửi hàng miễn phí.|O box car zzz
+10|あて先をはっきり書いてください。|Hãy viết rõ địa chỉ người nhận.|A.calm.hold mail pen
+11|封筒にあて名を書く。|Viết tên người nhận lên phong bì.|O mail pen check
+12|差出人の名前がない手紙が届いた。|Một lá thư không có tên người gửi đã đến.|A.surprised.hold mail q
+13|とりあえずビールをください。|Trước mắt cho tôi bia.|A.happy.point cup dots
+14|今夜はすしの出前を取ろう。|Tối nay gọi sushi giao tận nhà đi.|D.smile.happy.give.hold sushi house
+15|ひもをほどく。|Tháo dây.|@/illust/svg/n2-20f004dd0c.svg
+16|留守番電話にメッセージを残した。|Tôi để lại lời nhắn trong hộp thư thoại.|A.calm.mouth phone note
+17|この店にはよく来る。|Tôi hay đến quán này.|A.happy.wave building cup
+18|明日は早めに出かけよう。|Mai đi sớm hơn một chút nhé.|A.smile.run clock sun
+19|ペットボトルをリサイクルする。|Tái chế chai nhựa.|@/illust/v/99197ce7271f.webp
+20|荷物をどける。|Dời hành lý ra.|@/illust/svg/n2-bcbec337d2.svg

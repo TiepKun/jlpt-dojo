@@ -1,0 +1,22 @@
+1|皆の前で転んで顔から火が出た。|Ngã trước mặt mọi người, xấu hổ đỏ bừng mặt.|A.shy.cheek fire
+2|先輩の顔を立てて参加した。|Tham gia để giữ thể diện cho tiền bối.|A.smile.down handshake
+3|子どもに目が届く所で遊ばせる。|Cho trẻ chơi ở chỗ mình để mắt tới được.|A.calm.point baby eye
+4|この絵を選ぶとはお目が高い。|Chọn bức tranh này thật là có mắt nhìn.|A.happy.point brush eye
+5|高級料理で目が肥えている。|Được ăn đồ cao cấp nên sành ăn.|A.calm.hold sushi eye
+6|親の目を盗んでゲームをする。|Lén bố mẹ chơi game.|A.shy.hold pc eye
+7|派手な看板が目を引く。|Biển hiệu sặc sỡ thu hút ánh nhìn.|O building star eye
+8|値段を聞いて目を丸くした。|Nghe giá mà tròn mắt ngạc nhiên.|A.surprised.head coin
+9|今回だけは目をつぶろう。|Chỉ lần này thôi sẽ nhắm mắt làm ngơ.|A.calm.hips eye cross
+10|息子が優勝して鼻が高い。|Tự hào vì con trai vô địch.|A.happy.hips trophy
+11|彼は学歴を鼻にかけている。|Anh ta khoe khoang học vấn.|A.smile.hips crown book
+12|彼の自慢話が鼻につく。|Chuyện khoe khoang của hắn thật chướng tai.|A.angry.down speech
+13|駅は目と鼻の先だ。|Nhà ga gần ngay trước mắt.|A.smile.point train
+14|工事の音が耳につく。|Tiếng công trình văng vẳng bên tai.|A.sad.head hammer speaker
+15|彼が転勤するといううわさを耳に挟んだ。|Thoáng nghe tin đồn anh ấy chuyển công tác.|A.surprised.point speech
+16|母の小言は耳にたこができるほど聞いた。|Nghe mẹ cằn nhằn đến chai cả tai.|A.sleepy.head speech speech
+17|耳を澄ますと虫の声が聞こえる。|Lắng tai nghe thấy tiếng côn trùng.|A.calm.think note moon
+18|彼は人の忠告に耳を貸さない。|Anh ấy không chịu nghe lời khuyên.|A.angry.hips speech cross
+19|悪い知らせに耳をふさいだ。|Bịt tai trước tin xấu.|A.sad.head speaker
+20|弟は口数が少ない。|Em trai ít nói.|A.neutral.down dots
+21|彼女は口から先に生まれたようによくしゃべる。|Cô ấy nói như khướu.|A.laugh.mouth speech speech
+22|人の話に口を挟むな。|Đừng ngắt lời người khác.|A.angry.point speech

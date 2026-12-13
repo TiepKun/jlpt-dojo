@@ -1,0 +1,21 @@
+1|怪しい人。|Người khả nghi.|@/illust/svg/n2-15f4469732.svg
+2|昨日、恐ろしい夢を見た。|Hôm qua tôi mơ một giấc mơ khủng khiếp.|C.worried.down bed thought
+3|酔って暴れる。|Say rượu quậy phá.|@/illust/v/3559da59c80f.webp
+4|一位を争う。|Tranh ngôi đầu.|@/illust/v/c16605899345.webp
+5|この町では犯罪が減っている。|Tội phạm ở thành phố này đang giảm.|O police chartdown city
+6|事件の発見者に話を聞いた。|Tôi hỏi chuyện người phát hiện vụ việc.|D.calm.worried.hold.mouth magnifier speech
+7|人を疑う。|Nghi ngờ người khác.|@/illust/svg/n2-1ef88d205a.svg
+8|あいつはうそつきだ。|Hắn là kẻ nói dối.|D.angry.laugh.point.mouth speech cross
+9|警察は犯人を探している。|Cảnh sát đang tìm thủ phạm.|A.angry.hold magnifier police
+10|子どもがいたずらをした。|Bọn trẻ nghịch ngợm.|@/illust/0c4587dc7ff5.png
+11|助けてとさけぶ声が聞こえた。|Tôi nghe thấy tiếng ai đó hét cứu với.|C.shout.up excl speech
+12|ドアを強くたたく。|Đập mạnh vào cửa.|A.angry.hold door excl
+13|財布を盗まれた。|Bị trộm ví.|@/illust/v/074b5dd390ec.webp
+14|男がかばんをうばって逃げた。|Người đàn ông giật túi rồi bỏ chạy.|A.angry.run bag motion
+15|警察が行方不明の子どもを捜している。|Cảnh sát đang tìm đứa trẻ mất tích.|A.worried.hold magnifier map
+16|警官が泥棒を追う。|Cảnh sát đuổi theo tên trộm.|D.angry.worried.run.run police motion
+17|警察が犯人を捕まえた。|Cảnh sát đã bắt được thủ phạm.|A.happy.hips police check
+18|犯人が捕まった。|Thủ phạm đã bị bắt.|@/illust/svg/n3-1eecd0eed1.svg
+19|犯人は駅で逮捕された。|Thủ phạm bị bắt giữ ở ga.|O police train lock
+20|夜の学校は気味が悪い。|Trường học ban đêm thật rùng rợn.|C.worried.down school moon
+21|パトカーが走っていった。|Xe cảnh sát chạy qua.|O police car motion

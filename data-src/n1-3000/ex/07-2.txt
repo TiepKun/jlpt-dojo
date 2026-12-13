@@ -1,0 +1,24 @@
+1|歩きすぎてくたびれた。|Đi bộ nhiều quá nên mệt lử.|@/illust/svg/n2-6e723f7a6f.svg
+2|暑さでばててしまった。|Tôi mệt phờ vì nóng.|C.sleepy.down sun sweat
+3|マラソンの後、ぐったりした。|Sau marathon tôi mệt lử.|C.sleepy.down shoe sweat
+4|父は過労で倒れた。|Bố tôi gục ngã vì làm việc quá sức.|A.sad.down doc hospital
+5|体力が衰える。|Thể lực suy giảm.|@/illust/svg/n2-efea3e26dd.svg
+6|年を取って足が弱った。|Có tuổi nên chân yếu đi.|A.sad.down shoe chartdown
+7|病気で彼はげっそりやせた。|Vì bệnh mà anh ấy gầy sọp đi.|C.sad.down bed minus
+8|この製品は性能が他社より劣る。|Sản phẩm này tính năng kém hơn công ty khác.|O box chartdown scale
+9|熱で足がふらつく。|Sốt nên chân loạng choạng.|C.worried.down thermo motion
+10|高熱で意識がもうろうとした。|Sốt cao nên ý thức lờ mờ.|C.sleepy.head thermo cloud
+11|最近物忘れがひどい。|Dạo này tôi hay quên kinh khủng.|A.worried.think key q
+12|祖父は少しぼけてきた。|Ông tôi bắt đầu hơi lẫn.|A.surprised.think q dots
+13|涙で文字がぼやけた。|Nước mắt làm chữ nhòe đi.|@/illust/svg/n1-a4b106d9cb.svg
+14|めっきり寒くなった。|Trời lạnh hẳn đi.|@/illust/svg/n1-a01b5eca66.svg
+15|窓にうっすらと霜がついている。|Trên cửa sổ có một lớp sương giá mỏng.|O window snow sparkle
+16|事故の被害者は意識不明だ。|Nạn nhân vụ tai nạn đang bất tỉnh.|O ambulance bed warning
+17|患者は三日間昏睡していた。|Bệnh nhân hôn mê ba ngày.|O bed hospital zzz
+18|自分の欠点を自覚している。|Tôi tự ý thức được khuyết điểm của mình.|A.calm.think mirror check
+19|彼が正気だとは思えない。|Tôi không nghĩ anh ta còn tỉnh táo.|A.surprised.head q excl
+20|病気の進行が遅い。|Bệnh tiến triển chậm.|O hospital chartup clock
+21|たばこは健康を害する。|Thuốc lá gây hại cho sức khỏe.|O cloud heart cross
+22|風邪をこじらせて入院した。|Cảm trở nặng nên phải nhập viện.|C.sad.down bed thermo
+23|将来に漠然とした不安がある。|Tôi có nỗi bất an mơ hồ về tương lai.|A.worried.think cloud q
+24|いたずらに時間を過ごしてはいけない。|Không được để thời gian trôi qua vô ích.|A.sleepy.down clock cross

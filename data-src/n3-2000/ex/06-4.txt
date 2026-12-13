@@ -1,0 +1,21 @@
+1|姉は銀行に勤務している。|Chị tôi làm việc ở ngân hàng.|A.smile.hold coin building
+2|事務の仕事を探している。|Tôi đang tìm việc văn phòng.|A.calm.hold pc doc
+3|営業を担当する。|Phụ trách kinh doanh.|@/illust/svg/n2-c6bd99b98e.svg
+4|営業の仕事で毎日客を回る。|Làm kinh doanh nên ngày nào cũng đi gặp khách.|A.smile.run bag tie
+5|レストランを経営する。|Kinh doanh nhà hàng.|@/illust/v/7e7b7a8d55e5.webp
+6|新聞に広告を出す。|Đăng quảng cáo trên báo.|@/illust/v/a292a377f122.webp
+7|彼は去年、本を出版した。|Năm ngoái anh ấy xuất bản sách.|A.happy.hold book star
+8|学生が映画を制作した。|Sinh viên đã làm một bộ phim.|A.happy.hold camera film
+9|会議で通訳をした。|Tôi làm phiên dịch ở cuộc họp.|G.smile.mouth.smile speech globe
+10|乗り越した分を駅で精算した。|Thanh toán phần đi quá ga ở nhà ga.|@/illust/v/7fdcd5d96ddc.webp
+11|夏休みの予定を立てる。|Lập kế hoạch cho kỳ nghỉ hè.|A.smile.hold calendar pen
+12|長期の休みに海外へ行く。|Kỳ nghỉ dài tôi đi nước ngoài.|A.happy.wave plane calendar
+13|旅行の日程を決める。|Quyết định lịch trình du lịch.|@/illust/svg/n2-e595a5b1a9.svg
+14|会議の時間を一時間ずらした。|Tôi dời giờ họp đi một tiếng.|O clock right calendar
+15|試合が延期された。|Trận đấu bị hoãn.|@/illust/svg/n2-261a5755dd.svg
+16|携帯を忘れた。|Quên điện thoại.|@/illust/v/b522ea7ba0ba.webp
+17|みんなで協力する。|Mọi người hợp tác.|@/illust/v/bf28a0931b84.webp
+18|説明を省略する。|Lược bỏ phần giải thích.|@/illust/svg/n3-82281ff034.svg
+19|荷物を車に積む。|Chất hành lý lên xe.|@/illust/svg/n3-38e53813ad.svg
+20|子どもの成長は早い。|Trẻ con lớn nhanh.|@/illust/a9a0e915a1eb.jpg
+21|アルバイトで学費をかせぐ。|Làm thêm để kiếm tiền học phí.|A.smile.carry coin school

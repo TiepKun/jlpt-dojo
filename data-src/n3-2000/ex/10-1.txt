@@ -1,0 +1,24 @@
+1|気持ちが伝わった。|Tình cảm đã được truyền đạt.|@/illust/svg/n3-13e971a587.svg
+2|変なうわさを聞いた。|Tôi nghe một tin đồn lạ.|@/illust/15eaec69384e.png
+3|新聞の記事を読む。|Đọc bài báo.|@/illust/v/80d01c6b59f4.webp
+4|駅で週刊誌を買った。|Tôi mua tuần báo ở ga.|A.calm.hold book train
+5|あの政治家は人気がある。|Chính trị gia đó được nhiều người yêu mến.|A.happy.wave microphone flag
+6|政府は新しい法律を作った。|Chính phủ đã ban hành luật mới.|O building doc flag
+7|市民の声を聞く。|Lắng nghe tiếng nói của người dân.|G.smile.mouth.smile speech building
+8|相手の立場で考える。|Suy nghĩ từ góc độ của đối phương.|@/illust/svg/n2-eb20e7251b.svg
+9|世の中にはいろいろな人がいる。|Trên đời có đủ kiểu người.|G.smile.happy.surprised globe dots
+10|重大なミス。|Lỗi nghiêm trọng.|@/illust/svg/n2-0844b8fa1c.svg
+11|重要な会議。|Cuộc họp quan trọng.|@/illust/25979d8837cd.png
+12|その映画は大しておもしろくなかった。|Bộ phim đó không hay lắm.|A.neutral.down film dots
+13|くだらない話。|Chuyện vớ vẩn.|@/illust/svg/n2-094f1093e1.svg
+14|番組の司会者が質問した。|MC của chương trình đặt câu hỏi.|A.smile.hold microphone tv
+15|この番組は生放送だ。|Chương trình này phát sóng trực tiếp.|O tv camera excl
+16|新しい商品。|Mặt hàng mới.|@/illust/v/61f0d641007b.webp
+17|新しいゲームが来月発売される。|Trò chơi mới sẽ được phát hành tháng sau.|O tv calendar sparkle
+18|この店は評判がいい。|Quán này có tiếng tốt.|O building star check
+19|世界が注目している。|Cả thế giới đang chú ý.|@/illust/svg/n3-aca5e9d825.svg
+20|新曲がヒットした。|Bài hát mới ăn khách.|@/illust/f5c94c17e24e.png
+21|やっぱり家が一番だ。|Quả nhiên nhà là nhất.|C.happy.down house heart
+22|まさか彼が犯人だとは思わなかった。|Không thể ngờ anh ta lại là thủ phạm.|C.surprised.head police excl
+23|やっと終わった。|Cuối cùng cũng xong.|@/illust/svg/n3-681a35aa51.svg
+24|結局行かなかった。|Rốt cuộc đã không đi.|@/illust/svg/n2-833bc3d494.svg

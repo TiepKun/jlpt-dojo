@@ -1,0 +1,39 @@
+1|大雨警報が出された。|Đã phát cảnh báo mưa lớn.|O warning rain
+2|強風注意報が出ている。|Đang có khuyến cáo gió mạnh.|O warning wind
+3|震源地は千葉県沖だ。|Tâm chấn ở ngoài khơi tỉnh Chiba.|O map quake
+4|震度5の地震があった。|Đã có động đất cường độ 5.|O quake num1
+5|緊急の会議が開かれた。|Một cuộc họp khẩn cấp đã được tổ chức.|O excl clock chair
+6|速やかに避難してください。|Hãy sơ tán nhanh chóng.|@/illust/v/0b7cb3a368fe.webp
+7|強烈な日差しで肌が焼けた。|Da bị cháy vì nắng gắt.|A.sad.cheek sun
+8|猛烈な台風が近づいている。|Một cơn bão cực mạnh đang tiến gần.|O typhoon warning
+9|彼は驚異的な記録を出した。|Anh ấy lập kỷ lục phi thường.|A.happy.up trophy sparkle
+10|はなはだしい誤解だ。|Đó là một sự hiểu lầm nghiêm trọng.|A.surprised.head q excl
+11|竜巻で屋根が飛ばされた。|Mái nhà bị lốc xoáy thổi bay.|O wind house
+12|大雨で土砂が道路に流れ込んだ。|Mưa lớn làm đất đá tràn xuống đường.|O mountain slope rain
+13|川があふれて家が浸水した。|Sông tràn khiến nhà bị ngập nước.|O house water river
+14|雪崩に巻き込まれた。|Bị cuốn vào tuyết lở.|O mountain snow warning
+15|火山が噴火した。|Núi lửa đã phun trào.|O mountain fire
+16|口は災いのもと。|Lời nói là nguồn gốc tai họa.|A.worried.mouth speech warning
+17|被災した人々に食料を届けた。|Đã mang lương thực đến những người bị thiên tai.|A.calm.give box rice
+18|台風で大きな損害を受けた。|Chịu thiệt hại lớn do bão.|O typhoon house chartdown
+19|体に異変を感じたらすぐ病院へ。|Thấy cơ thể có gì bất thường thì đi viện ngay.|A.worried.cheek hospital
+20|台風が九州を襲った。|Bão ập vào Kyushu.|@/illust/v/e3426f8210b0.webp
+21|地震で地面が裂けた。|Động đất làm mặt đất nứt toác.|O quake mountain
+22|いざというときのために水を備える。|Trữ nước phòng lúc khẩn cấp.|O water box shield
+23|森林の破壊が進んでいる。|Rừng đang bị tàn phá.|@/illust/svg/n1-c68831a06b.svg
+24|畑を荒らす。|Phá hoại ruộng.|@/illust/v/908035d9f1dc.webp
+25|被災地の有り様に言葉を失った。|Không nói nên lời trước cảnh tượng ở vùng thiên tai.|A.sad.mouth house
+26|サッカーの試合を実況する。|Tường thuật trực tiếp trận bóng đá.|A.shout.hold microphone soccer
+27|大木が根こそぎ倒れた。|Cây lớn bị đổ bật cả gốc.|O tree wind down
+28|計画はことごとく失敗した。|Kế hoạch thất bại toàn bộ.|O doc cross cross
+29|社会のひずみが表に出てきた。|Những méo mó của xã hội đã lộ ra.|O city chartdown
+30|熱でプラスチックがぐにゃぐにゃになった。|Nhựa bị nhiệt làm méo mó mềm nhũn.|O fire box
+31|富士山がくっきり見える。|Nhìn thấy núi Phú Sĩ rõ nét.|O mountain sun eye
+32|この一帯は畑が多い。|Cả vùng này nhiều ruộng.|O veg map
+33|地震が起きたと仮定して訓練する。|Diễn tập với giả định đã xảy ra động đất.|A.think.think quake q
+34|避難所で水が配給された。|Nước được phân phát ở nơi lánh nạn.|A.calm.give water
+35|利益を社員に分配する。|Chia lợi nhuận cho nhân viên.|O coin hand tie
+36|井戸から水をくむ。|Múc nước từ giếng.|@/illust/v/042cceb88cc2.webp
+37|電車は一時間後に復旧した。|Tàu điện hoạt động lại sau một giờ.|@/illust/svg/n1-d296445951.svg
+38|風評で野菜が売れなくなった。|Vì tin đồn mà rau không bán được.|O veg speech chartdown
+39|けががなかったのは不幸中の幸いだ。|Không bị thương là trong cái rủi có cái may.|A.calm.down car check

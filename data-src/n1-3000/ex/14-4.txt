@@ -1,0 +1,12 @@
+1|彼は法律に明るい。|Anh ấy sành về luật pháp.|A.smile.point scale bulb
+2|祖父は孫に甘い。|Ông chiều cháu.|A.happy.give baby cake
+3|二人は固い約束を交わした。|Hai người trao nhau lời hứa kiên định.|G.calm.down handshake
+4|遅刻したらまずい。|Đến muộn thì chết.|A.worried.head clock
+5|彼女は数字に強い。|Cô ấy giỏi về con số.|A.happy.point num1 pc
+6|話し合いは重い空気だった。|Cuộc nói chuyện có bầu không khí nặng nề.|G.sad.down cloud
+7|成績に波がある。|Thành tích lúc lên lúc xuống.|O chartup chartdown
+8|彼は根は優しい人だ。|Bản chất anh ấy là người hiền.|A.smile.down heart
+9|彼女は料理の筋がいい。|Cô ấy có tố chất nấu ăn.|A.happy.hold pot
+10|ポイントをまとめる。|Tóm tắt ý chính.|@/illust/v/8e26610dabf8.webp
+11|彼はその道のプロだ。|Anh ấy là chuyên gia trong lĩnh vực đó.|A.calm.hips medal
+12|シャワーを浴びてさっぱりした。|Tắm xong thấy sảng khoái.|A.happy.wave water

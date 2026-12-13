@@ -1,0 +1,22 @@
+1|身長は170センチです。|Tôi cao 170 cm.|@/illust/v/b09e48f4656f.webp
+2|背が伸びた。|Cao lên.|@/illust/svg/n3-8f1b0507e9.svg
+3|体温を測る。|Đo nhiệt độ cơ thể.|@/illust/v/3487f637239d.webp
+4|体重が3キロ増えた。|Tôi tăng 3 kg.|@/illust/v/239e2c219dd4.webp
+5|体重計に乗る。|Đứng lên cân.|A.worried.down weight scale
+6|朝、体温を測る。|Buổi sáng đo thân nhiệt.|A.calm.hold thermo sun
+7|子どもの額に手を当てる。|Đặt tay lên trán con.|D.worried.sleepy.give.down thermo hand
+8|血液の検査をした。|Tôi xét nghiệm máu.|O hospital medicine magnifier
+9|私の血液型はＡ型だ。|Nhóm máu của tôi là A.|O doc heart check
+10|走ると心臓がどきどきする。|Chạy thì tim đập thình thịch.|A.surprised.run heart motion
+11|暑くて汗をかいた。|Nóng nên tôi đổ mồ hôi.|C.worried.head sun sweat
+12|山の上は息が苦しい。|Trên núi thở khó.|A.worried.mouth mountain wind
+13|テストの結果を見てため息をついた。|Nhìn kết quả bài thi, tôi thở dài.|@/illust/v/dc3cb70a3ca3.webp
+14|赤ちゃんの皮ふはやわらかい。|Da em bé mềm mại.|A.happy.carry baby sparkle
+15|顔色が悪いですよ。|Sắc mặt anh kém quá.|D.worried.sad.point.down hospital q
+16|睡眠不足だ。|Thiếu ngủ.|@/illust/v/fffaae507360.webp
+17|まぶたが重くて、眠い。|Mí mắt nặng trĩu, buồn ngủ.|C.sleepy.down eye zzz
+18|祖母は体が丈夫だ。|Bà tôi khỏe mạnh.|C.happy.hips heart up
+19|歯科医に歯を見てもらう。|Nhờ nha sĩ khám răng.|D.calm.worried.hold.mouth tooth hospital
+20|虫歯が痛い。|Răng sâu đau.|C.cry.cheek tooth warning
+21|子どもが裸で走り回っている。|Đứa bé cởi trần chạy khắp nơi.|C.laugh.run water sun
+22|裸足で砂浜を歩く。|Đi chân trần trên bãi cát.|A.happy.run wave shoe

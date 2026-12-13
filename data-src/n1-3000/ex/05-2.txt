@@ -1,0 +1,27 @@
+1|日系企業で働いている。|Tôi làm việc ở doanh nghiệp vốn Nhật.|A.smile.hold tie flag
+2|外資系企業に転職した。|Tôi chuyển sang doanh nghiệp vốn nước ngoài.|A.happy.wave globe building
+3|今年は大きな利益が出た。|Năm nay có lợi nhuận lớn.|C.happy.up coin chartup
+4|経費を節約する。|Tiết kiệm kinh phí.|@/illust/svg/n2-07aeb66188.svg
+5|フードバンクに食品を寄付した。|Tôi quyên góp thực phẩm cho ngân hàng thực phẩm.|A.smile.give box heart
+6|会社は多額の負債を抱えている。|Công ty đang gánh khoản nợ lớn.|A.worried.carry coin chartdown
+7|災害地に医師が派遣された。|Bác sĩ được điều tới vùng thiên tai.|@/illust/v/511711f1bf6c.webp
+8|彼はエリートコースを歩んできた。|Anh ấy đã đi trên con đường của người ưu tú.|A.happy.hips crown tie
+9|早めに席を確保した。|Giữ chỗ ngồi sớm.|@/illust/svg/n1-adff74176e.svg
+10|両親は小さな店を営んでいる。|Bố mẹ tôi kinh doanh một cửa hàng nhỏ.|D.smile.smile.wave.wave building coin
+11|土地の売買をする。|Mua bán đất đai.|D.smile.smile.give.give map coin
+12|会社の規定に従う。|Tuân theo quy định của công ty.|A.calm.hold doc check
+13|新しい商品の売れ行きは好調だ。|Sản phẩm mới bán chạy.|O box chartup star
+14|信頼関係を築くには時間がかかる。|Xây dựng lòng tin cần thời gian.|@/illust/svg/n1-abfea0be24.svg
+15|各セクションの代表が集まった。|Đại diện các bộ phận đã tập hợp.|G.calm.calm.calm doc building
+16|景気が上向いてきた。|Kinh tế đã bắt đầu khởi sắc.|O chartup coin sun
+17|王に仕える。|Phục vụ nhà vua.|@/illust/svg/n1-7f5231bb54.svg
+18|経費を削減する。|Cắt giảm chi phí.|@/illust/svg/n1-d7b28aaf5d.svg
+19|みんなで力を合わせて危機を切り抜けた。|Mọi người góp sức vượt qua khủng hoảng.|G.angry.angry.angry handshake warning
+20|新しい技術の特許を取った。|Lấy bằng sáng chế cho công nghệ mới.|@/illust/v/ceecc99f1b39.webp
+21|景気が悪化に転じた。|Kinh tế chuyển sang chiều xấu.|O chartdown coin warning
+22|公私をはっきり分ける。|Phân rõ việc công việc tư.|O building house neq
+23|公私を混同してはいけない。|Không được lẫn lộn việc công và việc tư.|A.angry.point building house
+24|彼の意見はあながち間違いではない。|Ý kiến của anh ấy không hẳn là sai.|A.calm.think speech check
+25|大人はいざ知らず、子どもには難しい。|Người lớn thì không biết, chứ với trẻ con là khó.|D.calm.worried.down.head doc baby
+26|誰でも多かれ少なかれ悩みがある。|Ai cũng ít nhiều có nỗi lo.|G.worried.worried.worried thought q
+27|遅かれ早かれ真実はわかる。|Sớm hay muộn sự thật cũng sẽ sáng tỏ.|A.calm.think clock magnifier

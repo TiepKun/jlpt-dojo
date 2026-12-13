@@ -1,0 +1,40 @@
+1|図書館で書籍を借りる。|Mượn sách ở thư viện.|A.smile.hold book building
+2|彼女の本はベストセラーになった。|Sách của cô ấy trở thành sách bán chạy nhất.|A.happy.hold book trophy
+3|旅行のエッセイを書いている。|Tôi đang viết tùy bút du lịch.|A.calm.hold pen suitcase
+4|戦争を体験した人の手記を読む。|Đọc hồi ký của người từng trải qua chiến tranh.|A.sad.hold book thought
+5|雑誌で温泉の特集を組む。|Tạp chí làm số đặc biệt về suối nước nóng.|O book water star
+6|この雑誌は若い読者が多い。|Tạp chí này có nhiều độc giả trẻ.|G.happy.smile.happy book heart
+7|この商品は二十代の女性がターゲットだ。|Sản phẩm này nhắm đến phụ nữ độ tuổi hai mươi.|O box circle lipstick
+8|この祭りには老若男女が集まる。|Lễ hội này tập hợp đủ già trẻ gái trai.|G.happy.laugh.happy flag heart
+9|彼は鉄道マニアだ。|Anh ấy là người mê đường sắt.|A.happy.hold train camera
+10|待望の新作が発売された。|Tác phẩm mới được mong đợi đã ra mắt.|@/illust/svg/n1-d26840f795.svg
+11|彼の意見に共感した。|Tôi đồng cảm với ý kiến của anh ấy.|@/illust/svg/n1-a935dd5bb3.svg
+12|ラストシーンで涙がこみ上げてきた。|Đến cảnh cuối nước mắt dâng trào.|C.cry.down film heart
+13|私の作文が新聞に掲載された。|Bài văn của tôi được đăng trên báo.|A.happy.hold newspaper star
+14|その小説は雑誌に連載されている。|Tiểu thuyết đó được đăng nhiều kỳ trên tạp chí.|O book calendar num1
+15|一次試験を突破した。|Vượt qua vòng thi thứ nhất.|@/illust/svg/n1-1b373bb874.svg
+16|新作は前作をしのぐ人気だ。|Tác phẩm mới được yêu thích vượt trội tác phẩm trước.|O book chartup star
+17|偽物が出回っている。|Hàng giả đang tràn lan.|@/illust/svg/n1-50983ac9e6.svg
+18|最後の場面は圧巻だった。|Cảnh cuối là phần ấn tượng nhất.|O stage star sparkle
+19|その番組は大きな反響を呼んだ。|Chương trình đó gây được tiếng vang lớn.|O tv speaker up
+20|強いて言えば、この色が好きだ。|Nếu phải nói thì tôi thích màu này.|A.calm.point shirt heart
+21|新しいゲームが先行発売された。|Trò chơi mới được phát hành trước.|O tv sparkle calendar
+22|原稿を締め切りまでに出す。|Nộp bản thảo trước hạn chót.|A.worried.hold doc clock
+23|著作権を守る。|Tôn trọng bản quyền.|O book shield lock
+24|日記にその日の出来事を記す。|Ghi lại sự việc trong ngày vào nhật ký.|A.calm.hold book pen
+25|心理描写が上手な作家だ。|Nhà văn giỏi miêu tả tâm lý.|@/illust/v/82cfacb5945a.webp
+26|直訳すると意味がわかりにくい。|Dịch sát nghĩa thì khó hiểu.|A.worried.think doc q
+27|占い師が未来を予言した。|Thầy bói tiên đoán tương lai.|A.calm.hold star thought
+28|祖父いわく、昔はこの辺りは海だったそうだ。|Theo lời ông, ngày xưa vùng này là biển.|A.calm.mouth wave speech
+29|この作品の特色は色使いにある。|Nét đặc sắc của tác phẩm này nằm ở cách dùng màu.|O star brush sparkle
+30|この小説の主題は家族の愛だ。|Chủ đề của tiểu thuyết này là tình yêu gia đình.|O book heart house
+31|安全の観点から反対する。|Phản đối từ phương diện an toàn.|@/illust/svg/n1-dc80aa259b.svg
+32|彼の話はつじつまが合わない。|Lời anh ta nói không nhất quán.|A.laugh.mouth speech q
+33|架空の人物。|Nhân vật hư cấu.|@/illust/svg/n1-f6d3ef010f.svg
+34|忌まわしい事件を忘れたい。|Tôi muốn quên vụ việc đáng ghê tởm ấy.|C.sad.down police cloud
+35|犯人の正体がついに明らかになった。|Danh tính thật của thủ phạm cuối cùng đã lộ ra.|A.surprised.point mask magnifier
+36|ねずみがわなにかかった。|Con chuột mắc bẫy.|O box lock dots
+37|新しい発見が定説を覆した。|Phát hiện mới đã lật ngược định thuyết.|O book magnifier motion
+38|今日の授業はこれでおしまいです。|Buổi học hôm nay kết thúc ở đây.|A.smile.wave book check
+39|海賊版のDVDを買ってはいけない。|Không được mua đĩa DVD lậu.|O film cross warning
+40|最近は活字を読まない人が増えた。|Gần đây người không đọc chữ in tăng lên.|O book newspaper chartdown

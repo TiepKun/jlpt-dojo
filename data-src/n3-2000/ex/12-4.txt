@@ -1,0 +1,22 @@
+1|現代の社会。|Xã hội hiện đại.|@/illust/svg/n3-b8c80b480c.svg
+2|夢と現実は違う。|Ước mơ và hiện thực khác nhau.|A.sad.think star neq
+3|理想の家に住みたい。|Tôi muốn sống trong ngôi nhà lý tưởng.|A.happy.think house star
+4|偉大な人物。|Nhân vật vĩ đại.|@/illust/svg/n2-5432975b4e.svg
+5|約束を守るのは当然だ。|Giữ lời hứa là điều đương nhiên.|D.smile.smile.give.give handshake check
+6|約束を守るのは当たり前だ。|Giữ lời hứa là điều đương nhiên.|@/illust/svg/n3-53bfd80f23.svg
+7|彼の家はお金持ちだ。|Nhà anh ấy giàu.|A.happy.hips coin crown
+8|貧しい国の子どもたちを助けたい。|Tôi muốn giúp trẻ em ở các nước nghèo.|G.sad.sad.sad globe heart
+9|学生の頃は貧乏だった。|Hồi sinh viên tôi nghèo.|A.sad.hold wallet minus
+10|この町は観光で発展した。|Thị trấn này phát triển nhờ du lịch.|O city chartup camera
+11|技術が進歩した。|Kỹ thuật đã tiến bộ.|@/illust/v/bd431492aff4.webp
+12|強力な薬なので、注意してください。|Đây là thuốc mạnh nên hãy cẩn thận.|O pill warning up
+13|パワーのあるエンジン。|Động cơ mạnh mẽ.|@/illust/v/844a683de6fe.webp
+14|川の水があふれた。|Nước sông tràn bờ.|O river water warning
+15|地震で古い建物がくずれた。|Tòa nhà cũ sụp đổ vì động đất.|O building quake down
+16|3年が経った。|3 năm đã trôi qua.|@/illust/svg/n2-2142b32728.svg
+17|三十歳前後の男性が来た。|Một người đàn ông khoảng ba mươi tuổi đã đến.|A.neutral.wave tie q
+18|この町は漁業が盛んだ。|Thị trấn này phát triển nghề cá.|@/illust/v/fb93136dd9fe.webp
+19|観光はこの町の大切な産業だ。|Du lịch là ngành quan trọng của thị trấn này.|O factory camera city
+20|この地域は工業が盛んだ。|Khu vực này công nghiệp phát triển.|O factory gear chartup
+21|駅の周りは商業地域だ。|Quanh ga là khu thương mại.|O building bag coin
+22|祖父は農業をしている。|Ông tôi làm nông nghiệp.|A.smile.hold rice sprout

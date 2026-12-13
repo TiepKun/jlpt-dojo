@@ -1,0 +1,16 @@
+1|体の状態がいい。|Tình trạng sức khỏe tốt.|@/illust/svg/n3-0ba03fd0a6.svg
+2|気温の変化が激しい。|Nhiệt độ thay đổi thất thường.|@/illust/svg/n3-e842f0c02d.svg
+3|一定の条件。|Điều kiện nhất định.|@/illust/svg/n2-f153463af4.svg
+4|夏休みにアサガオを観察した。|Kỳ nghỉ hè tôi quan sát hoa bìm bìm.|A.calm.hold magnifier flower
+5|次第に暗くなる。|Trời tối dần.|@/illust/svg/n2-5615e44e52.svg
+6|病気はじょじょによくなっている。|Bệnh đang dần dần đỡ hơn.|C.smile.down chartup bed
+7|だんだん寒くなってきた。|Trời lạnh dần.|O thermo down snow
+8|ますます寒くなる。|Ngày càng lạnh.|@/illust/svg/n3-5e333fa74e.svg
+9|すっかり忘れていた。|Quên sạch.|@/illust/svg/n3-d579f51c5e.svg
+10|一気に読み終えた。|Đọc một mạch hết.|@/illust/svg/n1-6dc06ba059.svg
+11|一度に二つのことをする。|Làm hai việc cùng lúc.|@/illust/svg/n2-6cb8f263b9.svg
+12|仕事がいっぺんに来て、困っている。|Công việc ập đến cùng lúc nên tôi gặp khó.|A.worried.head doc doc
+13|いつの間にか寝ていた。|Ngủ lúc nào không hay.|@/illust/svg/n3-27017de7fc.svg
+14|温暖化で夏が暑くなっている。|Do trái đất nóng lên mà mùa hè ngày càng nóng.|O globe thermo up
+15|雨は農業に大きなえいきょうを与える。|Mưa ảnh hưởng lớn đến nông nghiệp.|O rain rice warning
+16|変な音がする。|Có tiếng lạ.|@/illust/v/80937d9eb58e.webp

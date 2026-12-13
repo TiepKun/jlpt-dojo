@@ -1,0 +1,71 @@
+# chương-bài	tên chương	tên chương (JP)	tên bài	tên bài (JP)
+01-1	Quan hệ giữa người với người	人と人との関係	Gia đình	家族
+01-2	Quan hệ giữa người với người	人と人との関係	Bạn bè	友人
+01-3	Quan hệ giữa người với người	人と人との関係	Người quen	知り合い
+01-4	Quan hệ giữa người với người	人と人との関係	Người yêu	恋人
+01-5	Quan hệ giữa người với người	人と人との関係	Mối quan hệ rộng	いろいろな関係
+02-1	Cuộc sống	生活	Nơi ở	住まい
+02-2	Cuộc sống	生活	Đồ ăn	食事
+02-3	Cuộc sống	生活	Nấu ăn	料理
+02-4	Cuộc sống	生活	Nhật trình	日課
+02-5	Cuộc sống	生活	Từ thể hiện thời gian	時を表す言葉
+03-1	Ở nhà	家で	Nơi ở	住まい
+03-2	Ở nhà	家で	Việc nhà	家事
+03-3	Ở nhà	家で	Nấu ăn	料理
+03-4	Ở nhà	家で	Ngày nghỉ	休日
+03-5	Ở nhà	家で	Chuyển nhà	引っ越し
+04-1	Ở trường	学校で	Trường học	学校
+04-2	Ở trường	学校で	Học tập	勉強
+04-3	Ở trường	学校で	Thi cử	試験
+04-4	Ở trường	学校で	Lên Đại học	進学
+04-5	Ở trường	学校で	Laptop, điện thoại	パソコン・スマホ
+05-1	Ở công ty	会社で	Tìm việc	就職
+05-2	Ở công ty	会社で	Công ty	企業
+05-3	Ở công ty	会社で	Công việc	仕事
+05-4	Ở công ty	会社で	Quan hệ trên dưới	上下関係
+05-5	Ở công ty	会社で	Nghỉ việc, chuyển chỗ làm	退職・転職
+06-1	Thành phố của tôi	私の町	Thành phố	街
+06-2	Thành phố của tôi	私の町	Công cộng	公共
+06-3	Thành phố của tôi	私の町	Giao thông	交通
+06-4	Thành phố của tôi	私の町	Sản xuất	産業
+06-5	Thành phố của tôi	私の町	Nông thôn	故郷
+07-1	Sức khỏe	健康	Cơ thể và sức khỏe	体と体質
+07-2	Sức khỏe	健康	Triệu chứng bệnh	症状①
+07-3	Sức khỏe	健康	Triệu chứng bệnh	症状②
+07-4	Sức khỏe	健康	Bệnh và điều trị	病気と治療
+07-5	Sức khỏe	健康	Làm đẹp	美容
+08-1	Sở thích	趣味	Thi đấu	競技
+08-2	Sở thích	趣味	Thời trang	ファッション
+08-3	Sở thích	趣味	Học tập	習い事
+08-4	Sở thích	趣味	Sách	本
+08-5	Sở thích	趣味	Ngày nghỉ	エンターテインメント
+09-1	Thế giới	世界	Kế hoạch du lịch	旅のプラン
+09-2	Thế giới	世界	Tại nơi du lịch	旅行先で
+09-3	Thế giới	世界	Đất nước	国
+09-4	Thế giới	世界	Quan hệ quốc tế	国際関係①
+09-5	Thế giới	世界	Quan hệ quốc tế	国際関係②
+10-1	Thiên nhiên	自然	Thời tiết, khí hậu	気候と天気
+10-2	Thiên nhiên	自然	Thiên tai	災害
+10-3	Thiên nhiên	自然	Môi trường thế giới	地球環境
+10-4	Thiên nhiên	自然	Tự nhiên	大自然
+10-5	Thiên nhiên	自然	Giải trí	レジャー
+11-1	Tin tức	ニュース	Sự cố	事故
+11-2	Tin tức	ニュース	Sự kiện, sự cố	事件・トラブル
+11-3	Tin tức	ニュース	Xã hội	社会
+11-4	Tin tức	ニュース	Chính trị	政治
+11-5	Tin tức	ニュース	Kinh tế	経済
+12-1	Trạng thái, hình ảnh	状態・イメージ	Tính cách	性格
+12-2	Trạng thái, hình ảnh	状態・イメージ	Tâm trạng tốt	いい気分
+12-3	Trạng thái, hình ảnh	状態・イメージ	Tâm trạng xấu	ブルーな気分
+12-4	Trạng thái, hình ảnh	状態・イメージ	Hình ảnh tích cực	プラスのイメージ
+12-5	Trạng thái, hình ảnh	状態・イメージ	Hình ảnh tiêu cực	マイナスのイメージ
+13-1	Cách nói dễ nhầm ①	間違えやすい表現①	Trạng từ ①	副詞①
+13-2	Cách nói dễ nhầm ①	間違えやすい表現①	Trạng từ ②	副詞②
+13-3	Cách nói dễ nhầm ①	間違えやすい表現①	Trạng từ ③	副詞③・その他
+13-4	Cách nói dễ nhầm ①	間違えやすい表現①	Từ dễ nhầm lẫn ①	まぎらわしい言葉①
+13-5	Cách nói dễ nhầm ①	間違えやすい表現①	Từ dễ nhầm lẫn ②	まぎらわしい言葉②
+14-1	Cách nói dễ nhầm ②	間違えやすい表現②	Thành ngữ: Khuôn mặt	慣用句：顔
+14-2	Cách nói dễ nhầm ②	間違えやすい表現②	Thành ngữ: Thân thể	慣用句：体
+14-3	Cách nói dễ nhầm ②	間違えやすい表現②	Thành ngữ: Bộ phận khác	慣用句：その他
+14-4	Cách nói dễ nhầm ②	間違えやすい表現②	Từ nhiều nghĩa	いろいろな意味を持つ言葉①
+14-5	Cách nói dễ nhầm ②	間違えやすい表現②	Từ nhiều nghĩa	いろいろな意味を持つ言葉②

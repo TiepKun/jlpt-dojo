@@ -1,0 +1,19 @@
+1|足の痛みがなかなか消えない。|Cơn đau chân mãi không hết.|C.cry.down shoe warning
+2|頭痛がするので、薬を飲んだ。|Bị đau đầu nên tôi uống thuốc.|A.cry.head pill water
+3|食べすぎて腹痛になった。|Ăn quá nhiều nên đau bụng.|C.cry.down rice warning
+4|夜中にはげしい雨が降った。|Nửa đêm mưa dữ dội.|O rain wind moon
+5|検査の結果、異常はなかった。|Kết quả xét nghiệm không có gì bất thường.|A.happy.hold doc check
+6|急に立ったら、めまいがした。|Đứng dậy đột ngột thì bị chóng mặt.|C.worried.head dots motion
+7|なべで手にやけどをした。|Tôi bị bỏng tay vì cái nồi.|A.cry.hold pot fire
+8|息を吐く。|Thở ra.|@/illust/v/42553fd5fc08.webp
+9|バスに酔って、吐き気がする。|Say xe buýt nên buồn nôn.|C.worried.mouth bus sweat
+10|薬を飲んだら痛みがとれた。|Uống thuốc thì hết đau.|C.happy.up pill check
+11|インフルエンザで学校を休んだ。|Tôi nghỉ học vì bị cúm.|C.sad.down thermo microbe
+12|ウイルスに感染する。|Nhiễm virus.|@/illust/v/827031969dc5.webp
+13|寒くて体がふるえる。|Lạnh quá người run lên.|C.worried.down snow wind
+14|けがをした犬がうなっている。|Con chó bị thương đang rên rỉ.|O dog bandage sweat
+15|病気で苦しむ。|Khổ sở vì bệnh.|@/illust/v/bbf7a8232997.webp
+16|長く座っていたら、足がしびれた。|Ngồi lâu nên chân bị tê.|A.worried.down chair dots
+17|一部分。|Một phần.|@/illust/svg/n2-ae674622f7.svg
+18|スキーで足を骨折した。|Tôi bị gãy chân khi trượt tuyết.|C.cry.down snow bandage
+19|作品にさわらないでください。|Xin đừng chạm vào tác phẩm.|O hand star cross

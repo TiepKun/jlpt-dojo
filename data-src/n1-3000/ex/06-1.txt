@@ -1,0 +1,26 @@
+1|京都の古い街並みが好きだ。|Tôi thích cảnh phố phường cổ kính ở Kyoto.|O house tree sparkle
+2|このマンションの住人は親切だ。|Cư dân chung cư này tử tế.|G.smile.happy.smile building heart
+3|地域のコミュニティーに参加する。|Tham gia cộng đồng khu vực.|G.happy.smile.happy house handshake
+4|駅前は人波であふれていた。|Trước ga tràn ngập biển người.|G.smile.smile.smile train dots
+5|駅の地下街で買い物をする。|Mua sắm ở khu phố dưới lòng đất của ga.|A.happy.carry bag down
+6|窓から町の明かりが見える。|Từ cửa sổ có thể thấy ánh đèn thành phố.|O window city moon
+7|夜の公園は人気がない。|Công viên ban đêm vắng bóng người.|@/illust/svg/n1-64e7d95289.svg
+8|夜の街がこうこうと照らされている。|Phố đêm được chiếu sáng rực rỡ.|O city bulb sparkle
+9|道路を整備する。|Sửa sang đường sá.|@/illust/v/c4b3797862dd.webp
+10|インフラの整備が遅れている。|Xây dựng hạ tầng còn chậm.|@/illust/svg/n1-dbf97d45fb.svg
+11|海を埋め立てて空港を作った。|Người ta lấn biển để xây sân bay.|O wave plane down
+12|新しい研究に着手した。|Tôi bắt tay vào một nghiên cứu mới.|A.angry.hold magnifier book
+13|新しい駅の工事が着工した。|Công trình nhà ga mới đã khởi công.|O train tool flag
+14|新しい職場に溶け込んだ。|Hòa nhập với nơi làm việc mới.|@/illust/svg/n1-679366c422.svg
+15|趣のある庭。|Khu vườn có nét riêng.|@/illust/svg/n1-765bf0dd04.svg
+16|山の斜面に家が建っている。|Nhà được xây trên sườn núi.|O mountain slope house
+17|カメラの角度を変える。|Thay đổi góc máy ảnh.|O camera ruler motion
+18|よその家。|Nhà người khác.|@/illust/svg/n2-e34883af0a.svg
+19|雪が電車の到着を遅らせた。|Tuyết làm tàu đến chậm.|O snow train clock
+20|この工場は世界最大の規模だ。|Nhà máy này có quy mô lớn nhất thế giới.|O factory globe up
+21|この公園はピクニックにもってこいだ。|Công viên này lý tưởng để đi dã ngoại.|G.happy.happy.happy tree sun
+22|山の中に家が点々とある。|Nhà cửa rải rác giữa núi.|O house mountain dots
+23|待ち望んでいた春が来た。|Mùa xuân mong đợi đã đến.|C.happy.up flower sun
+24|この祭りの存続が危ぶまれている。|Việc duy trì lễ hội này đang bị lo ngại.|O flag warning q
+25|若干の変更があります。|Có một vài thay đổi nhỏ.|@/illust/svg/n1-87b25b4cf5.svg
+26|町から暴力を追放しよう。|Hãy đẩy lùi bạo lực ra khỏi thành phố.|G.angry.angry.angry city cross

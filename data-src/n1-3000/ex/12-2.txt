@@ -1,0 +1,18 @@
+1|朝のジョギングは爽快だ。|Chạy bộ buổi sáng thật sảng khoái.|A.happy.run sun
+2|軽快な音楽が流れている。|Nhạc nhẹ nhàng vui tươi đang phát.|O note speaker
+3|会は和やかな雰囲気で進んだ。|Buổi họp diễn ra trong không khí ấm cúng.|@/illust/svg/n1-64124ad6c9.svg
+4|職場は和気あいあいとしている。|Nơi làm việc vui vẻ hòa thuận.|G.happy.wave heart
+5|合格は誠に喜ばしいことだ。|Đỗ là điều thật đáng mừng.|@/illust/v/281131339e13.webp
+6|彼は華々しいデビューを飾った。|Anh ấy có màn ra mắt rực rỡ.|A.happy.up stage star
+7|彼女はいそいそとデートに出かけた。|Cô ấy háo hức đi hẹn hò.|A.happy.run heart
+8|明日から旅行なのでうきうきしている。|Mai đi du lịch nên đang phấn khởi.|A.happy.up suitcase
+9|初めての恋に胸がときめく。|Tim rung động vì mối tình đầu.|A.shy.cheek heart
+10|選手たちは意気揚々と帰国した。|Các tuyển thủ hân hoan về nước.|G.happy.up trophy plane
+11|息子は得意満面でテストを見せた。|Con trai đắc ý khoe bài kiểm tra.|A.laugh.hold doc check
+12|新しい生活に心が躍る。|Lòng rộn ràng với cuộc sống mới.|A.happy.up house sparkle
+13|夏休みが待ち遠しい。|Nóng lòng chờ kỳ nghỉ hè.|@/illust/v/6f7c2053899d.webp
+14|試験が終わってせいせいした。|Thi xong thấy nhẹ nhõm.|A.happy.up doc check
+15|彼女は振られてもさばさばしている。|Bị từ chối mà cô ấy vẫn thoải mái.|A.calm.wave brokenheart
+16|彼はその計画に乗り気だ。|Anh ấy hào hứng với kế hoạch đó.|A.happy.point doc
+17|朝からテンションが高い。|Từ sáng đã rất phấn chấn.|A.laugh.up sun
+18|彼は喜怒哀楽が激しい。|Anh ấy bộc lộ hỉ nộ ái lạc rất mạnh.|A.surprised.head heart anger

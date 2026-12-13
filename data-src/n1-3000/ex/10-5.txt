@@ -1,0 +1,23 @@
+1|余暇を楽しむ。|Tận hưởng thời gian rảnh.|@/illust/svg/n2-3aeb9e2d14.svg
+2|盛大なパーティーが開かれた。|Một bữa tiệc hoành tráng đã được tổ chức.|O cake gift sparkle
+3|成り行きに任せる。|Để mặc diễn biến.|@/illust/svg/n1-f41f8f5146.svg
+4|今日は絶好の行楽日和だ。|Hôm nay là ngày lý tưởng để đi chơi.|A.happy.wave sun
+5|方々を探したが見つからない。|Đã tìm khắp nơi mà không thấy.|A.worried.head magnifier
+6|河原でバーベキューをする。|Tổ chức tiệc nướng ở bờ sông.|O fire burger river
+7|キャンプの道具を調達する。|Lo mua sắm dụng cụ cắm trại.|O tent bag coin
+8|野生の鹿を見た。|Đã thấy hươu hoang dã.|O tree eye
+9|希少な植物を保護する。|Bảo vệ loài thực vật quý hiếm.|O flower shield
+10|木の上に鳥の巣がある。|Có tổ chim trên cây.|O tree egg
+11|鳥が翼を広げた。|Con chim dang rộng đôi cánh.|O wind sparkle
+12|山でクマに遭遇した。|Chạm trán gấu trên núi.|A.surprised.up mountain warning
+13|庭で花を摘んだ。|Tôi hái hoa trong vườn.|@/illust/svg/n1-074c768d5e.svg
+14|魚がすいすい泳いでいる。|Cá bơi lội nhẹ nhàng.|O fish water
+15|空に光る物体が見えた。|Thấy một vật thể phát sáng trên trời.|A.surprised.point star q
+16|遊園地のアトラクションに並ぶ。|Xếp hàng chơi trò trong công viên giải trí.|O ticket stage
+17|ジェットコースターに乗った。|Đã đi tàu lượn siêu tốc.|A.surprised.up slope
+18|飛び込むのをちゅうちょした。|Đã ngập ngừng không dám nhảy xuống.|A.worried.think water
+19|怖くないと強がっている。|Tỏ ra mạnh mẽ nói là không sợ.|A.shout.hips dumbbell
+20|飛行機を操縦するのが夢だ。|Ước mơ của tôi là lái máy bay.|@/illust/svg/n1-ef22420a19.svg
+21|試合はあっけなく終わった。|Trận đấu kết thúc chóng vánh.|@/illust/svg/n1-9234063982.svg
+22|長い沈黙が続いた。|Một khoảng im lặng dài kéo dài.|@/illust/svg/n1-6aebf022c4.svg
+23|雨で登山を断念した。|Vì mưa nên đã từ bỏ leo núi.|A.sad.down mountain rain

@@ -1,0 +1,27 @@
+1|母の趣味は手芸だ。|Sở thích của mẹ là làm đồ thủ công.|A.happy.hold scissors heart
+2|セーターを編む。|Đan áo len.|@/illust/v/9adf1da9dc08.webp
+3|祖母は布を織るのが上手だ。|Bà tôi giỏi dệt vải.|A.calm.hold tool shirt
+4|ボタンを縫う。|Khâu cúc áo.|A.calm.hold shirt hand
+5|家庭菜園でトマトを育てる。|Trồng cà chua ở vườn rau tại nhà.|A.happy.hold veg sprout
+6|祖父は盆栽を育てている。|Ông tôi trồng cây bonsai.|A.calm.hold tree scissors
+7|自然に親しむ。|Gần gũi thiên nhiên.|@/illust/svg/n1-a7a070afd9.svg
+8|和紙で手紙を書く。|Viết thư bằng giấy washi.|A.calm.hold mail pen
+9|着物の着付けを習う。|Học cách mặc kimono.|D.smile.happy.give.hips shirt flower
+10|兄を手本にして勉強した。|Lấy anh trai làm gương để học.|@/illust/svg/n1-98612b83f8.svg
+11|彼は高尚な趣味を持っている。|Anh ấy có sở thích tao nhã.|A.calm.hold book star
+12|何か楽器を習いたい。|Tôi muốn học một loại nhạc cụ nào đó.|A.happy.hold note speaker
+13|このギターは音色が美しい。|Cây đàn guitar này có âm sắc đẹp.|O note speaker sparkle
+14|音楽は心を癒す。|Âm nhạc xoa dịu tâm hồn.|C.calm.down note heart
+15|道を極める。|Đạt đến đỉnh cao của nghề.|@/illust/svg/n1-5f4c06934e.svg
+16|子どもたちは鬼ごっこに興じている。|Bọn trẻ đang say mê chơi đuổi bắt.|G.laugh.laugh.laugh motion sun
+17|人の好みは千差万別だ。|Sở thích của mỗi người muôn hình muôn vẻ.|G.happy.smile.surprised heart star
+18|一期一会の気持ちで客をもてなす。|Tiếp đãi khách với tâm thế mỗi cuộc gặp là duy nhất.|D.smile.smile.give.down cup heart
+19|お寺で茶会が開かれた。|Ở chùa có tổ chức buổi trà đạo.|G.calm.calm.calm cup house
+20|春に花見の会を催す。|Mùa xuân tổ chức buổi ngắm hoa.|G.happy.happy.happy flower cup
+21|早まって決めないほうがいい。|Đừng quyết định vội vàng.|D.calm.worried.wave.run doc clock
+22|何らかの理由で電車が遅れている。|Tàu bị chậm vì một lý do nào đó.|O train clock q
+23|住所並びに氏名を記入してください。|Hãy điền địa chỉ và họ tên.|A.calm.hold doc pen
+24|柔道や剣道などの武道を習う。|Học võ đạo như judo, kendo.|A.angry.up medal flag
+25|祖父と囲碁を打つ。|Chơi cờ vây với ông.|D.calm.happy.down.down circle chair
+26|週末は友達と将棋を指す。|Cuối tuần tôi chơi cờ shogi với bạn.|D.calm.calm.think.think chair q
+27|そのブームも下火になった。|Cơn sốt đó cũng đã hạ nhiệt.|O fire chartdown dots

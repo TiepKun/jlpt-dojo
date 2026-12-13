@@ -1,0 +1,18 @@
+1|人口が増加する。|Dân số tăng.|@/illust/svg/n2-a4a125c861.svg
+2|人口が減少する。|Dân số giảm.|@/illust/svg/n2-4ee00beacd.svg
+3|気温が三十五度を超えた。|Nhiệt độ vượt quá ba mươi lăm độ.|O thermo sun up
+4|帰省ラッシュがピークを迎えた。|Cao điểm về quê lên đến đỉnh.|@/illust/svg/n1-3ed989a060.svg
+5|山を越える。|Vượt núi.|@/illust/svg/n3-9cf48fc9a9.svg
+6|全体の意見。|Ý kiến chung.|@/illust/svg/n2-3bdd2cf016.svg
+7|試験はかなり難しかった。|Bài thi khá khó.|A.worried.head doc sweat
+8|彼を信用する。|Tin anh ấy.|@/illust/svg/n2-23d6334c89.svg
+9|事故で多くのものを失った。|Tôi mất nhiều thứ vì tai nạn.|C.sad.down house brokenheart
+10|検査の結果は正常だった。|Kết quả xét nghiệm bình thường.|A.happy.hold doc check
+11|不景気で仕事が見つからない。|Kinh tế suy thoái nên không tìm được việc.|A.sad.down chartdown building
+12|円高で海外旅行が安くなった。|Đồng yên tăng giá nên du lịch nước ngoài rẻ đi.|O coin up plane
+13|平均点を出す。|Tính điểm trung bình.|@/illust/svg/n3-53be2f2c49.svg
+14|駅から家までおよそ十分だ。|Từ ga về nhà khoảng 10 phút.|@/illust/svg/n1-1fd59957a6.svg
+15|部屋がめちゃくちゃになっている。|Căn phòng bừa bãi lung tung.|O box shirt book
+16|世界で最も高い山。|Ngọn núi cao nhất thế giới.|@/illust/svg/n2-5cce85dedc.svg
+17|ついに夢がかなった。|Cuối cùng ước mơ đã thành hiện thực.|C.happy.up star sparkle
+18|とうとう雨が降り出した。|Rốt cuộc trời cũng mưa.|@/illust/svg/n3-5771b73f4f.svg

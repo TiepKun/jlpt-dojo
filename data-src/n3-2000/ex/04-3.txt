@@ -1,0 +1,30 @@
+1|このバスの行き先はどこですか。|Xe buýt này đi đâu vậy?|A.surprised.point bus q
+2|東京まで往復のきっぷを買った。|Tôi mua vé khứ hồi đi Tokyo.|O ticket train right
+3|片道二時間かかる。|Một chiều mất hai tiếng.|O train clock right
+4|各駅停車で行くと時間がかかる。|Đi tàu chậm thì mất thời gian.|A.sleepy.down train clock
+5|急行に乗れば、十分早く着く。|Đi tàu tốc hành thì đến sớm mười phút.|O train motion clock
+6|始発の電車に乗った。|Tôi đi chuyến tàu đầu tiên.|A.sleepy.run train sun
+7|終電に間に合わなかった。|Tôi không kịp chuyến tàu cuối.|A.sad.run train moon
+8|終点まで寝てしまった。|Tôi ngủ quên đến tận ga cuối.|C.sleepy.down train zzz
+9|上りの電車は混んでいる。|Tàu đi vào trung tâm rất đông.|O train city up
+10|下りの電車で田舎に帰る。|Đi tàu ra ngoại thành để về quê.|O train mountain down
+11|ＪＲの駅で待ち合わせよう。|Hẹn nhau ở ga JR nhé.|D.smile.happy.wave.wave train clock
+12|私鉄に乗り換える。|Đổi sang tuyến tàu tư nhân.|O train right train
+13|大阪経由で福岡へ行く。|Đi Fukuoka qua Osaka.|O train map right
+14|定期券を忘れてしまった。|Tôi quên vé tháng.|A.worried.head ticket wallet
+15|このカードの有効期限は来年までだ。|Thẻ này có hiệu lực đến năm sau.|O ticket calendar check
+16|窓口で手続きする。|Làm thủ tục ở quầy.|@/illust/v/8b1a671716c4.webp
+17|駅できっぷを販売している。|Ở ga có bán vé.|O ticket building coin
+18|通路側の席をお願いします。|Cho tôi ghế phía lối đi.|D.smile.smile.mouth.hold chair ticket
+19|改札の前で会いましょう。|Gặp nhau ở trước cửa soát vé nhé.|D.smile.smile.wave.wave ticket door
+20|新幹線の指定席を予約した。|Tôi đặt ghế chỉ định trên tàu Shinkansen.|A.happy.hold ticket train
+21|車内アナウンスをよく聞いてください。|Hãy nghe kỹ thông báo trên tàu.|A.calm.head speaker train
+22|車掌がきっぷを確認した。|Nhân viên trên tàu kiểm tra vé.|D.calm.smile.hold.hold ticket check
+23|三番ホームから電車が出る。|Tàu xuất phát từ sân ga số ba.|O train num1 clock
+24|線路に入ってはいけない。|Không được đi vào đường ray.|O train warning cross
+25|踏切の前で止まる。|Dừng lại trước đường ngang.|O train car warning
+26|寝坊して、電車に乗り遅れた。|Ngủ dậy muộn nên lỡ tàu.|A.sad.run train clock
+27|次の駅で地下鉄に乗り換える。|Đổi sang tàu điện ngầm ở ga tiếp theo.|A.smile.point train right
+28|一駅乗り越したので、精算した。|Đi quá một ga nên tôi trả thêm tiền.|A.worried.hold ticket coin
+29|寝ていて、降りる駅を乗り過ごした。|Ngủ quên nên lỡ ga cần xuống.|C.sleepy.down train zzz
+30|電車で足を踏まれた。|Tôi bị giẫm vào chân trên tàu.|A.angry.down shoe train

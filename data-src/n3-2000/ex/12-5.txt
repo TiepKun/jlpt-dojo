@@ -1,0 +1,25 @@
+1|思い出を語る。|Kể kỷ niệm.|@/illust/svg/n2-bad4f36b31.svg
+2|運動してストレスを解消する。|Vận động để giải tỏa căng thẳng.|A.happy.run sweat sparkle
+3|それぞれ意見が違う。|Mỗi người một ý.|@/illust/svg/n3-5071a204cf.svg
+4|手袋を片方なくした。|Tôi làm mất một chiếc găng tay.|A.worried.hold hand q
+5|山に囲まれた町。|Thị trấn bao quanh bởi núi.|@/illust/svg/n3-e73fbf279a.svg
+6|ペンの代わりに、えんぴつを使う。|Dùng bút chì thay cho bút mực.|O pen right equal
+7|二つの国の友好を深める。|Thắt chặt tình hữu nghị giữa hai nước.|D.happy.happy.give.give handshake flag
+8|期待に応える。|Đáp ứng kỳ vọng.|@/illust/v/e7d471f02c1b.webp
+9|仕事と遊びを区別する。|Phân biệt công việc và vui chơi.|O pc ball neq
+10|差別をなくす。|Xóa bỏ phân biệt đối xử.|@/illust/svg/n2-ace4b49939.svg
+11|体力の限界。|Giới hạn thể lực.|@/illust/svg/n2-0e786d4db4.svg
+12|日本語が通じた。|Tiếng Nhật đã được hiểu.|@/illust/svg/n3-6f6cfd56ee.svg
+13|言葉がわからないので、ジェスチャーで伝えた。|Không hiểu ngôn ngữ nên tôi diễn đạt bằng cử chỉ.|D.smile.surprised.point.head hand speech
+14|日本の首都は東京だ。|Thủ đô của Nhật là Tokyo.|O city flag star
+15|仕事は順調だ。|Công việc thuận lợi.|@/illust/svg/n2-b60c21a539.svg
+16|この調査は大学生が対象だ。|Cuộc khảo sát này đối tượng là sinh viên đại học.|G.smile.smile.smile doc school
+17|合格の通知が届いた。|Thông báo đỗ đã đến.|A.happy.hold mail check
+18|態度が悪い。|Thái độ tệ.|@/illust/v/9933079c8f3e.webp
+19|助けを求める。|Cầu cứu.|@/illust/svg/n2-959408aff4.svg
+20|結論を出す。|Đưa ra kết luận.|@/illust/svg/n2-bf3d45c044.svg
+21|コップをひっくり返す。|Làm đổ cốc.|@/illust/svg/n2-059ff02dda.svg
+22|うわさが学校中に広がった。|Tin đồn lan khắp trường.|G.surprised.mouth.surprised speech school
+23|地図を広げる。|Trải bản đồ.|@/illust/v/533643c723a7.webp
+24|週末はボランティア活動をしている。|Cuối tuần tôi tham gia hoạt động tình nguyện.|G.happy.smile.happy heart handshake
+25|ボランティアに参加する。|Tham gia tình nguyện.|@/illust/v/c3a805f16fc5.webp

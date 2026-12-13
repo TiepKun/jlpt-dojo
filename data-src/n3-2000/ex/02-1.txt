@@ -1,0 +1,18 @@
+1|本日は休業いたします。|Hôm nay chúng tôi nghỉ.|O door cross calendar
+2|明日の会議は十時からです。|Cuộc họp ngày mai bắt đầu từ mười giờ.|A.calm.point clock doc
+3|試験の前日はよく眠れなかった。|Hôm trước kỳ thi tôi không ngủ được.|C.worried.down bed moon
+4|パーティーの翌日は体が重かった。|Hôm sau bữa tiệc người tôi nặng nề.|C.sleepy.down sun bed
+5|しあさってから旅行に行く。|Từ ngày kia tôi đi du lịch.|A.happy.hold suitcase calendar
+6|先おとといから雨が続いている。|Mưa liên tục từ hôm kìa.|C.sad.down rain calendar
+7|昨日はお世話になりました。|Cảm ơn anh đã giúp đỡ hôm qua.|D.smile.smile.down.down handshake calendar
+8|昨年はたいへんお世話になりました。|Năm ngoái tôi đã nhận được nhiều sự giúp đỡ.|D.smile.smile.down.down calendar gift
+9|先日はありがとうございました。|Cảm ơn về hôm nọ.|D.smile.happy.down.down gift calendar
+10|再来週、テストがある。|Tuần tới nữa có bài kiểm tra.|A.worried.think doc calendar
+11|先々週、引っ越しをした。|Tuần trước nữa tôi chuyển nhà.|A.smile.carry box house
+12|来月の上旬に国へ帰る。|Đầu tháng sau tôi về nước.|A.happy.wave plane calendar
+13|桜は四月中旬に咲く。|Hoa anh đào nở vào giữa tháng tư.|O flower tree calendar
+14|今月の下旬は忙しくなりそうだ。|Cuối tháng này có vẻ sẽ bận.|A.worried.run calendar doc
+15|深夜までゲームをしてはいけない。|Không được chơi game đến đêm khuya.|C.sleepy.hold tv moon
+16|未来の地球はどうなるだろう。|Trái đất tương lai sẽ ra sao nhỉ?|A.surprised.think globe rocket
+17|数日休んだら、元気になった。|Nghỉ vài ngày là khỏe lại.|C.happy.up bed sun
+18|五時以降なら、いつでもいいです。|Từ sau năm giờ thì lúc nào cũng được.|A.smile.point clock check

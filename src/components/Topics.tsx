@@ -193,3 +193,42 @@ export function SplitCell({
 export function useMemoGroups<T extends {topic: string}>(items: T[], topics: Topic[]) {
   return useMemo(() => groupByTopic(items, topics), [items, topics]);
 }
+
+/** Tên tiếng Việt của các dạng bài đọc / nghe trong đề JLPT. */
+export const KIND_VI: Record<string, string> = {
+  '内容理解（短文）': 'Hiểu nội dung – đoạn ngắn',
+  '内容理解（中文）': 'Hiểu nội dung – đoạn vừa',
+  '内容理解（長文）': 'Hiểu nội dung – đoạn dài',
+  '内容理解（長文の一部）': 'Hiểu nội dung – đoạn dài',
+  '主張理解（長文）': 'Hiểu quan điểm – đoạn dài',
+  '主張理解（長文の一部）': 'Hiểu quan điểm – đoạn dài',
+  '情報検索': 'Tìm thông tin',
+  '課題理解': 'Hiểu vấn đề (việc phải làm)',
+  'ポイント理解': 'Hiểu điểm chính (lý do, chi tiết)',
+  '概要理解': 'Hiểu khái quát (ý chính)',
+  '発話表現': 'Diễn đạt bằng lời (chọn câu nói)',
+  '即時応答': 'Phản xạ tức thì (đáp lại một câu)',
+  '統合理解': 'Hiểu tổng hợp (so sánh 2 bài/ý kiến)',
+};
+
+/** Gom bài theo dạng đề (kind), theo thứ tự xuất hiện trong KIND_VI. */
+export function groupByKind<T extends {kind?: string}>(items: T[]): Group<T>[] {
+  const norm = (k?: string) => (k ?? '').replace('（長文の一部）', '（長文）');
+  const order = [...new Set(Object.keys(KIND_VI).map(norm))];
+  return order
+    .map(k => ({id: `kind:${k}`, name: `${k} · ${KIND_VI[k]}`, items: items.filter(i => norm(i.kind) === k)}))
+    .filter(g => g.items.length);
+}
+
+/** Chọn xem bài theo chủ đề hay theo dạng đề. */
+export function useGroupBy<T extends {topic: string; kind?: string}>(items: T[], topics: Topic[]) {
+  const [by, setBy] = useState('topic');
+  const groups = useMemo(() => (by === 'kind' ? groupByKind(items) : groupByTopic(items, topics)), [by, items, topics]);
+  const header = (
+    <SegmentedControl label="Xếp bài" value={by} onChange={setBy}>
+      <SegmentedControlItem value="topic" label="Theo chủ đề" />
+      <SegmentedControlItem value="kind" label="Theo dạng đề" />
+    </SegmentedControl>
+  );
+  return {groups, header};
+}

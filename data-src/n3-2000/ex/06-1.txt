@@ -1,0 +1,28 @@
+1|大きな企業に就職したい。|Tôi muốn vào làm ở một doanh nghiệp lớn.|A.happy.hold tie building
+2|会社のホームページで情報を調べた。|Tôi tra thông tin trên trang web của công ty.|A.calm.hold pc building
+3|条件のいい仕事。|Công việc điều kiện tốt.|@/illust/v/0ddf7147d63c.webp
+4|アルバイトを募集する。|Tuyển nhân viên làm thêm.|@/illust/v/850ce7152c00.webp
+5|三つの会社に応募した。|Tôi đã ứng tuyển vào ba công ty.|A.smile.hold doc num1
+6|アルバイトのサイトに登録した。|Tôi đăng ký trên trang tìm việc làm thêm.|A.smile.hold phone check
+7|明日、会社の面接がある。|Ngày mai có buổi phỏng vấn ở công ty.|@/illust/69bc7e0c9e8d.png
+8|履歴書に写真をはる。|Dán ảnh vào sơ yếu lý lịch.|O doc camera check
+9|申込書に名前を記入する。|Điền tên vào đơn đăng ký.|A.calm.hold doc pen
+10|資格を取る。|Lấy chứng chỉ.|@/illust/svg/n3-90962d84c8.svg
+11|服装に気をつける。|Chú ý trang phục.|@/illust/v/2be1fad9a7b3.webp
+12|あなたの長所は何ですか。|Ưu điểm của bạn là gì?|@/illust/svg/n2-9782692ccd.svg
+13|短所を直す。|Khắc phục nhược điểm.|@/illust/svg/n2-9e1508ccfe.svg
+14|宿題は全て終わった。|Bài tập về nhà đã xong hết.|C.happy.up book check
+15|面接には白いワイシャツを着ていく。|Đi phỏng vấn tôi mặc áo sơ mi trắng.|A.smile.down shirt tie
+16|ぜひ一度遊びに来てください。|Nhất định hãy đến chơi một lần nhé.|D.happy.smile.wave.down house heart
+17|ぜひとも御社で働きたいです。|Tôi rất mong được làm việc ở quý công ty.|A.angry.hips building tie
+18|店は学生を三人やとった。|Cửa hàng đã thuê ba sinh viên.|G.smile.happy.smile building num1
+19|面接の結果、採用が決まった。|Sau phỏng vấn, tôi đã được tuyển dụng.|C.happy.up doc check
+20|荷物を受け取る。|Nhận hàng.|@/illust/v/8f89714eeafe.webp
+21|三年働いて、正社員になった。|Làm ba năm thì tôi thành nhân viên chính thức.|A.happy.hips tie star
+22|父は普通のサラリーマンだ。|Bố tôi là một nhân viên công ty bình thường.|A.smile.wave tie bag
+23|新入社員は一か月研修を受ける。|Nhân viên mới được đào tạo một tháng.|G.calm.calm.calm book building
+24|工場で三週間実習した。|Tôi thực tập ở nhà máy ba tuần.|A.smile.hold tool factory
+25|夏休みにインターンとして働いた。|Kỳ nghỉ hè tôi làm thực tập sinh.|A.smile.hold pc tie
+26|職場の人はみんな親切だ。|Mọi người ở nơi làm việc đều tử tế.|G.happy.smile.happy building heart
+27|情報を得る。|Có được thông tin.|@/illust/svg/n3-6c592bfe0c.svg
+28|たとえ失敗しても、後悔はしない。|Dù có thất bại tôi cũng không hối hận.|A.angry.up flag cross

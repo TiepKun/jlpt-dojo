@@ -1,0 +1,24 @@
+1|この問題は毎年出題される。|Câu hỏi này năm nào cũng được ra đề.|O doc calendar check
+2|口頭で説明する。|Giải thích bằng lời.|A.calm.mouth speech check
+3|記述式の問題は時間がかかる。|Câu hỏi tự luận mất thời gian.|A.worried.hold pen doc
+4|試験に万全の準備で臨む。|Tôi bước vào kỳ thi với sự chuẩn bị hoàn hảo.|A.angry.hips doc check
+5|今年の試験は難易度が高かった。|Kỳ thi năm nay có độ khó cao.|O doc up warning
+6|判断の基準。|Tiêu chí phán đoán.|@/illust/svg/n2-c3119536f0.svg
+7|逆転ゴールに会場が沸いた。|Bàn thắng lội ngược dòng làm cả sân vận động sôi sục.|G.happy.shout.happy soccer excl
+8|朝は頭がさえている。|Buổi sáng đầu óc minh mẫn.|C.happy.up sun bulb
+9|友達の名前を度忘れした。|Tôi bỗng dưng quên tên bạn.|A.surprised.think q dots
+10|作文にところどころ間違いがある。|Bài văn có lỗi đôi chỗ.|O doc cross dots
+11|答えをあべこべに書いてしまった。|Tôi viết ngược câu trả lời.|A.surprised.head doc motion
+12|大事なメールを見落としていた。|Tôi đã bỏ sót email quan trọng.|@/illust/svg/n1-29ccf6108a.svg
+13|試験には鉛筆を持参すること。|Khi thi phải mang theo bút chì.|O pen bag check
+14|案の定失敗した。|Quả nhiên thất bại.|@/illust/svg/n2-7b085a89f0.svg
+15|不正な手段で合格してはいけない。|Không được đỗ bằng thủ đoạn bất chính.|A.angry.point doc cross
+16|即刻退場してください。|Hãy rời khỏi đây ngay lập tức.|A.angry.point door excl
+17|反則で失格になった。|Bị loại vì phạm luật.|@/illust/svg/n2-94f3888399.svg
+18|文の誤りを直しなさい。|Hãy sửa lỗi sai trong câu.|A.calm.hold doc pen
+19|平気な顔をしていたが、内心は不安だった。|Mặt tỏ ra bình thản nhưng trong lòng lo lắng.|@/illust/svg/n1-8ac23c0773.svg
+20|合格を念じて、結果を待つ。|Tôi cầu nguyện được đỗ trong lúc chờ kết quả.|A.calm.down star doc
+21|二人の実力の差は歴然としている。|Chênh lệch thực lực giữa hai người là rõ ràng.|D.happy.sad.up.down trophy chartdown
+22|不合格の知らせに落胆した。|Tôi thất vọng trước tin trượt.|C.sad.down mail cross
+23|試合に負けて、がっくりした。|Thua trận nên tôi suy sụp tinh thần.|C.sad.down soccer cross
+24|辛うじて合格した。|Tôi đỗ trong gang tấc.|A.surprised.hold doc check

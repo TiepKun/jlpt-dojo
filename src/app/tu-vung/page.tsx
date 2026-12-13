@@ -2,7 +2,7 @@
 
 import {useEffect, useMemo, useState} from 'react';
 import type {ReactNode} from 'react';
-import {HStack} from '@astryxdesign/core/Stack';
+import {HStack, VStack} from '@astryxdesign/core/Stack';
 import {Spinner} from '@astryxdesign/core/Spinner';
 import {Badge} from '@astryxdesign/core/Badge';
 import {SegmentedControl, SegmentedControlItem} from '@astryxdesign/core/SegmentedControl';
@@ -17,8 +17,10 @@ import {useProgress} from '@/lib/progress';
 import {getContent, VOCAB_TOPICS} from '@/lib/content';
 import type {Vocab} from '@/lib/types';
 import type {Group} from '@/components/Topics';
-import {loadN2bIndex, loadN2bSearch, loadN2bSection} from '@/lib/n2-2500';
-import type {N2bIndex} from '@/lib/n2-2500';
+import {BOOK_SETS, loadN2bIndex, loadN2bSearch, loadN2bSection} from '@/lib/n2-2500';
+import type {BookLevel, N2bIndex} from '@/lib/n2-2500';
+
+const REL_LABEL: Record<string, string> = {syn: 'Đồng nghĩa', ant: 'Trái nghĩa', rel: 'Liên quan'};
 
 function VocabCell({v}: {v: Vocab}) {
   return (
@@ -43,6 +45,19 @@ function VocabCell({v}: {v: Vocab}) {
               <Badge label="Từ mở rộng" />
             </HStack>
           )}
+          {v.rel?.length ? (
+            <VStack gap={0.5}>
+              {['syn', 'ant', 'rel'].map(t => {
+                const r = v.rel!.filter(x => x[0] === t);
+                return r.length ? (
+                  <Text key={t} type="supporting" color="secondary">
+                    <Text type="supporting" weight="semibold">{REL_LABEL[t]}: </Text>
+                    {r.map(x => `${x[1]}${x[2] && x[2] !== x[1] ? `（${x[2]}）` : ''} ${x[3]}`).join('、')}
+                  </Text>
+                ) : null;
+              })}
+            </VStack>
+          ) : null}
         </>
       }
     />
@@ -98,18 +113,18 @@ function useLoad<T>(key: string, fn: () => Promise<T>) {
   return st.key === key ? st : {key};
 }
 
-function N2bTopic({id}: {id: string}) {
-  const st = useLoad(id, () => loadN2bSection(id));
+function N2bTopic({id, lv}: {id: string; lv: BookLevel}) {
+  const st = useLoad(lv + id, () => loadN2bSection(id, lv));
   if (st.err) return <Text color="secondary">Không tải được bài này. Thử tải lại trang.</Text>;
   if (!st.data) return <Loading />;
   return <VocabTopic items={st.data} pool={st.data} />;
 }
 
-function N2bSearch({q}: {q: string}) {
-  const all = useLoad('search', loadN2bSearch);
+function N2bSearch({q, lv}: {q: string; lv: BookLevel}) {
+  const all = useLoad('search' + lv, () => loadN2bSearch(lv));
   const hits = useMemo(() => (all.data ?? []).filter(h => h.slice(1, 5).join(' ').toLowerCase().includes(q)).slice(0, 60), [all.data, q]);
   const secs = [...new Set(hits.map(h => h[5]))];
-  const st = useLoad(`${q}|${secs.join(',')}`, () => Promise.all(secs.map(loadN2bSection)));
+  const st = useLoad(`${lv}|${q}|${secs.join(',')}`, () => Promise.all(secs.map(s => loadN2bSection(s, lv))));
   if (all.err || st.err) return <Text color="secondary">Không tải được dữ liệu tìm kiếm.</Text>;
   if (!all.data) return <Loading />;
   if (!hits.length) return <Text color="secondary">Không tìm thấy từ nào.</Text>;
@@ -119,8 +134,8 @@ function N2bSearch({q}: {q: string}) {
 }
 
 /** 2500 từ N2 xếp theo chương và bài; danh sách bài tải trước, từ của bài tải khi mở. */
-function N2bPage({header}: {header: ReactNode}) {
-  const idx = useLoad<N2bIndex>('index', loadN2bIndex);
+function N2bPage({header, lv}: {header: ReactNode; lv: BookLevel}) {
+  const idx = useLoad<N2bIndex>('index' + lv, () => loadN2bIndex(lv));
   const groups: Group<{id: string}>[] = useMemo(
     () =>
       (idx.data?.chapters ?? []).flatMap((c, ci) =>
@@ -135,10 +150,10 @@ function N2bPage({header}: {header: ReactNode}) {
   );
   return (
     <TopicPage
-      title="2500 từ vựng N2"
+      title={BOOK_SETS[lv].title}
       lead={
         idx.data
-          ? `${idx.data.total} từ trong ${idx.data.chapters.length} chương, ${groups.length} bài. Mỗi bài gồm từ chính và từ mở rộng, có hình, ví dụ, flashcard và luyện tập.`
+          ? `${idx.data.total} từ trong ${idx.data.chapters.length} chương, ${groups.length} bài. Mỗi bài có hình, ví dụ, từ liên quan, flashcard và luyện tập.`
           : 'Đang tải danh sách bài…'
       }
       header={
@@ -149,16 +164,16 @@ function N2bPage({header}: {header: ReactNode}) {
       }
       groups={groups}
       unit="từ"
-      search={q => <N2bSearch q={q} />}
-      renderTopic={g => <N2bTopic id={g.id} />}
+      search={q => <N2bSearch q={q} lv={lv} />}
+      renderTopic={g => <N2bTopic id={g.id} lv={lv} />}
     />
   );
 }
 
-function SetSwitch({value, onChange, oldCount}: {value: string; onChange: (v: string) => void; oldCount: number}) {
+function SetSwitch({lv, value, onChange, oldCount}: {lv: BookLevel; value: string; onChange: (v: string) => void; oldCount: number}) {
   return (
-    <SegmentedControl label="Bộ từ N2" value={value} onChange={onChange}>
-      <SegmentedControlItem value="2500" label="2500 từ theo bài" />
+    <SegmentedControl label={`Bộ từ ${lv}`} value={value} onChange={onChange}>
+      <SegmentedControlItem value="book" label={BOOK_SETS[lv].label} />
       <SegmentedControlItem value="old" label={`Bộ ${oldCount} từ theo chủ đề`} />
     </SegmentedControl>
   );
@@ -168,9 +183,9 @@ export default function VocabPage() {
   const {p} = useProgress();
   const vocab = getContent(p.level).vocab;
   const groups = useMemoGroups(vocab, VOCAB_TOPICS);
-  const [set, setSet] = useState('2500');
-  const sw = p.level === 'N2' ? <SetSwitch value={set} onChange={setSet} oldCount={vocab.length} /> : null;
-  if (p.level === 'N2' && set === '2500') return <N2bPage header={sw} />;
+  const [set, setSet] = useState('book');
+  const sw = <SetSwitch lv={p.level} value={set} onChange={setSet} oldCount={vocab.length} />;
+  if (set === 'book') return <N2bPage key={p.level} header={sw} lv={p.level} />;
   return (
     <TopicPage
       header={sw}

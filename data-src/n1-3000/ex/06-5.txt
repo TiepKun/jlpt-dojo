@@ -1,0 +1,23 @@
+1|郷土料理を味わう。|Thưởng thức món ăn quê hương.|A.happy.hold bowl house
+2|彼とは同郷だ。|Tôi và anh ấy là đồng hương.|D.happy.happy.wave.wave house heart
+3|子どもの出生届を出す。|Nộp giấy khai sinh cho con.|A.happy.hold doc baby
+4|青春時代の思い出を大切にしている。|Tôi trân trọng kỷ niệm thời thanh xuân.|@/illust/288ad7813d7a.png
+5|母校を訪ねた。|Tôi về thăm trường cũ.|A.happy.wave school heart
+6|りんごの産地。|Vùng trồng táo.|@/illust/v/be1761ac72d4.webp
+7|りんごは青森の特産だ。|Táo là đặc sản của Aomori.|O veg star map
+8|あれから十年の歳月が流れた。|Mười năm đã trôi qua kể từ đó.|O calendar clock motion
+9|この地方には珍しい風習がある。|Vùng này có phong tục hiếm thấy.|G.happy.happy.happy flag star
+10|村のしきたりに従う。|Tuân theo tập tục của làng.|A.calm.down house doc
+11|日本の風土に合った家を建てる。|Xây nhà phù hợp với phong thổ Nhật Bản.|O house mountain sun
+12|ここは由緒ある神社だ。|Đây là ngôi đền có lai lịch lâu đời.|O house tree star
+13|格式の高い旅館に泊まった。|Tôi ở một lữ quán có phẩm cách cao.|O house crown moon
+14|会社の百年の歩みをまとめた。|Tôi tổng hợp chặng đường một trăm năm của công ty.|O book building calendar
+15|東京は人口密度が高い。|Tokyo có mật độ dân số cao.|O city dots up
+16|村の過疎が進んでいる。|Làng ngày càng thưa dân.|O house chartdown dots
+17|高齢化が過疎に拍車をかけている。|Già hóa đang đẩy nhanh tình trạng thưa dân.|O chartdown house motion
+18|祖父は至って元気だ。|Ông tôi vô cùng khỏe mạnh.|A.happy.hips heart up
+19|川の土手を散歩する。|Đi dạo trên bờ đê.|A.happy.run river tree
+20|昔は井戸の水を使っていた。|Ngày xưa người ta dùng nước giếng.|O water circle house
+21|空気が澄んでいる。|Không khí trong lành.|@/illust/svg/n2-f9f3f76590.svg
+22|のどかな田舎の風景。|Phong cảnh quê thanh bình.|@/illust/v/52c73b32d3a6.webp
+23|夜の町はひっそりしている。|Phố đêm vắng lặng.|O city moon dots

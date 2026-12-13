@@ -1,0 +1,24 @@
+1|九州で豪雨が続いている。|Mưa lớn kéo dài ở Kyushu.|O rain rain cloud
+2|暴風雨で船が出せない。|Vì mưa bão nên không thể ra khơi.|O ship rain wind
+3|黒い雨雲が近づいてきた。|Mây mưa đen đang kéo đến.|O cloud rain
+4|雨がざあざあ降っている。|Mưa rơi ào ào.|A.sad.hold umbrella rain
+5|赤ちゃんの泣き声がぴたりと止んだ。|Tiếng khóc của em bé đột nhiên ngừng bặt.|O baby speaker check
+6|梅雨前線が北上している。|Front mưa mùa đang di chuyển lên phía bắc.|O map cloud up
+7|景気が停滞している。|Kinh tế đang đình trệ.|@/illust/svg/n1-d7c76b8b0d.svg
+8|台風が日本列島を縦断した。|Bão quét dọc quần đảo Nhật Bản.|O map typhoon
+9|ダムの貯水率が下がっている。|Tỷ lệ trữ nước của đập đang giảm.|O water percent chartdown
+10|ダムを造る。|Xây đập.|@/illust/7271fdbbc397.png
+11|風が強まる。|Gió mạnh lên.|@/illust/svg/n3-fe84f91e16.svg
+12|風が少し弱まってきた。|Gió đã yếu đi một chút.|O wind down
+13|桜の花びらが風に舞う。|Cánh hoa anh đào bay lượn trong gió.|O flower wind
+14|景気回復の兆候が見えてきた。|Đã thấy dấu hiệu phục hồi kinh tế.|O chartup sprout
+15|今日は風もなく暑苦しい。|Hôm nay không có gió, oi bức quá.|A.sad.cheek sun sweat
+16|寝苦しい夜が続いている。|Những đêm khó ngủ kéo dài.|A.sleepy.head bed moon sweat
+17|梅雨は部屋がじめじめする。|Mùa mưa phòng ẩm ướt.|O house rain water
+18|かんかんに怒っている。|Đang giận điên tiết.|A.angry.hips anger
+19|雨が続いて気がめいる。|Mưa liên tục làm tôi chán nản.|A.sad.down rain
+20|やけに暑い日だ。|Ngày nóng quá ư.|@/illust/v/ba25400ff298.webp
+21|試合のさなかに雨が降り出した。|Đang giữa trận đấu thì trời đổ mưa.|O soccer rain
+22|山の天気は気まぐれだ。|Thời tiết ở núi thất thường.|O mountain sun rain
+23|話を遮る。|Ngắt lời.|@/illust/svg/n1-b89b5726de.svg
+24|混雑する時間を避けて出かける。|Tránh giờ đông người để ra ngoài.|O train clock right

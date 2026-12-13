@@ -1,0 +1,24 @@
+1|夏物のセールが始まった。|Đợt giảm giá đồ mùa hè đã bắt đầu.|O shirt sun percent
+2|冬物をクリーニングに出す。|Mang đồ mùa đông đi giặt khô.|O shirt snow laundry
+3|寒いので上着を着る。|Lạnh nên mặc áo khoác.|A.smile.down shirt snow
+4|婦人服売り場は三階です。|Quầy quần áo nữ ở tầng ba.|O shirt building num1
+5|父に紳士服をプレゼントした。|Tôi tặng bố quần áo nam.|D.happy.happy.give.hold shirt tie
+6|休みの日はジーンズをはく。|Ngày nghỉ tôi mặc quần jeans.|A.happy.down shirt shoe
+7|このパンツは少し長い。|Chiếc quần này hơi dài.|O shirt ruler up
+8|かわいいイヤリングをつけている。|Cô ấy đeo hoa tai kẹp xinh xắn.|A.happy.cheek ring sparkle
+9|誕生日にネックレスをもらった。|Sinh nhật tôi được tặng dây chuyền.|A.happy.hold gift ring
+10|宝石店で指輪を見る。|Xem nhẫn ở cửa hàng đá quý.|A.happy.point ring sparkle
+11|首にスカーフを巻く。|Quàng khăn mỏng quanh cổ.|A.smile.head shirt wind
+12|冬は手袋が必要だ。|Mùa đông cần găng tay.|A.smile.hold hand snow
+13|マフラーをして出かける。|Quàng khăn rồi ra ngoài.|A.smile.wave snow wind
+14|母は出かける前に化粧をする。|Mẹ trang điểm trước khi ra ngoài.|A.smile.head mirror lipstick
+15|赤い口紅をつける。|Tô son đỏ.|A.happy.mouth lipstick mirror
+16|娘はまつ毛が長い。|Con gái tôi lông mi dài.|C.happy.cheek eye sparkle
+17|寒くて、ほほが赤くなった。|Lạnh quá nên má đỏ ửng.|C.shy.cheek snow
+18|つめを短く切る。|Cắt móng tay ngắn.|A.calm.hold hand scissors
+19|いい香りの香水だね。|Nước hoa thơm quá nhỉ.|A.happy.hold flower sparkle
+20|古着屋でジャケットを買った。|Tôi mua áo khoác ở tiệm quần áo cũ.|A.happy.hold shirt coin
+21|革の財布を使っている。|Tôi dùng ví da.|O wallet sparkle check
+22|ベルトがきつい。|Thắt lưng chật.|A.worried.down shirt sweat
+23|シャツのそでが汚れた。|Tay áo sơ mi bị bẩn.|A.sad.hold shirt dots
+24|駅の近くに新しいショップができた。|Gần ga có cửa hàng mới mở.|O building bag sparkle

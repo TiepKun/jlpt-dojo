@@ -1,0 +1,16 @@
+1|女の子たちがくすくす笑っている。|Các cô bé đang cười khúc khích.|G.laugh.cheek note
+2|漫画を読んでげらげら笑った。|Đọc truyện tranh rồi cười ha hả.|A.laugh.hold book
+3|そこそこの成績で合格した。|Đỗ với điểm tàm tạm.|@/illust/svg/n1-29cf334a27.svg
+4|彼は上司にぺこぺこしている。|Anh ta khúm núm trước cấp trên.|A.worried.down tie
+5|責任の重さをひしひしと感じる。|Thấm thía sức nặng của trách nhiệm.|A.worried.carry weight
+6|雨がばらばらと降ってきた。|Mưa rơi lộp bộp.|O rain umbrella
+7|本をぱらぱらとめくる。|Lướt qua các trang sách.|A.calm.hold book
+8|観客がぞろぞろと出てきた。|Khán giả nối đuôi nhau đi ra.|G.neutral.down door
+9|そろそろぼちぼち帰ろうか。|Chắc sắp sửa về thôi nhỉ.|A.smile.wave house
+10|返事をずるずると延ばした。|Kéo dài lê thê việc trả lời.|A.worried.think mail calendar
+11|セーターがちくちくする。|Áo len làm ngứa châm chích.|A.worried.cheek shirt
+12|遅刻したのにのこのこやってきた。|Đến muộn mà vẫn thản nhiên xuất hiện.|A.smile.wave clock
+13|暑さで頭がくらくらする。|Nóng quá nên chóng mặt.|A.sad.head sun
+14|彼はちょくちょく遊びに来る。|Anh ấy thường xuyên đến chơi.|A.happy.wave house
+15|ふわふわのパンケーキだ。|Bánh pancake mềm xốp.|O cake sparkle
+16|桜がちらほら咲き始めた。|Hoa anh đào bắt đầu nở lác đác.|O tree flower

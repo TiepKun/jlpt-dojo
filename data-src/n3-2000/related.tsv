@@ -1,0 +1,3734 @@
+# bài	số	loại (syn/ant/rel)	từ	cách đọc	nghĩa
+01-1	1	syn	父	ちち	bố, cha
+01-1	1	syn	お父さん	おとうさん	bố (lịch sự)
+01-1	1	ant	母親	ははおや	mẹ, người mẹ
+01-1	1	rel	両親	りょうしん	bố mẹ
+01-1	2	syn	母	はは	mẹ
+01-1	2	syn	お母さん	おかあさん	mẹ (lịch sự)
+01-1	2	ant	父親	ちちおや	bố, người cha
+01-1	2	rel	両親	りょうしん	bố mẹ
+01-1	3	syn	上の娘	うえのむすめ	con gái lớn nhất
+01-1	3	ant	末っ子	すえっこ	con út
+01-1	3	rel	長男	ちょうなん	con trai cả
+01-1	4	syn	上の息子	うえのむすこ	con trai lớn nhất
+01-1	4	ant	末っ子	すえっこ	con út
+01-1	4	rel	長女	ちょうじょ	con gái cả
+01-1	5	syn	二番目の娘	にばんめのむすめ	con gái thứ hai
+01-1	5	rel	長女	ちょうじょ	con gái cả
+01-1	5	rel	次男	じなん	con trai thứ hai
+01-1	6	syn	二番目の息子	にばんめのむすこ	con trai thứ hai
+01-1	6	rel	長男	ちょうなん	con trai cả
+01-1	6	rel	次女	じじょ	con gái thứ hai
+01-1	7	syn	三番目の娘	さんばんめのむすめ	con gái thứ ba
+01-1	7	rel	三男	さんなん	con trai thứ ba
+01-1	7	rel	次女	じじょ	con gái thứ hai
+01-1	8	syn	三番目の息子	さんばんめのむすこ	con trai thứ ba
+01-1	8	rel	三女	さんじょ	con gái thứ ba
+01-1	8	rel	次男	じなん	con trai thứ hai
+01-1	9	syn	一番下の子	いちばんしたのこ	đứa nhỏ nhất
+01-1	9	ant	長子	ちょうし	con cả
+01-1	9	rel	兄弟	きょうだい	anh em
+01-1	10	syn	一人子	ひとりご	con một
+01-1	10	rel	兄弟	きょうだい	anh em
+01-1	10	rel	姉妹	しまい	chị em gái
+01-1	11	syn	女きょうだい	おんなきょうだい	chị em gái
+01-1	11	ant	兄弟	きょうだい	anh em trai
+01-1	11	rel	家族	かぞく	gia đình
+01-1	12	rel	独り娘	ひとりむすめ	
+01-1	12	rel	一人っ子	ひとりっこ	con một
+01-1	12	rel	娘	むすめ	con gái
+01-1	13	syn	親と子	おやとこ	cha mẹ và con
+01-1	13	rel	家族	かぞく	gia đình
+01-1	13	rel	夫婦	ふうふ	vợ chồng
+01-1	14	syn	夫妻	ふさい	vợ chồng (trang trọng)
+01-1	14	syn	カップル	カップル	cặp đôi
+01-1	14	rel	結婚	けっこん	kết hôn
+01-1	15	syn	ご夫婦	ごふうふ	vợ chồng (kính ngữ)
+01-1	15	rel	結婚	けっこん	kết hôn
+01-1	16	syn	親戚	しんせき	bà con, họ hàng
+01-1	16	ant	他人	たにん	người lạ, người ngoài
+01-1	16	rel	家族	かぞく	gia đình
+01-1	17	syn	祖先	そせん	tổ tiên
+01-1	17	ant	子孫	しそん	con cháu, hậu duệ
+01-1	17	rel	家系	かけい	dòng họ, gia hệ
+01-1	18	syn	敬う	うやまう	kính trọng, tôn kính
+01-1	18	ant	軽蔑する	けいべつする	khinh thường, coi thường
+01-1	18	rel	尊重	そんちょう	sự tôn trọng
+01-1	19	rel	叔父	おじ	
+01-1	19	rel	伯父	おじ	
+01-1	19	rel	おば	おば	cô, dì, bác gái
+01-1	20	rel	叔母	おば	
+01-1	20	rel	伯母	おば	
+01-1	20	rel	おじ	おじ	chú, cậu, bác trai
+01-1	21	rel	従兄弟	いとこ	
+01-1	21	rel	親戚	しんせき	họ hàng
+01-1	22	rel	甥	おい	
+01-1	22	rel	めい	めい	cháu gái
+01-1	23	rel	姪	めい	
+01-1	23	rel	おい	おい	cháu trai
+01-1	24	syn	引き連れる	ひきつれる	dẫn theo, đưa đi
+01-1	24	rel	連れて行く	つれていく	dẫn đi
+01-1	25	syn	似通う	にかよう	giống nhau, tương tự
+01-1	25	ant	異なる	ことなる	khác nhau
+01-1	25	rel	そっくりな	そっくりな	giống hệt
+01-1	26	syn	うり二つ	うりふたつ	giống như đúc
+01-1	26	rel	似る	にる	giống, giống nhau
+01-2	1	syn	大の仲良し	だいのなかよし	bạn thân nhất
+01-2	1	rel	友情	ゆうじょう	tình bạn
+01-2	1	rel	友人	ゆうじん	bạn bè
+01-2	2	syn	同志	どうし	đồng chí, người cùng chí hướng
+01-2	2	ant	敵	てき	kẻ thù, đối thủ
+01-2	2	rel	友達	ともだち	bạn bè
+01-2	3	syn	親友	しんゆう	bạn thân
+01-2	3	rel	友達	ともだち	bạn bè
+01-2	4	syn	竹馬の友	ちくばのとも	bạn thuở nhỏ (văn chương)
+01-2	4	rel	友達	ともだち	bạn bè
+01-2	4	rel	親友	しんゆう	bạn thân
+01-2	5	syn	友愛	ゆうあい	tình hữu ái, tình bằng hữu
+01-2	5	ant	敵意	てきい	sự thù địch
+01-2	5	rel	親友	しんゆう	bạn thân
+01-2	6	syn	仲が良い	なかがよい	thân thiết, hợp nhau
+01-2	6	ant	疎遠な	そえんな	xa cách, không còn liên lạc
+01-2	6	rel	親友	しんゆう	bạn thân
+01-2	7	syn	知り合い	しりあい	người quen
+01-2	7	rel	友人	ゆうじん	bạn bè
+01-2	8	syn	一員	いちいん	thành viên
+01-2	8	ant	部外者	ぶがいしゃ	người ngoài cuộc
+01-2	8	rel	仲間	なかま	đồng đội, bạn bè
+01-2	9	syn	結ぶ	むすぶ	buộc, kết nối
+01-2	9	ant	切る	きる	cắt, cắt đứt
+01-2	9	rel	つながる	つながる	kết nối, gọi được
+01-2	10	syn	接続する	せつぞくする	kết nối
+01-2	10	ant	切れる	きれる	bị cắt, bị ngắt
+01-2	10	rel	つなぐ	つなぐ	nắm, nối, kết nối
+01-2	11	syn	その頃	そのころ	khoảng lúc đó
+01-2	11	ant	現在	げんざい	hiện tại
+01-2	11	rel	昔	むかし	ngày xưa
+01-2	12	syn	祝福する	しゅくふくする	chúc phúc, chúc mừng
+01-2	12	ant	悲しむ	かなしむ	buồn, đau buồn
+01-2	12	rel	お祝い	おいわい	lễ mừng, quà mừng
+01-2	13	syn	控える	ひかえる	kiềm chế, hạn chế
+01-2	13	rel	断る	ことわる	từ chối
+01-2	14	syn	始終	しじゅう	luôn luôn, suốt
+01-2	14	ant	めったに	めったに	hiếm khi
+01-2	14	rel	たびたび	たびたび	nhiều lần
+01-2	15	syn	何度も	なんども	nhiều lần
+01-2	15	ant	めったに	めったに	hiếm khi
+01-2	15	rel	しょっちゅう	しょっちゅう	thường xuyên
+01-2	16	syn	時々	ときどき	thỉnh thoảng
+01-2	16	ant	いつも	いつも	luôn luôn
+01-2	16	rel	たまたま	たまたま	tình cờ
+01-2	17	syn	偶然	ぐうぜん	tình cờ, ngẫu nhiên
+01-2	17	ant	意図的に	いとてきに	có chủ đích
+01-2	17	rel	たまに	たまに	thi thoảng
+01-2	18	syn	まれに	まれに	hiếm khi
+01-2	18	ant	しょっちゅう	しょっちゅう	thường xuyên
+01-2	18	ant	よく	よく	thường, hay
+01-2	18	rel	たまに	たまに	thi thoảng
+01-2	19	syn	少しの間	すこしのあいだ	một lát, một lúc
+01-2	19	rel	当分	とうぶん	tạm thời, trong thời gian tới
+01-2	20	syn	それぞれ	それぞれ	mỗi người, mỗi cái
+01-2	20	ant	一緒	いっしょ	cùng nhau
+01-2	20	rel	個別	こべつ	riêng lẻ, cá biệt
+01-3	1	syn	恋人	こいびと	người yêu
+01-3	1	ant	彼	かれ	anh ấy, bạn trai
+01-3	1	rel	彼氏	かれし	bạn trai
+01-3	2	syn	彼氏	かれし	bạn trai
+01-3	2	ant	彼女	かのじょ	cô ấy, bạn gái
+01-3	2	rel	恋人	こいびと	người yêu
+01-3	3	syn	愛	あい	tình yêu
+01-3	3	ant	憎しみ	にくしみ	sự căm ghét
+01-3	3	rel	恋愛	れんあい	chuyện yêu đương
+01-3	4	syn	巡り合い	めぐりあい	cuộc gặp gỡ định mệnh
+01-3	4	ant	別れ	わかれ	sự chia ly
+01-3	4	rel	出会う	であう	gặp, gặp gỡ
+01-3	5	syn	巡り合う	めぐりあう	tình cờ gặp
+01-3	5	ant	別れる	わかれる	chia tay
+01-3	5	rel	出会い	であい	cuộc gặp gỡ
+01-3	6	syn	交際する	こうさいする	giao thiệp, hẹn hò
+01-3	6	ant	別れる	わかれる	chia tay
+01-3	6	rel	恋愛	れんあい	chuyện yêu đương
+01-3	7	syn	付き合い	つきあい	sự giao lưu, sự hẹn hò
+01-3	7	rel	恋愛	れんあい	chuyện yêu đương
+01-3	7	rel	付き合う	つきあう	hẹn hò
+01-3	8	syn	祝賀	しゅくが	sự chúc mừng
+01-3	8	rel	記念日	きねんび	ngày kỷ niệm
+01-3	9	syn	特別な日	とくべつなひ	ngày đặc biệt
+01-3	9	rel	記念	きねん	sự kỷ niệm
+01-3	9	rel	お祝い	おいわい	lễ mừng
+01-3	10	syn	口げんか	くちげんか	cãi nhau
+01-3	10	syn	争い	あらそい	sự tranh cãi
+01-3	10	ant	仲直り	なかなおり	sự làm lành
+01-3	10	rel	言い返す	いいかえす	nói lại, bắt bẻ
+01-3	11	syn	反論する	はんろんする	phản bác, cãi lại
+01-3	11	ant	黙る	だまる	im lặng
+01-3	11	rel	けんか	けんか	sự cãi nhau
+01-3	12	syn	詫びる	わびる	xin lỗi (trang trọng)
+01-3	12	rel	仲直り	なかなおり	sự làm lành
+01-3	13	syn	和解する	わかいする	hòa giải
+01-3	13	ant	けんかする	けんかする	cãi nhau
+01-3	13	rel	謝る	あやまる	xin lỗi
+01-3	14	syn	同行する	どうこうする	đi cùng
+01-3	14	ant	連れて来る	つれてくる	dẫn đến, dẫn về
+01-3	14	rel	連れる	つれる	dẫn đi, dắt đi
+01-3	15	syn	同伴する	どうはんする	đi kèm, đưa theo
+01-3	15	ant	連れて行く	つれていく	dẫn đi
+01-3	15	rel	連れる	つれる	dẫn đi, dắt đi
+01-3	16	syn	内緒	ないしょ	bí mật, chuyện nội bộ
+01-3	16	ant	公開	こうかい	công khai
+01-3	16	rel	隠す	かくす	giấu, che giấu
+01-3	17	syn	秘密	ひみつ	bí mật
+01-3	17	ant	公開	こうかい	công khai
+01-3	17	rel	隠す	かくす	giấu, che giấu
+01-3	18	syn	人気がある	にんきがある	được yêu thích
+01-3	18	ant	嫌われる	きらわれる	bị ghét
+01-3	18	rel	もてる	もてる	có duyên, đào hoa
+01-3	19	syn	人気がある	にんきがある	được yêu thích
+01-3	19	rel	好かれる	すかれる	được thích
+01-3	20	syn	断る	ことわる	từ chối
+01-3	20	ant	付き合う	つきあう	hẹn hò
+01-3	20	rel	別れる	わかれる	chia tay
+01-3	21	syn	縁談	えんだん	chuyện hôn nhân, mai mối
+01-3	21	rel	恋愛	れんあい	chuyện yêu đương
+01-3	21	rel	結婚	けっこん	kết hôn
+01-3	22	syn	恋	こい	tình yêu
+01-3	22	ant	失恋	しつれん	thất tình
+01-3	22	rel	愛情	あいじょう	tình yêu, tình cảm
+01-3	23	syn	実在する	じつざいする	thực sự tồn tại
+01-3	23	ant	不在	ふざい	sự vắng mặt
+01-3	23	rel	存在感	そんざいかん	sự hiện diện
+01-4	1	syn	パートナー	パートナー	đối tác, bạn đồng hành
+01-4	1	rel	味方	みかた	đồng minh
+01-4	1	rel	敵	てき	đối thủ, kẻ thù
+01-4	2	syn	手伝う	てつだう	giúp đỡ, phụ giúp
+01-4	2	syn	救う	すくう	cứu
+01-4	2	rel	助かる	たすかる	được cứu, được giúp đỡ
+01-4	3	syn	救われる	すくわれる	được cứu
+01-4	3	rel	助ける	たすける	giúp đỡ, cứu
+01-4	4	syn	支持する	しじする	ủng hộ
+01-4	4	rel	助ける	たすける	giúp đỡ, cứu
+01-4	5	syn	招く	まねく	mời
+01-4	5	ant	断る	ことわる	từ chối
+01-4	5	rel	待ち合わせる	まちあわせる	hẹn gặp nhau
+01-4	6	syn	落ち合う	おちあう	gặp nhau, hội ngộ
+01-4	6	rel	誘う	さそう	rủ, mời
+01-4	7	syn	取り替える	とりかえる	đổi, thay đổi
+01-4	7	rel	交流	こうりゅう	sự giao lưu
+01-4	8	syn	付き合い	つきあい	sự giao lưu
+01-4	8	rel	交換	こうかん	sự trao đổi
+01-4	9	syn	拒否する	きょひする	cự tuyệt, từ chối
+01-4	9	ant	受け入れる	うけいれる	chấp nhận, tiếp nhận
+01-4	9	rel	遠慮	えんりょ	sự làm khách, e ngại
+01-4	10	syn	託す	たくす	giao phó, ủy thác
+01-4	10	ant	預かる	あずかる	trông hộ, giữ hộ
+01-4	10	rel	保管する	ほかんする	bảo quản
+01-4	11	syn	保管する	ほかんする	bảo quản
+01-4	11	ant	預ける	あずける	gửi, giao cho ai trông hộ
+01-4	11	rel	託す	たくす	giao phó, ủy thác
+01-4	12	syn	大事にする	だいじにする	trân trọng, chăm sóc
+01-4	12	ant	いじめる	いじめる	bắt nạt
+01-4	12	rel	甘やかす	あまやかす	chiều, nuông chiều
+01-4	13	syn	甘えさせる	あまえさせる	để ai được chiều
+01-4	13	ant	厳しくする	きびしくする	nghiêm khắc
+01-4	13	rel	かわいがる	かわいがる	cưng chiều, yêu quý
+01-4	14	syn	同行する	どうこうする	đi cùng
+01-4	14	rel	連れる	つれる	dẫn đi, dắt đi
+01-4	15	syn	抱きしめる	だきしめる	ôm chặt
+01-4	15	rel	抱える	かかえる	ôm, bế
+01-4	16	syn	声をかける	こえをかける	lên tiếng, bắt chuyện
+01-4	16	ant	無視する	むしする	phớt lờ
+01-4	16	rel	話す	はなす	nói chuyện
+01-4	17	syn	知らんぷりする	しらんぷりする	giả vờ không biết
+01-4	17	ant	注目する	ちゅうもくする	chú ý, chú mục
+01-4	17	rel	無関心	むかんしん	sự thờ ơ
+01-4	18	syn	振り返る	ふりかえる	quay lại nhìn
+01-4	18	rel	向く	むく	quay về phía, hướng về
+01-4	19	syn	受け取る	うけとる	nhận, tiếp nhận
+01-4	19	ant	差し上げる	さしあげる	tặng, biếu (kính ngữ)
+01-4	19	rel	もらう	もらう	nhận
+01-4	20	syn	くれる	くれる	cho (tôi/chúng tôi)
+01-4	20	ant	いただく	いただく	nhận (kính ngữ)
+01-4	20	rel	あげる	あげる	cho, tặng
+01-4	21	syn	あげる	あげる	cho, tặng
+01-4	21	ant	いただく	いただく	nhận (kính ngữ)
+01-4	21	rel	やる	やる	cho (người dưới)
+01-4	22	syn	あげる	あげる	cho, tặng
+01-4	22	ant	もらう	もらう	nhận
+01-4	22	rel	与える	あたえる	cho, ban cho
+01-4	23	syn	授ける	さずける	ban, trao cho
+01-4	23	ant	奪う	うばう	cướp, tước đoạt
+01-4	23	rel	やる	やる	cho (người dưới)
+01-4	24	syn	仲間	なかま	đồng đội, bạn bè
+01-4	24	ant	敵	てき	kẻ thù, đối thủ
+01-4	24	rel	支える	ささえる	hỗ trợ, nâng đỡ
+01-4	25	syn	陰口	かげぐち	nói xấu sau lưng
+01-4	25	ant	褒め言葉	ほめことば	lời khen
+01-4	25	rel	文句	もんく	lời phàn nàn
+01-4	26	syn	私たち	わたしたち	chúng tôi, chúng ta
+01-4	26	rel	我が	わが	của chúng ta (trang trọng)
+01-4	27	syn	模倣する	もほうする	mô phỏng, bắt chước
+01-4	27	rel	手本	てほん	mẫu, tấm gương
+01-5	1	rel	苗字	みょうじ	
+01-5	1	syn	姓	せい	họ
+01-5	1	rel	名前	なまえ	tên
+01-5	2	syn	性	せい	giới tính
+01-5	2	rel	男性	だんせい	nam giới
+01-5	2	rel	女性	じょせい	nữ giới
+01-5	3	syn	年	とし	tuổi
+01-5	3	rel	高齢	こうれい	cao tuổi
+01-5	4	syn	老齢	ろうれい	tuổi già
+01-5	4	ant	若い	わかい	trẻ
+01-5	4	rel	老人	ろうじん	người già
+01-5	5	syn	お年寄り	おとしより	người cao tuổi (lịch sự)
+01-5	5	ant	若者	わかもの	người trẻ
+01-5	5	rel	高齢	こうれい	cao tuổi
+01-5	6	syn	乳児	にゅうじ	trẻ sơ sinh
+01-5	6	ant	大人	おとな	người lớn
+01-5	6	rel	子ども	こども	trẻ em
+01-5	7	syn	生まれ	うまれ	sự sinh ra
+01-5	7	rel	育ち	そだち	sự lớn lên
+01-5	8	syn	出生	しゅっせい	sự ra đời
+01-5	8	rel	出身	しゅっしん	xuất thân, quê quán
+01-5	8	rel	育ち	そだち	sự lớn lên
+01-5	9	syn	生い立ち	おいたち	quá trình lớn lên
+01-5	9	rel	生まれ	うまれ	sự sinh ra
+01-5	10	syn	礼儀	れいぎ	lễ nghĩa, phép tắc
+01-5	10	rel	マナー	マナー	phép lịch sự
+01-5	11	syn	礼儀	れいぎ	lễ nghĩa, phép tắc
+01-5	11	syn	エチケット	エチケット	phép lịch sự, quy tắc ứng xử
+01-5	11	rel	行儀	ぎょうぎ	cách cư xử
+01-5	12	syn	私人	しじん	cá nhân, tư nhân
+01-5	12	ant	集団	しゅうだん	tập thể, nhóm
+01-5	12	rel	本人	ほんにん	bản thân, đương sự
+01-5	13	syn	メールアドレス	メールアドレス	địa chỉ email
+01-5	13	rel	連絡先	れんらくさき	thông tin liên lạc
+01-5	14	syn	当人	とうにん	đương sự, người trong cuộc
+01-5	14	ant	他人	たにん	người khác, người ngoài
+01-5	14	rel	個人	こじん	cá nhân
+01-5	15	syn	未婚	みこん	chưa kết hôn
+01-5	15	ant	既婚	きこん	đã kết hôn
+01-5	15	rel	結婚	けっこん	kết hôn
+01-5	16	syn	専業主婦	せんぎょうしゅふ	nội trợ toàn thời gian
+01-5	16	rel	家事	かじ	việc nhà
+01-5	17	syn	アルバイター	アルバイター	người làm thêm
+01-5	17	ant	正社員	せいしゃいん	nhân viên chính thức
+01-5	17	rel	アルバイト	アルバイト	việc làm thêm
+01-5	18	syn	失業者	しつぎょうしゃ	người thất nghiệp
+01-5	18	rel	就職	しゅうしょく	xin việc làm
+01-5	18	rel	フリーター	フリーター	người làm thêm tự do
+02-1	1	syn	今日	きょう	hôm nay
+02-1	1	rel	当日	とうじつ	ngày hôm đó
+02-1	2	syn	翌日	よくじつ	ngày hôm sau
+02-1	2	ant	昨日	きのう	hôm qua
+02-1	2	rel	明後日	あさって	ngày mốt
+02-1	3	syn	前の日	まえのひ	ngày hôm trước
+02-1	3	ant	翌日	よくじつ	ngày hôm sau
+02-1	3	rel	前夜	ぜんや	đêm hôm trước
+02-1	4	syn	次の日	つぎのひ	ngày hôm sau
+02-1	4	ant	前日	ぜんじつ	ngày hôm trước
+02-1	4	rel	翌朝	よくあさ	sáng hôm sau
+02-1	5	rel	明後日	あさって	ngày mốt
+02-1	6	ant	しあさって	しあさって	ngày kia
+02-1	6	rel	おととい	おととい	hôm kia
+02-1	7	syn	前日	ぜんじつ	ngày hôm trước
+02-1	7	ant	明日	あす	ngày mai
+02-1	7	rel	昨夜	さくや	đêm qua
+02-1	8	syn	去年	きょねん	năm ngoái
+02-1	8	ant	来年	らいねん	năm sau
+02-1	8	rel	一昨年	おととし	năm kia
+02-1	9	syn	この間	このあいだ	hôm nọ, dạo trước
+02-1	9	rel	以前	いぜん	trước đây
+02-1	10	ant	先々週	せんせんしゅう	tuần trước nữa
+02-1	10	rel	来週	らいしゅう	tuần sau
+02-1	11	ant	再来週	さらいしゅう	tuần tới nữa
+02-1	11	rel	先週	せんしゅう	tuần trước
+02-1	12	syn	月初め	つきはじめ	đầu tháng
+02-1	12	ant	下旬	げじゅん	cuối tháng
+02-1	12	rel	中旬	ちゅうじゅん	giữa tháng
+02-1	13	rel	上旬	じょうじゅん	đầu tháng
+02-1	13	rel	下旬	げじゅん	cuối tháng
+02-1	14	syn	月末	げつまつ	cuối tháng
+02-1	14	ant	上旬	じょうじゅん	đầu tháng
+02-1	14	rel	中旬	ちゅうじゅん	giữa tháng
+02-1	15	syn	真夜中	まよなか	nửa đêm
+02-1	15	ant	早朝	そうちょう	sáng sớm
+02-1	15	rel	夜中	よなか	giữa đêm
+02-1	16	syn	将来	しょうらい	tương lai
+02-1	16	ant	過去	かこ	quá khứ
+02-1	16	rel	現在	げんざい	hiện tại
+02-1	17	syn	何日か	なんにちか	mấy ngày
+02-1	17	rel	数週間	すうしゅうかん	vài tuần
+02-1	18	syn	以後	いご	sau này, từ nay
+02-1	18	ant	以前	いぜん	trước đây
+02-1	18	rel	以来	いらい	kể từ
+02-2	1	syn	朝ごはん	あさごはん	bữa sáng
+02-2	1	ant	夕食	ゆうしょく	bữa tối
+02-2	1	rel	昼食	ちゅうしょく	bữa trưa
+02-2	2	syn	朝食	ちょうしょく	bữa sáng
+02-2	2	rel	セット	セット	set, suất ăn
+02-2	3	syn	昼ごはん	ひるごはん	bữa trưa
+02-2	3	syn	ランチ	ランチ	bữa trưa
+02-2	3	rel	朝食	ちょうしょく	bữa sáng
+02-2	4	syn	昼食	ちゅうしょく	bữa trưa
+02-2	4	rel	デイナー	デイナー	bữa tối
+02-2	5	syn	晩ごはん	ばんごはん	bữa tối
+02-2	5	syn	夕飯	ゆうはん	bữa tối
+02-2	5	ant	朝食	ちょうしょく	bữa sáng
+02-2	5	rel	昼食	ちゅうしょく	bữa trưa
+02-2	6	syn	夕食	ゆうしょく	bữa tối
+02-2	6	rel	ランチ	ランチ	bữa trưa
+02-2	7	syn	甘いもの	あまいもの	đồ ngọt
+02-2	7	rel	おやつ	おやつ	bữa ăn xế
+02-2	8	syn	間食	かんしょく	ăn vặt
+02-2	8	rel	お菓子	おかし	bánh kẹo
+02-2	9	syn	副菜	ふくさい	món phụ
+02-2	9	rel	主食	しゅしょく	lương thực chính
+02-2	10	rel	おかず	おかず	thức ăn
+02-2	10	rel	給食	きゅうしょく	bữa ăn trưa ở trường
+02-2	11	ant	外食	がいしょく	ăn ngoài
+02-2	11	rel	料理	りょうり	nấu ăn, món ăn
+02-2	12	ant	自炊	じすい	tự nấu ăn
+02-2	12	rel	レストラン	レストラン	nhà hàng
+02-2	13	syn	食通	しょくつう	người sành ăn
+02-2	13	rel	味わう	あじわう	thưởng thức
+02-2	14	syn	ごちそうする	ごちそうする	chiêu đãi
+02-2	14	ant	割り勘	わりかん	chia nhau trả tiền
+02-2	14	rel	支払う	しはらう	trả tiền
+02-2	15	rel	欲	よく	ham muốn
+02-2	15	rel	空腹	くうふく	đói bụng
+02-2	16	syn	オーダー	オーダー	gọi món, đặt hàng
+02-2	16	rel	メニュー	メニュー	thực đơn
+02-2	17	rel	飲み会	のみかい	buổi nhậu
+02-2	18	rel	飲み込む	のみこむ	nuốt
+02-2	18	rel	味わう	あじわう	thưởng thức
+02-2	19	syn	堪能する	たんのうする	thưởng thức trọn vẹn
+02-2	19	rel	味見	あじみ	nếm thử
+02-2	20	rel	追加	ついか	bổ sung thêm
+02-2	21	ant	食べ切る	たべきる	ăn hết
+02-2	21	rel	残り物	のこりもの	đồ thừa
+02-2	22	rel	残す	のこす	để thừa
+02-2	22	rel	もったいない	もったいない	lãng phí
+02-2	23	rel	むだ	むだ	lãng phí
+02-2	23	rel	節約	せつやく	tiết kiệm
+02-2	24	syn	終わらせる	おわらせる	làm xong
+02-2	24	syn	片付ける	かたづける	dọn dẹp, giải quyết xong
+02-2	24	rel	済む	すむ	xong
+02-2	25	syn	終わる	おわる	kết thúc
+02-2	25	rel	済ませる	すませる	làm xong
+02-2	26	syn	分量	ぶんりょう	phân lượng
+02-2	26	rel	質	しつ	chất lượng
+02-2	27	syn	均衡	きんこう	sự cân bằng
+02-2	27	rel	栄養	えいよう	dinh dưỡng
+02-3	1	rel	フライパン	フライパン	chảo
+02-3	1	rel	煮る	にる	nấu, ninh
+02-3	2	rel	揚げる	あげる	chiên
+02-3	2	rel	炒める	いためる	xào
+02-3	3	syn	ナイフ	ナイフ	dao
+02-3	3	rel	まな板	まないた	thớt
+02-3	4	rel	包丁	ほうちょう	dao nhà bếp
+02-3	5	syn	お玉杓子	おたまじゃくし	muôi, vá
+02-3	5	rel	しゃもじ	しゃもじ	thìa xới cơm
+02-3	6	rel	炊飯器	すいはんき	nồi cơm điện
+02-3	7	ant	小さじ	こさじ	thìa nhỏ
+02-3	7	rel	調味料	ちょうみりょう	gia vị
+02-3	8	rel	家電	かでん	đồ điện gia dụng
+02-3	8	rel	しゃもじ	しゃもじ	thìa xới cơm
+02-3	9	syn	シンク	シンク	bồn rửa
+02-3	9	rel	蛇口	じゃぐち	vòi nước
+02-3	10	rel	温める	あたためる	hâm nóng
+02-3	10	rel	家電	かでん	đồ điện gia dụng
+02-3	11	syn	ガスコンロ	ガスコンロ	bếp ga
+02-3	11	rel	電子レンジ	でんしレンジ	lò vi sóng
+02-3	12	rel	味付け	あじつけ	nêm nếm
+02-3	12	rel	塩	しお	muối
+02-3	13	rel	揚げる	あげる	chiên
+02-3	13	rel	調味料	ちょうみりょう	gia vị
+02-3	14	syn	食料品	しょくりょうひん	thực phẩm
+02-3	14	rel	食材	しょくざい	nguyên liệu nấu ăn
+02-3	15	syn	使い切る	つかいきる	dùng hết
+02-3	15	rel	品切れ	しなぎれ	hết hàng
+02-3	16	syn	腐敗する	ふはいする	mục nát, thối rữa
+02-3	16	rel	賞味期限	しょうみきげん	hạn sử dụng
+02-3	17	rel	ラップ	ラップ	màng bọc thực phẩm
+02-3	18	rel	アルミホイル	アルミホイル	giấy bạc
+02-3	18	rel	包む	つつむ	gói, bọc
+02-3	19	rel	タオル	タオル	khăn
+02-4	1	syn	みじん切りにする	みじんぎりにする	băm nhỏ
+02-4	1	rel	切る	きる	cắt
+02-4	2	rel	卵	たまご	trứng
+02-4	3	rel	皮	かわ	vỏ
+02-4	4	syn	足す	たす	thêm
+02-4	4	syn	追加する	ついかする	bổ sung
+02-4	4	ant	減らす	へらす	giảm
+02-4	5	syn	少し	すこし	một chút
+02-4	5	syn	ちょっと	ちょっと	một chút
+02-4	5	ant	たっぷり	たっぷり	nhiều, đầy
+02-4	6	rel	天ぷら	てんぷら	tempura
+02-4	6	rel	油	あぶら	dầu
+02-4	7	rel	煮物	にもの	món hầm, món kho
+02-4	7	rel	ゆでる	ゆでる	luộc
+02-4	8	rel	煮る	にる	nấu, ninh
+02-4	8	rel	蒸す	むす	hấp
+02-4	9	rel	ゆでる	ゆでる	luộc
+02-4	10	syn	包む	つつむ	gói, bọc
+02-4	11	syn	つかむ	つかむ	nắm, chụp lấy
+02-4	11	ant	放す	はなす	buông, thả
+02-4	11	rel	おにぎり	おにぎり	cơm nắm
+02-4	12	syn	加熱する	かねつする	đun nóng
+02-4	12	ant	冷やす	ひやす	làm lạnh
+02-4	12	rel	温める	あたためる	hâm nóng
+02-4	13	syn	焦げ付く	こげつく	cháy dính
+02-4	13	rel	焼く	やく	nướng
+02-4	14	syn	出す	だす	lấy ra
+02-4	14	ant	しまう	しまう	cất đi
+02-4	15	rel	バター	バター	bơ
+02-4	16	ant	冷やす	ひやす	làm lạnh
+02-4	16	rel	暖める	あたためる	làm ấm
+02-4	16	rel	電子レンジ	でんしレンジ	lò vi sóng
+02-4	17	syn	冷ます	さます	để nguội
+02-4	17	ant	温める	あたためる	hâm nóng
+02-4	17	rel	冷凍	れいとう	đông lạnh
+02-4	18	ant	熱い	あつい	nóng
+02-4	18	ant	冷たい	つめたい	lạnh
+02-4	19	rel	水	みず	nước
+02-4	20	rel	沸騰する	ふっとうする	sôi
+02-4	20	rel	お湯	おゆ	nước nóng
+02-4	21	syn	つぐ	つぐ	rót
+02-4	22	syn	試食する	ししょくする	thử nếm, nếm thử
+02-4	22	rel	味わう	あじわう	thưởng thức
+02-4	23	syn	労力	ろうりょく	sức lao động
+02-4	23	rel	手軽な	てがるな	dễ dàng
+02-4	24	syn	簡単な	かんたんな	dễ, đơn giản
+02-4	24	ant	手間がかかる	てまがかかる	tốn công sức
+02-4	25	syn	完成	かんせい	hoàn thành
+02-4	26	syn	分割する	ぶんかつする	phân chia
+02-4	26	ant	合わせる	あわせる	kết hợp
+02-4	27	rel	箸	はし	đũa
+02-4	28	syn	しょっぱい	しょっぱい	mặn
+02-4	28	ant	甘い	あまい	ngọt
+02-4	28	rel	辛い	からい	cay
+02-4	29	rel	酸っぱい	すっぱい	
+02-4	29	ant	甘い	あまい	ngọt
+02-4	29	rel	苦い	にがい	đắng
+02-4	30	ant	解凍する	かいとうする	rã đông
+02-4	30	rel	冷蔵庫	れいぞうこ	tủ lạnh
+02-5	1	ant	片付く	かたづく	được dọn dẹp
+02-5	1	rel	片付ける	かたづける	dọn dẹp
+02-5	2	syn	整理する	せいりする	sắp xếp, chỉnh lý
+02-5	2	ant	ちらかす	ちらかす	bày bừa
+02-5	3	syn	きれいな	きれいな	sạch, đẹp
+02-5	3	ant	不潔な	ふけつな	bẩn, mất vệ sinh
+02-5	4	rel	ほうき	ほうき	chổi
+02-5	5	rel	ちりとり	ちりとり	cái hốt rác
+02-5	5	rel	掃く	はく	quét
+02-5	6	rel	ほうき	ほうき	chổi
+02-5	7	rel	掃除する	そうじする	dọn dẹp
+02-5	7	rel	家電	かでん	đồ điện gia dụng
+02-5	8	rel	ぞうきん	ぞうきん	giẻ lau
+02-5	9	rel	ふく	ふく	lau
+02-5	10	rel	水	みず	nước
+02-5	11	rel	ぞうきん	ぞうきん	giẻ lau
+02-5	12	rel	こぼれる	こぼれる	bị đổ, tràn ra
+02-5	13	rel	洗う	あらう	rửa, giặt
+02-5	13	rel	洗濯物	せんたくもの	đồ giặt
+02-5	14	rel	湿気	しっけ	hơi ẩm
+02-5	15	rel	掃除機	そうじき	máy hút bụi
+02-5	16	rel	ブラシ	ブラシ	bàn chải
+02-5	17	rel	みがく	みがく	cọ, đánh cọ
+02-5	18	rel	洗剤	せんざい	chất tẩy rửa
+02-5	19	rel	匂う	におう	có mùi
+02-5	19	rel	臭い	くさい	hôi, thối
+02-5	20	rel	洗濯する	せんたくする	giặt đồ
+02-5	20	rel	干す	ほす	phơi
+02-5	21	syn	しみ	しみ	vết bẩn
+02-5	21	rel	汚れる	よごれる	bị bẩn
+02-5	22	rel	乾燥	かんそう	sấy khô
+02-5	22	rel	洗濯物	せんたくもの	đồ giặt
+02-5	23	ant	湿る	しめる	ẩm ướt
+02-5	23	rel	干す	ほす	phơi
+02-5	24	ant	広げる	ひろげる	mở ra, trải ra
+02-5	25	rel	しわ	しわ	nếp nhăn
+02-5	26	rel	布団	ふとん	chăn đệm, nệm
+02-5	27	syn	子育て	こそだて	nuôi dạy con
+02-5	27	rel	育てる	そだてる	nuôi dưỡng
+02-5	28	ant	寝かせる	ねかせる	cho ngủ
+02-5	28	rel	起きる	おきる	thức dậy
+02-5	29	rel	針	はり	kim
+02-5	30	rel	糸	いと	sợi chỉ
+02-5	30	rel	縫う	ぬう	may, khâu
+02-5	31	rel	ごみ	ごみ	rác
+02-5	32	rel	リサイクル	リサイクル	tái chế
+02-5	33	syn	捨てる	すてる	vứt, bỏ
+02-5	33	rel	ごみ	ごみ	rác
+03-1	1	syn	住居	じゅうきょ	nơi cư trú
+03-1	1	rel	住む	すむ	sống, ở
+03-1	2	syn	居間	いま	phòng khách
+03-1	3	syn	リビング	リビング	phòng khách
+03-1	3	rel	和室	わしつ	phòng kiểu Nhật
+03-1	4	syn	電化製品	でんかせいひん	đồ điện
+03-1	5	syn	クーラー	クーラー	máy lạnh
+03-1	5	rel	暖房	だんぼう	sưởi ấm
+03-1	6	syn	エアコン	エアコン	máy điều hòa
+03-1	6	ant	ヒーター	ヒーター	máy sưởi
+03-1	7	ant	冷やす	ひやす	làm lạnh
+03-1	7	rel	温める	あたためる	hâm nóng
+03-1	8	ant	床	ゆか	sàn nhà
+03-1	8	rel	壁	かべ	tường
+03-1	9	ant	天井	てんじょう	trần nhà
+03-1	9	rel	カーペット	カーペット	thảm
+03-1	10	syn	じゅうたん	じゅうたん	thảm
+03-1	10	rel	床	ゆか	sàn nhà
+03-1	11	rel	クッション	クッション	gối tựa
+03-1	12	syn	ソファ	ソファ	ghế sofa
+03-1	12	rel	クッション	クッション	gối tựa
+03-1	13	syn	座布団	ざぶとん	đệm ngồi
+03-1	14	syn	どける	どける	dời ra
+03-1	15	syn	プラグ	プラグ	phích cắm
+03-1	15	rel	電源	でんげん	nguồn điện
+03-1	16	syn	ボタン	ボタン	nút bấm
+03-1	17	rel	髪	かみ	tóc
+03-1	18	rel	水道	すいどう	nước máy
+03-1	19	syn	回す	まわす	xoay, vặn
+03-1	20	rel	故郷	ふるさと	quê hương
+03-1	21	rel	部屋代	へやだい	tiền phòng
+03-1	21	rel	賃貸	ちんたい	cho thuê
+03-1	22	syn	倉庫	そうこ	kho
+03-1	23	rel	日光	にっこう	ánh nắng mặt trời
+03-1	24	ant	外側	そとがわ	bên ngoài
+03-2	1	syn	紙幣	しへい	tiền giấy
+03-2	1	rel	コイン	コイン	tiền xu
+03-2	2	syn	硬貨	こうか	tiền đồng, đồng xu
+03-2	2	rel	小銭	こぜに	tiền lẻ
+03-2	3	syn	つり銭	つりせん	tiền thối
+03-2	3	rel	コイン	コイン	tiền xu
+03-2	4	rel	食費	しょくひ	tiền ăn
+03-2	4	rel	光熱費	こうねつひ	chi phí điện nước ga
+03-2	5	rel	生活費	せいかつひ	chi phí sinh hoạt
+03-2	6	syn	公共料金	こうきょうりょうきん	phí dịch vụ công cộng
+03-2	7	rel	交際	こうさい	giao tiếp
+03-2	8	rel	光熱費	こうねつひ	chi phí điện nước ga
+03-2	9	rel	お金	おかね	tiền
+03-2	10	syn	倹約する	けんやくする	tiết kiệm
+03-2	10	ant	ぜいたく	ぜいたく	xa xỉ
+03-2	10	rel	ためる	ためる	dành dụm
+03-2	11	ant	節約	せつやく	tiết kiệm
+03-2	11	ant	質素な	しっそな	giản dị
+03-2	12	ant	おごる	おごる	đãi
+03-2	12	rel	支払う	しはらう	trả tiền
+03-2	13	syn	借りる	かりる	mượn, thuê
+03-2	14	syn	払う	はらう	trả
+03-2	14	rel	支払い	しはらい	thanh toán
+03-2	15	syn	精算	せいさん	quyết toán
+03-2	15	rel	支払う	しはらう	trả tiền
+03-2	16	syn	会計	かいけい	thanh toán
+03-2	17	rel	預金	よきん	tiền gửi
+03-2	17	rel	通帳	つうちょう	sổ tiết kiệm
+03-2	18	rel	クレジットカード	クレジットカード	thẻ tín dụng
+03-2	19	syn	パスワード	パスワード	mật khẩu
+03-2	20	syn	貯金する	ちょきんする	tiết kiệm tiền
+03-2	20	rel	口座	こうざ	tài khoản
+03-2	21	rel	貯める	ためる	
+03-2	21	ant	使う	つかう	dùng, tiêu
+03-2	21	rel	たまる	たまる	được tích lũy
+03-2	22	rel	ためる	ためる	tích lũy
+03-2	23	syn	おろす	おろす	rút tiền
+03-2	23	ant	預ける	あずける	gửi
+03-2	24	syn	送金する	そうきんする	chuyển tiền
+03-2	25	syn	振り込む	ふりこむ	chuyển khoản
+03-2	26	rel	通帳	つうちょう	sổ tiết kiệm
+03-3	1	syn	商品	しょうひん	sản phẩm, hàng hóa
+03-3	2	syn	キャッシュ	キャッシュ	tiền mặt
+03-3	2	rel	クレジットカード	クレジットカード	thẻ tín dụng
+03-3	3	rel	現金	げんきん	tiền mặt
+03-3	4	ant	分割払い	ぶんかつばらい	trả góp
+03-3	5	syn	総計	そうけい	tổng cộng
+03-3	6	syn	料金	りょうきん	phí, giá
+03-3	6	rel	値段	ねだん	giá cả
+03-3	7	ant	税抜き	ぜいぬき	chưa tính thuế
+03-3	7	rel	消費税	しょうひぜい	thuế tiêu dùng
+03-3	8	rel	領収書	りょうしゅうしょ	biên lai
+03-3	9	syn	レシート	レシート	hóa đơn
+03-3	9	rel	請求書	せいきゅうしょ	phiếu yêu cầu thanh toán
+03-3	10	syn	品切れ	しなぎれ	hết hàng
+03-3	11	syn	売り切れ	うりきれ	bán hết
+03-3	11	ant	在庫あり	ざいこあり	còn hàng
+03-3	12	rel	メニュー	メニュー	thực đơn
+03-3	13	syn	値引き	ねびき	giảm giá
+03-3	13	ant	定価	ていか	giá niêm yết
+03-3	13	rel	半額	はんがく	nửa giá
+03-3	14	rel	割引	わりびき	giảm giá
+03-3	15	syn	セール	セール	đợt giảm giá
+03-3	15	rel	割引	わりびき	giảm giá
+03-3	16	syn	わずか	わずか	chỉ, chỉ vỏn vẹn
+03-3	17	syn	お買い得	おかいどく	mua được giá hời
+03-3	17	ant	損	そん	thiệt
+03-3	18	ant	得	とく	lời, hời
+03-3	19	syn	サービス	サービス	miễn phí, khuyến mãi
+03-3	20	syn	もったいない	もったいない	lãng phí, uổng
+03-3	20	rel	むだづかい	むだづかい	tiêu xài hoang phí
+03-3	21	syn	浪費する	ろうひする	lãng phí
+03-3	21	ant	節約する	せつやくする	tiết kiệm
+03-3	22	syn	立ち寄る	たちよる	ghé vào
+03-3	23	syn	ちなみに	ちなみに	nhân tiện
+03-3	24	syn	ビニール袋	ビニールぶくろ	túi ni lông
+03-3	24	rel	エコバッグ	エコバッグ	túi tái sử dụng
+03-3	25	ant	営業日	えいぎょうび	ngày làm việc
+03-3	25	rel	休館日	きゅうかんび	ngày đóng cửa
+03-4	1	rel	覚める	さめる	tỉnh giấc
+03-4	2	syn	目が覚める	めがさめる	tỉnh giấc
+03-4	2	ant	眠る	ねむる	ngủ
+03-4	2	rel	覚ます	さます	đánh thức
+03-4	3	ant	暮れる	くれる	tối dần
+03-4	3	rel	夜明け	よあけ	bình minh
+03-4	4	syn	準備する	じゅんびする	chuẩn bị
+03-4	4	syn	用意する	よういする	sửa soạn
+03-4	5	syn	組み合わせる	くみあわせる	kết hợp
+03-4	5	ant	分ける	わける	chia
+03-4	6	syn	片付ける	かたづける	dọn dẹp
+03-4	6	ant	出す	だす	lấy ra
+03-4	7	rel	ひげ	ひげ	râu
+03-4	8	rel	くし	くし	lược
+03-4	9	syn	整える	ととのえる	sắp xếp, chỉnh trang
+03-4	10	syn	仮眠する	かみんする	chợp mắt
+03-4	11	syn	座る	すわる	ngồi
+03-4	11	ant	立ち上がる	たちあがる	đứng dậy
+03-4	12	ant	明ける	あける	trời sáng
+03-4	12	rel	夕暮れ	ゆうぐれ	hoàng hôn
+03-4	13	syn	雑談する	ざつだんする	trò chuyện phiếm
+03-4	14	syn	くつろぐ	くつろぐ	thư thái
+03-4	14	ant	緊張する	きんちょうする	căng thẳng
+03-4	15	rel	普段	ふだん	
+03-4	15	syn	いつも	いつも	luôn luôn
+03-4	15	ant	特別に	とくべつに	đặc biệt
+03-4	16	rel	普段着	ふだんぎ	
+03-4	16	ant	正装	せいそう	trang phục lịch sự
+03-4	17	rel	いつも通り	いつもどおり	như mọi khi
+03-4	18	syn	ほとんど	ほとんど	hầu hết
+03-4	18	ant	めったに	めったに	hiếm khi
+03-4	19	ant	早寝する	はやねする	đi ngủ sớm
+03-4	19	rel	深夜	しんや	đêm khuya
+03-4	20	rel	コンセント	コンセント	ổ cắm điện
+03-4	20	rel	充電	じゅうでん	sạc pin
+03-4	21	rel	電源	でんげん	nguồn điện
+03-4	21	rel	バッテリー	バッテリー	pin
+03-4	22	syn	設定する	せっていする	cài đặt
+03-4	23	syn	さする	さする	xoa, vuốt
+03-4	24	ant	うとうと	うとうと	lơ mơ ngủ
+03-4	24	rel	熟睡する	じゅくすいする	ngủ say
+03-4	25	rel	運がいい	うんがいい	may mắn
+03-4	25	rel	不運	ふうん	xui xẻo
+03-5	1	syn	毎日	まいにち	hằng ngày
+03-5	1	ant	非日常	ひにちじょう	phi thường nhật
+03-5	2	syn	いつも	いつも	luôn luôn
+03-5	2	ant	たまに	たまに	thi thoảng
+03-5	3	ant	見送り	みおくり	tiễn
+03-5	3	rel	出迎える	でむかえる	đón
+03-5	4	syn	迎える	むかえる	đón
+03-5	4	ant	見送る	みおくる	tiễn
+03-5	5	ant	出迎え	でむかえ	đón tiếp
+03-5	5	rel	見送る	みおくる	tiễn
+03-5	6	ant	出迎える	でむかえる	đón
+03-5	7	syn	送る	おくる	gửi
+03-5	7	rel	小包	こづつみ	gói hàng
+03-5	8	syn	荷物	にもつ	hành lý, kiện hàng
+03-5	8	rel	送料	そうりょう	phí gửi hàng
+03-5	9	syn	配送料	はいそうりょう	phí vận chuyển
+03-5	10	syn	送り先	おくりさき	nơi gửi đến
+03-5	10	rel	あて名	あてな	tên người nhận
+03-5	11	rel	あて先	あてさき	địa chỉ người nhận
+03-5	12	syn	送り主	おくりぬし	người gửi
+03-5	12	ant	受取人	うけとりにん	người nhận
+03-5	13	syn	まず	まず	trước hết
+03-5	14	syn	デリバリー	デリバリー	giao hàng
+03-5	15	ant	結ぶ	むすぶ	buộc, cột
+03-5	16	rel	留守	るす	vắng nhà
+03-5	17	syn	しょっちゅう	しょっちゅう	thường xuyên
+03-5	17	ant	めったに	めったに	hiếm khi
+03-5	18	ant	遅め	おそめ	muộn hơn
+03-5	19	syn	再利用する	さいりようする	tái sử dụng
+03-5	19	rel	ごみ	ごみ	rác
+03-5	20	syn	どかす	どかす	dời ra
+04-1	1	rel	商店	しょうてん	cửa hàng
+04-1	2	syn	活気がある	かっきがある	sôi nổi, nhộn nhịp
+04-1	2	ant	静かな	しずかな	yên tĩnh
+04-1	3	syn	超高層ビル	ちょうこうそうビル	tòa nhà chọc trời
+04-1	3	rel	建物	たてもの	tòa nhà
+04-1	4	rel	建てる	たてる	xây dựng
+04-1	4	rel	建設する	けんせつする	xây dựng
+04-1	5	rel	博物館	はくぶつかん	bảo tàng
+04-1	5	rel	動物園	どうぶつえん	sở thú
+04-1	6	rel	美術館	びじゅつかん	bảo tàng mỹ thuật
+04-1	7	rel	入口	いりぐち	lối vào
+04-1	7	rel	出口	でぐち	lối ra
+04-1	8	rel	自動	じどう	tự động
+04-1	9	syn	入場料	にゅうじょうりょう	phí vào cửa
+04-1	9	rel	無料	むりょう	miễn phí
+04-1	10	ant	空いている	すいている	vắng
+04-1	10	rel	人ごみ	ひとごみ	đám đông
+04-1	11	syn	列	れつ	hàng
+04-1	11	rel	並ぶ	ならぶ	xếp hàng
+04-1	12	ant	開館日	かいかんび	ngày mở cửa
+04-1	12	rel	定休日	ていきゅうび	ngày nghỉ quy định
+04-1	13	syn	会場	かいじょう	hội trường
+04-1	14	syn	利用料	りようりょう	phí sử dụng
+04-1	15	syn	タダ	タダ	miễn phí
+04-1	15	ant	有料	ゆうりょう	có phí
+04-1	16	syn	介護施設	かいごしせつ	cơ sở chăm sóc
+04-1	16	rel	老人	ろうじん	người già
+04-1	17	syn	目標	もくひょう	mục tiêu, điểm mốc
+04-1	18	rel	歩道	ほどう	vỉa hè
+04-1	18	rel	橋	はし	cầu
+04-1	19	rel	高層ビル	こうそうビル	tòa nhà cao tầng
+04-1	20	syn	照明	しょうめい	đèn chiếu sáng
+04-1	21	rel	飲み会	のみかい	buổi nhậu
+04-1	22	syn	青果店	せいかてん	cửa hàng rau quả
+04-1	23	ant	裏	うら	mặt sau
+04-1	24	syn	近く	ちかく	gần
+04-1	24	ant	遠く	とおく	xa
+04-1	25	rel	建物	たてもの	tòa nhà
+04-1	26	syn	田舎	いなか	nông thôn
+04-1	26	ant	都会	とかい	đô thị
+04-1	26	rel	地域	ちいき	khu vực
+04-1	27	syn	エリア	エリア	khu vực
+04-1	27	rel	地方	ちほう	địa phương
+04-1	28	ant	都心	としん	trung tâm thành phố
+04-1	29	syn	中央	ちゅうおう	trung tâm
+04-1	29	ant	周辺	しゅうへん	xung quanh
+04-1	30	syn	引っ越す	ひっこす	chuyển nhà
+04-1	31	syn	建設	けんせつ	xây dựng
+04-1	32	rel	空き家	あきや	nhà trống
+04-2	1	syn	群衆	ぐんしゅう	đám đông
+04-2	1	rel	混雑	こんざつ	đông đúc
+04-2	2	syn	都市	とし	thành phố
+04-2	2	ant	田舎	いなか	nông thôn
+04-2	3	syn	散歩する	さんぽする	đi dạo
+04-2	3	rel	うろうろ	うろうろ	lảng vảng
+04-2	4	rel	ぶらぶら	ぶらぶら	lang thang
+04-2	5	syn	通りがかる	とおりがかる	tình cờ đi ngang
+04-2	5	rel	通り過ぎる	とおりすぎる	đi lướt qua
+04-2	6	ant	立ち止まる	たちどまる	dừng lại
+04-2	7	syn	歩き	あるき	đi bộ
+04-2	8	syn	方角	ほうがく	phương hướng
+04-2	9	syn	回り道する	まわりみちする	đi đường vòng
+04-2	9	ant	近道	ちかみち	đường tắt
+04-2	10	ant	遠回り	とおまわり	đi vòng
+04-2	11	rel	遠い	とおい	xa
+04-2	11	rel	近い	ちかい	gần
+04-2	12	syn	追跡する	ついせきする	truy đuổi
+04-2	12	ant	逃げる	にげる	chạy trốn
+04-2	12	rel	追いつく	おいつく	đuổi kịp
+04-2	13	rel	追いかける	おいかける	đuổi theo
+04-2	13	rel	追い越す	おいこす	vượt qua
+04-2	14	syn	抜く	ぬく	vượt
+04-2	14	rel	追いつく	おいつく	đuổi kịp
+04-2	15	syn	行き止まり	いきどまり	đường cụt
+04-2	16	syn	止まる	とまる	dừng
+04-2	16	ant	歩き出す	あるきだす	bước đi
+04-2	17	syn	渡る	わたる	băng qua
+04-2	18	syn	目にする	めにする	trông thấy
+04-3	1	syn	目的地	もくてきち	điểm đến
+04-3	2	ant	片道	かたみち	một chiều
+04-3	3	ant	往復	おうふく	khứ hồi
+04-3	4	syn	普通列車	ふつうれっしゃ	tàu thường
+04-3	4	ant	急行	きゅうこう	tàu tốc hành
+04-3	5	syn	快速	かいそく	tàu nhanh
+04-3	5	ant	各駅停車	かくえきていしゃ	tàu chậm
+04-3	5	rel	特急	とっきゅう	tàu siêu tốc hành
+04-3	6	ant	終電	しゅうでん	chuyến tàu cuối
+04-3	7	syn	最終電車	さいしゅうでんしゃ	chuyến tàu cuối
+04-3	7	ant	始発	しはつ	chuyến đầu
+04-3	8	ant	始発	しはつ	ga đầu
+04-3	9	ant	下り	くだり	đi ra ngoại thành
+04-3	10	ant	上り	のぼり	đi về trung tâm
+04-3	11	rel	私鉄	してつ	đường sắt tư nhân
+04-3	12	rel	ＪＲ	ＪＲ	JR
+04-3	13	rel	乗り換える	のりかえる	chuyển tàu
+04-3	14	syn	定期	ていき	vé tháng
+04-3	14	rel	有効期限	ゆうこうきげん	hạn sử dụng
+04-3	15	rel	期限	きげん	thời hạn
+04-3	16	syn	カウンター	カウンター	quầy
+04-3	17	syn	売る	うる	bán
+04-3	17	ant	購入する	こうにゅうする	mua
+04-3	18	ant	窓側	まどがわ	phía cửa sổ
+04-3	19	syn	改札口	かいさつぐち	cổng soát vé
+04-3	20	ant	自由席	じゆうせき	ghế tự do
+04-3	21	rel	アナウンス	アナウンス	thông báo
+04-3	22	rel	運転手	うんてんしゅ	tài xế
+04-3	23	syn	プラットホーム	プラットホーム	sân ga
+04-3	24	syn	レール	レール	đường ray
+04-3	25	rel	線路	せんろ	đường ray
+04-3	26	ant	間に合う	まにあう	kịp giờ
+04-3	27	rel	乗り換え	のりかえ	sự chuyển tàu
+04-3	28	syn	乗り過ごす	のりすごす	đi quá trạm
+04-3	29	syn	乗り越す	のりこす	đi quá
+04-3	30	rel	足	あし	chân
+04-4	1	syn	バス乗り場	バスのりば	bến xe buýt
+04-4	2	ant	降車口	こうしゃぐち	cửa xuống xe
+04-4	3	syn	お客さん	おきゃくさん	khách
+04-4	3	rel	乗車	じょうしゃ	lên xe
+04-4	4	ant	下車	げしゃ	xuống xe
+04-4	5	syn	出発する	しゅっぱつする	khởi hành
+04-4	5	ant	停車	ていしゃ	dừng xe
+04-4	6	ant	停車	ていしゃ	dừng xe
+04-4	7	ant	発車	はっしゃ	xuất phát
+04-4	8	syn	降りる	おりる	xuống
+04-4	8	ant	乗車	じょうしゃ	lên xe
+04-4	9	rel	バス代	バスだい	tiền xe buýt
+04-4	10	rel	交通費	こうつうひ	tiền đi lại
+04-4	11	syn	返金する	へんきんする	hoàn tiền
+04-4	12	rel	満員	まんいん	đầy chỗ
+04-4	13	rel	詰める	つめる	
+04-4	14	syn	空いている	すいている	vắng
+04-4	14	ant	満員	まんいん	chật
+04-4	15	ant	混む	こむ	đông
+04-4	16	ant	がらがら	がらがら	vắng tanh
+04-4	16	rel	ぎっしり	ぎっしり	chật ních
+04-4	17	syn	ぎゅうぎゅう	ぎゅうぎゅう	chen chúc
+04-4	17	ant	がらがら	がらがら	vắng tanh
+04-4	18	syn	時間	じかん	thời gian
+04-4	18	rel	時刻表	じこくひょう	bảng giờ tàu
+04-4	19	rel	ゆずる	ゆずる	nhường
+04-4	20	ant	座る	すわる	ngồi
+04-4	21	rel	優先席	ゆうせんせき	ghế ưu tiên
+04-4	22	rel	費用	ひよう	chi phí
+04-4	23	ant	アクセル	アクセル	chân ga
+04-5	1	rel	運転する	うんてんする	lái xe
+04-5	2	ant	降ろす	おろす	cho xuống xe
+04-5	3	rel	運転席	うんてんせき	ghế lái
+04-5	3	rel	後部座席	こうぶざせき	ghế sau
+04-5	4	syn	安全ベルト	あんぜんベルト	dây an toàn
+04-5	5	rel	地図	ちず	bản đồ
+04-5	6	syn	道	みち	đường
+04-5	6	rel	高速道路	こうそくどうろ	đường cao tốc
+04-5	7	rel	混雑	こんざつ	đông đúc
+04-5	8	syn	スピード	スピード	tốc độ
+04-5	9	syn	ハイウェイ	ハイウェイ	đường cao tốc
+04-5	9	rel	道路	どうろ	đường bộ
+04-5	10	ant	危険な	きけんな	nguy hiểm
+04-5	11	syn	行列	ぎょうれつ	hàng người
+04-5	11	rel	並ぶ	ならぶ	xếp hàng
+04-5	12	syn	横入りする	よこはいりする	chen ngang
+04-5	13	rel	駐車場	ちゅうしゃじょう	bãi đỗ xe
+04-5	13	rel	罰金	ばっきん	tiền phạt
+04-5	14	rel	速度	そくど	tốc độ
+04-5	15	rel	事故	じこ	tai nạn
+04-5	16	ant	ブレーキ	ブレーキ	phanh
+04-5	17	syn	曲がり角	まがりかど	ngã rẽ, khúc cua
+04-5	18	ant	きつい	きつい	chặt, dốc
+04-5	19	rel	タイヤ	タイヤ	lốp xe
+04-5	20	rel	通行止め	つうこうどめ	cấm lưu thông
+04-5	21	rel	工事	こうじ	thi công
+04-5	22	syn	免許	めんきょ	bằng lái
+04-5	23	syn	衝突する	しょうとつする	va chạm
+04-5	23	rel	事故	じこ	tai nạn
+04-5	24	rel	事故	じこ	tai nạn
+04-5	25	rel	運転する	うんてんする	lái xe
+04-5	26	rel	荷物	にもつ	hành lý
+04-5	27	syn	モーター	モーター	động cơ
+04-5	28	ant	新車	しんしゃ	xe mới
+04-5	29	rel	車	くるま	xe
+05-1	1	ant	卒業式	そつぎょうしき	lễ tốt nghiệp
+05-1	1	rel	入学する	にゅうがくする	nhập học
+05-1	2	ant	入学式	にゅうがくしき	lễ nhập học
+05-1	2	rel	卒業する	そつぎょうする	tốt nghiệp
+05-1	3	rel	通勤	つうきん	đi làm
+05-1	4	rel	学期	がっき	học kỳ
+05-1	5	syn	セメスター	セメスター	học kỳ
+05-1	5	rel	前期	ぜんき	học kỳ đầu
+05-1	6	syn	休む	やすむ	nghỉ
+05-1	6	ant	出席する	しゅっせきする	có mặt
+05-1	7	ant	間に合う	まにあう	kịp giờ
+05-1	7	rel	遅刻	ちこく	đi trễ
+05-1	8	rel	遅れる	おくれる	đến trễ
+05-1	9	syn	ずる休みする	ずるやすみする	trốn học, cúp cua
+05-1	10	syn	専念する	せんねんする	chuyên tâm
+05-1	11	rel	居眠り	いねむり	ngủ gật
+05-1	12	syn	うとうとする	うとうとする	ngủ gà gật
+05-1	12	rel	寝不足	ねぶそく	thiếu ngủ
+05-1	13	syn	睡眠不足	すいみんぶそく	thiếu ngủ
+05-1	14	rel	期限	きげん	thời hạn
+05-1	15	syn	締め切り	しめきり	hạn chót
+05-1	15	rel	期間	きかん	thời gian
+05-1	16	syn	スケジュール	スケジュール	lịch trình
+05-1	17	rel	内容	ないよう	nội dung
+05-1	18	syn	席	せき	chỗ
+05-1	19	syn	期限	きげん	thời hạn
+05-1	20	ant	閉じる	とじる	đóng
+05-1	21	syn	とりあえず	とりあえず	trước mắt
+05-1	22	syn	ちゃんと	ちゃんと	đàng hoàng
+05-1	22	ant	いいかげんに	いいかげんに	qua loa
+05-1	23	syn	動機	どうき	động cơ
+05-1	24	rel	賢い	かしこい	
+05-1	24	syn	利口な	りこうな	lanh lợi
+05-1	25	ant	返却	へんきゃく	trả lại
+05-1	25	rel	貸す	かす	cho mượn
+05-1	26	syn	返す	かえす	trả lại
+05-1	26	ant	貸し出し	かしだし	cho mượn
+05-1	27	rel	名前	なまえ	tên
+05-1	28	rel	弁当	べんとう	cơm hộp
+05-1	29	syn	スポーツ	スポーツ	thể thao
+05-1	29	rel	教科	きょうか	môn học
+05-2	1	syn	語彙	ごい	từ vựng
+05-2	1	syn	言葉	ことば	từ ngữ
+05-2	1	rel	文法	ぶんぽう	ngữ pháp
+05-2	1	rel	辞書	じしょ	từ điển
+05-2	2	syn	イントネーション	イントネーション	ngữ điệu
+05-2	2	rel	発音	はつおん	phát âm
+05-2	3	syn	丸暗記	まるあんき	học vẹt
+05-2	3	syn	覚える	おぼえる	học thuộc, nhớ
+05-2	3	rel	記憶	きおく	trí nhớ
+05-2	3	rel	単語	たんご	từ vựng
+05-2	4	syn	覚える	おぼえる	nhớ, ghi nhớ
+05-2	4	syn	暗記	あんき	học thuộc lòng
+05-2	4	ant	忘れる	わすれる	quên
+05-2	4	rel	記憶力	きおくりょく	khả năng ghi nhớ
+05-2	4	rel	思い出す	おもいだす	nhớ lại
+05-2	5	syn	反復する	はんぷくする	lặp đi lặp lại
+05-2	5	rel	練習	れんしゅう	luyện tập
+05-2	5	rel	何度も	なんども	nhiều lần
+05-2	6	syn	聞き分ける	ききわける	nghe phân biệt
+05-2	6	ant	聞き逃す	ききのがす	nghe sót
+05-2	6	rel	聴解	ちょうかい	nghe hiểu
+05-2	7	syn	聞き直す	ききなおす	hỏi lại
+05-2	7	syn	問い返す	といかえす	hỏi ngược lại
+05-2	7	rel	質問	しつもん	câu hỏi
+05-2	7	rel	聞き取る	ききとる	nghe hiểu
+05-2	8	syn	聞き返す	ききかえす	hỏi lại
+05-2	8	rel	言い直す	いいなおす	nói lại
+05-2	8	rel	見直す	みなおす	xem lại
+05-2	9	syn	言い換える	いいかえる	nói cách khác
+05-2	9	syn	訂正する	ていせいする	đính chính
+05-2	9	rel	聞き直す	ききなおす	hỏi lại
+05-2	9	rel	書き直す	かきなおす	viết lại
+05-2	10	rel	会話	かいわ	hội thoại
+05-2	10	rel	英語	えいご	tiếng Anh
+05-2	11	syn	初級	しょきゅう	sơ cấp
+05-2	11	syn	基礎	きそ	cơ bản
+05-2	11	ant	上級	じょうきゅう	cao cấp
+05-2	11	rel	入門書	にゅうもんしょ	sách nhập môn
+05-2	11	rel	初心者	しょしんしゃ	người mới bắt đầu
+05-2	12	syn	原稿	げんこう	bản thảo
+05-2	12	ant	清書	せいしょ	bản viết sạch
+05-2	12	rel	書き直す	かきなおす	viết lại
+05-2	12	rel	メモ	メモ	ghi chú
+05-2	13	ant	下書き	したがき	bản nháp
+05-2	13	rel	書き直す	かきなおす	viết lại
+05-2	13	rel	原稿	げんこう	bản thảo
+05-2	14	syn	出る	でる	hiện ra
+05-2	14	ant	隠れる	かくれる	ẩn, giấu
+05-2	14	rel	現れる	あらわれる	xuất hiện
+05-2	14	rel	表す	あらわす	biểu hiện
+05-2	14	rel	表情	ひょうじょう	nét mặt
+05-2	15	syn	話	はなし	câu chuyện
+05-2	15	syn	ストーリー	ストーリー	cốt truyện
+05-2	15	rel	昔話	むかしばなし	truyện cổ tích
+05-2	15	rel	小説	しょうせつ	tiểu thuyết
+05-2	16	syn	科目	かもく	môn học
+05-2	16	rel	教科書	きょうかしょ	sách giáo khoa
+05-2	16	rel	授業	じゅぎょう	giờ học
+05-2	17	syn	教科	きょうか	môn học
+05-2	17	rel	時間割	じかんわり	thời khóa biểu
+05-2	17	rel	必修	ひっしゅう	bắt buộc
+05-2	18	syn	加算	かさん	phép cộng
+05-2	18	ant	引き算	ひきざん	phép trừ
+05-2	18	rel	掛け算	かけざん	phép nhân
+05-2	18	rel	計算	けいさん	tính toán
+05-2	19	syn	等しい	ひとしい	bằng nhau
+05-2	19	syn	同じ	おなじ	giống nhau
+05-2	19	rel	足し算	たしざん	phép cộng
+05-2	19	rel	記号	きごう	ký hiệu
+05-2	20	syn	図表	ずひょう	biểu đồ
+05-2	20	rel	表	ひょう	bảng
+05-2	20	rel	データ	データ	dữ liệu
+05-2	21	syn	三角	さんかく	hình tam giác
+05-2	21	rel	四角形	しかっけい	hình tứ giác
+05-2	21	rel	円	えん	hình tròn
+05-2	22	syn	ものさし	ものさし	thước đo
+05-2	22	rel	線	せん	đường kẻ
+05-2	22	rel	センチ	センチ	xen-ti-mét
+05-2	23	syn	センチメートル	センチメートル	xen-ti-mét
+05-2	23	rel	ミリ	ミリ	mi-li-mét
+05-2	23	rel	メートル	メートル	mét
+05-2	24	syn	独学	どくがく	tự học (không thầy)
+05-2	24	syn	自主学習	じしゅがくしゅう	tự học
+05-2	24	rel	予習	よしゅう	chuẩn bị bài
+05-2	24	rel	復習	ふくしゅう	ôn tập
+05-2	25	syn	アルファベット	アルファベット	bảng chữ cái
+05-2	25	rel	ひらがな	ひらがな	chữ Hiragana
+05-2	25	rel	カタカナ	カタカナ	chữ Katakana
+05-2	26	syn	補習	ほしゅう	học bổ túc
+05-2	26	ant	休講	きゅうこう	nghỉ dạy (giờ học bị hủy)
+05-2	26	rel	講義	こうぎ	bài giảng
+05-2	26	rel	授業	じゅぎょう	giờ học
+05-2	27	syn	とがらせる	とがらせる	làm nhọn, vót
+05-2	27	rel	鉛筆削り	えんぴつけずり	đồ gọt bút chì
+05-2	27	rel	鉛筆	えんぴつ	bút chì
+05-3	1	rel	学科	がっか	bộ môn
+05-3	1	rel	大学	だいがく	đại học
+05-3	2	syn	文科	ぶんか	khối văn
+05-3	2	ant	理系	りけい	khối tự nhiên
+05-3	2	rel	文学部	ぶんがくぶ	khoa văn
+05-3	2	rel	経済学	けいざいがく	kinh tế học
+05-3	3	syn	理科系	りかけい	khối khoa học tự nhiên
+05-3	3	ant	文系	ぶんけい	khối xã hội
+05-3	3	rel	工学部	こうがくぶ	khoa kỹ thuật
+05-3	3	rel	数学	すうがく	toán học
+05-3	4	syn	専攻	せんこう	chuyên ngành
+05-3	4	rel	学部	がくぶ	khoa
+05-3	4	rel	科目	かもく	môn học
+05-3	5	syn	専門	せんもん	chuyên môn
+05-3	5	rel	学部	がくぶ	khoa
+05-3	5	rel	研究	けんきゅう	nghiên cứu
+05-3	6	syn	前半	ぜんはん	nửa đầu
+05-3	6	ant	後期	こうき	học kỳ sau
+05-3	6	rel	学期	がっき	học kỳ
+05-3	7	syn	授業料	じゅぎょうりょう	học phí
+05-3	7	rel	奨学金	しょうがくきん	học bổng
+05-3	7	rel	入学金	にゅうがくきん	phí nhập học
+05-3	8	rel	学費	がくひ	học phí
+05-3	8	rel	留学生	りゅうがくせい	du học sinh
+05-3	9	ant	私立	しりつ	tư lập
+05-3	9	rel	国立	こくりつ	quốc lập
+05-3	9	rel	市立	しりつ	thành phố lập
+05-3	10	ant	公立	こうりつ	công lập
+05-3	10	ant	国立	こくりつ	quốc lập
+05-3	10	rel	私立大学	しりつだいがく	đại học tư thục
+05-3	11	syn	先生	せんせい	thầy, cô giáo
+05-3	11	rel	准教授	じゅんきょうじゅ	phó giáo sư
+05-3	11	rel	講義	こうぎ	bài giảng
+05-3	12	syn	授業	じゅぎょう	giờ học
+05-3	12	syn	講座	こうざ	khóa giảng
+05-3	12	rel	教授	きょうじゅ	giáo sư
+05-3	12	rel	ノート	ノート	vở ghi
+05-3	13	syn	偉大な	いだいな	vĩ đại
+05-3	13	syn	立派な	りっぱな	xuất sắc, đáng nể
+05-3	13	rel	地位	ちい	địa vị
+05-3	13	rel	社長	しゃちょう	giám đốc
+05-3	14	syn	セミナー	セミナー	hội thảo, xê-mi-na
+05-3	14	rel	教授	きょうじゅ	giáo sư
+05-3	14	rel	研究	けんきゅう	nghiên cứu
+05-3	15	syn	主題	しゅだい	chủ đề
+05-3	15	syn	題	だい	đề tài
+05-3	15	rel	論文	ろんぶん	luận văn
+05-3	15	rel	内容	ないよう	nội dung
+05-3	16	syn	申し込み	もうしこみ	sự đăng ký
+05-3	16	rel	書類	しょるい	giấy tờ
+05-3	16	rel	窓口	まどぐち	quầy giao dịch
+05-3	17	syn	日にち	ひにち	ngày
+05-3	17	syn	年月日	ねんがっぴ	ngày tháng năm
+05-3	17	rel	カレンダー	カレンダー	lịch
+05-3	17	rel	期限	きげん	thời hạn
+05-3	18	syn	作者	さくしゃ	tác giả
+05-3	18	syn	著者	ちょしゃ	tác giả (sách)
+05-3	18	ant	読者	どくしゃ	người đọc
+05-3	18	rel	文章	ぶんしょう	bài văn
+05-3	19	syn	中身	なかみ	nội dung bên trong
+05-3	19	ant	形式	けいしき	hình thức
+05-3	19	rel	テーマ	テーマ	chủ đề
+05-3	19	rel	目次	もくじ	mục lục
+05-3	20	syn	要約する	ようやくする	tóm tắt
+05-3	20	syn	整理する	せいりする	sắp xếp
+05-3	20	rel	まとめ	まとめ	bản tóm tắt
+05-3	20	rel	レポート	レポート	bài báo cáo
+05-3	21	syn	完成させる	かんせいさせる	hoàn thành
+05-3	21	syn	終える	おえる	kết thúc
+05-3	21	rel	仕上がる	しあがる	được hoàn thành
+05-3	21	rel	締め切り	しめきり	hạn chót
+05-3	22	syn	出す	だす	nộp
+05-3	22	rel	締め切り	しめきり	hạn chót
+05-3	22	rel	レポート	レポート	bài báo cáo
+05-3	23	rel	進学	しんがく	học lên
+05-3	23	rel	就職	しゅうしょく	đi làm, xin việc
+05-3	24	rel	大学院生	だいがくいんせい	học viên cao học
+05-3	24	rel	修士	しゅうし	thạc sĩ
+05-3	25	rel	就職	しゅうしょく	đi làm, xin việc
+05-3	25	rel	大学院	だいがくいん	cao học
+05-3	26	ant	同居	どうきょ	sống chung
+05-3	26	rel	下宿	げしゅく	nhà trọ
+05-3	26	rel	寮	りょう	ký túc xá
+05-3	27	syn	バイト	バイト	việc làm thêm
+05-3	27	syn	パート	パート	làm bán thời gian
+05-3	27	rel	時給	じきゅう	lương theo giờ
+05-3	27	rel	正社員	せいしゃいん	nhân viên chính thức
+05-3	28	rel	月給	げっきゅう	lương tháng
+05-3	28	rel	給料	きゅうりょう	tiền lương
+05-3	29	syn	寄宿舎	きしゅくしゃ	ký túc xá
+05-3	29	rel	一人暮らし	ひとりぐらし	sống một mình
+05-3	29	rel	下宿	げしゅく	nhà trọ
+05-3	30	ant	復学	ふくがく	đi học lại
+05-3	30	rel	退学	たいがく	thôi học
+05-3	30	rel	休む	やすむ	nghỉ
+05-3	31	syn	中退	ちゅうたい	bỏ học giữa chừng
+05-3	31	ant	入学	にゅうがく	nhập học
+05-3	31	rel	休学	きゅうがく	nghỉ học tạm thời
+05-3	31	rel	卒業	そつぎょう	tốt nghiệp
+05-4	1	syn	試験を受ける	しけんをうける	dự thi
+05-4	1	rel	受験生	じゅけんせい	thí sinh
+05-4	1	rel	入試	にゅうし	kỳ thi tuyển sinh
+05-4	2	rel	受験	じゅけん	dự thi
+05-4	2	rel	合格	ごうかく	thi đỗ
+05-4	3	syn	受かる	うかる	thi đỗ
+05-4	3	syn	パス	パス	qua
+05-4	3	ant	不合格	ふごうかく	thi trượt
+05-4	3	ant	落ちる	おちる	thi trượt
+05-4	3	rel	合格発表	ごうかくはっぴょう	công bố kết quả
+05-4	4	syn	配布する	はいふする	phân phát
+05-4	4	syn	渡す	わたす	đưa
+05-4	4	ant	集める	あつめる	thu, gom
+05-4	4	rel	用紙	ようし	tờ giấy
+05-4	5	syn	名前	なまえ	tên
+05-4	5	syn	姓名	せいめい	họ tên
+05-4	5	rel	住所	じゅうしょ	địa chỉ
+05-4	6	syn	ひっくり返す	ひっくりかえす	lật ngược
+05-4	6	rel	裏	うら	mặt sau
+05-4	6	rel	表	おもて	mặt trước
+05-4	7	syn	質問	しつもん	câu hỏi
+05-4	7	syn	問題	もんだい	bài, câu hỏi
+05-4	7	ant	答え	こたえ	câu trả lời
+05-4	7	rel	問う	とう	hỏi
+05-4	8	syn	解決する	かいけつする	giải quyết
+05-4	8	syn	答える	こたえる	trả lời
+05-4	8	rel	問題	もんだい	bài tập
+05-4	8	rel	解答	かいとう	lời giải
+05-4	9	syn	正答	せいとう	đáp án đúng
+05-4	9	ant	不正解	ふせいかい	câu trả lời sai
+05-4	9	ant	間違い	まちがい	chỗ sai
+05-4	9	rel	答え	こたえ	câu trả lời
+05-4	10	syn	確か	たしか	chắc chắn, chính xác
+05-4	10	syn	間違いない	まちがいない	không sai
+05-4	10	ant	不正確	ふせいかく	không chính xác
+05-4	10	ant	いい加減	いいかげん	qua loa
+05-4	10	rel	正解	せいかい	câu trả lời đúng
+05-4	11	syn	スムーズに	スムーズに	trôi chảy
+05-4	11	syn	楽々	らくらく	dễ dàng
+05-4	11	rel	流暢	りゅうちょう	lưu loát
+05-4	12	syn	全然	ぜんぜん	hoàn toàn không
+05-4	12	syn	少しも	すこしも	một chút cũng không
+05-4	12	rel	全く	まったく	hoàn toàn
+05-4	13	syn	不正	ふせい	gian lận
+05-4	13	rel	試験	しけん	kỳ thi
+05-4	13	rel	答案	とうあん	bài làm
+05-4	14	syn	やっと	やっと	vừa mới, mãi mới
+05-4	14	syn	なんとか	なんとか	bằng cách nào đó
+05-4	14	ant	余裕	よゆう	dư dả
+05-4	14	rel	締め切り	しめきり	hạn chót
+05-4	15	syn	残る	のこる	còn lại
+05-4	15	ant	足りない	たりない	không đủ
+05-4	15	ant	不足する	ふそくする	thiếu
+05-4	15	rel	余り	あまり	phần dư
+05-4	16	syn	適切な	てきせつな	thích hợp
+05-4	16	syn	いい加減な	いいかげんな	qua loa
+05-4	16	ant	不適当な	ふてきとうな	không phù hợp
+05-4	16	rel	ぴったり	ぴったり	vừa khít
+05-4	17	syn	いい加減	いいかげん	tùy tiện
+05-4	17	syn	嘘	うそ	lời nói dối
+05-4	17	ant	正確	せいかく	chính xác
+05-4	17	rel	適当な	てきとうな	đại khái
+05-4	18	syn	ミス	ミス	lỗi
+05-4	18	syn	誤り	あやまり	sai lầm
+05-4	18	ant	正解	せいかい	câu trả lời đúng
+05-4	18	rel	間違える	まちがえる	nhầm
+05-4	19	syn	優秀だ	ゆうしゅうだ	ưu tú
+05-4	19	syn	勝る	まさる	vượt trội
+05-4	19	ant	劣る	おとる	kém hơn
+05-4	19	rel	能力	のうりょく	năng lực
+05-4	20	syn	力	ちから	sức lực, năng lực
+05-4	20	syn	能力	のうりょく	năng lực
+05-4	20	rel	実力試験	じつりょくしけん	bài kiểm tra năng lực
+05-4	20	rel	努力	どりょく	nỗ lực
+05-4	21	syn	成果	せいか	thành quả
+05-4	21	syn	結末	けつまつ	kết cục
+05-4	21	ant	原因	げんいん	nguyên nhân
+05-4	21	rel	成績	せいせき	thành tích
+05-4	22	syn	わずか	わずか	ít ỏi
+05-4	22	ant	多数	たすう	số đông
+05-4	22	rel	少数派	しょうすうは	thiểu số
+05-4	23	syn	見込み	みこみ	triển vọng
+05-4	23	syn	チャンス	チャンス	cơ hội
+05-4	23	rel	可能な	かのうな	có thể
+05-4	23	rel	確率	かくりつ	xác suất
+05-4	24	syn	断念する	だんねんする	từ bỏ
+05-4	24	syn	やめる	やめる	thôi
+05-4	24	ant	頑張る	がんばる	cố gắng
+05-4	24	rel	挫折	ざせつ	vấp ngã, nản chí
+05-4	25	rel	掲示	けいじ	thông báo dán
+05-4	25	rel	お知らせ	おしらせ	thông báo
+05-5	1	syn	知恵	ちえ	trí tuệ
+05-5	1	ant	無知	むち	sự thiếu hiểu biết
+05-5	1	rel	経験	けいけん	kinh nghiệm
+05-5	2	syn	分かる	わかる	hiểu
+05-5	2	syn	納得	なっとく	thấu hiểu
+05-5	2	ant	誤解	ごかい	hiểu lầm
+05-5	2	rel	理解力	りかいりょく	khả năng lý giải
+05-5	3	syn	狙う	ねらう	nhắm tới
+05-5	3	syn	目標にする	もくひょうにする	đặt làm mục tiêu
+05-5	3	rel	目標	もくひょう	mục tiêu
+05-5	3	rel	夢	ゆめ	ước mơ
+05-5	4	syn	やってみる	やってみる	thử làm
+05-5	4	syn	挑戦する	ちょうせんする	thử thách
+05-5	4	rel	試験	しけん	kỳ thi
+05-5	4	rel	試し	ためし	sự thử
+05-5	5	syn	確信	かくしん	sự tin chắc
+05-5	5	ant	不安	ふあん	lo lắng
+05-5	5	rel	自信満々	じしんまんまん	đầy tự tin
+05-5	6	syn	意欲	いよく	ý chí, mong muốn
+05-5	6	syn	モチベーション	モチベーション	động lực
+05-5	6	rel	努力	どりょく	nỗ lực
+05-5	6	rel	頑張る	がんばる	cố gắng
+05-5	7	syn	残念な	ざんねんな	đáng tiếc
+05-5	7	ant	嬉しい	うれしい	vui
+05-5	7	rel	負ける	まける	thua
+05-5	8	syn	水準	すいじゅん	mức, tiêu chuẩn
+05-5	8	syn	程度	ていど	mức độ
+05-5	8	rel	実力	じつりょく	thực lực
+05-5	8	rel	上級	じょうきゅう	cao cấp
+05-5	9	syn	賢い	かしこい	thông minh
+05-5	9	syn	頭がいい	あたまがいい	sáng dạ
+05-5	9	ant	馬鹿な	ばかな	ngốc
+05-5	9	rel	知恵	ちえ	trí tuệ
+05-5	10	syn	すぐに	すぐに	ngay lập tức
+05-5	10	syn	ただちに	ただちに	ngay tức thì
+05-5	10	rel	始める	はじめる	bắt đầu
+05-5	11	syn	大体	だいたい	đại khái
+05-5	11	syn	大まかに	おおまかに	sơ lược
+05-5	11	ant	じっくり	じっくり	kỹ lưỡng
+05-5	11	rel	目を通す	めをとおす	xem qua
+05-5	12	syn	きちんと	きちんと	đàng hoàng
+05-5	12	syn	ちゃんと	ちゃんと	đúng mực
+05-5	12	ant	いい加減	いいかげん	cẩu thả
+05-5	12	rel	確実	かくじつ	chắc chắn
+05-5	13	syn	ゆっくり	ゆっくり	thong thả
+05-5	13	syn	丁寧に	ていねいに	cẩn thận
+05-5	13	ant	ざっと	ざっと	sơ qua
+05-5	13	rel	考える	かんがえる	suy nghĩ
+05-5	14	syn	かなり	かなり	khá
+05-5	14	syn	ずいぶん	ずいぶん	khá là
+05-5	14	rel	非常に	ひじょうに	vô cùng
+05-5	14	rel	程度	ていど	mức độ
+05-5	15	syn	そこそこ	そこそこ	tàm tạm
+05-5	15	syn	普通	ふつう	bình thường
+05-5	15	rel	悪くない	わるくない	không tệ
+05-5	16	syn	頑張る	がんばる	cố gắng
+05-5	16	syn	励む	はげむ	chăm chỉ
+05-5	16	ant	なまける	なまける	lười biếng
+05-5	16	rel	成果	せいか	thành quả
+05-5	17	syn	怠る	おこたる	sao nhãng
+05-5	17	syn	サボる	サボる	trốn việc
+05-5	17	ant	努力する	どりょくする	nỗ lực
+05-5	17	ant	励む	はげむ	chăm chỉ
+05-5	17	rel	怠け者	なまけもの	kẻ lười
+05-5	18	syn	上手な	じょうずな	giỏi
+05-5	18	ant	苦手な	にがてな	không giỏi
+05-5	18	ant	下手な	へたな	kém
+05-5	18	rel	特技	とくぎ	sở trường, tài lẻ
+05-5	19	syn	下手な	へたな	kém
+05-5	19	syn	不得意な	ふとくいな	không giỏi
+05-5	19	ant	得意な	とくいな	giỏi
+05-5	19	ant	上手な	じょうずな	giỏi
+05-5	19	rel	弱点	じゃくてん	điểm yếu
+05-5	20	syn	習得する	しゅうとくする	lĩnh hội
+05-5	20	syn	身に付ける	みにつける	học được
+05-5	20	rel	練習	れんしゅう	luyện tập
+05-5	20	rel	上達	じょうたつ	tiến bộ
+05-5	21	syn	尋ねる	たずねる	hỏi
+05-5	21	syn	聞く	きく	hỏi
+05-5	21	ant	回答する	かいとうする	trả lời
+05-5	21	rel	問い合わせ	といあわせ	sự liên hệ hỏi
+05-5	21	rel	窓口	まどぐち	quầy giao dịch
+06-1	1	syn	会社	かいしゃ	công ty
+06-1	1	rel	大企業	だいきぎょう	doanh nghiệp lớn
+06-1	1	rel	中小企業	ちゅうしょうきぎょう	doanh nghiệp vừa và nhỏ
+06-1	2	syn	ウェブサイト	ウェブサイト	trang web
+06-1	2	syn	サイト	サイト	trang
+06-1	2	rel	インターネット	インターネット	mạng internet
+06-1	2	rel	検索	けんさく	tìm kiếm
+06-1	3	syn	要件	ようけん	yêu cầu
+06-1	3	rel	給料	きゅうりょう	tiền lương
+06-1	3	rel	労働条件	ろうどうじょうけん	điều kiện làm việc
+06-1	4	syn	求人	きゅうじん	tuyển người
+06-1	4	ant	応募	おうぼ	ứng tuyển
+06-1	4	rel	採用	さいよう	tuyển dụng
+06-1	5	syn	申し込む	もうしこむ	đăng ký
+06-1	5	ant	募集	ぼしゅう	tuyển mộ
+06-1	5	rel	履歴書	りれきしょ	sơ yếu lý lịch
+06-1	5	rel	面接	めんせつ	phỏng vấn
+06-1	6	syn	申し込み	もうしこみ	đăng ký
+06-1	6	syn	加入	かにゅう	gia nhập
+06-1	6	ant	解除	かいじょ	hủy
+06-1	6	rel	会員	かいいん	hội viên
+06-1	6	rel	記入	きにゅう	điền vào
+06-1	7	syn	面談	めんだん	gặp mặt trao đổi
+06-1	7	syn	インタビュー	インタビュー	phỏng vấn
+06-1	7	rel	履歴書	りれきしょ	sơ yếu lý lịch
+06-1	7	rel	試験	しけん	kỳ thi
+06-1	8	syn	経歴書	けいれきしょ	bản lý lịch công việc
+06-1	8	rel	面接	めんせつ	phỏng vấn
+06-1	8	rel	写真	しゃしん	ảnh
+06-1	9	syn	書き込む	かきこむ	điền vào
+06-1	9	rel	用紙	ようし	tờ khai
+06-1	9	rel	氏名	しめい	họ tên
+06-1	10	syn	免許	めんきょ	giấy phép, bằng
+06-1	10	syn	ライセンス	ライセンス	giấy phép
+06-1	10	rel	試験	しけん	kỳ thi
+06-1	10	rel	取得	しゅとく	đạt được, lấy được
+06-1	11	syn	格好	かっこう	dáng vẻ, cách ăn mặc
+06-1	11	syn	身なり	みなり	cách ăn mặc
+06-1	11	rel	スーツ	スーツ	com lê
+06-1	11	rel	ワイシャツ	ワイシャツ	áo sơ mi
+06-1	12	syn	強み	つよみ	điểm mạnh
+06-1	12	syn	利点	りてん	ưu điểm
+06-1	12	ant	短所	たんしょ	sở đoản
+06-1	12	rel	性格	せいかく	tính cách
+06-1	13	syn	欠点	けってん	khuyết điểm
+06-1	13	syn	弱み	よわみ	điểm yếu
+06-1	13	ant	長所	ちょうしょ	sở trường
+06-1	13	rel	性格	せいかく	tính cách
+06-1	14	syn	全部	ぜんぶ	toàn bộ
+06-1	14	syn	みんな	みんな	tất cả
+06-1	14	ant	一部	いちぶ	một phần
+06-1	14	rel	全体	ぜんたい	toàn thể
+06-1	15	syn	シャツ	シャツ	áo sơ mi
+06-1	15	rel	ネクタイ	ネクタイ	cà vạt
+06-1	15	rel	スーツ	スーツ	com lê
+06-1	16	syn	必ず	かならず	nhất định
+06-1	16	syn	きっと	きっと	chắc chắn
+06-1	16	rel	ぜひとも	ぜひとも	nhất định
+06-1	17	syn	ぜひ	ぜひ	nhất định
+06-1	17	syn	なんとしても	なんとしても	bằng mọi giá
+06-1	17	rel	お願いします	おねがいします	xin hãy
+06-1	18	syn	採用する	さいようする	tuyển dụng
+06-1	18	ant	首にする	くびにする	đuổi việc
+06-1	18	ant	解雇する	かいこする	sa thải
+06-1	18	rel	雇用	こよう	tuyển dụng, thuê lao động
+06-1	19	syn	雇う	やとう	thuê, tuyển
+06-1	19	ant	不採用	ふさいよう	không tuyển
+06-1	19	rel	募集	ぼしゅう	tuyển mộ
+06-1	19	rel	面接	めんせつ	phỏng vấn
+06-1	20	syn	もらう	もらう	nhận
+06-1	20	ant	渡す	わたす	đưa
+06-1	20	ant	送る	おくる	gửi
+06-1	20	rel	受取人	うけとりにん	người nhận
+06-1	21	ant	アルバイト	アルバイト	việc làm thêm
+06-1	21	ant	派遣社員	はけんしゃいん	nhân viên phái cử
+06-1	21	rel	社員	しゃいん	nhân viên
+06-1	22	syn	会社員	かいしゃいん	nhân viên công ty
+06-1	22	rel	給料	きゅうりょう	tiền lương
+06-1	22	rel	通勤	つうきん	đi làm
+06-1	23	syn	訓練	くんれん	huấn luyện
+06-1	23	syn	トレーニング	トレーニング	đào tạo
+06-1	23	rel	新入社員	しんにゅうしゃいん	nhân viên mới
+06-1	23	rel	実習	じっしゅう	thực tập
+06-1	24	syn	実技	じつぎ	thực hành
+06-1	24	syn	インターン	インターン	thực tập
+06-1	24	rel	研修	けんしゅう	đào tạo
+06-1	24	rel	実習生	じっしゅうせい	thực tập sinh
+06-1	25	syn	実習生	じっしゅうせい	thực tập sinh
+06-1	25	syn	インターンシップ	インターンシップ	kỳ thực tập
+06-1	25	rel	就職	しゅうしょく	đi làm, xin việc
+06-1	25	rel	研修	けんしゅう	đào tạo
+06-1	26	syn	勤め先	つとめさき	nơi làm việc
+06-1	26	syn	会社	かいしゃ	công ty
+06-1	26	rel	同僚	どうりょう	đồng nghiệp
+06-1	26	rel	上司	じょうし	cấp trên
+06-1	27	syn	手に入れる	てにいれる	có được
+06-1	27	syn	もらう	もらう	nhận
+06-1	27	ant	失う	うしなう	mất
+06-1	27	rel	獲得	かくとく	giành được
+06-1	28	syn	仮に	かりに	giả sử
+06-1	28	syn	もし	もし	nếu
+06-1	28	rel	どんなに	どんなに	dù thế nào
+06-2	1	syn	フロント	フロント	quầy lễ tân
+06-2	1	syn	窓口	まどぐち	quầy giao dịch
+06-2	1	rel	受付係	うけつけがかり	nhân viên lễ tân
+06-2	1	rel	来客	らいきゃく	khách đến
+06-2	2	syn	会議	かいぎ	cuộc họp
+06-2	2	syn	打ち合わせ	うちあわせ	cuộc họp bàn
+06-2	2	rel	議題	ぎだい	chủ đề cuộc họp
+06-2	3	syn	相談する	そうだんする	bàn bạc
+06-2	3	syn	議論する	ぎろんする	tranh luận
+06-2	3	rel	話し合い	はなしあい	cuộc thảo luận
+06-2	3	rel	会議	かいぎ	cuộc họp
+06-2	4	syn	調節	ちょうせつ	điều chỉnh
+06-2	4	syn	整える	ととのえる	sắp xếp
+06-2	4	rel	日程	にってい	lịch trình
+06-2	4	rel	スケジュール	スケジュール	lịch trình
+06-2	5	syn	力	ちから	năng lực
+06-2	5	syn	実力	じつりょく	thực lực
+06-2	5	rel	才能	さいのう	tài năng
+06-2	5	rel	能力試験	のうりょくしけん	kỳ thi năng lực
+06-2	6	syn	役目	やくめ	vai trò, nhiệm vụ
+06-2	6	syn	任務	にんむ	nhiệm vụ
+06-2	6	rel	担当	たんとう	phụ trách
+06-2	6	rel	責任	せきにん	trách nhiệm
+06-2	7	syn	利益が出る	りえきがでる	có lãi
+06-2	7	ant	損する	そんする	bị lỗ
+06-2	7	ant	赤字になる	あかじになる	thâm hụt
+06-2	7	rel	もうけ	もうけ	tiền lời
+06-2	8	syn	通う	かよう	đi lại
+06-2	8	rel	通学	つうがく	đi học
+06-2	8	rel	満員電車	まんいんでんしゃ	tàu chật cứng
+06-2	9	syn	早引け	はやびけ	về sớm
+06-2	9	ant	遅刻	ちこく	đi muộn
+06-2	9	rel	欠勤	けっきん	nghỉ làm
+06-2	10	syn	勝手に	かってに	tự tiện
+06-2	10	ant	許可	きょか	sự cho phép
+06-2	10	rel	無断欠勤	むだんけっきん	nghỉ làm không phép
+06-2	11	ant	学生	がくせい	học sinh, sinh viên
+06-2	11	rel	会社員	かいしゃいん	nhân viên công ty
+06-2	11	rel	就職	しゅうしょく	đi làm, xin việc
+06-2	12	syn	それぞれ	それぞれ	mỗi
+06-2	12	syn	各自	かくじ	mỗi người
+06-2	12	ant	全員	ぜんいん	tất cả mọi người
+06-2	12	rel	個人	こじん	cá nhân
+06-2	13	syn	判子	はんこ	con dấu
+06-2	13	syn	印	いん	dấu
+06-2	13	rel	押す	おす	đóng (dấu)
+06-2	13	rel	サイン	サイン	chữ ký
+06-2	14	syn	取材	しゅざい	phỏng vấn lấy tin
+06-2	14	syn	面接	めんせつ	phỏng vấn
+06-2	14	rel	記者	きしゃ	phóng viên
+06-2	14	rel	質問	しつもん	câu hỏi
+06-2	15	syn	調査	ちょうさ	điều tra
+06-2	15	rel	回答	かいとう	câu trả lời
+06-2	15	rel	質問	しつもん	câu hỏi
+06-2	16	syn	返事	へんじ	trả lời
+06-2	16	syn	答え	こたえ	câu trả lời
+06-2	16	ant	質問	しつもん	câu hỏi
+06-2	16	rel	アンケート	アンケート	khảo sát
+06-2	17	syn	叩く	たたく	gõ
+06-2	17	rel	ドア	ドア	cửa
+06-2	17	rel	失礼します	しつれいします	xin phép
+06-2	18	ant	月初め	つきはじめ	đầu tháng
+06-2	18	rel	年末	ねんまつ	cuối năm
+06-2	18	rel	締め切り	しめきり	hạn chót
+06-2	19	syn	確認する	かくにんする	xác nhận
+06-2	19	syn	チェックする	チェックする	kiểm tra
+06-2	19	rel	見直す	みなおす	xem lại
+06-2	19	rel	調べる	しらべる	tra cứu
+06-2	20	syn	本当に	ほんとうに	thật sự
+06-2	20	syn	間違いなく	まちがいなく	chắc chắn
+06-2	20	rel	確かめる	たしかめる	kiểm tra lại
+06-2	21	syn	既に	すでに	đã
+06-2	21	syn	もう	もう	đã
+06-2	21	ant	まだ	まだ	vẫn chưa
+06-2	21	rel	前から	まえから	từ trước
+06-2	22	syn	無職	むしょく	không có việc làm
+06-2	22	ant	就職	しゅうしょく	có việc làm
+06-2	22	rel	失業者	しつぎょうしゃ	người thất nghiệp
+06-2	22	rel	失業率	しつぎょうりつ	tỷ lệ thất nghiệp
+06-3	1	syn	上役	うわやく	cấp trên
+06-3	1	ant	部下	ぶか	cấp dưới
+06-3	1	rel	課長	かちょう	trưởng phòng
+06-3	2	ant	上司	じょうし	cấp trên
+06-3	2	rel	指示	しじ	chỉ thị
+06-3	2	rel	チーム	チーム	nhóm
+06-3	3	ant	後輩	こうはい	hậu bối, đàn em
+06-3	3	rel	同期	どうき	cùng đợt
+06-3	3	rel	アドバイス	アドバイス	lời khuyên
+06-3	4	syn	役職	やくしょく	chức vụ
+06-3	4	syn	地位	ちい	địa vị
+06-3	4	rel	名刺	めいし	danh thiếp
+06-3	5	syn	助言	じょげん	lời khuyên
+06-3	5	syn	忠告	ちゅうこく	lời khuyên răn
+06-3	5	rel	相談	そうだん	trao đổi, xin ý kiến
+06-3	6	syn	短い言葉	みじかいことば	lời ngắn
+06-3	6	rel	挨拶	あいさつ	lời chào
+06-3	6	rel	感想	かんそう	cảm tưởng
+06-3	7	syn	仲間	なかま	bạn bè, đồng đội
+06-3	7	rel	職場	しょくば	nơi làm việc
+06-3	7	rel	同期	どうき	cùng đợt
+06-3	8	syn	同級生	どうきゅうせい	bạn cùng lớp
+06-3	8	rel	先輩	せんぱい	đàn anh
+06-3	8	rel	入社	にゅうしゃ	vào công ty
+06-3	9	syn	休み	やすみ	nghỉ
+06-3	9	syn	休日	きゅうじつ	ngày nghỉ
+06-3	9	rel	有給休暇	ゆうきゅうきゅうか	nghỉ phép có lương
+06-3	10	syn	休み	やすみ	nghỉ
+06-3	10	syn	休日	きゅうじつ	ngày nghỉ
+06-3	10	ant	オン	オン	đang làm việc
+06-3	10	rel	休暇	きゅうか	kỳ nghỉ
+06-3	11	syn	義務	ぎむ	nghĩa vụ
+06-3	11	rel	責任者	せきにんしゃ	người chịu trách nhiệm
+06-3	11	rel	担当	たんとう	phụ trách
+06-3	12	syn	圧力	あつりょく	áp lực
+06-3	12	syn	ストレス	ストレス	căng thẳng
+06-3	12	rel	責任	せきにん	trách nhiệm
+06-3	13	syn	不平	ふへい	bất bình
+06-3	13	syn	文句	もんく	lời phàn nàn
+06-3	13	ant	満足	まんぞく	hài lòng
+06-3	13	rel	ストレス	ストレス	căng thẳng
+06-3	14	syn	指示	しじ	chỉ thị
+06-3	14	syn	指図	さしず	sai khiến
+06-3	14	rel	上司	じょうし	cấp trên
+06-3	14	rel	従う	したがう	tuân theo
+06-3	15	syn	命令	めいれい	mệnh lệnh
+06-3	15	syn	指図	さしず	sai khiến
+06-3	15	rel	上司	じょうし	cấp trên
+06-3	15	rel	報告	ほうこく	báo cáo
+06-3	16	syn	苦しみ	くるしみ	khổ sở
+06-3	16	syn	努力	どりょく	nỗ lực
+06-3	16	ant	楽	らく	nhàn nhã
+06-3	16	rel	苦労話	くろうばなし	chuyện gian khổ
+06-3	17	syn	へとへとな	へとへとな	mệt lử
+06-3	17	syn	ぐったり	ぐったり	mệt rã rời
+06-3	17	ant	元気な	げんきな	khỏe khoắn
+06-3	17	rel	疲れる	つかれる	mệt
+06-3	18	syn	間違い	まちがい	chỗ sai
+06-3	18	syn	失敗	しっぱい	thất bại
+06-3	18	rel	注意	ちゅうい	chú ý
+06-3	19	syn	連絡	れんらく	liên lạc
+06-3	19	rel	報告書	ほうこくしょ	bản báo cáo
+06-3	19	rel	相談	そうだん	trao đổi, xin ý kiến
+06-3	20	syn	宴会	えんかい	tiệc
+06-3	20	syn	パーティー	パーティー	bữa tiệc
+06-3	20	rel	歓迎会	かんげいかい	tiệc chào mừng
+06-3	20	rel	居酒屋	いざかや	quán nhậu
+06-3	21	ant	送別会	そうべつかい	tiệc chia tay
+06-3	21	rel	飲み会	のみかい	buổi nhậu
+06-3	21	rel	新入社員	しんにゅうしゃいん	nhân viên mới
+06-3	22	rel	食べ放題	たべほうだい	ăn thả ga
+06-3	22	rel	飲み会	のみかい	buổi nhậu
+06-3	23	syn	注ぐ	そそぐ	rót, đổ
+06-3	23	rel	お酒	おさけ	rượu
+06-3	23	rel	コップ	コップ	cốc
+06-4	1	syn	仕事	しごと	công việc
+06-4	1	syn	勤める	つとめる	làm việc
+06-4	1	rel	勤務時間	きんむじかん	giờ làm việc
+06-4	1	rel	出勤	しゅっきん	đi làm
+06-4	2	rel	事務所	じむしょ	văn phòng
+06-4	2	rel	事務員	じむいん	nhân viên văn phòng
+06-4	3	syn	受け持つ	うけもつ	phụ trách
+06-4	3	rel	担当者	たんとうしゃ	người phụ trách
+06-4	3	rel	責任	せきにん	trách nhiệm
+06-4	4	syn	販売	はんばい	bán hàng
+06-4	4	syn	商売	しょうばい	buôn bán
+06-4	4	rel	営業時間	えいぎょうじかん	giờ mở cửa
+06-4	4	rel	営業部	えいぎょうぶ	phòng kinh doanh
+06-4	5	syn	運営	うんえい	vận hành
+06-4	5	rel	経営者	けいえいしゃ	nhà quản lý
+06-4	5	rel	会社	かいしゃ	công ty
+06-4	6	syn	宣伝	せんでん	quảng bá
+06-4	6	syn	コマーシャル	コマーシャル	quảng cáo truyền hình
+06-4	6	rel	ポスター	ポスター	áp phích
+06-4	7	syn	発行	はっこう	phát hành
+06-4	7	rel	出版社	しゅっぱんしゃ	nhà xuất bản
+06-4	7	rel	本	ほん	sách
+06-4	8	syn	作成	さくせい	soạn, tạo
+06-4	8	rel	製作	せいさく	chế tạo
+06-4	8	rel	作品	さくひん	tác phẩm
+06-4	8	rel	番組	ばんぐみ	chương trình
+06-4	9	rel	翻訳	ほんやく	biên dịch
+06-4	9	rel	通訳者	つうやくしゃ	thông dịch viên
+06-4	10	syn	支払い	しはらい	thanh toán
+06-4	10	rel	交通費	こうつうひ	chi phí đi lại
+06-4	10	rel	領収書	りょうしゅうしょ	hóa đơn
+06-4	11	syn	計画する	けいかくする	lập kế hoạch
+06-4	11	syn	決める	きめる	quyết định
+06-4	11	rel	予定	よてい	dự định
+06-4	11	rel	スケジュール	スケジュール	lịch trình
+06-4	12	syn	長い期間	ながいきかん	thời gian dài
+06-4	12	ant	短期	たんき	ngắn hạn
+06-4	12	rel	長期休暇	ちょうききゅうか	kỳ nghỉ dài
+06-4	13	syn	スケジュール	スケジュール	lịch trình
+06-4	13	syn	予定	よてい	dự định
+06-4	13	rel	日付	ひづけ	ngày tháng
+06-4	13	rel	調整	ちょうせい	điều chỉnh
+06-4	14	syn	移す	うつす	dời
+06-4	14	syn	変更する	へんこうする	thay đổi
+06-4	14	rel	延期	えんき	hoãn lại
+06-4	14	rel	日程	にってい	lịch trình
+06-4	15	syn	延ばす	のばす	lùi lại, hoãn
+06-4	15	rel	中止	ちゅうし	hủy bỏ
+06-4	15	rel	日程	にってい	lịch trình
+06-4	16	syn	持ち歩く	もちあるく	mang theo người
+06-4	16	rel	携帯電話	けいたいでんわ	điện thoại di động
+06-4	17	syn	手伝う	てつだう	giúp đỡ
+06-4	17	syn	助け合う	たすけあう	giúp nhau
+06-4	17	rel	協力者	きょうりょくしゃ	người hợp tác
+06-4	17	rel	チームワーク	チームワーク	làm việc nhóm
+06-4	18	syn	略す	りゃくす	viết tắt, lược
+06-4	18	syn	省く	はぶく	bỏ bớt
+06-4	18	ant	追加	ついか	thêm vào
+06-4	18	rel	略語	りゃくご	từ viết tắt
+06-4	19	syn	重ねる	かさねる	chồng lên
+06-4	19	syn	蓄える	たくわえる	tích trữ
+06-4	19	ant	下ろす	おろす	dỡ xuống
+06-4	19	rel	経験	けいけん	kinh nghiệm
+06-4	20	syn	発展	はってん	phát triển
+06-4	20	syn	育つ	そだつ	lớn lên
+06-4	20	rel	成長期	せいちょうき	thời kỳ phát triển
+06-4	20	rel	経済成長	けいざいせいちょう	tăng trưởng kinh tế
+06-4	21	syn	もうける	もうける	kiếm lời
+06-4	21	ant	使う	つかう	tiêu
+06-4	21	ant	無駄遣い	むだづかい	tiêu hoang
+06-4	21	rel	収入	しゅうにゅう	thu nhập
+06-5	1	syn	スクリーン	スクリーン	màn hình
+06-5	1	syn	ディスプレイ	ディスプレイ	màn hình
+06-5	1	rel	パソコン	パソコン	máy tính
+06-5	1	rel	画像	がぞう	hình ảnh
+06-5	2	syn	タイトル	タイトル	tiêu đề
+06-5	2	syn	題名	だいめい	đề mục
+06-5	2	rel	本文	ほんぶん	nội dung chính
+06-5	2	rel	メール	メール	thư điện tử
+06-5	3	syn	受け取る	うけとる	nhận
+06-5	3	ant	送信	そうしん	gửi
+06-5	3	rel	受信箱	じゅしんばこ	hộp thư đến
+06-5	4	syn	送る	おくる	gửi
+06-5	4	ant	受信	じゅしん	nhận
+06-5	4	rel	返信	へんしん	trả lời
+06-5	5	syn	返事	へんじ	trả lời
+06-5	5	rel	送信	そうしん	gửi
+06-5	5	rel	件名	けんめい	tiêu đề
+06-5	6	syn	交換	こうかん	trao đổi
+06-5	6	syn	コミュニケーション	コミュニケーション	giao tiếp
+06-5	6	rel	返信	へんしん	trả lời
+06-5	6	rel	メール	メール	thư điện tử
+06-5	7	syn	打ち込む	うちこむ	gõ vào
+06-5	7	ant	出力	しゅつりょく	xuất ra
+06-5	7	rel	キーボード	キーボード	bàn phím
+06-5	8	syn	変える	かえる	đổi
+06-5	8	rel	漢字	かんじ	chữ Hán
+06-5	8	rel	入力	にゅうりょく	nhập
+06-5	9	rel	入力	にゅうりょく	nhập
+06-5	9	rel	段落	だんらく	đoạn văn
+06-5	10	syn	確認する	かくにんする	xác nhận
+06-5	10	syn	チェックする	チェックする	kiểm tra
+06-5	10	rel	見直し	みなおし	sự xem lại
+06-5	10	rel	確かめる	たしかめる	kiểm tra lại
+06-5	11	syn	変える	かえる	đổi
+06-5	11	syn	修正	しゅうせい	sửa đổi
+06-5	11	rel	予定	よてい	dự định
+06-5	11	rel	保存	ほぞん	lưu
+06-5	12	syn	写真	しゃしん	ảnh
+06-5	12	syn	イメージ	イメージ	hình ảnh
+06-5	12	rel	動画	どうが	video
+06-5	12	rel	添付	てんぷ	đính kèm
+06-5	13	syn	入れる	いれる	cho vào
+06-5	13	syn	差し込む	さしこむ	chèn vào
+06-5	13	ant	削除	さくじょ	xóa
+06-5	13	rel	画像	がぞう	hình ảnh
+06-5	14	syn	付ける	つける	gắn kèm
+06-5	14	rel	添付ファイル	てんぷファイル	tệp đính kèm
+06-5	14	rel	メール	メール	thư điện tử
+06-5	15	syn	消す	けす	xóa
+06-5	15	ant	追加	ついか	thêm vào
+06-5	15	rel	ゴミ箱	ゴミばこ	thùng rác
+06-5	16	syn	セーブ	セーブ	lưu
+06-5	16	ant	削除	さくじょ	xóa
+06-5	16	rel	ファイル	ファイル	tệp
+06-5	16	rel	上書き	うわがき	ghi đè
+06-5	17	syn	作成	さくせい	tạo, soạn
+06-5	17	rel	ファイル	ファイル	tệp
+06-5	17	rel	保存	ほぞん	lưu
+06-5	18	syn	終了	しゅうりょう	kết thúc
+06-5	18	syn	完成	かんせい	hoàn thành
+06-5	18	ant	未完了	みかんりょう	chưa hoàn tất
+06-5	18	ant	開始	かいし	bắt đầu
+06-5	18	rel	送信	そうしん	gửi
+06-5	19	rel	ホームページ	ホームページ	trang web
+06-5	19	rel	記事	きじ	bài viết
+06-5	20	rel	クリック	クリック	nhấp chuột
+06-5	20	rel	キーボード	キーボード	bàn phím
+06-5	21	syn	押す	おす	nhấn
+06-5	21	rel	マウス	マウス	chuột máy tính
+06-5	21	rel	ダブルクリック	ダブルクリック	nhấp đúp
+06-5	22	rel	インターネット	インターネット	mạng internet
+06-5	22	rel	契約	けいやく	hợp đồng
+06-5	23	ant	アップロード	アップロード	tải lên
+06-5	23	rel	保存	ほぞん	lưu
+06-5	23	rel	インストール	インストール	cài đặt
+06-5	24	syn	ラップトップ	ラップトップ	máy tính xách tay
+06-5	24	rel	デスクトップ	デスクトップ	máy tính để bàn
+06-5	24	rel	パソコン	パソコン	máy tính cá nhân
+07-1	1	syn	日付	ひづけ	ngày tháng
+07-1	1	syn	期日	きじつ	ngày hẹn, ngày ấn định
+07-1	1	rel	日程	にってい	lịch trình
+07-1	2	syn	日帰り旅行	ひがえりりょこう	chuyến đi trong ngày
+07-1	2	ant	泊まり	とまり	nghỉ qua đêm
+07-1	2	rel	旅行	りょこう	du lịch
+07-1	3	syn	宿泊	しゅくはく	lưu trú
+07-1	3	ant	日帰り	ひがえり	đi về trong ngày
+07-1	3	rel	泊まる	とまる	nghỉ lại, ở lại qua đêm
+07-1	4	syn	泊まり	とまり	nghỉ qua đêm
+07-1	4	syn	滞在	たいざい	lưu trú
+07-1	4	rel	旅館	りょかん	lữ quán
+07-1	5	syn	宿泊	しゅくはく	lưu trú
+07-1	5	syn	逗留	とうりゅう	lưu lại, ở lại
+07-1	5	rel	滞在先	たいざいさき	nơi lưu trú
+07-1	6	syn	グループ	グループ	nhóm
+07-1	6	syn	組織	そしき	tổ chức
+07-1	6	ant	個人	こじん	cá nhân
+07-1	6	rel	団体旅行	だんたいりょこう	du lịch theo đoàn
+07-1	7	syn	旅行	りょこう	du lịch
+07-1	7	syn	観光旅行	かんこうりょこう	chuyến du lịch tham quan
+07-1	7	rel	団体	だんたい	đoàn, đoàn thể
+07-1	8	syn	あちらこちら	あちらこちら	đó đây, khắp nơi
+07-1	8	syn	方々	ほうぼう	khắp nơi
+07-1	8	rel	あちら	あちら	phía kia, bên kia
+07-1	9	syn	見物	けんぶつ	tham quan, xem
+07-1	9	syn	旅行	りょこう	du lịch
+07-1	9	rel	観光地	かんこうち	địa điểm du lịch
+07-1	10	syn	コスト	コスト	chi phí
+07-1	10	syn	経費	けいひ	kinh phí
+07-1	10	rel	予算	よさん	ngân sách
+07-1	11	syn	費用	ひよう	chi phí
+07-1	11	rel	計画	けいかく	kế hoạch
+07-1	11	rel	節約	せつやく	tiết kiệm
+07-1	12	syn	集まる	あつまる	tập hợp, tụ tập
+07-1	12	ant	解散	かいさん	giải tán
+07-1	12	rel	集合時間	しゅうごうじかん	giờ tập trung
+07-1	13	syn	別れる	わかれる	chia tay, tách ra
+07-1	13	ant	集合	しゅうごう	tập trung, tập hợp
+07-1	13	rel	終了	しゅうりょう	kết thúc
+07-1	14	syn	宿	やど	nhà trọ, chỗ ở
+07-1	14	rel	ホテル	ホテル	khách sạn
+07-1	14	rel	温泉	おんせん	suối nước nóng
+07-1	15	syn	高級ホテル	こうきゅうホテル	khách sạn cao cấp
+07-1	15	rel	旅館	りょかん	lữ quán
+07-1	16	syn	満員	まんいん	đầy chỗ
+07-1	16	ant	空室	くうしつ	phòng trống
+07-1	16	rel	予約	よやく	đặt chỗ
+07-1	17	syn	受付	うけつけ	quầy tiếp nhận
+07-1	17	ant	チェックアウト	チェックアウト	thủ tục trả phòng
+07-1	17	rel	宿泊	しゅくはく	lưu trú
+07-1	18	syn	接近する	せっきんする	tiếp cận
+07-1	18	syn	寄る	よる	ghé lại, đến gần
+07-1	18	ant	離れる	はなれる	rời xa
+07-1	18	rel	近い	ちかい	gần
+07-1	19	syn	キャンセルする	キャンセルする	hủy bỏ
+07-1	19	syn	中止する	ちゅうしする	đình chỉ, hủy bỏ
+07-1	19	rel	予約	よやく	đặt chỗ
+07-1	20	syn	足す	たす	thêm vào
+07-1	20	syn	加える	くわえる	thêm vào, bổ sung
+07-1	20	ant	削除	さくじょ	xóa bỏ
+07-1	20	rel	注文	ちゅうもん	đặt hàng
+07-1	21	syn	荷物	にもつ	hành lý
+07-1	21	syn	所持品	しょじひん	đồ mang theo
+07-1	21	rel	忘れ物	わすれもの	đồ bỏ quên
+07-1	22	syn	十分だ	じゅうぶんだ	đầy đủ
+07-1	22	ant	足りない	たりない	không đủ
+07-1	22	rel	余る	あまる	thừa, dư
+07-1	23	syn	トランク	トランク	rương, vali
+07-1	23	rel	荷物	にもつ	hành lý
+07-1	23	rel	旅行	りょこう	du lịch
+07-1	24	syn	使う	つかう	sử dụng
+07-1	24	syn	利用する	りようする	sử dụng, tận dụng
+07-1	24	rel	使用中	しようちゅう	đang sử dụng
+07-1	25	syn	クルーズ	クルーズ	du thuyền
+07-1	25	rel	船	ふね	tàu, thuyền
+07-1	25	rel	旅行	りょこう	du lịch
+07-1	26	rel	時差ぼけ	じさぼけ	lệch múi giờ
+07-1	26	rel	海外旅行	かいがいりょこう	du lịch nước ngoài
+07-1	27	syn	換金する	かんきんする	đổi thành tiền mặt
+07-1	27	rel	両替所	りょうがえしょ	quầy đổi tiền
+07-1	27	rel	ドル	ドル	đô la
+07-1	28	rel	円	えん	yên (đơn vị tiền Nhật)
+07-1	28	rel	両替	りょうがえ	đổi tiền
+07-1	29	syn	訪日する	ほうにちする	đến thăm Nhật Bản
+07-1	29	ant	帰国する	きこくする	về nước
+07-1	29	rel	留学	りゅうがく	du học
+07-2	1	syn	争う	あらそう	tranh đua
+07-2	1	syn	競う	きそう	cạnh tranh, thi đua
+07-2	1	ant	協力	きょうりょく	hợp tác
+07-2	1	rel	ライバル	ライバル	đối thủ
+07-2	2	syn	活動する	かつどうする	hoạt động
+07-2	2	rel	成功	せいこう	thành công
+07-2	2	rel	選手	せんしゅ	vận động viên
+07-2	3	syn	服装	ふくそう	trang phục
+07-2	3	syn	ユニフォーム	ユニフォーム	đồng phục
+07-2	3	rel	スポーツ	スポーツ	thể thao
+07-2	4	rel	打つ	うつ	đánh
+07-2	4	rel	サッカー	サッカー	bóng đá
+07-2	5	rel	打つ	うつ	đánh
+07-2	5	rel	野球	やきゅう	bóng chày
+07-2	6	syn	たたく	たたく	đánh, gõ
+07-2	6	rel	ける	ける	đá
+07-2	6	rel	投げる	なげる	ném
+07-2	7	ant	後半	こうはん	hiệp sau, nửa sau
+07-2	7	rel	試合	しあい	trận đấu
+07-2	8	syn	点	てん	điểm
+07-2	8	syn	得点	とくてん	điểm số
+07-2	8	rel	勝つ	かつ	thắng
+07-2	9	syn	同点	どうてん	bằng điểm, đồng điểm
+07-2	9	rel	勝ち	かち	chiến thắng
+07-2	9	rel	負け	まけ	thua
+07-2	10	syn	体育祭	たいいくさい	lễ hội thể thao
+07-2	10	rel	運動	うんどう	vận động, thể dục
+07-2	11	syn	大きな声	おおきなこえ	giọng to
+07-2	11	ant	小声	こごえ	giọng nhỏ, nói thầm
+07-2	11	rel	応援	おうえん	cổ vũ
+07-2	12	syn	精一杯	せいいっぱい	hết sức, toàn lực
+07-2	12	syn	力いっぱい	ちからいっぱい	dùng hết sức lực
+07-2	12	rel	頑張る	がんばる	cố gắng
+07-2	13	syn	速度	そくど	tốc độ
+07-2	13	syn	テンポ	テンポ	nhịp độ
+07-2	13	rel	マラソン	マラソン	chạy marathon
+07-2	14	ant	スタート	スタート	khởi đầu, xuất phát
+07-2	14	rel	優勝	ゆうしょう	vô địch
+07-2	15	syn	手をたたく	てをたたく	vỗ tay
+07-2	15	rel	応援	おうえん	cổ vũ
+07-2	16	syn	競争相手	きょうそうあいて	đối thủ cạnh tranh
+07-2	16	ant	味方	みかた	đồng minh, phe mình
+07-2	16	rel	相手	あいて	đối phương
+07-2	17	rel	挨拶	あいさつ	chào hỏi
+07-2	17	rel	お辞儀	おじぎ	cúi chào
+07-2	18	syn	残念な	ざんねんな	đáng tiếc
+07-2	18	syn	もったいない	もったいない	lãng phí, phí
+07-2	18	rel	負ける	まける	thua
+07-2	19	syn	速い	はやい	nhanh
+07-2	19	syn	敏捷な	びんしょうな	nhanh nhẹn, lanh lẹ
+07-2	19	ant	のろい	のろい	chậm chạp
+07-2	19	rel	動き	うごき	chuyển động
+07-2	20	syn	エクササイズ	エクササイズ	bài tập thể dục
+07-2	20	rel	運動	うんどう	vận động
+07-2	20	rel	ストレッチ	ストレッチ	giãn cơ
+07-2	21	syn	練習	れんしゅう	luyện tập
+07-2	21	syn	訓練	くんれん	huấn luyện
+07-2	21	rel	ジム	ジム	phòng tập gym
+07-2	22	syn	習慣	しゅうかん	thói quen
+07-2	22	syn	ルーティン	ルーティン	thói quen hàng ngày
+07-2	22	rel	毎日	まいにち	hàng ngày
+07-2	23	syn	主将	しゅしょう	đội trưởng
+07-2	23	syn	リーダー	リーダー	người dẫn đầu
+07-2	23	rel	チーム	チーム	đội
+07-2	24	syn	専門家	せんもんか	chuyên gia
+07-2	24	ant	アマチュア	アマチュア	nghiệp dư
+07-2	24	rel	選手	せんしゅ	vận động viên
+07-2	25	syn	試合する	しあいする	thi đấu
+07-2	25	rel	スポーツ	スポーツ	thể thao
+07-2	26	syn	支持者	しじしゃ	người ủng hộ
+07-2	26	syn	サポーター	サポーター	người hỗ trợ, fan
+07-2	26	rel	応援	おうえん	cổ vũ
+07-2	27	syn	退職する	たいしょくする	nghỉ việc, về hưu
+07-2	27	ant	デビュー	デビュー	ra mắt
+07-2	27	rel	選手	せんしゅ	vận động viên
+07-2	28	syn	水泳着	すいえいぎ	đồ bơi
+07-2	28	rel	プール	プール	bể bơi
+07-2	28	rel	泳ぐ	およぐ	bơi
+07-3	1	syn	スタイリッシュ	スタイリッシュ	phong cách, sành điệu
+07-3	1	syn	ファッショナブル	ファッショナブル	hợp thời trang
+07-3	1	ant	地味な	じみな	giản dị, nhạt nhòa
+07-3	1	rel	流行	りゅうこう	thịnh hành, mốt
+07-3	2	syn	気に入る	きにいる	thích, ưa thích
+07-3	2	syn	好きだ	すきだ	thích
+07-3	2	ant	嫌う	きらう	ghét
+07-3	2	rel	好み	このみ	sở thích, gu
+07-3	3	syn	趣味	しゅみ	sở thích, gu
+07-3	3	syn	嗜好	しこう	sở thích, thị hiếu
+07-3	3	rel	好む	このむ	thích, chuộng
+07-3	4	syn	はやり	はやり	mốt, trào lưu
+07-3	4	syn	ブーム	ブーム	trào lưu, xu hướng
+07-3	4	rel	おしゃれ	おしゃれ	sành điệu
+07-3	5	syn	流行	りゅうこう	thịnh hành, mốt
+07-3	5	syn	トレンド	トレンド	xu hướng
+07-3	5	rel	人気	にんき	sự nổi tiếng
+07-3	6	syn	パンフレット	パンフレット	tập quảng cáo, tờ rơi
+07-3	6	rel	商品	しょうひん	sản phẩm, hàng hóa
+07-3	7	syn	見本	みほん	mẫu, hàng mẫu
+07-3	7	syn	試供品	しきょうひん	hàng dùng thử
+07-3	7	rel	商品	しょうひん	sản phẩm
+07-3	8	rel	捜す	さがす	tìm kiếm
+07-3	8	rel	見つける	みつける	tìm thấy
+07-3	8	rel	見つかる	みつかる	được tìm thấy
+07-3	9	syn	合う	あう	hợp, phù hợp
+07-3	9	rel	ぴったり	ぴったり	vừa khít
+07-3	10	syn	ちょうど	ちょうど	vừa đúng
+07-3	10	ant	ぶかぶか	ぶかぶか	rộng thùng thình
+07-3	10	rel	似合う	にあう	hợp, phù hợp
+07-3	11	syn	上等な	じょうとうな	cao cấp, hạng tốt
+07-3	11	syn	豪華な	ごうかな	sang trọng, xa hoa
+07-3	11	ant	安物	やすもの	hàng rẻ tiền
+07-3	11	rel	ブランド	ブランド	hàng hiệu
+07-3	12	syn	銘柄	めいがら	nhãn hiệu
+07-3	12	rel	高級	こうきゅう	cao cấp
+07-3	12	rel	本物	ほんもの	hàng thật
+07-3	13	syn	正真正銘	しょうしんしょうめい	hàng thật chính hiệu
+07-3	13	ant	にせ物	にせもの	hàng giả
+07-3	13	rel	ブランド	ブランド	hàng hiệu
+07-3	14	rel	偽物	にせもの	
+07-3	14	syn	コピー品	コピーひん	hàng nhái
+07-3	14	ant	本物	ほんもの	hàng thật
+07-3	14	rel	注意	ちゅうい	chú ý
+07-3	15	rel	保障する	ほしょうする	bảo đảm
+07-3	15	rel	保証書	ほしょうしょ	phiếu bảo hành
+07-3	15	rel	品質	ひんしつ	chất lượng
+07-3	16	syn	セール	セール	giảm giá
+07-3	16	syn	特売	とくばい	bán đặc biệt
+07-3	16	rel	割引	わりびき	giảm giá
+07-3	17	syn	交換する	こうかんする	trao đổi, đổi
+07-3	17	syn	替える	かえる	thay, đổi
+07-3	17	rel	返品	へんぴん	trả hàng
+07-3	18	syn	つける	つける	đeo, gắn
+07-3	18	ant	外す	はずす	tháo ra
+07-3	18	rel	指輪	ゆびわ	nhẫn
+07-3	19	syn	取る	とる	lấy, bỏ ra
+07-3	19	ant	はめる	はめる	đeo, xỏ
+07-3	19	ant	つける	つける	đeo, gắn
+07-3	19	rel	席を外す	せきをはずす	rời chỗ ngồi
+07-3	20	syn	切る	きる	cắt
+07-3	20	rel	美容院	びよういん	tiệm làm đẹp
+07-3	20	rel	髪	かみ	tóc
+07-3	21	ant	ストレート	ストレート	tóc thẳng
+07-3	21	rel	カット	カット	cắt tóc
+07-3	21	rel	染める	そめる	nhuộm
+07-3	22	syn	カラーリングする	カラーリングする	nhuộm màu (tóc)
+07-3	22	rel	髪	かみ	tóc
+07-3	22	rel	色	いろ	màu sắc
+07-3	23	syn	大きさ	おおきさ	kích cỡ, độ lớn
+07-3	23	syn	寸法	すんぽう	kích thước
+07-3	23	rel	ぴったり	ぴったり	vừa khít
+07-4	1	syn	夏服	なつふく	quần áo mùa hè
+07-4	1	ant	冬物	ふゆもの	đồ mùa đông
+07-4	1	rel	季節	きせつ	mùa
+07-4	2	syn	冬服	ふゆふく	quần áo mùa đông
+07-4	2	ant	夏物	なつもの	đồ mùa hè
+07-4	2	rel	コート	コート	áo khoác
+07-4	3	syn	ジャケット	ジャケット	áo khoác
+07-4	3	syn	コート	コート	áo khoác dài
+07-4	3	rel	下着	したぎ	đồ lót
+07-4	4	syn	レディース	レディース	đồ nữ
+07-4	4	ant	紳士服	しんしふく	quần áo nam
+07-4	4	rel	洋服	ようふく	quần áo kiểu Tây
+07-4	5	syn	メンズ	メンズ	đồ nam
+07-4	5	ant	婦人服	ふじんふく	quần áo nữ
+07-4	5	rel	スーツ	スーツ	bộ vest
+07-4	6	syn	デニム	デニム	vải bò, denim
+07-4	6	rel	パンツ	パンツ	quần
+07-4	7	syn	ズボン	ズボン	quần dài
+07-4	7	rel	スカート	スカート	váy
+07-4	8	syn	耳飾り	みみかざり	hoa tai
+07-4	8	rel	ピアス	ピアス	hoa tai xỏ lỗ
+07-4	8	rel	ネックレス	ネックレス	dây chuyền
+07-4	9	syn	首飾り	くびかざり	vòng cổ
+07-4	9	rel	イヤリング	イヤリング	hoa tai kẹp
+07-4	9	rel	指輪	ゆびわ	nhẫn
+07-4	10	syn	ジュエリー	ジュエリー	trang sức
+07-4	10	rel	ダイヤモンド	ダイヤモンド	kim cương
+07-4	10	rel	指輪	ゆびわ	nhẫn
+07-4	11	rel	マフラー	マフラー	khăn choàng cổ
+07-4	11	rel	首	くび	cổ
+07-4	12	rel	マフラー	マフラー	khăn choàng cổ
+07-4	12	rel	帽子	ぼうし	mũ
+07-4	13	syn	襟巻き	えりまき	khăn choàng cổ
+07-4	13	rel	スカーフ	スカーフ	khăn quàng mỏng
+07-4	13	rel	手袋	てぶくろ	găng tay
+07-4	14	syn	メイク	メイク	trang điểm
+07-4	14	rel	口紅	くちべに	son môi
+07-4	14	rel	化粧品	けしょうひん	mỹ phẩm
+07-4	15	syn	リップ	リップ	son
+07-4	15	rel	化粧	けしょう	trang điểm
+07-4	16	rel	眉毛	まゆげ	lông mày
+07-4	16	rel	目	め	mắt
+07-4	17	syn	頬	ほお	má
+07-4	17	rel	顔	かお	khuôn mặt
+07-4	18	rel	爪	つめ	
+07-4	18	rel	ネイル	ネイル	nail, làm móng
+07-4	18	rel	指	ゆび	ngón tay
+07-4	19	rel	匂い	におい	mùi hương
+07-4	19	rel	化粧品	けしょうひん	mỹ phẩm
+07-4	20	syn	中古の服	ちゅうこのふく	quần áo cũ
+07-4	20	ant	新品	しんぴん	hàng mới
+07-4	20	rel	古着屋	ふるぎや	cửa hàng đồ cũ
+07-4	21	syn	レザー	レザー	da
+07-4	21	rel	本革	ほんがわ	da thật
+07-4	21	rel	財布	さいふ	ví
+07-4	22	syn	帯	おび	đai, dây thắt lưng
+07-4	22	rel	革	かわ	da
+07-4	23	rel	袖	そで	
+07-4	23	rel	半そで	はんそで	tay ngắn
+07-4	23	rel	長そで	ながそで	tay dài
+07-4	24	syn	店	みせ	cửa hàng
+07-4	24	syn	店舗	てんぽ	cửa hàng
+07-4	24	rel	買い物	かいもの	mua sắm
+07-5	1	syn	好む	このむ	thích, chuộng
+07-5	1	syn	好きになる	すきになる	trở nên thích
+07-5	1	ant	気に入らない	きにいらない	không thích, không ưng ý
+07-5	1	rel	お気に入り	おきにいり	đồ yêu thích
+07-5	2	syn	大好きなもの	だいすきなもの	thứ yêu thích
+07-5	2	rel	気に入る	きにいる	thích, ưa thích
+07-5	3	syn	アート	アート	nghệ thuật
+07-5	3	syn	美術	びじゅつ	mỹ thuật
+07-5	3	rel	芸術家	げいじゅつか	nghệ sĩ
+07-5	4	syn	絵	え	tranh, bức vẽ
+07-5	4	rel	画家	がか	họa sĩ
+07-5	4	rel	美術館	びじゅつかん	bảo tàng mỹ thuật
+07-5	5	syn	能力	のうりょく	năng lực
+07-5	5	syn	素質	そしつ	tố chất
+07-5	5	rel	天才	てんさい	thiên tài
+07-5	6	syn	練習	れんしゅう	luyện tập
+07-5	6	syn	レッスン	レッスン	bài học
+07-5	6	rel	習う	ならう	học
+07-5	7	syn	アニメーション	アニメーション	hoạt hình
+07-5	7	rel	漫画	まんが	truyện tranh
+07-5	7	rel	映画	えいが	phim
+07-5	8	rel	本	ほん	sách
+07-5	8	rel	小説	しょうせつ	tiểu thuyết
+07-5	9	syn	推薦	すいせん	giới thiệu, đề cử
+07-5	9	rel	勧める	すすめる	khuyên, giới thiệu
+07-5	9	rel	人気	にんき	sự nổi tiếng
+07-5	10	syn	物語	ものがたり	câu chuyện
+07-5	10	syn	筋	すじ	cốt truyện
+07-5	10	rel	小説	しょうせつ	tiểu thuyết
+07-5	11	syn	連続	れんぞく	liên tục
+07-5	11	rel	続編	ぞくへん	phần tiếp theo
+07-5	12	syn	傑作	けっさく	kiệt tác
+07-5	12	ant	駄作	ださく	tác phẩm tệ
+07-5	12	rel	作品	さくひん	tác phẩm
+07-5	13	syn	現れる	あらわれる	xuất hiện
+07-5	13	syn	出る	でる	ra, xuất hiện
+07-5	13	ant	退場する	たいじょうする	rời sân khấu, thoái trường
+07-5	13	rel	登場人物	とうじょうじんぶつ	nhân vật
+07-5	14	syn	興味	きょうみ	sự hứng thú
+07-5	14	syn	関心	かんしん	sự quan tâm
+07-5	14	ant	無関心	むかんしん	thờ ơ, vô tâm
+07-5	14	rel	趣味	しゅみ	sở thích
+07-5	15	syn	コンテスト	コンテスト	cuộc thi
+07-5	15	syn	大会	たいかい	đại hội, cuộc thi lớn
+07-5	15	rel	出品	しゅっぴん	trưng bày, dự thi
+07-5	16	syn	展示する	てんじする	trưng bày
+07-5	16	rel	作品	さくひん	tác phẩm
+07-5	16	rel	コンクール	コンクール	cuộc thi
+07-5	17	syn	演じる	えんじる	biểu diễn
+07-5	17	syn	弾く	ひく	chơi (nhạc cụ)
+07-5	17	rel	コンサート	コンサート	buổi hòa nhạc
+07-5	18	syn	ヘッドホン	ヘッドホン	tai nghe chụp đầu
+07-5	18	rel	音楽	おんがく	âm nhạc
+07-5	19	syn	講演	こうえん	bài diễn thuyết
+07-5	19	syn	セミナー	セミナー	hội thảo
+07-5	19	rel	発表	はっぴょう	phát biểu, công bố
+07-5	20	syn	クラブ	クラブ	câu lạc bộ
+07-5	20	syn	同好会	どうこうかい	hội cùng sở thích
+07-5	20	rel	部活	ぶかつ	hoạt động câu lạc bộ
+08-1	1	syn	背丈	せたけ	chiều cao, tầm vóc
+08-1	1	syn	背	せ	chiều cao, lưng
+08-1	1	rel	体重	たいじゅう	cân nặng
+08-1	2	syn	成長する	せいちょうする	trưởng thành, phát triển
+08-1	2	ant	縮む	ちぢむ	co lại, thu nhỏ
+08-1	2	rel	延びる	のびる	kéo dài, bị hoãn
+08-1	2	rel	伸ばす	のばす	kéo dài, duỗi ra
+08-1	3	rel	計る	はかる	đo, cân
+08-1	3	rel	量る	はかる	cân, đo lường
+08-1	3	rel	体重計	たいじゅうけい	cân sức khỏe
+08-1	4	syn	重さ	おもさ	trọng lượng
+08-1	4	rel	身長	しんちょう	chiều cao
+08-1	4	rel	体重計	たいじゅうけい	cân sức khỏe
+08-1	5	syn	はかり	はかり	cái cân
+08-1	5	rel	体重	たいじゅう	cân nặng
+08-1	5	rel	測る	はかる	đo
+08-1	6	syn	熱	ねつ	sốt, nhiệt
+08-1	6	rel	体温計	たいおんけい	nhiệt kế
+08-1	6	rel	測る	はかる	đo
+08-1	7	syn	おでこ	おでこ	trán
+08-1	7	rel	顔	かお	khuôn mặt
+08-1	8	syn	血	ち	máu
+08-1	8	rel	血液型	けつえきがた	nhóm máu
+08-1	8	rel	献血	けんけつ	hiến máu
+08-1	9	rel	血液	けつえき	máu
+08-1	9	rel	性格	せいかく	tính cách
+08-1	10	syn	ハート	ハート	trái tim
+08-1	10	rel	血液	けつえき	máu
+08-1	11	rel	汗をかく	あせをかく	ra mồ hôi
+08-1	11	rel	体温	たいおん	thân nhiệt
+08-1	12	syn	呼吸	こきゅう	hô hấp
+08-1	12	rel	ため息	ためいき	thở dài
+08-1	13	rel	息	いき	hơi thở
+08-1	13	rel	がっかりする	がっかりする	thất vọng
+08-1	14	syn	肌	はだ	da, làn da
+08-1	14	rel	皮ふ科	ひふか	khoa da liễu
+08-1	15	syn	血色	けっしょく	sắc mặt, khí sắc
+08-1	15	rel	顔	かお	khuôn mặt
+08-1	15	rel	健康	けんこう	sức khỏe
+08-1	16	syn	眠り	ねむり	giấc ngủ
+08-1	16	rel	睡眠不足	すいみんぶそく	thiếu ngủ
+08-1	16	rel	眠る	ねむる	ngủ
+08-1	17	rel	目	め	mắt
+08-1	17	rel	睡眠	すいみん	giấc ngủ
+08-1	18	syn	頑丈な	がんじょうな	chắc chắn, vững chắc
+08-1	18	syn	強い	つよい	mạnh, khỏe
+08-1	18	ant	弱い	よわい	yếu
+08-1	18	rel	健康	けんこう	sức khỏe
+08-1	19	syn	歯医者	はいしゃ	nha sĩ
+08-1	19	rel	虫歯	むしば	răng sâu
+08-1	19	rel	歯	は	răng
+08-1	20	rel	歯科医	しかい	nha sĩ
+08-1	20	rel	治療	ちりょう	điều trị
+08-1	21	rel	裸足	はだし	chân trần
+08-1	21	rel	温泉	おんせん	suối nước nóng
+08-1	22	syn	素足	すあし	chân trần
+08-1	22	rel	裸	はだか	trần truồng
+08-2	1	syn	具合	ぐあい	tình trạng
+08-2	1	syn	体調	たいちょう	tình trạng sức khỏe
+08-2	1	rel	気分	きぶん	tâm trạng
+08-2	2	rel	眠い	ねむい	buồn ngủ
+08-2	2	rel	睡眠	すいみん	giấc ngủ
+08-2	3	rel	くしゃみ	くしゃみ	hắt xì hơi
+08-2	3	rel	あくび	あくび	ngáp
+08-2	4	syn	つば	つば	nước bọt
+08-2	4	rel	赤ちゃん	あかちゃん	em bé
+08-2	5	syn	吹き出物	ふきでもの	mụn nhọt
+08-2	5	rel	皮ふ	ひふ	da
+08-2	5	rel	肌	はだ	da, làn da
+08-2	6	syn	心配する	しんぱいする	lo lắng
+08-2	6	rel	気にする	きにする	bận tâm, lo lắng
+08-2	7	syn	心配する	しんぱいする	lo lắng
+08-2	7	syn	こだわる	こだわる	cố chấp, quan tâm
+08-2	7	rel	気になる	きになる	bận tâm
+08-2	8	ant	黒髪	くろかみ	tóc đen
+08-2	8	rel	髪	かみ	tóc
+08-2	8	rel	染める	そめる	nhuộm
+08-2	9	syn	引き抜く	ひきぬく	nhổ ra, rút ra
+08-2	9	ant	差す	さす	cắm vào
+08-2	9	rel	抜ける	ぬける	rụng, tuột ra
+08-2	10	syn	芽が出る	めがでる	nảy mầm
+08-2	10	ant	抜ける	ぬける	rụng
+08-2	10	rel	伸びる	のびる	dài ra, tăng lên
+08-2	11	rel	しわ	しわ	nếp nhăn
+08-2	11	rel	日焼け	ひやけ	cháy nắng
+08-2	12	rel	しみ	しみ	vết nám
+08-2	12	rel	老化	ろうか	sự lão hóa
+08-2	13	rel	日焼け止め	ひやけどめ	kem chống nắng
+08-2	13	rel	しみ	しみ	vết nám
+08-2	14	syn	けが	けが	vết thương, chấn thương
+08-2	14	rel	傷つく	きずつく	bị thương, bị tổn thương
+08-2	14	rel	治る	なおる	lành, khỏi
+08-2	15	syn	酔う	よう	say, say rượu
+08-2	15	rel	酔っぱらい	よっぱらい	kẻ say rượu
+08-2	15	rel	お酒	おさけ	rượu
+08-2	16	rel	酔っぱらう	よっぱらう	say rượu
+08-2	16	rel	酔う	よう	say
+08-2	17	syn	空腹な	くうふくな	đói bụng
+08-2	17	ant	満腹な	まんぷくな	no bụng
+08-2	17	rel	おなかがすく	おなかがすく	đói bụng
+08-2	18	rel	のどが渇く	のどがかわく	khát nước
+08-2	18	rel	乾燥	かんそう	sự khô
+08-2	19	syn	減量	げんりょう	giảm cân
+08-2	19	rel	カロリー	カロリー	ca-lo
+08-2	19	rel	体重	たいじゅう	cân nặng
+08-2	20	syn	エネルギー	エネルギー	năng lượng
+08-2	20	rel	ダイエット	ダイエット	ăn kiêng
+08-2	20	rel	栄養	えいよう	dinh dưỡng
+08-2	21	syn	我慢する	がまんする	nhịn, chịu đựng
+08-2	21	syn	遠慮する	えんりょする	kiêng nể, hạn chế
+08-2	21	rel	ダイエット	ダイエット	ăn kiêng
+08-2	22	syn	うっかり	うっかり	vô ý, sơ suất
+08-2	22	syn	思わず	おもわず	bất giác, vô tình
+08-2	22	ant	わざと	わざと	cố ý
+08-3	1	rel	花粉症	かふんしょう	dị ứng phấn hoa
+08-3	1	rel	かゆみ	かゆみ	sự ngứa ngáy
+08-3	2	rel	アレルギー	アレルギー	dị ứng
+08-3	2	rel	くしゃみ	くしゃみ	hắt xì hơi
+08-3	3	rel	手洗い	てあらい	rửa tay
+08-3	3	rel	予防	よぼう	phòng ngừa
+08-3	4	rel	うがい	うがい	súc miệng
+08-3	4	rel	予防	よぼう	phòng ngừa
+08-3	5	rel	鼻水	はなみず	nước mũi
+08-3	5	rel	花粉症	かふんしょう	dị ứng phấn hoa
+08-3	6	rel	くしゃみ	くしゃみ	hắt xì hơi
+08-3	6	rel	かぜ	かぜ	cảm cúm
+08-3	7	rel	花粉症	かふんしょう	dị ứng phấn hoa
+08-3	7	rel	予防	よぼう	phòng ngừa
+08-3	8	syn	苦しい	くるしい	đau khổ, khó chịu
+08-3	8	syn	きつい	きつい	nặng nề, khắc nghiệt
+08-3	8	ant	楽な	らくな	thoải mái, dễ chịu
+08-3	8	rel	苦しむ	くるしむ	khổ sở, chịu đựng
+08-3	9	rel	かゆみ	かゆみ	sự ngứa ngáy
+08-3	9	rel	かく	かく	gãi
+08-3	10	rel	かゆい	かゆい	ngứa
+08-3	10	rel	痛み	いたみ	cơn đau
+08-3	11	rel	かゆい	かゆい	ngứa
+08-3	11	rel	こする	こする	dụi, chà xát
+08-3	12	syn	磨く	みがく	đánh bóng, chà
+08-3	12	rel	かく	かく	gãi
+08-3	13	rel	肩こり	かたこり	chứng đau mỏi vai
+08-3	13	rel	マッサージ	マッサージ	mát-xa
+08-3	14	rel	こる	こる	đau mỏi
+08-3	14	rel	マッサージ	マッサージ	mát-xa
+08-3	15	syn	疲れた	つかれた	mệt mỏi
+08-3	15	ant	元気な	げんきな	khỏe mạnh, tràn đầy năng lượng
+08-3	15	rel	だるさ	だるさ	sự uể oải
+08-3	16	syn	疲れ	つかれ	sự mệt mỏi
+08-3	16	rel	だるい	だるい	uể oải
+08-3	17	rel	肩こり	かたこり	chứng đau mỏi vai
+08-3	17	rel	ストレッチ	ストレッチ	giãn cơ
+08-4	1	syn	苦痛	くつう	đau đớn, thống khổ
+08-4	1	rel	痛い	いたい	đau
+08-4	1	rel	かゆみ	かゆみ	sự ngứa ngáy
+08-4	2	rel	腹痛	ふくつう	đau bụng
+08-4	2	rel	頭痛薬	ずつうやく	thuốc đau đầu
+08-4	3	syn	おなかが痛い	おなかがいたい	đau bụng
+08-4	3	rel	頭痛	ずつう	đau đầu
+08-4	3	rel	痛み	いたみ	cơn đau
+08-4	4	rel	激しい	はげしい	
+08-4	4	syn	強烈な	きょうれつな	mãnh liệt
+08-4	4	ant	穏やかな	おだやかな	ôn hòa, êm dịu
+08-4	5	syn	おかしい	おかしい	kỳ lạ, bất thường
+08-4	5	ant	正常な	せいじょうな	bình thường
+08-4	5	ant	普通な	ふつうな	bình thường
+08-4	6	syn	立ちくらみ	たちくらみ	hoa mắt khi đứng dậy
+08-4	6	rel	貧血	ひんけつ	thiếu máu
+08-4	7	rel	傷	きず	vết thương
+08-4	7	rel	けが	けが	chấn thương
+08-4	8	syn	戻す	もどす	nôn ra, trả lại
+08-4	8	ant	飲み込む	のみこむ	nuốt
+08-4	8	rel	吐き気	はきけ	buồn nôn
+08-4	9	rel	吐く	はく	nôn
+08-4	9	rel	気分が悪い	きぶんがわるい	khó chịu, buồn nôn
+08-4	10	syn	治る	なおる	lành, khỏi
+08-4	10	syn	おさまる	おさまる	dịu đi, hết
+08-4	10	rel	回復する	かいふくする	hồi phục
+08-4	11	syn	流感	りゅうかん	cúm
+08-4	11	rel	ウイルス	ウイルス	vi rút
+08-4	11	rel	予防接種	よぼうせっしゅ	tiêm phòng
+08-4	12	rel	インフルエンザ	インフルエンザ	cúm
+08-4	12	rel	感染	かんせん	sự lây nhiễm
+08-4	13	rel	震える	ふるえる	
+08-4	13	rel	寒い	さむい	lạnh
+08-4	13	rel	緊張する	きんちょうする	căng thẳng, hồi hộp
+08-4	14	syn	うめく	うめく	rên rỉ
+08-4	14	rel	苦しむ	くるしむ	khổ sở, chịu đựng
+08-4	15	syn	悩む	なやむ	phiền muộn, lo lắng
+08-4	15	rel	苦しい	くるしい	đau khổ, khó chịu
+08-4	15	rel	つらい	つらい	khổ sở, vất vả
+08-4	16	rel	正座	せいざ	ngồi quỳ kiểu Nhật
+08-4	16	rel	麻酔	ますい	gây mê, gây tê
+08-4	17	syn	箇所	かしょ	chỗ, vị trí
+08-4	17	syn	一部	いちぶ	một phần
+08-4	17	ant	全体	ぜんたい	toàn thể, toàn bộ
+08-4	18	rel	けが	けが	chấn thương
+08-4	18	rel	レントゲン	レントゲン	chụp X-quang
+08-4	19	syn	触れる	ふれる	chạm, tiếp xúc
+08-4	19	ant	離す	はなす	rời ra, tách ra
+08-5	1	syn	病人	びょうにん	người bệnh
+08-5	1	rel	医者	いしゃ	bác sĩ
+08-5	1	rel	病院	びょういん	bệnh viện
+08-5	2	syn	診る	みる	khám (bệnh)
+08-5	2	rel	検査	けんさ	xét nghiệm
+08-5	2	rel	治療	ちりょう	điều trị
+08-5	3	syn	調べる	しらべる	kiểm tra, điều tra
+08-5	3	rel	診察	しんさつ	khám bệnh
+08-5	3	rel	健康診断	けんこうしんだん	khám sức khỏe
+08-5	4	syn	治す	なおす	chữa, chữa trị
+08-5	4	rel	手術	しゅじゅつ	phẫu thuật
+08-5	4	rel	回復	かいふく	hồi phục
+08-5	5	syn	健診	けんしん	khám sức khỏe
+08-5	5	rel	検査	けんさ	xét nghiệm
+08-5	5	rel	健康	けんこう	sức khỏe
+08-5	6	ant	外科	げか	khoa ngoại
+08-5	6	rel	小児科	しょうにか	khoa nhi
+08-5	7	ant	内科	ないか	khoa nội
+08-5	7	rel	手術	しゅじゅつ	phẫu thuật
+08-5	8	rel	内科	ないか	khoa nội
+08-5	8	rel	外科	げか	khoa ngoại
+08-5	9	rel	保険証	ほけんしょう	thẻ bảo hiểm
+08-5	9	rel	保険料	ほけんりょう	phí bảo hiểm
+08-5	10	rel	保険	ほけん	bảo hiểm
+08-5	10	rel	診察	しんさつ	khám bệnh
+08-5	11	syn	効果がある	こうかがある	có hiệu quả
+08-5	11	rel	薬	くすり	thuốc
+08-5	12	rel	予防接種	よぼうせっしゅ	tiêm phòng
+08-5	12	rel	薬	くすり	thuốc
+08-5	13	rel	だっこ	だっこ	bế
+08-5	13	rel	背負う	せおう	vác trên lưng
+08-5	14	syn	抱く	だく	ôm, bế
+08-5	14	rel	おんぶ	おんぶ	cõng
+08-5	15	rel	栄養素	えいようそ	chất dinh dưỡng
+08-5	15	rel	カロリー	カロリー	ca-lo
+08-5	16	syn	治る	なおる	lành, khỏi bệnh
+08-5	16	syn	良くなる	よくなる	tốt lên, khỏi
+08-5	16	ant	悪化する	あっかする	trở nên xấu hơn
+08-5	16	rel	治療	ちりょう	điều trị
+08-5	17	syn	証拠	しょうこ	bằng chứng
+08-5	17	rel	証明書	しょうめいしょ	giấy chứng nhận
+08-5	17	rel	診断書	しんだんしょ	giấy chẩn đoán
+08-5	18	syn	静かに	しずかに	yên lặng
+08-5	18	syn	やさしく	やさしく	nhẹ nhàng, dịu dàng
+08-5	18	ant	乱暴に	らんぼうに	thô bạo
+08-5	18	rel	じっと	じっと	giữ yên, bất động
+08-5	19	syn	動かないで	うごかないで	đừng cử động
+08-5	19	rel	そっと	そっと	khẽ khàng
+08-5	20	syn	オペ	オペ	phẫu thuật
+08-5	20	rel	外科	げか	khoa ngoại
+08-5	20	rel	入院	にゅういん	nhập viện
+08-5	21	syn	ばんそうこう	ばんそうこう	băng cá nhân
+08-5	21	rel	巻く	まく	quấn
+08-5	21	rel	傷	きず	vết thương
+08-5	22	syn	包む	つつむ	gói, bọc
+08-5	22	ant	ほどく	ほどく	tháo ra, gỡ ra
+08-5	22	rel	包帯	ほうたい	băng bó
+08-5	23	syn	長寿	ちょうじゅ	trường thọ
+08-5	23	rel	健康	けんこう	sức khỏe
+08-5	23	rel	寿命	じゅみょう	tuổi thọ
+09-1	1	syn	豊富な	ほうふな	phong phú, dồi dào
+09-1	1	syn	裕福な	ゆうふくな	giàu có, sung túc
+09-1	1	ant	貧しい	まずしい	nghèo, thiếu thốn
+09-1	1	rel	豊富	ほうふ	sự phong phú
+09-1	2	syn	天然資源	てんねんしげん	tài nguyên thiên nhiên
+09-1	2	syn	素材	そざい	nguyên liệu, chất liệu
+09-1	2	rel	エネルギー	エネルギー	năng lượng
+09-1	2	rel	環境	かんきょう	môi trường
+09-1	3	syn	タイプ	タイプ	loại, kiểu
+09-1	3	syn	分類	ぶんるい	phân loại
+09-1	3	rel	種	しゅ	loài, loại
+09-1	4	syn	しおれる	しおれる	héo, úa
+09-1	4	ant	咲く	さく	nở (hoa)
+09-1	4	ant	育つ	そだつ	lớn lên, phát triển
+09-1	4	rel	散る	ちる	rơi, rụng
+09-1	5	syn	落ちる	おちる	rơi, rụng
+09-1	5	ant	咲く	さく	nở (hoa)
+09-1	5	rel	枯れる	かれる	héo, tàn
+09-1	5	rel	花びら	はなびら	cánh hoa
+09-1	6	syn	雑草	ざっそう	cỏ dại
+09-1	6	rel	木	き	cây
+09-1	6	rel	花	はな	hoa
+09-1	7	syn	種子	しゅし	hạt giống
+09-1	7	rel	実	み	quả, hạt
+09-1	7	rel	植える	うえる	trồng
+09-1	8	syn	浮く	うく	nổi
+09-1	8	syn	思いつく	おもいつく	nghĩ ra, nảy ra
+09-1	8	ant	沈む	しずむ	chìm, lặn
+09-1	8	rel	浮かべる	うかべる	thả nổi, biểu lộ
+09-1	9	syn	日	ひ	mặt trời, ánh nắng
+09-1	9	syn	日光	にっこう	ánh sáng mặt trời
+09-1	9	ant	月	つき	mặt trăng
+09-1	9	rel	光	ひかり	ánh sáng
+09-1	10	syn	出現する	しゅつげんする	xuất hiện
+09-1	10	syn	姿を見せる	すがたをみせる	lộ diện
+09-1	10	ant	消える	きえる	biến mất
+09-1	10	ant	隠れる	かくれる	ẩn, trốn
+09-1	10	rel	表れる	あらわれる	biểu hiện, thể hiện
+09-1	11	syn	沈没する	ちんぼつする	chìm đắm
+09-1	11	ant	浮かぶ	うかぶ	nổi
+09-1	11	ant	昇る	のぼる	mọc, lên
+09-1	11	rel	沈める	しずめる	nhấn chìm
+09-1	12	syn	暗い	くらい	tối
+09-1	12	syn	ほの暗い	ほのぐらい	tờ mờ, lờ mờ
+09-1	12	ant	明るい	あかるい	sáng
+09-1	12	rel	夕暮れ	ゆうぐれ	hoàng hôn
+09-1	13	rel	孔	あな	
+09-1	13	syn	洞窟	どうくつ	hang động
+09-1	13	rel	ほる	ほる	đào
+09-1	14	rel	掘る	ほる	
+09-1	14	ant	うめる	うめる	lấp, chôn
+09-1	14	rel	穴	あな	lỗ, hang, hố
+09-1	15	rel	埋める	うめる	
+09-1	15	ant	ほる	ほる	đào
+09-1	15	rel	土	つち	đất
+09-1	16	syn	土壌	どじょう	thổ nhưỡng
+09-1	16	syn	地面	じめん	mặt đất
+09-1	16	rel	砂	すな	cát
+09-1	17	syn	岩石	がんせき	đá, nham thạch
+09-1	17	rel	石	いし	hòn đá
+09-1	17	rel	山	やま	núi
+09-1	18	syn	小高い所	こだかいところ	nơi hơi cao
+09-1	18	ant	谷	たに	thung lũng
+09-1	18	rel	山	やま	núi
+09-1	19	syn	活火山	かつかざん	núi lửa đang hoạt động
+09-1	19	rel	噴火	ふんか	phun trào
+09-1	19	rel	地震	じしん	động đất
+09-1	20	syn	イメージする	イメージする	hình dung
+09-1	20	syn	空想する	くうそうする	tưởng tượng, mơ mộng
+09-1	20	rel	想像力	そうぞうりょく	trí tưởng tượng
+09-1	20	rel	予想	よそう	dự đoán
+09-1	21	syn	仰ぐ	あおぐ	ngước nhìn
+09-1	21	ant	見下ろす	みおろす	nhìn xuống
+09-1	21	rel	見る	みる	nhìn, xem
+09-1	22	rel	見おろす	みおろす	
+09-1	22	ant	見上げる	みあげる	ngước nhìn lên
+09-1	22	rel	眺める	ながめる	ngắm nhìn
+09-1	23	rel	吠える	ほえる	
+09-1	23	syn	鳴く	なく	kêu (động vật)
+09-1	23	rel	犬	いぬ	chó
+09-1	24	syn	尾	お	đuôi
+09-1	24	rel	動物	どうぶつ	động vật
+09-1	25	rel	錆びる	さびる	
+09-1	25	syn	腐食する	ふしょくする	ăn mòn
+09-1	25	rel	鉄	てつ	sắt
+09-2	1	syn	予測する	よそくする	dự đoán, tiên đoán
+09-2	1	syn	見込む	みこむ	kỳ vọng, dự kiến
+09-2	1	rel	予報	よほう	dự báo
+09-2	1	rel	想像	そうぞう	tưởng tượng
+09-2	2	syn	予想	よそう	dự đoán
+09-2	2	syn	予測	よそく	dự đoán, tiên đoán
+09-2	2	rel	天気予報	てんきよほう	dự báo thời tiết
+09-2	3	syn	湿気	しっけ	hơi ẩm, ẩm ướt
+09-2	3	rel	温度	おんど	nhiệt độ
+09-2	3	rel	気温	きおん	nhiệt độ không khí
+09-2	4	syn	湿度	しつど	độ ẩm
+09-2	4	syn	水分	すいぶん	độ ẩm, nước
+09-2	4	ant	乾燥	かんそう	khô, khô ráo
+09-2	4	rel	蒸し暑い	むしあつい	nóng ẩm, oi bức
+09-2	5	rel	曇る	くもる	
+09-2	5	ant	晴れる	はれる	trời nắng, trời quang
+09-2	5	rel	雲	くも	mây
+09-2	6	syn	暴風雨	ぼうふうう	bão có mưa
+09-2	6	rel	台風	たいふう	bão
+09-2	6	rel	強風	きょうふう	gió mạnh
+09-2	7	syn	暴風	ぼうふう	gió bão
+09-2	7	ant	微風	びふう	gió nhẹ
+09-2	7	rel	嵐	あらし	bão, giông tố
+09-2	8	syn	豪雨	ごうう	mưa lớn, mưa xối xả
+09-2	8	ant	小雨	こさめ	mưa phùn, mưa nhẹ
+09-2	8	rel	にわか雨	にわかあめ	mưa rào
+09-2	9	rel	傘	かさ	ô, dù
+09-2	9	rel	日傘	ひがさ	ô che nắng
+09-2	10	syn	差す	さす	giương (ô)
+09-2	10	ant	閉じる	とじる	gập lại, đóng
+09-2	10	rel	傘	かさ	ô, dù
+09-2	11	syn	夕立	ゆうだち	mưa rào chiều
+09-2	11	syn	通り雨	とおりあめ	mưa thoáng qua
+09-2	11	rel	大雨	おおあめ	mưa to
+09-2	12	syn	急に	きゅうに	bất ngờ, đột ngột
+09-2	12	syn	いきなり	いきなり	bất thình lình
+09-2	12	ant	次第に	しだいに	dần dần
+09-2	12	rel	とたんに	とたんに	vừa mới
+09-2	13	rel	途端に	とたんに	
+09-2	13	syn	瞬間に	しゅんかんに	trong khoảnh khắc
+09-2	13	rel	突然	とつぜん	bỗng nhiên
+09-2	14	rel	濡れる	ぬれる	
+09-2	14	ant	乾く	かわく	khô
+09-2	14	rel	びしょぬれ	びしょぬれ	ướt sũng
+09-2	15	syn	一瞬	いっしゅん	một thoáng, một chốc
+09-2	15	syn	瞬く間に	またたくまに	trong chớp mắt
+09-2	15	rel	突然	とつぜん	bỗng nhiên
+09-2	16	rel	やむ	やむ	
+09-2	16	syn	終わる	おわる	kết thúc
+09-2	16	ant	降る	ふる	rơi (mưa/tuyết)
+09-2	16	rel	晴れる	はれる	trời nắng, tạnh
+09-2	17	rel	所々	ところどころ	
+09-2	17	syn	あちこち	あちこち	chỗ này chỗ kia
+09-2	17	rel	部分的に	ぶぶんてきに	một phần
+09-2	18	syn	たまる	たまる	tích tụ, dồn lại
+09-2	18	ant	溶ける	とける	tan, tan chảy
+09-2	18	rel	雪	ゆき	tuyết
+09-2	19	syn	晴天	せいてん	trời nắng đẹp
+09-2	19	ant	曇り	くもり	trời u ám
+09-2	19	ant	雨天	うてん	trời mưa
+09-2	19	rel	晴れる	はれる	trời nắng
+09-2	20	rel	輝く	かがやく	
+09-2	20	syn	光る	ひかる	sáng, phát sáng
+09-2	20	ant	くすむ	くすむ	xỉn màu, tối đi
+09-2	20	rel	まぶしい	まぶしい	chói, chói lóa
+09-2	21	rel	眩しい	まぶしい	
+09-2	21	ant	暗い	くらい	tối
+09-2	21	rel	かがやく	かがやく	sáng lấp lánh
+09-2	21	rel	光	ひかり	ánh sáng
+09-2	22	syn	後	あと	sau
+09-2	22	syn	その後	そのご	sau đó
+09-2	22	ant	前	まえ	trước
+09-2	22	rel	天気予報	てんきよほう	dự báo thời tiết
+09-2	23	syn	的中する	てきちゅうする	trúng đích, đúng
+09-2	23	ant	外れる	はずれる	trượt, sai
+09-2	23	rel	予想	よそう	dự đoán
+09-2	24	syn	故郷	こきょう	quê hương
+09-2	24	syn	地元	じもと	địa phương, quê nhà
+09-2	24	rel	田舎	いなか	nông thôn, quê
+09-3	1	syn	じめじめした	じめじめした	ẩm ướt
+09-3	1	syn	うだるような	うだるような	nóng oi bức
+09-3	1	ant	涼しい	すずしい	mát mẻ
+09-3	1	rel	湿気	しっけ	hơi ẩm
+09-3	2	syn	体温計	たいおんけい	nhiệt kế đo thân nhiệt
+09-3	2	rel	温度	おんど	nhiệt độ
+09-3	2	rel	気温	きおん	nhiệt độ không khí
+09-3	3	syn	増加	ぞうか	tăng thêm
+09-3	3	ant	マイナス	マイナス	âm, giảm
+09-3	3	rel	上がる	あがる	tăng, lên
+09-3	4	syn	減少	げんしょう	giảm
+09-3	4	ant	プラス	プラス	dương, tăng
+09-3	4	rel	下がる	さがる	giảm, xuống
+09-3	5	syn	凍結する	とうけつする	đóng băng
+09-3	5	ant	溶ける	とける	tan, tan chảy
+09-3	5	rel	氷	こおり	băng, đá
+09-3	5	rel	冷える	ひえる	lạnh, cóng
+09-3	6	rel	凍る	こおる	đóng băng
+09-3	6	rel	雪	ゆき	tuyết
+09-3	7	syn	冷たくなる	つめたくなる	trở nên lạnh
+09-3	7	syn	冷める	さめる	nguội đi
+09-3	7	ant	温まる	あたたまる	ấm lên
+09-3	7	rel	凍る	こおる	đóng băng
+09-3	8	syn	かなり	かなり	khá, tương đối
+09-3	8	syn	なかなか	なかなか	khá, tương đối
+09-3	8	rel	非常に	ひじょうに	cực kỳ
+09-3	9	syn	とても	とても	rất
+09-3	9	syn	極めて	きわめて	cực kỳ
+09-3	9	ant	普通の	ふつうの	bình thường
+09-3	9	rel	非常口	ひじょうぐち	lối thoát hiểm
+09-3	10	ant	冬日	ふゆび	ngày đông dưới 0 độ
+09-3	10	rel	真夏日	まなつび	ngày hè nóng trên 30 độ
+09-3	10	rel	猛暑日	もうしょび	ngày hè cực nóng trên 35 độ
+09-3	11	ant	真冬日	まふゆび	ngày đông hàn dưới 0 độ cả ngày
+09-3	11	rel	夏日	なつび	ngày hè trên 25 độ
+09-3	11	rel	猛暑日	もうしょび	ngày hè cực nóng trên 35 độ
+09-3	12	rel	真夏日	まなつび	ngày hè nóng trên 30 độ
+09-3	12	rel	熱中症	ねっちゅうしょう	say nắng
+09-3	13	ant	夏日	なつび	ngày hè trên 25 độ
+09-3	13	rel	真冬日	まふゆび	ngày đông hàn dưới 0 độ cả ngày
+09-3	14	ant	真夏日	まなつび	ngày hè nóng trên 30 độ
+09-3	14	rel	冬日	ふゆび	ngày đông dưới 0 độ
+09-3	15	ant	厳冬	げんとう	mùa đông khắc nghiệt
+09-3	15	rel	冷夏	れいか	mùa hè mát
+09-3	15	rel	温暖化	おんだんか	sự nóng lên toàn cầu
+09-3	16	ant	猛暑	もうしょ	nắng nóng dữ dội
+09-3	16	rel	暖冬	だんとう	mùa đông ấm
+09-3	17	syn	わざわざ	わざわざ	đặc biệt, cất công
+09-3	17	rel	もったいない	もったいない	phí, uổng
+09-4	1	syn	状況	じょうきょう	tình hình, tình huống
+09-4	1	syn	様子	ようす	tình trạng, dáng vẻ
+09-4	1	rel	条件	じょうけん	điều kiện
+09-4	2	syn	変わる	かわる	thay đổi
+09-4	2	syn	移り変わる	うつりかわる	biến đổi, chuyển biến
+09-4	2	ant	一定	いってい	cố định, ổn định
+09-4	2	rel	変える	かえる	thay đổi (cái gì)
+09-4	3	syn	安定した	あんていした	ổn định
+09-4	3	syn	一様な	いちような	đồng đều
+09-4	3	ant	変化	へんか	sự thay đổi
+09-4	3	rel	固定	こてい	cố định
+09-4	4	syn	観測する	かんそくする	quan trắc
+09-4	4	syn	注目する	ちゅうもくする	chú ý, chú mục
+09-4	4	rel	調べる	しらべる	điều tra, tra cứu
+09-4	5	syn	だんだん	だんだん	dần dần
+09-4	5	syn	じょじょに	じょじょに	từ từ
+09-4	5	ant	突然	とつぜん	đột nhiên
+09-4	5	ant	一気に	いっきに	một mạch
+09-4	5	rel	ますます	ますます	càng ngày càng
+09-4	6	syn	次第に	しだいに	dần dần
+09-4	6	syn	だんだん	だんだん	dần dần
+09-4	6	ant	急に	きゅうに	đột ngột
+09-4	6	rel	少しずつ	すこしずつ	từng chút một
+09-4	7	syn	次第に	しだいに	dần dần
+09-4	7	syn	じょじょに	じょじょに	từ từ
+09-4	7	ant	突然	とつぜん	đột nhiên
+09-4	7	rel	ますます	ますます	càng ngày càng
+09-4	8	syn	いっそう	いっそう	càng hơn
+09-4	8	syn	さらに	さらに	hơn nữa, thêm nữa
+09-4	8	rel	だんだん	だんだん	dần dần
+09-4	9	syn	完全に	かんぜんに	hoàn toàn
+09-4	9	syn	全く	まったく	hoàn toàn
+09-4	9	rel	いつの間にか	いつのまにか	lúc nào không hay
+09-4	10	syn	一度に	いちどに	cùng một lúc
+09-4	10	syn	いっぺんに	いっぺんに	cùng một lúc
+09-4	10	ant	少しずつ	すこしずつ	từng chút một
+09-4	10	rel	突然	とつぜん	đột nhiên
+09-4	11	syn	一気に	いっきに	một mạch
+09-4	11	syn	いっぺんに	いっぺんに	cùng một lúc
+09-4	11	ant	少しずつ	すこしずつ	từng chút một
+09-4	11	rel	同時に	どうじに	đồng thời
+09-4	12	syn	一度に	いちどに	cùng một lúc
+09-4	12	syn	一気に	いっきに	một mạch
+09-4	12	ant	じょじょに	じょじょに	từ từ
+09-4	12	rel	まとめて	まとめて	gộp lại, gom lại
+09-4	13	syn	知らない間に	しらないあいだに	lúc không để ý
+09-4	13	syn	気がつかないうちに	きがつかないうちに	lúc không nhận ra
+09-4	13	rel	すっかり	すっかり	hoàn toàn
+09-4	14	syn	地球温暖化	ちきゅうおんだんか	sự nóng lên toàn cầu
+09-4	14	rel	環境問題	かんきょうもんだい	vấn đề môi trường
+09-4	14	rel	気候変動	きこうへんどう	biến đổi khí hậu
+09-4	15	rel	影響	えいきょう	
+09-4	15	syn	作用する	さようする	tác dụng
+09-4	15	rel	原因	げんいん	nguyên nhân
+09-4	15	rel	結果	けっか	kết quả
+09-4	16	syn	おかしい	おかしい	lạ, kỳ cục
+09-4	16	syn	奇妙な	きみょうな	kỳ lạ, kỳ diệu
+09-4	16	ant	普通の	ふつうの	bình thường
+09-4	16	rel	不思議な	ふしぎな	kỳ lạ, bí ẩn
+09-5	1	syn	祭日	さいじつ	ngày lễ
+09-5	1	syn	国民の祝日	こくみんのしゅくじつ	ngày nghỉ lễ quốc gia
+09-5	1	ant	平日	へいじつ	ngày thường
+09-5	1	rel	休日	きゅうじつ	ngày nghỉ
+09-5	2	rel	大みそか	おおみそか	đêm giao thừa
+09-5	2	rel	元日	がんじつ	ngày mùng một Tết
+09-5	3	syn	元旦	がんたん	sáng mùng một Tết
+09-5	3	syn	正月	しょうがつ	Tết, tháng Giêng
+09-5	3	rel	大みそか	おおみそか	đêm giao thừa
+09-5	4	syn	出迎える	でむかえる	đi đón
+09-5	4	ant	見送る	みおくる	tiễn
+09-5	4	rel	歓迎する	かんげいする	hoan nghênh
+09-5	5	rel	はがき	はがき	bưu thiếp
+09-5	5	rel	手紙	てがみ	thư
+09-5	6	rel	お祝い	おいわい	lễ mừng, chúc mừng
+09-5	6	rel	正月	しょうがつ	Tết, tháng Giêng
+09-5	7	rel	成人式	せいじんしき	lễ trưởng thành
+09-5	7	rel	祝日	しゅくじつ	ngày nghỉ lễ
+09-5	8	syn	桃の節句	もものせっく	Tết Đoan ngọ, lễ hội Đào
+09-5	8	rel	子どもの日	こどものひ	ngày Trẻ em
+09-5	8	rel	ひな人形	ひなにんぎょう	búp bê Hina
+09-5	9	syn	大型連休	おおがたれんきゅう	kỳ nghỉ dài
+09-5	9	rel	連休	れんきゅう	ngày nghỉ liên tiếp
+09-5	10	syn	端午の節句	たんごのせっく	Tết Đoan ngọ
+09-5	10	rel	こいのぼり	こいのぼり	cờ cá chép
+09-5	10	rel	ひな祭り	ひなまつり	lễ hội búp bê Hina
+09-5	11	rel	父の日	ちちのひ	ngày của Bố
+09-5	11	rel	カーネーション	カーネーション	hoa cẩm chướng
+09-5	12	rel	母の日	ははのひ	ngày của Mẹ
+09-5	12	rel	感謝	かんしゃ	sự biết ơn
+09-5	13	rel	山の日	やまのひ	ngày của Núi
+09-5	13	rel	祝日	しゅくじつ	ngày nghỉ lễ
+09-5	14	rel	お年寄り	おとしより	người cao tuổi
+09-5	14	rel	祝日	しゅくじつ	ngày nghỉ lễ
+09-5	15	syn	スポーツの日	スポーツのひ	ngày Thể thao
+09-5	15	rel	運動会	うんどうかい	ngày hội thể thao
+09-5	16	rel	元々	もともと	
+09-5	16	syn	本来	ほんらい	vốn dĩ, bản chất
+09-5	16	rel	最初	さいしょ	ban đầu, đầu tiên
+09-5	17	rel	お祝い	おいわい	lễ mừng
+09-5	17	rel	神社	じんじゃ	đền thờ Thần đạo
+09-5	18	rel	大晦日	おおみそか	
+09-5	18	rel	元日	がんじつ	ngày mùng một Tết
+09-5	18	rel	年末年始	ねんまつねんし	cuối năm đầu năm
+10-1	1	syn	伝達される	でんたつされる	được truyền đạt
+10-1	1	syn	広まる	ひろまる	lan rộng
+10-1	1	rel	伝える	つたえる	truyền đạt, nói lại
+10-1	2	syn	噂話	うわさばなし	chuyện đồn đại
+10-1	2	syn	評判	ひょうばん	tiếng tăm, danh tiếng
+10-1	2	ant	事実	じじつ	sự thật
+10-1	2	rel	伝わる	つたわる	được truyền đi
+10-1	3	syn	報道	ほうどう	tin tức, báo cáo
+10-1	3	syn	コラム	コラム	cột báo, bài viết chuyên mục
+10-1	3	rel	新聞	しんぶん	báo, tờ báo
+10-1	4	syn	雑誌	ざっし	tạp chí
+10-1	4	syn	月刊誌	げっかんし	nguyệt san
+10-1	4	rel	出版	しゅっぱん	xuất bản
+10-1	5	syn	議員	ぎいん	nghị viên, nghị sĩ
+10-1	5	rel	政治	せいじ	chính trị
+10-1	5	rel	政府	せいふ	chính phủ
+10-1	6	syn	内閣	ないかく	nội các
+10-1	6	syn	行政	ぎょうせい	hành chính
+10-1	6	rel	国民	こくみん	quốc dân, người dân
+10-1	7	syn	住民	じゅうみん	cư dân
+10-1	7	syn	国民	こくみん	quốc dân
+10-1	7	rel	社会	しゃかい	xã hội
+10-1	8	syn	地位	ちい	địa vị
+10-1	8	syn	視点	してん	quan điểm, góc nhìn
+10-1	8	rel	役割	やくわり	vai trò
+10-1	9	syn	社会	しゃかい	xã hội
+10-1	9	syn	世間	せけん	thế gian, xã hội
+10-1	9	rel	世界	せかい	thế giới
+10-1	10	syn	深刻な	しんこくな	nghiêm trọng
+10-1	10	syn	重要な	じゅうような	quan trọng
+10-1	10	ant	些細な	ささいな	nhỏ nhặt, không đáng kể
+10-1	10	rel	大切な	たいせつな	quan trọng, quý giá
+10-1	11	syn	大切な	たいせつな	quan trọng, quý giá
+10-1	11	syn	重大な	じゅうだいな	trọng đại
+10-1	11	ant	くだらない	くだらない	vớ vẩn, tầm thường
+10-1	11	rel	必要な	ひつような	cần thiết
+10-1	12	syn	あまり	あまり	không ... lắm
+10-1	12	syn	それほど	それほど	không đến mức đó
+10-1	12	ant	非常に	ひじょうに	vô cùng, rất
+10-1	12	rel	たいした	たいした	đáng kể, ghê gớm
+10-1	13	syn	つまらない	つまらない	nhàm chán, vô vị
+10-1	13	syn	ばかばかしい	ばかばかしい	ngớ ngẩn, vô lý
+10-1	13	ant	重要な	じゅうような	quan trọng
+10-1	13	rel	無駄な	むだな	vô ích, lãng phí
+10-1	14	syn	進行役	しんこうやく	người điều hành
+10-1	14	rel	番組	ばんぐみ	chương trình
+10-1	14	rel	司会	しかい	việc dẫn chương trình
+10-1	15	syn	ライブ	ライブ	trực tiếp
+10-1	15	ant	録画	ろくが	ghi hình
+10-1	15	rel	放送	ほうそう	phát sóng
+10-1	16	syn	製品	せいひん	sản phẩm
+10-1	16	syn	品物	しなもの	đồ vật, hàng hóa
+10-1	16	rel	販売	はんばい	bán hàng
+10-1	17	syn	販売する	はんばいする	bán hàng
+10-1	17	syn	売り出す	うりだす	bắt đầu bán, tung ra thị trường
+10-1	17	rel	商品	しょうひん	sản phẩm, hàng hóa
+10-1	18	syn	評価	ひょうか	đánh giá
+10-1	18	syn	名声	めいせい	danh tiếng
+10-1	18	rel	人気	にんき	sự nổi tiếng, được yêu thích
+10-1	19	syn	注意する	ちゅういする	chú ý
+10-1	19	syn	関心を持つ	かんしんをもつ	quan tâm
+10-1	19	ant	無視する	むしする	phớt lờ, bỏ qua
+10-1	19	rel	話題	わだい	đề tài, chủ đề
+10-1	20	syn	大人気	だいにんき	rất nổi tiếng, cực kỳ được yêu thích
+10-1	20	syn	大当たり	おおあたり	thành công lớn
+10-1	20	rel	売れる	うれる	bán chạy
+10-1	21	syn	やはり	やはり	quả nhiên, đúng là
+10-1	21	syn	案の定	あんのじょう	đúng như dự đoán
+10-1	21	ant	意外に	いがいに	bất ngờ, ngoài dự kiến
+10-1	21	rel	結局	けっきょく	kết cục, cuối cùng
+10-1	22	syn	よもや	よもや	lẽ nào, chẳng lẽ
+10-1	22	ant	やっぱり	やっぱり	quả nhiên, đúng là
+10-1	22	rel	信じられない	しんじられない	không thể tin được
+10-1	23	syn	ようやく	ようやく	cuối cùng, rốt cuộc
+10-1	23	syn	ついに	ついに	cuối cùng thì
+10-1	23	rel	とうとう	とうとう	cuối cùng thì
+10-1	24	syn	最終的に	さいしゅうてきに	cuối cùng, rốt cục
+10-1	24	syn	つまり	つまり	nói tóm lại, tức là
+10-1	24	rel	結果	けっか	kết quả
+10-2	1	syn	疑わしい	うたがわしい	đáng nghi, khả nghi
+10-2	1	syn	不審な	ふしんな	đáng ngờ
+10-2	1	rel	疑う	うたがう	nghi ngờ
+10-2	2	syn	怖い	こわい	đáng sợ
+10-2	2	syn	恐怖	きょうふ	nỗi sợ hãi, kinh hoàng
+10-2	2	ant	安心な	あんしんな	yên tâm, an tâm
+10-2	2	rel	危険な	きけんな	nguy hiểm
+10-2	3	syn	荒れる	あれる	hoành hành, dữ dội
+10-2	3	ant	おとなしい	おとなしい	ngoan, hiền lành
+10-2	3	rel	暴力	ぼうりょく	bạo lực
+10-2	4	syn	戦う	たたかう	chiến đấu
+10-2	4	syn	競争する	きょうそうする	cạnh tranh
+10-2	4	ant	仲直りする	なかなおりする	làm hòa
+10-2	4	rel	けんか	けんか	cãi nhau, đánh nhau
+10-2	5	syn	罪	つみ	tội, tội lỗi
+10-2	5	rel	犯人	はんにん	thủ phạm
+10-2	5	rel	事件	じけん	vụ việc, sự kiện
+10-2	6	syn	目撃者	もくげきしゃ	nhân chứng, người chứng kiến
+10-2	6	rel	発見する	はっけんする	phát hiện
+10-2	7	syn	怪しむ	あやしむ	nghi ngờ, thấy khả nghi
+10-2	7	ant	信じる	しんじる	tin tưởng
+10-2	7	rel	疑問	ぎもん	nghi vấn, thắc mắc
+10-2	8	syn	詐欺師	さぎし	kẻ lừa đảo
+10-2	8	ant	正直者	しょうじきもの	người thật thà
+10-2	8	rel	うそ	うそ	lời nói dối
+10-2	9	syn	容疑者	ようぎしゃ	nghi phạm
+10-2	9	syn	犯罪者	はんざいしゃ	tội phạm
+10-2	9	ant	被害者	ひがいしゃ	nạn nhân
+10-2	9	rel	犯罪	はんざい	tội phạm, tội ác
+10-2	10	syn	悪ふざけ	わるふざけ	trò đùa ác ý
+10-2	10	rel	いたずらっ子	いたずらっこ	đứa trẻ nghịch ngợm
+10-2	11	syn	どなる	どなる	quát, hét
+10-2	11	syn	わめく	わめく	gào thét, kêu la
+10-2	11	ant	ささやく	ささやく	thì thầm
+10-2	11	rel	声	こえ	giọng nói, tiếng
+10-2	12	syn	打つ	うつ	đánh, đập
+10-2	12	syn	殴る	なぐる	đấm, đánh
+10-2	12	rel	ノックする	ノックする	gõ cửa
+10-2	13	syn	万引きする	まんびきする	ăn cắp vặt
+10-2	13	ant	返す	かえす	trả lại
+10-2	13	rel	泥棒	どろぼう	tên trộm, kẻ cắp
+10-2	14	syn	奪い取る	うばいとる	cướp lấy
+10-2	14	syn	盗む	ぬすむ	ăn trộm
+10-2	14	ant	与える	あたえる	cho, ban tặng
+10-2	14	rel	強盗	ごうとう	cướp, tên cướp
+10-2	15	syn	捜索する	そうさくする	tìm kiếm, lùng sục
+10-2	15	rel	探す	さがす	tìm kiếm
+10-2	15	rel	見つかる	みつかる	được tìm thấy
+10-2	16	syn	追いかける	おいかける	đuổi theo
+10-2	16	syn	追跡する	ついせきする	theo dõi, truy đuổi
+10-2	16	ant	逃げる	にげる	chạy trốn, trốn thoát
+10-2	16	rel	捕まえる	つかまえる	bắt, tóm
+10-2	17	syn	つかむ	つかむ	nắm, chộp
+10-2	17	syn	逮捕する	たいほする	bắt giữ
+10-2	17	ant	逃がす	にがす	thả, để thoát
+10-2	17	rel	捕まる	つかまる	bị bắt
+10-2	18	syn	逮捕される	たいほされる	bị bắt giữ
+10-2	18	ant	逃げる	にげる	chạy trốn
+10-2	18	rel	捕まえる	つかまえる	bắt, tóm
+10-2	19	syn	捕まえる	つかまえる	bắt, tóm
+10-2	19	syn	検挙する	けんきょする	kiểm cử, bắt giữ
+10-2	19	ant	釈放する	しゃくほうする	thả, phóng thích
+10-2	19	rel	警察	けいさつ	cảnh sát
+10-2	20	syn	不気味な	ぶきみな	rùng rợn, kỳ quái
+10-2	20	syn	薄気味悪い	うすきみわるい	hơi rùng rợn
+10-2	20	rel	怪しい	あやしい	khả nghi, đáng ngờ
+10-2	21	syn	警察車両	けいさつしゃりょう	xe cảnh sát
+10-2	21	rel	救急車	きゅうきゅうしゃ	xe cấp cứu
+10-2	21	rel	消防車	しょうぼうしゃ	xe cứu hỏa
+10-3	1	syn	遭遇する	そうぐうする	gặp phải, chạm trán
+10-3	1	syn	巻き込まれる	まきこまれる	bị cuốn vào, bị vướng vào
+10-3	1	rel	事故	じこ	tai nạn
+10-3	2	syn	起きる	おきる	xảy ra
+10-3	2	syn	生じる	しょうじる	phát sinh, nảy sinh
+10-3	2	rel	原因	げんいん	nguyên nhân
+10-3	3	syn	生命	せいめい	sinh mệnh, sự sống
+10-3	3	ant	死	し	cái chết
+10-3	3	rel	救う	すくう	cứu, cứu giúp
+10-3	4	syn	助ける	たすける	giúp đỡ, cứu
+10-3	4	syn	救助する	きゅうじょする	cứu hộ
+10-3	4	rel	命	いのち	mạng sống
+10-3	5	syn	うるさい	うるさい	ồn ào, phiền
+10-3	5	syn	やかましい	やかましい	ầm ĩ, ồn ào
+10-3	5	ant	静かな	しずかな	yên tĩnh
+10-3	5	rel	さわぐ	さわぐ	làm ầm ĩ
+10-3	6	syn	大騒ぎする	おおさわぎする	làm ầm ĩ lớn
+10-3	6	ant	静まる	しずまる	trở nên yên tĩnh
+10-3	6	rel	そうぞうしい	そうぞうしい	ồn ào, huyên náo
+10-3	7	syn	現地	げんち	tại chỗ, tại hiện trường
+10-3	7	rel	事件	じけん	vụ việc
+10-3	7	rel	事故	じこ	tai nạn
+10-3	8	syn	パニック	パニック	hoảng loạn
+10-3	8	syn	混雑する	こんざつする	đông đúc, tắc nghẽn
+10-3	8	ant	整理する	せいりする	sắp xếp, chỉnh lý
+10-3	8	rel	騒ぎ	さわぎ	sự ồn ào, náo động
+10-3	9	syn	混乱	こんらん	hỗn loạn
+10-3	9	ant	冷静	れいせい	bình tĩnh, điềm tĩnh
+10-3	9	rel	あわてる	あわてる	cuống lên, hoảng hốt
+10-3	10	syn	安全な	あんぜんな	an toàn
+10-3	10	syn	無傷の	むきずの	không bị thương
+10-3	10	ant	危険な	きけんな	nguy hiểm
+10-3	10	rel	安心する	あんしんする	yên tâm
+10-3	11	syn	予防する	よぼうする	phòng ngừa
+10-3	11	syn	守る	まもる	bảo vệ
+10-3	11	rel	防犯	ぼうはん	phòng chống tội phạm
+10-3	12	syn	もう一度	もういちど	một lần nữa
+10-3	12	syn	改めて	あらためて	lại, lần nữa
+10-3	12	rel	繰り返す	くりかえす	lặp lại
+10-3	13	syn	故意に	こいに	cố ý
+10-3	13	syn	意図的に	いとてきに	có chủ đích
+10-3	13	ant	偶然	ぐうぜん	tình cờ, ngẫu nhiên
+10-3	13	rel	わざわざ	わざわざ	đặc biệt, cố tình
+10-3	14	syn	犠牲者	ぎせいしゃ	nạn nhân, người hy sinh
+10-3	14	ant	加害者	かがいしゃ	thủ phạm, kẻ gây hại
+10-3	14	rel	被害	ひがい	thiệt hại
+10-3	15	syn	相互に	そうごに	lẫn nhau, tương hỗ
+10-3	15	ant	一方的に	いっぽうてきに	một chiều
+10-3	15	rel	協力する	きょうりょくする	hợp tác
+10-3	16	syn	質問	しつもん	câu hỏi
+10-3	16	syn	不思議	ふしぎ	kỳ lạ, bí ẩn
+10-3	16	ant	確信	かくしん	sự chắc chắn, xác tín
+10-3	16	rel	疑う	うたがう	nghi ngờ
+10-3	17	syn	突入する	とつにゅうする	xông vào, lao vào
+10-3	17	ant	飛び出す	とびだす	lao ra, nhảy ra
+10-3	17	rel	飛ぶ	とぶ	bay, nhảy
+10-3	18	syn	水死する	すいしする	chết đuối
+10-3	18	rel	泳ぐ	およぐ	bơi
+10-3	18	rel	救う	すくう	cứu
+10-3	19	syn	駆け出す	かけだす	chạy ra, lao ra
+10-3	19	ant	飛び込む	とびこむ	nhảy vào, lao vào
+10-3	19	rel	突然	とつぜん	đột nhiên
+10-3	20	syn	不明	ふめい	không rõ
+10-3	20	rel	捜す	さがす	tìm kiếm
+10-3	20	rel	発見する	はっけんする	phát hiện
+10-3	21	syn	死ぬ	しぬ	chết
+10-3	21	syn	他界する	たかいする	qua đời (trang trọng)
+10-3	21	ant	生まれる	うまれる	được sinh ra
+10-3	21	rel	命	いのち	mạng sống
+10-3	22	syn	たまたま	たまたま	tình cờ
+10-3	22	ant	わざと	わざと	cố tình
+10-3	22	ant	必然	ひつぜん	tất yếu, tất nhiên
+10-3	22	rel	偶然に	ぐうぜんに	một cách tình cờ
+10-4	1	syn	クレーム	クレーム	lời phàn nàn, khiếu nại
+10-4	1	syn	文句	もんく	lời càu nhàu, phàn nàn
+10-4	1	rel	不満	ふまん	sự bất mãn
+10-4	2	syn	忙しい	いそがしい	bận rộn
+10-4	2	syn	せわしい	せわしい	tất bật, hối hả
+10-4	2	ant	のんびりした	のんびりした	thong thả, thảnh thơi
+10-4	2	rel	あわてる	あわてる	cuống lên
+10-4	3	syn	焦る	あせる	nóng vội, sốt ruột
+10-4	3	syn	うろたえる	うろたえる	lúng túng, hoảng hốt
+10-4	3	ant	落ち着く	おちつく	bình tĩnh lại
+10-4	3	rel	パニック	パニック	hoảng loạn
+10-4	4	syn	突然	とつぜん	đột nhiên
+10-4	4	syn	急に	きゅうに	đột ngột
+10-4	4	ant	徐々に	じょじょに	dần dần
+10-4	4	rel	不意に	ふいに	bất ngờ
+10-4	5	syn	嫌がらせ	いやがらせ	sự quấy rối
+10-4	5	rel	いじめる	いじめる	bắt nạt
+10-4	6	syn	虐待する	ぎゃくたいする	ngược đãi, hành hạ
+10-4	6	ant	かわいがる	かわいがる	yêu thương, cưng chiều
+10-4	6	rel	いじめ	いじめ	sự bắt nạt
+10-4	7	syn	道に迷う	みちにまよう	lạc đường
+10-4	7	rel	迷う	まよう	lạc, phân vân
+10-4	7	rel	交番	こうばん	đồn cảnh sát
+10-4	8	syn	ケース	ケース	trường hợp
+10-4	8	syn	状況	じょうきょう	tình hình, hoàn cảnh
+10-4	8	rel	場面	ばめん	cảnh, tình huống
+10-4	9	syn	落下させる	らっかさせる	làm rơi xuống
+10-4	9	ant	拾う	ひろう	nhặt lên
+10-4	9	rel	落ちる	おちる	rơi
+10-4	10	syn	失う	うしなう	đánh mất
+10-4	10	ant	見つける	みつける	tìm thấy
+10-4	10	rel	落とす	おとす	đánh rơi
+10-4	11	syn	ローン	ローン	khoản vay
+10-4	11	syn	負債	ふさい	nợ nần
+10-4	11	ant	貯金	ちょきん	tiền tiết kiệm
+10-4	11	rel	返す	かえす	trả lại
+10-4	12	syn	卑怯な	ひきょうな	hèn nhát, bẩn thỉu
+10-4	12	ant	正直な	しょうじきな	thật thà, trung thực
+10-4	12	rel	不公平な	ふこうへいな	bất công
+10-4	13	syn	崩れる	くずれる	sụp đổ
+10-4	13	ant	立つ	たつ	đứng
+10-4	13	rel	倒す	たおす	đánh đổ, hạ gục
+10-4	14	syn	つまずく	つまずく	vấp, trượt chân
+10-4	14	rel	転がる	ころがる	lăn
+10-4	14	rel	すべる	すべる	trượt
+10-4	15	syn	倒産する	とうさんする	phá sản
+10-4	15	syn	壊れる	こわれる	bị hỏng, bị phá hủy
+10-4	15	ant	繁盛する	はんじょうする	phát đạt, thịnh vượng
+10-4	15	rel	不景気	ふけいき	suy thoái kinh tế
+10-4	16	syn	続々と	ぞくぞくと	liên tiếp, nối tiếp nhau
+10-4	16	rel	順番に	じゅんばんに	theo thứ tự
+10-4	17	syn	電力不足	でんりょくぶそく	thiếu điện
+10-4	17	rel	断水	だんすい	cúp nước
+10-4	17	rel	電気	でんき	điện
+10-4	18	syn	水道が止まる	すいどうがとまる	nước máy bị ngắt
+10-4	18	rel	停電	ていでん	cúp điện
+10-4	18	rel	水道	すいどう	nước máy, đường ống nước
+10-4	19	syn	振動する	しんどうする	rung động
+10-4	19	ant	止まる	とまる	dừng lại
+10-4	19	rel	地震	じしん	động đất
+10-4	20	syn	がたがた	がたがた	rung lắc, lọc cọc
+10-4	20	ant	安定した	あんていした	ổn định, vững chắc
+10-4	20	rel	ゆれる	ゆれる	rung, lắc
+10-4	21	syn	避難口	ひなんぐち	lối thoát hiểm
+10-4	21	rel	非常	ひじょう	khẩn cấp, phi thường
+10-4	21	rel	避難する	ひなんする	sơ tán, di tản
+10-5	1	syn	増える	ふえる	tăng lên
+10-5	1	syn	上昇する	じょうしょうする	tăng, đi lên
+10-5	1	ant	減少する	げんしょうする	giảm sút
+10-5	1	rel	増やす	ふやす	làm tăng
+10-5	2	syn	減る	へる	giảm
+10-5	2	syn	低下する	ていかする	sụt giảm, hạ xuống
+10-5	2	ant	増加する	ぞうかする	gia tăng
+10-5	2	rel	減らす	へらす	làm giảm
+10-5	3	syn	上回る	うわまわる	vượt quá
+10-5	3	syn	突破する	とっぱする	đột phá, vượt qua
+10-5	3	ant	下回る	したまわる	thấp hơn, dưới mức
+10-5	3	rel	越える	こえる	vượt qua
+10-5	4	syn	頂点	ちょうてん	đỉnh, đỉnh cao
+10-5	4	syn	最高点	さいこうてん	điểm cao nhất
+10-5	4	rel	最大	さいだい	lớn nhất, tối đa
+10-5	5	syn	渡る	わたる	băng qua, vượt qua
+10-5	5	syn	乗り越える	のりこえる	vượt qua, khắc phục
+10-5	5	rel	超える	こえる	vượt quá
+10-5	6	syn	全部	ぜんぶ	tất cả, toàn bộ
+10-5	6	syn	総合	そうごう	tổng hợp
+10-5	6	ant	一部	いちぶ	một phần
+10-5	6	rel	全員	ぜんいん	toàn bộ thành viên
+10-5	7	syn	相当	そうとう	tương đương, khá
+10-5	7	syn	だいぶ	だいぶ	khá nhiều
+10-5	7	ant	少し	すこし	một chút
+10-5	7	rel	非常に	ひじょうに	vô cùng, rất
+10-5	8	syn	信頼する	しんらいする	tin cậy
+10-5	8	syn	信じる	しんじる	tin tưởng
+10-5	8	ant	疑う	うたがう	nghi ngờ
+10-5	9	syn	なくす	なくす	đánh mất
+10-5	9	ant	得る	える	đạt được, có được
+10-5	9	rel	損失	そんしつ	sự mất mát, tổn thất
+10-5	10	syn	普通の	ふつうの	bình thường
+10-5	10	syn	正規の	せいきの	chính quy, hợp lệ
+10-5	10	ant	異常な	いじょうな	bất thường
+10-5	10	rel	正しい	ただしい	đúng, chính xác
+10-5	11	syn	不況	ふきょう	suy thoái
+10-5	11	ant	好景気	こうけいき	kinh tế phát triển
+10-5	11	rel	経済	けいざい	kinh tế
+10-5	12	ant	円安	えんやす	đồng yên mất giá
+10-5	12	rel	為替	かわせ	tỷ giá hối đoái
+10-5	12	rel	経済	けいざい	kinh tế
+10-5	13	syn	標準	ひょうじゅん	tiêu chuẩn
+10-5	13	rel	平均的な	へいきんてきな	có tính trung bình
+10-5	14	syn	約	やく	khoảng, chừng
+10-5	14	syn	だいたい	だいたい	đại khái, khoảng chừng
+10-5	14	ant	正確に	せいかくに	chính xác
+10-5	14	rel	ほぼ	ほぼ	gần như, hầu như
+10-5	15	syn	滅茶苦茶な	めちゃくちゃな	bừa bãi, lung tung
+10-5	15	syn	でたらめな	でたらめな	bừa bãi, nhảm nhí
+10-5	15	ant	きちんとした	きちんとした	gọn gàng, ngăn nắp
+10-5	15	rel	混乱	こんらん	hỗn loạn
+10-5	16	syn	一番	いちばん	nhất, số một
+10-5	16	ant	最も少ない	もっともすくない	ít nhất
+10-5	16	rel	最高	さいこう	cao nhất, tốt nhất
+10-5	17	syn	とうとう	とうとう	cuối cùng thì
+10-5	17	syn	やっと	やっと	cuối cùng
+10-5	17	rel	結局	けっきょく	kết cục, cuối cùng
+10-5	18	syn	ついに	ついに	cuối cùng thì
+10-5	18	syn	ようやく	ようやく	rốt cuộc, cuối cùng
+10-5	18	rel	やっと	やっと	cuối cùng
+11-1	1	syn	特徴	とくちょう	đặc trưng, đặc điểm
+11-1	1	syn	個人差	こじんさ	sự khác biệt cá nhân
+11-1	1	rel	性格	せいかく	tính cách
+11-1	2	syn	真剣な	しんけんな	nghiêm túc, chân thành
+11-1	2	syn	勤勉な	きんべんな	cần cù, siêng năng
+11-1	2	ant	いいかげんな	いいかげんな	qua loa, đại khái
+11-1	2	rel	努力	どりょく	nỗ lực
+11-1	3	syn	勤勉な人	きんべんなひと	người cần cù
+11-1	3	ant	怠け者	なまけもの	người lười biếng
+11-1	3	rel	働く	はたらく	làm việc
+11-1	4	syn	素直な	すなおな	ngoan ngoãn, thật thà
+11-1	4	syn	誠実な	せいじつな	thành thật, chân thành
+11-1	4	ant	不正直な	ふしょうじきな	không thành thật
+11-1	4	rel	信頼	しんらい	tin tưởng
+11-1	5	syn	正直な	しょうじきな	thật thà, trung thực
+11-1	5	syn	おとなしい	おとなしい	hiền lành, trầm tính
+11-1	5	ant	頑固な	がんこな	cứng đầu, bướng bỉnh
+11-1	5	rel	性格	せいかく	tính cách
+11-1	6	syn	前向きな	まえむきな	tích cực, hướng về phía trước
+11-1	6	syn	活発な	かっぱつな	hoạt bát, năng động
+11-1	6	ant	消極的な	しょうきょくてきな	thụ động, tiêu cực
+11-1	6	rel	やる気	やるき	động lực, ý chí
+11-1	7	syn	受け身な	うけみな	bị động
+11-1	7	syn	内向的な	ないこうてきな	hướng nội
+11-1	7	ant	積極的な	せっきょくてきな	tích cực, chủ động
+11-1	7	rel	引っ込み思案	ひっこみじあん	nhút nhát, rụt rè
+11-1	8	syn	明るい	あかるい	vui tươi, sáng sủa
+11-1	8	syn	陽気な	ようきな	vui vẻ, vui tính
+11-1	8	ant	暗い	くらい	u ám, tối tăm
+11-1	8	rel	笑顔	えがお	nụ cười
+11-1	9	syn	親しみやすい	したしみやすい	dễ gần, thân thiện
+11-1	9	syn	社交的な	しゃこうてきな	hòa đồng, xã giao
+11-1	9	ant	人見知り	ひとみしり	nhát người, sợ người lạ
+11-1	9	rel	愛嬌	あいきょう	duyên dáng, dễ thương
+11-1	10	rel	穏やかな	おだやかな	
+11-1	10	syn	温和な	おんわな	ôn hòa, hiền lành
+11-1	10	ant	激しい	はげしい	dữ dội, mãnh liệt
+11-1	10	rel	落ち着く	おちつく	bình tĩnh
+11-1	11	syn	のんびり	のんびり	thong thả, ung dung
+11-1	11	syn	気楽な	きらくな	thoải mái, thanh thản
+11-1	11	ant	心配性	しんぱいしょう	hay lo lắng
+11-1	11	rel	楽観的な	らっかんてきな	lạc quan
+11-1	12	syn	静かな	しずかな	yên tĩnh, trầm lặng
+11-1	12	syn	おだやかな	おだやかな	điềm đạm, ôn hòa
+11-1	12	ant	やんちゃな	やんちゃな	nghịch ngợm, quậy phá
+11-1	12	rel	控えめな	ひかえめな	khiêm tốn, kín đáo
+11-1	13	syn	うっかり	うっかり	đãng trí, sơ ý
+11-1	13	syn	不注意な	ふちゅういな	bất cẩn, thiếu chú ý
+11-1	13	ant	慎重な	しんちょうな	cẩn thận, thận trọng
+11-1	13	rel	ミス	ミス	lỗi, sai sót
+11-1	14	syn	適当な	てきとうな	qua loa, đại khái
+11-1	14	syn	無責任な	むせきにんな	vô trách nhiệm
+11-1	14	ant	まじめな	まじめな	nghiêm túc, chăm chỉ
+11-1	14	rel	手抜き	てぬき	làm qua loa, cắt xén
+11-1	15	syn	いじわるな	いじわるな	ác ý, xấu tính
+11-1	15	syn	卑劣な	ひれつな	hèn hạ, đê tiện
+11-1	15	ant	親切な	しんせつな	tử tế, tốt bụng
+11-1	15	rel	いじめ	いじめ	bắt nạt
+11-1	16	syn	自分勝手な	じぶんかってな	ích kỷ, tự tiện
+11-1	16	syn	身勝手な	みがってな	ích kỷ
+11-1	16	ant	素直な	すなおな	ngoan ngoãn, dễ bảo
+11-1	16	rel	甘えん坊	あまえんぼう	đứa trẻ được nuông chiều
+11-1	17	syn	わがままな	わがままな	ích kỷ, bướng bỉnh
+11-1	17	syn	自由気ままな	じゆうきままな	tự do tự tại
+11-1	17	ant	協力的な	きょうりょくてきな	hợp tác
+11-1	17	rel	許可	きょか	sự cho phép
+11-1	18	rel	ずうずうしい	ずうずうしい	
+11-1	18	syn	厚かましい	あつかましい	trơ trẽn, dày mặt
+11-1	18	ant	遠慮深い	えんりょぶかい	khiêm tốn, hay ngại
+11-1	18	rel	失礼な	しつれいな	bất lịch sự, thô lỗ
+11-1	19	syn	偉そうな	えらそうな	hách dịch, ta đây
+11-1	19	ant	謙虚な	けんきょな	khiêm tốn
+11-1	19	rel	態度	たいど	thái độ
+11-1	20	syn	ケチくさい	ケチくさい	keo kiệt, bủn xỉn
+11-1	20	ant	気前がいい	きまえがいい	hào phóng, rộng rãi
+11-1	20	rel	節約	せつやく	tiết kiệm
+11-1	21	syn	粘り強い	ねばりづよい	kiên trì, bền bỉ
+11-1	21	syn	くどい	くどい	dài dòng, lặp đi lặp lại
+11-1	21	ant	あっさりした	あっさりした	đạm bạc, nhẹ nhàng
+11-1	21	rel	迷惑	めいわく	phiền phức
+11-1	22	rel	するどい	するどい	
+11-1	22	syn	敏感な	びんかんな	nhạy cảm
+11-1	22	ant	鈍い	にぶい	cùn, chậm chạp
+11-1	22	rel	観察力	かんさつりょく	khả năng quan sát
+11-1	23	rel	にぶい	にぶい	
+11-1	23	syn	鈍感な	どんかんな	chậm cảm nhận, vô tư
+11-1	23	ant	鋭い	するどい	sắc, nhạy bén
+11-1	23	rel	のろい	のろい	chậm chạp
+11-1	24	syn	シンプルな	シンプルな	đơn giản
+11-1	24	syn	簡単な	かんたんな	đơn giản, dễ dàng
+11-1	24	ant	複雑な	ふくざつな	phức tạp
+11-1	24	rel	素朴な	そぼくな	mộc mạc, giản dị
+11-1	25	syn	大げさな	おおげさな	phóng đại, cường điệu
+11-1	25	ant	控えめな	ひかえめな	khiêm tốn, kín đáo
+11-1	25	rel	リアクション	リアクション	phản ứng
+11-1	26	syn	短所	たんしょ	nhược điểm
+11-1	26	syn	弱点	じゃくてん	điểm yếu
+11-1	26	ant	長所	ちょうしょ	ưu điểm, sở trường
+11-1	26	rel	改善	かいぜん	cải thiện
+11-1	27	rel	癖	くせ	
+11-1	27	syn	習慣	しゅうかん	thói quen
+11-1	27	rel	特徴	とくちょう	đặc trưng
+11-1	28	syn	上手な	じょうずな	giỏi, khéo
+11-1	28	syn	巧みな	たくみな	khéo léo, tinh xảo
+11-1	28	ant	不器用な	ぶきような	vụng về
+11-1	28	rel	手先	てさき	đầu ngón tay, bàn tay
+11-2	1	syn	気持ち	きもち	cảm giác, tâm trạng
+11-2	1	syn	心情	しんじょう	tâm tình, tình cảm
+11-2	1	ant	理性	りせい	lý trí
+11-2	1	rel	表情	ひょうじょう	biểu cảm, nét mặt
+11-2	2	rel	憧れる	あこがれる	
+11-2	2	syn	尊敬する	そんけいする	kính trọng
+11-2	2	rel	夢	ゆめ	giấc mơ, ước mơ
+11-2	3	rel	羨ましい	うらやましい	
+11-2	3	rel	嫉妬	しっと	sự ghen tuông
+11-2	3	rel	あこがれる	あこがれる	ngưỡng mộ
+11-2	4	syn	安心する	あんしんする	an tâm, yên lòng
+11-2	4	syn	リラックスする	リラックスする	thư giãn
+11-2	4	ant	慌てる	あわてる	hoảng hốt, cuống
+11-2	4	rel	冷静な	れいせいな	bình tĩnh, điềm tĩnh
+11-2	5	syn	感動する	かんどうする	cảm động
+11-2	5	rel	涙	なみだ	nước mắt
+11-2	6	syn	感激する	かんげきする	cảm kích, xúc động sâu sắc
+11-2	6	syn	心を打たれる	こころをうたれる	bị chạm đến trái tim
+11-2	6	rel	感想	かんそう	cảm tưởng, nhận xét
+11-2	7	syn	敬服する	けいふくする	khâm phục
+11-2	7	ant	あきれる	あきれる	kinh ngạc, sửng sốt
+11-2	7	rel	尊敬	そんけい	sự kính trọng
+11-2	8	rel	懐かしい	なつかしい	
+11-2	8	rel	思い出	おもいで	kỷ niệm, hồi ức
+11-2	8	rel	故郷	こきょう	quê hương
+11-2	9	syn	気楽な	きらくな	thoải mái, thanh thản
+11-2	9	syn	カジュアルな	カジュアルな	bình thường, không trang trọng
+11-2	9	ant	堅苦しい	かたくるしい	cứng nhắc, quá trang trọng
+11-2	9	rel	遠慮なく	えんりょなく	không cần khách sáo
+11-2	10	syn	気軽な	きがるな	thoải mái, không dè dặt
+11-2	10	syn	のんびり	のんびり	thong thả, ung dung
+11-2	10	ant	大変な	たいへんな	vất vả, khó khăn
+11-2	10	rel	ストレス	ストレス	căng thẳng
+11-2	11	syn	幸福な	こうふくな	hạnh phúc
+11-2	11	ant	不幸な	ふこうな	bất hạnh
+11-2	11	rel	喜び	よろこび	niềm vui
+11-2	12	syn	ジョーク	ジョーク	trò đùa
+11-2	12	ant	本気	ほんき	nghiêm túc, thật sự
+11-2	12	rel	ユーモア	ユーモア	hài hước
+11-2	13	syn	おかしみ	おかしみ	sự hài hước, tính buồn cười
+11-2	13	rel	冗談	じょうだん	đùa, nói đùa
+11-2	13	rel	笑い	わらい	tiếng cười
+11-2	14	rel	愉快な	ゆかいな	
+11-2	14	syn	楽しい	たのしい	vui vẻ
+11-2	14	ant	不愉快な	ふゆかいな	khó chịu
+11-2	14	rel	明るい	あかるい	vui tươi
+11-2	15	syn	恋する	こいする	yêu đương
+11-2	15	syn	大切にする	たいせつにする	trân trọng
+11-2	15	ant	憎む	にくむ	căm ghét
+11-2	15	rel	愛情	あいじょう	tình yêu thương
+11-2	16	syn	本気な	ほんきな	nghiêm túc, thật sự
+11-2	16	syn	まじめな	まじめな	nghiêm túc, chăm chỉ
+11-2	16	ant	ふざけた	ふざけた	đùa giỡn, đùa cợt
+11-2	16	rel	一生懸命	いっしょうけんめい	hết sức, toàn lực
+11-2	17	syn	緊張する	きんちょうする	căng thẳng, hồi hộp
+11-2	17	ant	落ち着く	おちつく	bình tĩnh
+11-2	17	rel	わくわくする	わくわくする	phấn khích, háo hức
+11-2	18	syn	興奮する	こうふんする	hưng phấn, phấn khích
+11-2	18	ant	がっかりする	がっかりする	thất vọng
+11-2	18	rel	どきどきする	どきどきする	hồi hộp, xốn xang
+11-2	19	syn	安心する	あんしんする	an tâm
+11-2	19	ant	はらはらする	はらはらする	hồi hộp, lo lắng
+11-2	19	rel	落ち着く	おちつく	bình tĩnh
+11-2	20	syn	ゆっくりする	ゆっくりする	từ từ, thong thả
+11-2	20	syn	くつろぐ	くつろぐ	thư giãn, thoải mái
+11-2	20	ant	忙しい	いそがしい	bận rộn
+11-2	20	rel	気楽な	きらくな	thoải mái
+11-2	21	rel	微笑む	ほほえむ	
+11-2	21	syn	にっこりする	にっこりする	mỉm cười tươi
+11-2	21	rel	笑顔	えがお	nụ cười
+11-2	22	syn	熱中する	ねっちゅうする	say mê, đam mê
+11-2	22	syn	没頭する	ぼっとうする	chìm đắm, mải mê
+11-2	22	rel	趣味	しゅみ	sở thích
+11-2	23	syn	度胸	どきょう	lòng can đảm, gan dạ
+11-2	23	ant	臆病	おくびょう	sự nhút nhát, hèn nhát
+11-2	23	rel	挑戦	ちょうせん	thử thách
+11-3	1	rel	飽きる	あきる	
+11-3	1	syn	うんざりする	うんざりする	chán ngấy, ngán
+11-3	1	ant	夢中になる	むちゅうになる	say mê
+11-3	1	rel	退屈な	たいくつな	nhàm chán, buồn tẻ
+11-3	2	syn	嫌う	きらう	ghét
+11-3	2	syn	拒む	こばむ	từ chối
+11-3	2	ant	喜ぶ	よろこぶ	vui mừng
+11-3	2	rel	苦手な	にがてな	không giỏi, không thích
+11-3	3	syn	へこむ	へこむ	buồn, chán nản
+11-3	3	syn	沈む	しずむ	chìm xuống, trầm uất
+11-3	3	ant	元気になる	げんきになる	vui lên, phấn chấn
+11-3	3	rel	悲しむ	かなしむ	đau buồn
+11-3	4	syn	失望する	しつぼうする	thất vọng
+11-3	4	ant	喜ぶ	よろこぶ	vui mừng
+11-3	4	rel	落ち込む	おちこむ	buồn, thất vọng
+11-3	5	syn	嘆く	なげく	than thở, đau buồn
+11-3	5	ant	喜ぶ	よろこぶ	vui mừng
+11-3	5	rel	涙	なみだ	nước mắt
+11-3	6	syn	気の毒な	きのどくな	tội nghiệp, đáng thương
+11-3	6	syn	哀れな	あわれな	đáng thương, bi thảm
+11-3	6	rel	同情	どうじょう	sự đồng cảm, thương xót
+11-3	7	syn	かわいそうな	かわいそうな	đáng thương, tội nghiệp
+11-3	7	rel	申し訳ない	もうしわけない	xin lỗi, áy náy
+11-3	7	rel	同情する	どうじょうする	thương xót, đồng cảm
+11-3	8	syn	厳しい	きびしい	nghiêm khắc, khắc nghiệt
+11-3	8	syn	辛い	つらい	đau khổ, khó khăn
+11-3	8	ant	楽な	らくな	dễ dàng, thoải mái
+11-3	8	rel	大変な	たいへんな	vất vả
+11-3	9	syn	恐れ	おそれ	nỗi sợ
+11-3	9	syn	怖さ	こわさ	sự đáng sợ
+11-3	9	ant	安心	あんしん	an tâm, yên lòng
+11-3	9	rel	怖い	こわい	đáng sợ
+11-3	10	syn	衝撃	しょうげき	cú sốc, sự chấn động
+11-3	10	rel	驚く	おどろく	ngạc nhiên, kinh ngạc
+11-3	10	rel	落ち込む	おちこむ	buồn, thất vọng
+11-3	11	syn	悔やむ	くやむ	hối tiếc, ân hận
+11-3	11	ant	満足する	まんぞくする	hài lòng, thỏa mãn
+11-3	11	rel	反省	はんせい	sự phản tỉnh, tự kiểm điểm
+11-3	12	syn	困る	こまる	khó xử, lúng túng
+11-3	12	syn	心配する	しんぱいする	lo lắng
+11-3	12	rel	悩み	なやみ	nỗi lo, điều trăn trở
+11-3	13	syn	心配	しんぱい	lo lắng
+11-3	13	syn	問題	もんだい	vấn đề
+11-3	13	rel	悩む	なやむ	trăn trở, phiền muộn
+11-3	14	syn	心配な	しんぱいな	lo lắng
+11-3	14	ant	安心な	あんしんな	an tâm, yên lòng
+11-3	14	rel	恐怖	きょうふ	nỗi sợ hãi
+11-3	15	syn	邪魔な	じゃまな	cản trở, làm phiền
+11-3	15	rel	困る	こまる	khó xử, gặp khó khăn
+11-3	15	rel	面倒な	めんどうな	phiền phức
+11-3	16	syn	厄介な	やっかいな	phiền toái, rắc rối
+11-3	16	ant	簡単な	かんたんな	đơn giản, dễ dàng
+11-3	16	rel	世話	せわ	chăm sóc
+11-3	17	syn	面倒な	めんどうな	phiền phức
+11-3	17	syn	煩わしい	わずらわしい	phiền hà, bực bội
+11-3	17	rel	怠ける	なまける	lười biếng
+11-3	18	syn	つぶやく	つぶやく	lẩm bẩm, thì thầm
+11-3	18	ant	はっきり	はっきり	rõ ràng
+11-3	18	rel	文句	もんく	lời phàn nàn
+11-3	19	syn	一つ一つ	ひとつひとつ	từng cái một
+11-3	19	rel	細かい	こまかい	tỉ mỉ, chi tiết
+11-3	20	syn	うるさい	うるさい	ồn ào
+11-3	20	syn	騒がしい	さわがしい	ồn ào, ầm ĩ
+11-3	20	ant	静かな	しずかな	yên tĩnh
+11-3	20	rel	厳しい	きびしい	nghiêm khắc
+11-4	1	syn	本当に	ほんとうに	thật sự
+11-4	1	syn	心底	しんそこ	từ tận đáy lòng
+11-4	1	ant	うわべだけ	うわべだけ	chỉ bề ngoài
+11-4	1	rel	感謝	かんしゃ	sự biết ơn
+11-4	2	syn	願う	ねがう	cầu mong
+11-4	2	rel	神社	じんじゃ	đền thần
+11-4	2	rel	お祈り	おいのり	lời cầu nguyện
+11-4	3	syn	望む	のぞむ	mong muốn
+11-4	3	syn	願う	ねがう	cầu mong
+11-4	3	ant	絶望	ぜつぼう	tuyệt vọng
+11-4	3	rel	夢	ゆめ	giấc mơ, ước mơ
+11-4	4	syn	祈る	いのる	cầu nguyện
+11-4	4	syn	望む	のぞむ	mong muốn
+11-4	4	rel	願い	ねがい	lời cầu nguyện, điều ước
+11-4	5	syn	望み	のぞみ	mong ước
+11-4	5	rel	願う	ねがう	cầu mong
+11-4	5	rel	お願い	おねがい	nhờ vả, xin
+11-4	6	syn	思う	おもう	nghĩ, cảm thấy
+11-4	6	rel	感覚	かんかく	cảm giác, giác quan
+11-4	6	rel	感情	かんじょう	cảm xúc
+11-4	7	rel	曖昧な	あいまいな	
+11-4	7	syn	漠然とした	ばくぜんとした	mơ hồ, mông lung
+11-4	7	ant	はっきりした	はっきりした	rõ ràng
+11-4	7	rel	微妙な	びみょうな	tế nhị, khó nói
+11-4	8	syn	意外に	いがいに	bất ngờ, ngoài dự kiến
+11-4	8	syn	思ったより	おもったより	hơn dự tính
+11-4	8	ant	やはり	やはり	quả nhiên, đúng như dự đoán
+11-4	8	rel	驚く	おどろく	ngạc nhiên
+11-4	9	syn	そそっかしい	そそっかしい	hậu đậu, bất cẩn
+11-4	9	syn	不注意に	ふちゅういに	một cách bất cẩn
+11-4	9	ant	注意深く	ちゅういぶかく	cẩn thận, chú ý
+11-4	9	rel	忘れる	わすれる	quên
+11-4	10	syn	どうぞ	どうぞ	xin mời, xin hãy
+11-4	10	rel	お願いします	おねがいします	xin hãy, nhờ bạn
+11-4	11	syn	どうにか	どうにか	bằng cách nào đó
+11-4	11	rel	努力	どりょく	nỗ lực
+11-4	12	syn	何気なく	なにげなく	vô tình, không chú ý
+11-4	12	ant	はっきり	はっきり	rõ ràng
+11-4	12	rel	あいまいな	あいまいな	mập mờ, mơ hồ
+11-4	13	syn	すごい	すごい	ghê gớm, tuyệt vời
+11-4	13	syn	とてつもない	とてつもない	phi thường, quá sức
+11-4	13	rel	非常に	ひじょうに	cực kỳ
+11-4	14	rel	態々	わざわざ	
+11-4	14	rel	特別に	とくべつに	đặc biệt
+11-4	14	rel	わざと	わざと	cố ý, cố tình
+11-4	15	syn	ひそかに	ひそかに	bí mật, lén lút
+11-4	15	syn	内緒で	ないしょで	giấu kín, bí mật
+11-4	15	ant	堂々と	どうどうと	đàng hoàng, hiên ngang
+11-4	15	rel	秘密	ひみつ	bí mật
+11-4	16	syn	突然	とつぜん	đột nhiên
+11-4	16	syn	不意に	ふいに	bất chợt
+11-4	16	ant	意図的に	いとてきに	có chủ đích
+11-4	16	rel	思い出す	おもいだす	nhớ lại
+11-4	17	rel	一体	いったい	
+11-4	17	rel	結局	けっきょく	rốt cuộc, cuối cùng
+11-5	1	syn	表す	あらわす	biểu hiện, thể hiện
+11-5	1	syn	伝える	つたえる	truyền đạt
+11-5	1	rel	言葉	ことば	lời nói, ngôn ngữ
+11-5	2	syn	緊張する	きんちょうする	căng thẳng
+11-5	2	ant	落ち着く	おちつく	bình tĩnh
+11-5	2	rel	あせる	あせる	cuống, nôn nóng
+11-5	3	syn	表す	あらわす	biểu hiện, thể hiện
+11-5	3	syn	述べる	のべる	trình bày, nêu
+11-5	3	rel	言葉	ことば	lời nói, ngôn ngữ
+11-5	4	syn	緊張する	きんちょうする	căng thẳng
+11-5	4	ant	落ち着く	おちつく	bình tĩnh
+11-5	4	rel	あせる	あせる	cuống, nôn nóng
+11-5	5	syn	慌てる	あわてる	hoảng hốt, cuống
+11-5	5	syn	急ぐ	いそぐ	vội vàng
+11-5	5	ant	落ち着く	おちつく	bình tĩnh
+11-5	5	rel	あがる	あがる	hồi hộp, run
+11-5	6	syn	落ち着かない	おちつかない	bồn chồn, không yên
+11-5	6	ant	落ち着く	おちつく	bình tĩnh
+11-5	6	rel	どきどきする	どきどきする	hồi hộp
+11-5	7	syn	耐える	たえる	chịu đựng
+11-5	7	syn	辛抱する	しんぼうする	kiên nhẫn, nhẫn nại
+11-5	7	rel	忍耐	にんたい	sự nhẫn nại
+11-5	8	syn	誇る	ほこる	tự hào
+11-5	8	ant	謙遜する	けんそんする	khiêm tốn
+11-5	8	rel	誇り	ほこり	niềm tự hào
+11-5	9	syn	興味	きょうみ	hứng thú, sự quan tâm
+11-5	9	ant	無関心	むかんしん	thờ ơ, không quan tâm
+11-5	9	rel	注目	ちゅうもく	sự chú ý, chú mục
+11-5	10	syn	気分	きぶん	tâm trạng, khí sắc
+11-5	10	rel	ご機嫌	ごきげん	tâm trạng tốt, chào hỏi
+11-5	10	rel	感情	かんじょう	cảm xúc
+11-5	11	syn	大丈夫な	だいじょうぶな	không sao, ổn
+11-5	11	syn	平然とした	へいぜんとした	bình thản, điềm nhiên
+11-5	11	ant	不安な	ふあんな	bất an, lo lắng
+11-5	11	rel	冷静な	れいせいな	bình tĩnh
+11-5	12	syn	真剣な	しんけんな	nghiêm túc
+11-5	12	syn	まじめな	まじめな	nghiêm túc
+11-5	12	ant	冗談	じょうだん	đùa
+11-5	12	rel	本音	ほんね	suy nghĩ thực
+11-5	13	syn	悩む	なやむ	trăn trở, phiền muộn
+11-5	13	syn	迷子になる	まいごになる	bị lạc
+11-5	13	ant	決める	きめる	quyết định
+11-5	13	rel	迷い	まよい	sự phân vân
+11-5	14	syn	ためらい	ためらい	sự do dự, lưỡng lự
+11-5	14	ant	決断	けつだん	quyết đoán
+11-5	14	rel	迷う	まよう	phân vân, lạc đường
+11-5	15	syn	あいまいな	あいまいな	mập mờ, mơ hồ
+11-5	15	syn	デリケートな	デリケートな	nhạy cảm, tế nhị
+11-5	15	ant	明確な	めいかくな	rõ ràng, minh bạch
+11-5	15	rel	複雑な	ふくざつな	phức tạp
+11-5	16	syn	チャーム	チャーム	sự quyến rũ
+11-5	16	syn	魅力的な	みりょくてきな	hấp dẫn, quyến rũ
+11-5	16	rel	人気	にんき	sự nổi tiếng, được yêu thích
+11-5	17	syn	本心	ほんしん	tâm ý thật, lòng thật
+11-5	17	ant	建前	たてまえ	bề ngoài, lời nói xã giao
+11-5	17	rel	正直な	しょうじきな	thật thà
+11-5	18	syn	まだいい	まだいい	vẫn còn khá hơn
+11-5	18	ant	ひどい	ひどい	tệ, kinh khủng
+11-5	18	rel	比べる	くらべる	so sánh
+11-5	19	syn	泣く	なく	khóc
+11-5	19	ant	笑顔	えがお	nụ cười
+11-5	19	rel	感動	かんどう	cảm động
+11-5	19	rel	悲しむ	かなしむ	đau buồn
+11-5	20	syn	嫌う	きらう	ghét
+11-5	20	syn	恨む	うらむ	oán hận, thù hận
+11-5	20	ant	愛する	あいする	yêu thương
+11-5	20	rel	許す	ゆるす	tha thứ
+11-5	21	syn	相談	そうだん	tư vấn, bàn bạc
+11-5	21	rel	悩み	なやみ	nỗi lo, điều trăn trở
+11-5	21	rel	ストレス	ストレス	căng thẳng
+12-1	1	syn	柄	がら	hoa văn, họa tiết
+12-1	1	syn	パターン	パターン	mẫu, kiểu
+12-1	1	rel	デザイン	デザイン	thiết kế
+12-1	2	syn	特色	とくしょく	nét đặc sắc
+12-1	2	syn	特性	とくせい	đặc tính
+12-1	2	rel	個性	こせい	cá tính
+12-1	3	syn	特徴	とくちょう	đặc điểm, đặc trưng
+12-1	3	syn	特長	とくちょう	sở trường, ưu điểm
+12-1	3	rel	独特な	どくとくな	độc đáo
+12-1	4	syn	模様	もよう	hoa văn, họa tiết
+12-1	4	syn	デザイン	デザイン	thiết kế
+12-1	4	ant	無地	むじ	trơn, không có họa tiết
+12-1	4	rel	花柄	はながら	họa tiết hoa
+12-1	5	syn	花模様	はなもよう	họa tiết hoa
+12-1	5	rel	柄	がら	hoa văn, họa tiết
+12-1	5	rel	水玉	みずたま	chấm bi
+12-1	6	syn	ドット	ドット	chấm tròn
+12-1	6	rel	模様	もよう	hoa văn, họa tiết
+12-1	6	rel	しま	しま	kẻ sọc
+12-1	7	syn	ストライプ	ストライプ	kẻ sọc
+12-1	7	rel	たて	たて	chiều dọc
+12-1	7	rel	模様	もよう	hoa văn, họa tiết
+12-1	8	rel	縦	たて	
+12-1	8	ant	横	よこ	chiều ngang
+12-1	8	rel	ななめ	ななめ	chéo, xiên
+12-1	9	syn	水平	すいへい	ngang, thăng bằng
+12-1	9	ant	たて	たて	chiều dọc
+12-1	9	rel	幅	はば	bề ngang, chiều rộng
+12-1	10	syn	斜め	ななめ	chéo, xiên
+12-1	10	ant	まっすぐ	まっすぐ	thẳng
+12-1	10	rel	横	よこ	chiều ngang
+12-1	11	syn	横幅	よこはば	chiều ngang, bề rộng
+12-1	11	rel	長さ	ながさ	chiều dài
+12-1	11	rel	横	よこ	chiều ngang
+12-1	12	syn	しま	しま	kẻ sọc
+12-1	12	rel	模様	もよう	hoa văn, họa tiết
+12-1	12	rel	柄	がら	hoa văn, họa tiết
+12-1	13	syn	シンプルな	シンプルな	đơn giản
+12-1	13	ant	柄	がら	hoa văn, họa tiết
+12-1	13	rel	地味な	じみな	giản dị, mộc mạc
+12-1	14	syn	簡素な	かんそな	giản dị, đơn sơ
+12-1	14	syn	単純な	たんじゅんな	đơn giản
+12-1	14	ant	複雑な	ふくざつな	phức tạp
+12-1	14	rel	無地	むじ	trơn, không có họa tiết
+12-1	15	syn	赤い	あかい	đỏ
+12-1	15	ant	真っ白な	まっしろな	trắng tinh
+12-1	15	rel	真っ青な	まっさおな	xanh thẳm, tái xanh
+12-1	16	syn	不揃いな	ふぞろいな	không đều, không đồng bộ
+12-1	16	ant	そろう	そろう	đồng đều, đủ bộ
+12-1	16	rel	別々	べつべつ	riêng rẽ, tách biệt
+12-1	17	syn	さっぱり	さっぱり	sảng khoái
+12-1	17	ant	もやもや	もやもや	ấm ức, bứt rứt
+12-1	17	rel	さわやかな	さわやかな	tươi mát, sảng khoái
+12-1	18	syn	素晴らしい	すばらしい	tuyệt vời
+12-1	18	syn	立派な	りっぱな	hoành tráng, xuất sắc
+12-1	18	rel	美しい	うつくしい	đẹp, xinh đẹp
+12-2	1	syn	イメージ	イメージ	hình ảnh, ấn tượng
+12-2	1	syn	感じ	かんじ	cảm giác, ấn tượng
+12-2	1	rel	表情	ひょうじょう	biểu cảm, nét mặt
+12-2	2	syn	見た目	みため	vẻ bề ngoài
+12-2	2	syn	外観	がいかん	ngoại quan
+12-2	2	ant	中身	なかみ	nội dung, bên trong
+12-2	2	rel	姿	すがた	dáng, bóng dáng
+12-2	3	syn	状態	じょうたい	trạng thái, tình trạng
+12-2	3	syn	状況	じょうきょう	tình hình, hoàn cảnh
+12-2	3	rel	雰囲気	ふんいき	bầu không khí
+12-2	4	syn	顔つき	かおつき	vẻ mặt, sắc mặt
+12-2	4	ant	無表情	むひょうじょう	không biểu cảm
+12-2	4	rel	笑顔	えがお	nụ cười
+12-2	5	syn	形	かたち	hình dáng
+12-2	5	rel	外見	がいけん	ngoại hình
+12-2	5	rel	様子	ようす	dáng vẻ, tình hình
+12-2	6	syn	ムード	ムード	tâm trạng, bầu không khí
+12-2	6	rel	様子	ようす	tình hình, dáng vẻ
+12-2	6	rel	印象	いんしょう	ấn tượng
+12-2	7	syn	小さい	ちいさい	nhỏ, bé
+12-2	7	syn	子供っぽい	こどもっぽい	trẻ con
+12-2	7	ant	大人っぽい	おとなっぽい	trưởng thành, già dặn
+12-2	7	rel	幼稚な	ようちな	ấu trĩ, non nớt
+12-2	8	syn	格好いい	かっこういい	đẹp, oách
+12-2	8	syn	ハンサムな	ハンサムな	đẹp trai
+12-2	8	ant	かっこ悪い	かっこわるい	xấu, quê
+12-2	8	rel	おしゃれ	おしゃれ	sành điệu, thời trang
+12-2	9	syn	話し方	はなしかた	cách nói chuyện
+12-2	9	rel	敬語	けいご	kính ngữ
+12-2	9	rel	上品な	じょうひんな	thanh lịch
+12-2	10	syn	優雅な	ゆうがな	tao nhã, thanh lịch
+12-2	10	syn	品がある	ひんがある	có phong cách
+12-2	10	ant	下品な	げひんな	thô tục
+12-2	10	rel	言葉づかい	ことばづかい	cách ăn nói
+12-2	11	syn	品がない	ひんがない	thiếu thanh lịch
+12-2	11	ant	上品な	じょうひんな	thanh lịch, nhã nhặn
+12-2	11	rel	失礼な	しつれいな	bất lịch sự
+12-2	12	syn	おとなしい	おとなしい	hiền lành, trầm tính
+12-2	12	syn	目立たない	めだたない	không nổi bật
+12-2	12	ant	派手な	はでな	sặc sỡ, lòe loẹt
+12-2	12	rel	無地	むじ	trơn
+12-2	13	syn	目立つ	めだつ	nổi bật
+12-2	13	syn	華やかな	はなやかな	rực rỡ, lộng lẫy
+12-2	13	ant	地味な	じみな	giản dị, mộc mạc
+12-2	13	rel	おしゃれ	おしゃれ	sành điệu
+12-2	14	syn	かっこいい	かっこいい	đẹp, phong cách
+12-2	14	syn	スリムな	スリムな	thon gọn
+12-2	14	rel	おしゃれ	おしゃれ	sành điệu
+12-2	15	syn	美女	びじょ	mỹ nhân, người đẹp
+12-2	15	rel	ハンサムな	ハンサムな	đẹp trai
+12-2	15	rel	きれいな	きれいな	xinh đẹp
+12-2	16	syn	かっこいい	かっこいい	đẹp trai, phong cách
+12-2	16	syn	男前な	おとこまえな	đẹp trai
+12-2	16	rel	美人	びじん	người đẹp, mỹ nhân
+12-2	17	syn	奇妙な	きみょうな	kỳ lạ, kỳ quặc
+12-2	17	syn	神秘的な	しんぴてきな	huyền bí
+12-2	17	ant	当然な	とうぜんな	đương nhiên
+12-2	17	rel	不可解な	ふかかいな	khó hiểu
+12-2	18	syn	一般的な	いっぱんてきな	chung, phổ biến
+12-2	18	syn	平凡な	へいぼんな	bình thường, tầm thường
+12-2	18	ant	特別な	とくべつな	đặc biệt
+12-2	18	rel	当たり前な	あたりまえな	đương nhiên
+12-2	19	syn	すがすがしい	すがすがしい	sảng khoái, trong lành
+12-2	19	ant	じめじめした	じめじめした	ẩm ướt, oi bức
+12-2	19	rel	すっきり	すっきり	sảng khoái, gọn gàng
+12-2	20	syn	すっきり	すっきり	sảng khoái, gọn gàng
+12-2	20	ant	こってり	こってり	đậm đà, béo ngậy
+12-2	20	rel	さわやかな	さわやかな	tươi mát, dễ chịu
+12-2	21	syn	微笑む	ほほえむ	mỉm cười
+12-2	21	rel	にこにこ	にこにこ	tươi cười
+12-2	21	rel	笑顔	えがお	nụ cười
+12-2	22	syn	にっこり	にっこり	mỉm cười
+12-2	22	ant	しかめっ面	しかめっつら	mặt nhăn nhó
+12-2	22	rel	にやにや	にやにや	cười nhếch mép
+12-2	23	syn	にたにた	にたにた	cười hì hì
+12-2	23	rel	にこにこ	にこにこ	tươi cười
+12-2	23	rel	にっこり	にっこり	mỉm cười
+12-2	24	syn	生き生き	いきいき	sống động, sinh động
+12-2	24	syn	元気な	げんきな	khỏe mạnh, năng động
+12-2	24	ant	ぐったり	ぐったり	kiệt sức, mệt lử
+12-2	24	rel	活発な	かっぱつな	hoạt bát, sôi nổi
+12-2	25	syn	流暢に	りゅうちょうに	trôi chảy, lưu loát
+12-2	25	ant	たどたどしい	たどたどしい	ấp úng, lắp bắp
+12-2	25	rel	上手な	じょうずな	giỏi, khéo
+12-3	1	syn	面	めん	mặt, bề mặt
+12-3	1	ant	裏面	うらめん	mặt sau, mặt trái
+12-3	1	rel	外見	がいけん	ngoại hình, vẻ bề ngoài
+12-3	2	syn	素晴らしい	すばらしい	tuyệt vời
+12-3	2	syn	見事な	みごとな	tuyệt đẹp, đáng khen
+12-3	2	ant	みっともない	みっともない	xấu hổ, đáng xấu hổ
+12-3	2	rel	偉大な	いだいな	vĩ đại
+12-3	3	syn	際立つ	きわだつ	nổi bật, trội hẳn
+12-3	3	ant	目立たない	めだたない	không nổi bật
+12-3	3	rel	派手な	はでな	sặc sỡ, lòe loẹt
+12-3	4	syn	ぴかぴか	ぴかぴか	sáng bóng, sáng loáng
+12-3	4	rel	輝く	かがやく	tỏa sáng, lấp lánh
+12-3	4	rel	光る	ひかる	phát sáng
+12-3	5	syn	きらきら	きらきら	lấp lánh
+12-3	5	ant	汚い	きたない	bẩn
+12-3	5	rel	磨く	みがく	đánh bóng
+12-3	6	syn	違う	ちがう	khác, sai
+12-3	6	ant	同じ	おなじ	giống nhau
+12-3	6	rel	区別	くべつ	sự phân biệt
+12-3	7	syn	ぼーっと	ぼーっと	thẫn thờ, lơ đãng
+12-3	7	ant	はっきり	はっきり	rõ ràng
+12-3	7	rel	うっかり	うっかり	sơ ý, bất cẩn
+12-3	8	syn	大きい	おおきい	to, lớn
+12-3	8	ant	小型	こがた	cỡ nhỏ
+12-3	8	rel	中型	ちゅうがた	cỡ trung
+12-3	9	syn	やや多い	ややおおい	hơi nhiều
+12-3	9	ant	少なめ	すくなめ	hơi ít
+12-3	9	rel	大きめ	おおきめ	hơi lớn
+12-3	10	syn	やや大きい	ややおおきい	hơi to
+12-3	10	ant	小さめ	ちいさめ	hơi nhỏ
+12-3	10	rel	多め	おおめ	hơi nhiều
+12-3	11	syn	やや太い	ややふとい	hơi dày
+12-3	11	ant	細め	ほそめ	hơi mảnh
+12-3	11	rel	大きめ	おおきめ	hơi lớn
+12-3	12	syn	完全な	かんぜんな	hoàn toàn
+12-3	12	ant	不完全な	ふかんぜんな	không hoàn chỉnh
+12-3	12	rel	理想	りそう	lý tưởng
+12-3	13	syn	十分に	じゅうぶんに	đủ, đầy đủ
+12-3	13	syn	いっぱい	いっぱい	đầy, nhiều
+12-3	13	ant	わずか	わずか	chỉ một chút
+12-3	13	rel	多め	おおめ	hơi nhiều
+12-3	14	syn	少し	すこし	một chút
+12-3	14	syn	やや	やや	hơi, đôi chút
+12-3	14	rel	それほど	それほど	đến mức đó
+12-3	15	syn	そんなに	そんなに	đến thế
+12-3	15	rel	多少	たしょう	ít nhiều, đôi chút
+12-3	16	syn	小さくなる	ちいさくなる	trở nên nhỏ hơn
+12-3	16	ant	伸びる	のびる	giãn ra, kéo dài
+12-3	16	rel	縮める	ちぢめる	thu ngắn, co lại
+12-4	1	syn	現在	げんざい	hiện tại
+12-4	1	syn	近代	きんだい	cận đại
+12-4	1	ant	古代	こだい	cổ đại
+12-4	1	rel	現実	げんじつ	hiện thực
+12-4	2	syn	実際	じっさい	thực tế
+12-4	2	ant	理想	りそう	lý tưởng
+12-4	2	ant	夢	ゆめ	giấc mơ
+12-4	2	rel	現代	げんだい	hiện đại
+12-4	3	syn	夢	ゆめ	giấc mơ, ước mơ
+12-4	3	ant	現実	げんじつ	hiện thực
+12-4	3	rel	完ぺきな	かんぺきな	hoàn hảo
+12-4	4	syn	すごい	すごい	ghê gớm, phi thường
+12-4	4	syn	立派な	りっぱな	hoành tráng, xuất sắc
+12-4	4	rel	偉い	えらい	giỏi, vĩ đại
+12-4	5	syn	当たり前な	あたりまえな	đương nhiên
+12-4	5	syn	もちろん	もちろん	dĩ nhiên
+12-4	5	ant	意外な	いがいな	bất ngờ
+12-4	5	rel	普通	ふつう	bình thường
+12-4	6	syn	当然な	とうぜんな	đương nhiên
+12-4	6	ant	不思議な	ふしぎな	kỳ lạ
+12-4	6	rel	常識	じょうしき	thường thức
+12-4	7	syn	裕福な	ゆうふくな	giàu có, sung túc
+12-4	7	syn	リッチな	リッチな	giàu có
+12-4	7	ant	貧乏な	びんぼうな	nghèo
+12-4	7	rel	財産	ざいさん	tài sản
+12-4	8	syn	貧乏な	びんぼうな	nghèo khổ
+12-4	8	ant	裕福な	ゆうふくな	giàu có
+12-4	8	ant	豊かな	ゆたかな	phong phú, giàu có
+12-4	8	rel	金持ち	かねもち	người giàu
+12-4	9	syn	貧しい	まずしい	nghèo
+12-4	9	ant	裕福な	ゆうふくな	giàu có
+12-4	9	rel	節約する	せつやくする	tiết kiệm
+12-4	10	syn	発達する	はったつする	phát triển
+12-4	10	syn	成長する	せいちょうする	tăng trưởng
+12-4	10	ant	衰退する	すいたいする	suy thoái
+12-4	10	rel	進歩する	しんぽする	tiến bộ
+12-4	11	syn	発展する	はってんする	phát triển
+12-4	11	syn	向上する	こうじょうする	nâng cao
+12-4	11	ant	後退する	こうたいする	lùi lại, thụt lùi
+12-4	11	rel	技術	ぎじゅつ	kỹ thuật, công nghệ
+12-4	12	syn	強い	つよい	mạnh
+12-4	12	syn	パワフルな	パワフルな	mạnh mẽ
+12-4	12	ant	弱い	よわい	yếu
+12-4	12	rel	パワー	パワー	sức mạnh
+12-4	13	syn	力	ちから	sức mạnh, sức lực
+12-4	13	syn	エネルギー	エネルギー	năng lượng
+12-4	13	rel	強力な	きょうりょくな	mạnh mẽ
+12-4	14	syn	いっぱいになる	いっぱいになる	trở nên đầy
+12-4	14	ant	枯れる	かれる	cạn kiệt, khô héo
+12-4	14	rel	たっぷり	たっぷり	đầy, nhiều
+12-4	15	syn	崩壊する	ほうかいする	sụp đổ
+12-4	15	ant	安定する	あんていする	ổn định
+12-4	15	rel	壊れる	こわれる	bị hỏng, bị vỡ
+12-4	16	syn	過ぎる	すぎる	trôi qua, qua
+12-4	16	rel	時間	じかん	thời gian
+12-4	17	syn	約	やく	khoảng
+12-4	17	syn	ごろ	ごろ	khoảng, tầm
+12-4	17	rel	左右	さゆう	trái phải
+12-4	18	syn	活発な	かっぱつな	sôi nổi, hoạt bát
+12-4	18	ant	衰える	おとろえる	suy yếu
+12-4	18	rel	発展する	はってんする	phát triển
+12-4	19	syn	業界	ぎょうかい	giới kinh doanh, ngành
+12-4	19	rel	工業	こうぎょう	công nghiệp
+12-4	19	rel	農業	のうぎょう	nông nghiệp
+12-4	20	syn	製造業	せいぞうぎょう	ngành chế tạo
+12-4	20	rel	商業	しょうぎょう	thương nghiệp
+12-4	20	rel	産業	さんぎょう	ngành sản xuất
+12-4	21	syn	商売	しょうばい	buôn bán, kinh doanh
+12-4	21	syn	貿易	ぼうえき	thương mại, mậu dịch
+12-4	21	rel	工業	こうぎょう	công nghiệp
+12-4	22	syn	農作	のうさく	canh tác, trồng trọt
+12-4	22	rel	工業	こうぎょう	công nghiệp
+12-4	22	rel	産業	さんぎょう	ngành sản xuất
+12-5	1	syn	話す	はなす	nói chuyện
+12-5	1	syn	述べる	のべる	trình bày
+12-5	1	rel	物語	ものがたり	câu chuyện
+12-5	2	syn	解決する	かいけつする	giải quyết
+12-5	2	rel	ストレス	ストレス	căng thẳng
+12-5	2	rel	問題	もんだい	vấn đề
+12-5	3	syn	各自	かくじ	mỗi người
+12-5	3	syn	おのおの	おのおの	mỗi cái, mỗi người
+12-5	3	rel	別々	べつべつ	riêng rẽ
+12-5	4	syn	片側	かたがわ	một bên, một phía
+12-5	4	ant	両方	りょうほう	cả hai bên
+12-5	4	rel	一方	いっぽう	một phía, mặt khác
+12-5	5	syn	取り囲む	とりかこむ	bao vây, vây quanh
+12-5	5	rel	周り	まわり	xung quanh
+12-5	6	syn	代理	だいり	đại diện, thay thế
+12-5	6	rel	交換する	こうかんする	trao đổi
+12-5	6	rel	代える	かえる	thay thế
+12-5	7	syn	友情	ゆうじょう	tình bạn
+12-5	7	syn	親善	しんぜん	thân thiện, hữu nghị
+12-5	7	ant	敵対	てきたい	thù địch, đối kháng
+12-5	7	rel	交流	こうりゅう	giao lưu
+12-5	8	syn	望む	のぞむ	mong muốn, hy vọng
+12-5	8	syn	楽しみにする	たのしみにする	mong chờ
+12-5	8	ant	失望する	しつぼうする	thất vọng
+12-5	8	rel	希望	きぼう	hy vọng
+12-5	9	syn	見分ける	みわける	phân biệt, nhận ra
+12-5	9	rel	差別	さべつ	phân biệt đối xử
+12-5	9	rel	異なる	ことなる	khác nhau
+12-5	10	syn	偏見	へんけん	thành kiến
+12-5	10	ant	平等	びょうどう	bình đẳng
+12-5	10	rel	区別	くべつ	sự phân biệt
+12-5	11	syn	限度	げんど	giới hạn, mức độ
+12-5	11	ant	無限	むげん	vô hạn
+12-5	11	rel	我慢	がまん	kiên nhẫn, chịu đựng
+12-5	12	syn	伝わる	つたわる	được truyền đạt
+12-5	12	rel	コミュニケーション	コミュニケーション	giao tiếp
+12-5	12	rel	ジェスチャー	ジェスチャー	cử chỉ, điệu bộ
+12-5	13	syn	身振り	みぶり	cử chỉ, điệu bộ
+12-5	13	syn	手振り	てぶり	cử chỉ tay
+12-5	13	rel	通じる	つうじる	giao tiếp được
+12-5	14	syn	都	みやこ	thủ đô, kinh đô
+12-5	14	rel	地方	ちほう	địa phương
+12-5	14	rel	都市	とし	thành phố
+12-5	15	syn	スムーズな	スムーズな	trôi chảy, suôn sẻ
+12-5	15	syn	好調な	こうちょうな	thuận lợi, tốt đẹp
+12-5	15	ant	不調な	ふちょうな	không thuận lợi
+12-5	15	rel	うまくいく	うまくいく	suôn sẻ, thuận lợi
+12-5	16	syn	ターゲット	ターゲット	mục tiêu, đối tượng
+12-5	16	rel	目的	もくてき	mục đích
+12-5	17	syn	知らせる	しらせる	thông báo, báo cho biết
+12-5	17	syn	連絡する	れんらくする	liên lạc
+12-5	17	rel	報告する	ほうこくする	báo cáo
+12-5	18	syn	姿勢	しせい	tư thế, thái độ
+12-5	18	rel	行動	こうどう	hành động
+12-5	18	rel	礼儀	れいぎ	lễ nghi, phép lịch sự
+12-5	19	syn	要求する	ようきゅうする	yêu cầu
+12-5	19	syn	探す	さがす	tìm kiếm
+12-5	19	rel	期待する	きたいする	kỳ vọng
+12-5	20	syn	結果	けっか	kết quả
+12-5	20	rel	議論	ぎろん	tranh luận
+12-5	20	rel	判断する	はんだんする	phán đoán
+12-5	21	syn	裏返す	うらがえす	lật ngược, trở mặt
+12-5	21	rel	ひっくり返る	ひっくりかえる	bị lật, bị đảo ngược
+12-5	22	syn	拡大する	かくだいする	mở rộng
+12-5	22	ant	縮む	ちぢむ	co lại
+12-5	22	rel	広げる	ひろげる	mở rộng
+12-5	23	syn	拡大する	かくだいする	mở rộng
+12-5	23	syn	伸ばす	のばす	kéo dài, mở rộng
+12-5	23	ant	縮める	ちぢめる	thu hẹp, co lại
+12-5	23	rel	広がる	ひろがる	lan rộng
+12-5	24	syn	行動する	こうどうする	hành động
+12-5	24	ant	休止する	きゅうしする	tạm ngừng
+12-5	24	rel	ボランティア	ボランティア	tình nguyện viên
+12-5	25	syn	奉仕活動	ほうしかつどう	hoạt động phục vụ, hoạt động cộng đồng
+12-5	25	rel	活動	かつどう	hoạt động
+12-5	25	rel	参加する	さんかする	tham gia

@@ -1,0 +1,22 @@
+1|これも何かの縁だと思います。|Tôi nghĩ đây cũng là cái duyên.|@/illust/svg/n1-72c8d8e300.svg
+2|一見簡単そうだが、実は難しい。|Thoạt nhìn có vẻ dễ nhưng thực ra khó.|@/illust/svg/n1-acc2792f41.svg
+3|わざわざ来ていただき、恐縮です。|Anh đã cất công đến, tôi thật áy náy.|D.shy.smile.down.wave heart house
+4|彼女は思いやりのある人だ。|Cô ấy là người biết quan tâm người khác.|D.happy.sad.give.down heart hand
+5|彼は周りへの気配りができる。|Anh ấy biết chu đáo với mọi người xung quanh.|G.smile.happy.smile cup heart
+6|すぐにクラスの仲間と打ち解けた。|Tôi nhanh chóng thân thiết với bạn trong lớp.|G.happy.laugh.happy school heart
+7|彼の好意に甘えることにした。|Tôi quyết định nhận lòng tốt của anh ấy.|@/illust/svg/n1-0c8d41a572.svg
+8|彼は大人の色気がある。|Anh ấy có sức hút của người trưởng thành.|A.smile.hips sparkle heart
+9|見栄を張って高い時計を買った。|Vì sĩ diện mà tôi mua chiếc đồng hồ đắt tiền.|A.laugh.hips clock coin
+10|彼は見栄っ張りで、ブランド品ばかり持っている。|Anh ta hay sĩ diện, toàn dùng đồ hàng hiệu.|A.laugh.hips bag crown
+11|声をかけたら、人違いだった。|Tôi gọi người ta thì hóa ra nhầm người.|D.surprised.surprised.wave.down q sweat
+12|約束の日を勘違いしていた。|Tôi nhầm ngày hẹn.|A.surprised.head calendar q
+13|そんなうわさは根も葉もない話だ。|Tin đồn đó hoàn toàn vô căn cứ.|A.angry.point speech cross
+14|彼が結婚したなんて初耳だ。|Anh ấy cưới rồi à, lần đầu tôi nghe đấy.|C.surprised.head ring excl
+15|甘い言葉に惑わされてはいけない。|Không được để lời ngon ngọt làm mờ mắt.|D.laugh.worried.mouth.head speech heart
+16|彼は早口で、聞き取れない。|Anh ấy nói nhanh nên tôi nghe không kịp.|D.laugh.worried.mouth.head speech motion
+17|父はひげを生やしている。|Bố tôi để râu.|A.calm.head mirror dots
+18|髪をいじる癖がある。|Tôi có tật hay mân mê tóc.|@/illust/svg/n1-0785aa7ff0.svg
+19|寝ている弟の肩を揺すって起こした。|Tôi lay vai em trai đang ngủ để đánh thức nó.|D.smile.sleepy.give.down bed zzz
+20|彼はマナーをよく心得ている。|Anh ấy rất am tường phép lịch sự.|A.smile.hips tie check
+21|彼の話は常識を欠いている。|Lời anh ta nói thiếu thường thức.|A.neutral.mouth speech minus
+22|老人はおもむろに口を開いた。|Ông lão chầm chậm mở lời.|A.calm.mouth speech dots

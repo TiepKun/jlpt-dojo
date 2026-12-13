@@ -1,0 +1,25 @@
+1|台風の前に食料を買い込んだ。|Trước bão tôi mua trữ thực phẩm.|A.worried.carry bag typhoon
+2|先着百名様にプレゼントがあります。|Có quà cho một trăm khách đến trước.|O gift num1 flag
+3|期間限定のキャンペーン中だ。|Đang có chiến dịch giới hạn thời gian.|@/illust/svg/n1-9484ac80fe.svg
+4|全商品一律五百円だ。|Tất cả sản phẩm đồng giá năm trăm yên.|O box coin equal
+5|この絵には大きな値打ちがある。|Bức tranh này có giá trị lớn.|O star coin crown
+6|彼の行動は尊敬に値する。|Hành động của anh ấy đáng được tôn trọng.|A.happy.hips medal star
+7|この店は値段が良心的だ。|Quán này giá cả phải chăng.|O building coin check
+8|正味三時間で仕事を終えた。|Tôi xong việc trong đúng ba tiếng thực tế.|A.happy.hold clock check
+9|国産の野菜を選ぶ。|Chọn rau sản xuất trong nước.|A.smile.hold veg flag
+10|その商品は在庫がない。|Sản phẩm đó không còn hàng tồn kho.|O box cross dots
+11|このきっぷは三日間有効だ。|Vé này có hiệu lực ba ngày.|O ticket calendar check
+12|父の名義で家を買った。|Mua nhà đứng tên bố.|A.calm.hold doc house
+13|代金を一括で支払った。|Tôi trả hết tiền một lần.|@/illust/svg/n1-0b8447a8b1.svg
+14|ドルを円に換算する。|Quy đổi đô la sang yên.|O coin right equal
+15|ワインはピンからキリまである。|Rượu vang có đủ loại từ tốt nhất đến tệ nhất.|O cup up down
+16|欲しい物を数えたら切りがない。|Đếm những thứ muốn có thì không bao giờ hết.|A.happy.think gift dots
+17|切りがいいところで休憩しよう。|Đến chỗ dừng hợp lý thì nghỉ thôi.|A.smile.down clock cup
+18|手近な材料で料理を作る。|Nấu ăn bằng nguyên liệu có sẵn trong tầm tay.|A.smile.hold veg pot
+19|細やかな気配りに感動した。|Cảm động trước sự quan tâm chu đáo.|@/illust/svg/n1-3d40bc71e0.svg
+20|春になって寒さが緩んできた。|Sang xuân cái lạnh dịu đi.|O sun snow down
+21|すかさず反論した。|Phản bác ngay lập tức.|@/illust/svg/n1-136763c89c.svg
+22|店は市場から野菜を仕入れる。|Cửa hàng nhập rau từ chợ đầu mối.|A.smile.carry veg building
+23|不良品を交換してもらった。|Tôi được đổi hàng lỗi.|D.smile.worried.give.give box right
+24|古い車を下取りに出した。|Tôi đem xe cũ đi đổi bù tiền.|@/illust/svg/n1-731739af8e.svg
+25|この店はアフターサービスがいい。|Cửa hàng này có dịch vụ sau bán hàng tốt.|D.smile.happy.hold.down tool check

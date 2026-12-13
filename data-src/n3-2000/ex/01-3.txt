@@ -1,0 +1,23 @@
+1|彼女は優しくて明るい人だ。|Cô ấy là người hiền và vui vẻ.|C.happy.wave heart sun
+2|彼は毎日駅まで送ってくれる。|Anh ấy ngày nào cũng đưa tôi ra ga.|D.smile.happy.wave.wave train heart
+3|母の料理には愛情がこもっている。|Món mẹ nấu chứa đầy tình cảm.|A.happy.hold pot heart
+4|旅行先ですてきな出会いがあった。|Tôi đã có một cuộc gặp gỡ tuyệt vời ở nơi du lịch.|D.surprised.happy.wave.wave sparkle suitcase
+5|旅行先で彼と出会った。|Tôi gặp anh ấy trong chuyến đi.|@/illust/svg/n3-ac9772e1b8.svg
+6|彼女と付き合っている。|Tôi đang hẹn hò với cô ấy.|@/illust/svg/n3-629b66efdf.svg
+7|二人は三年前から交際している。|Hai người hẹn hò từ ba năm trước.|D.happy.shy.down.down heart calendar
+8|卒業を記念して、写真を撮った。|Chúng tôi chụp ảnh kỷ niệm tốt nghiệp.|G.happy.laugh.happy camera school
+9|今日は二人の結婚記念日だ。|Hôm nay là ngày kỷ niệm ngày cưới của hai người.|D.happy.happy.hold.hold ring cake
+10|弟とおもちゃのことでけんかした。|Tôi cãi nhau với em trai vì đồ chơi.|D.angry.angry.shout.shout anger box
+11|親に言い返す。|Cãi lại bố mẹ.|@/illust/svg/n1-c808c8adcf.svg
+12|約束を忘れたので、友達に謝った。|Vì quên hẹn nên tôi xin lỗi bạn.|D.sad.neutral.down.down sweat clock
+13|けんかした友達とやっと仲直りした。|Cuối cùng tôi cũng làm lành với người bạn đã cãi nhau.|D.happy.happy.give.give handshake heart
+14|子どもを動物園に連れて行った。|Tôi dẫn con đi sở thú.|D.happy.happy.wave.down cat ticket
+15|友達を家に連れて来てもいい？|Con dẫn bạn về nhà được không?|D.smile.happy.wave.wave house heart
+16|秘密を守る。|Giữ bí mật.|@/illust/v/f8e10372cd84.webp
+17|このことは先生には内緒にしてね。|Chuyện này giữ bí mật với thầy nhé.|D.smile.shy.mouth.down lock speech
+18|彼女は誰からも好かれている。|Cô ấy được mọi người yêu mến.|G.happy.happy.happy heart star
+19|兄は学生の頃よくもてた。|Hồi đi học anh tôi rất đào hoa.|C.happy.hips heart sparkle
+20|彼女にふられて落ち込んでいる。|Bị bạn gái đá nên tôi đang buồn.|A.cry.down brokenheart rain
+21|両親の勧めでお見合いをした。|Tôi đi xem mặt theo lời khuyên của bố mẹ.|D.shy.smile.down.down ring cup
+22|恋愛と仕事を両立するのは難しい。|Cân bằng yêu đương và công việc thật khó.|A.worried.think heart building
+23|神の存在。|Sự tồn tại của thần linh.|@/illust/svg/n2-1814f6ee38.svg

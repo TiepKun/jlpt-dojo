@@ -1,0 +1,23 @@
+1|彼は感情を顔に出さない。|Anh ấy không để lộ cảm xúc trên mặt.|A.neutral.down heart lock
+2|子どもの頃、パイロットにあこがれていた。|Hồi nhỏ tôi khao khát làm phi công.|A.happy.think plane star
+3|毎日休みだなんて、うらやましい。|Ngày nào cũng nghỉ, thật đáng ghen tị.|D.laugh.sad.wave.down sun heart
+4|落ち着いて話す。|Nói chuyện bình tĩnh.|@/illust/v/e458ed169e2a.webp
+5|プレゼントに感激した。|Xúc động vì món quà.|@/illust/v/3ad11cdbc040.webp
+6|その映画を見て感動した。|Xem bộ phim đó tôi cảm động.|C.cry.down film heart
+7|彼の努力に感心した。|Tôi khâm phục nỗ lực của anh ấy.|D.surprised.happy.point.hold trophy star
+8|この歌を聞くと、子どもの頃がなつかしい。|Nghe bài hát này lại nhớ thời thơ ấu.|A.calm.think note heart
+9|気軽に相談してください。|Cứ thoải mái trao đổi nhé.|D.smile.smile.wave.mouth speech heart
+10|気楽な一人暮らし。|Cuộc sống một mình thoải mái.|@/illust/v/ebb89bd1dd4d.webp
+11|家族と一緒にいられて幸せだ。|Được ở bên gia đình thật hạnh phúc.|G.happy.happy.happy heart house
+12|冗談を言って、みんなを笑わせた。|Tôi nói đùa làm mọi người cười.|G.laugh.laugh.laugh speech sparkle
+13|ユーモアのある人。|Người có khiếu hài hước.|@/illust/svg/n3-1196df3d09.svg
+14|昨日はゆかいな一日だった。|Hôm qua là một ngày vui vẻ.|C.laugh.up sun note
+15|彼は家族を心から愛している。|Anh ấy yêu gia đình từ tận đáy lòng.|D.happy.happy.down.down heart house
+16|彼の真剣な顔を初めて見た。|Lần đầu tôi thấy khuôn mặt nghiêm túc của anh ấy.|A.angry.hips eye excl
+17|胸がどきどきする。|Tim đập thình thịch.|@/illust/svg/n2-7a1d7e84f7.svg
+18|明日の旅行を思うと、わくわくする。|Nghĩ đến chuyến đi ngày mai là háo hức.|C.happy.up suitcase sparkle
+19|無事と聞いてほっとした。|Nghe bình an thì thở phào.|@/illust/svg/n3-bd46c15161.svg
+20|休みの日は家でのんびりする。|Ngày nghỉ tôi thong thả ở nhà.|C.calm.down sofa cup
+21|赤ちゃんがほほえんでいる。|Em bé đang mỉm cười.|A.happy.carry baby sparkle
+22|弟はゲームに夢中だ。|Em trai say mê trò chơi.|A.happy.hold tv star
+23|勇気を出して話す。|Lấy can đảm để nói.|@/illust/svg/n3-7072179ad3.svg

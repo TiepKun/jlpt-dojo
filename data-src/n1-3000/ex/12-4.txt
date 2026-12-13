@@ -1,0 +1,21 @@
+1|ポジティブに考えよう。|Hãy suy nghĩ tích cực.|A.happy.up sun plus
+2|みずみずしい桃を食べた。|Đã ăn quả đào tươi mọng.|O veg water sparkle
+3|彼女はしとやかに歩く。|Cô ấy bước đi dịu dàng.|A.calm.down flower
+4|優雅な休日を過ごす。|Trải qua kỳ nghỉ thanh nhã.|A.calm.hold cup flower
+5|チャーミングな笑顔だ。|Nụ cười duyên dáng.|A.happy.cheek heart
+6|ソフトな口調で話す。|Nói bằng giọng nhẹ nhàng.|A.smile.mouth speech
+7|シャープな頭脳を持っている。|Có bộ óc sắc sảo.|A.think.point bulb
+8|明快な答えが返ってきた。|Đã nhận được câu trả lời rõ ràng.|A.smile.point check
+9|りりしい顔つきの青年だ。|Chàng thanh niên có gương mặt oai phong.|A.calm.hips star
+10|誘いをやんわりと断った。|Khéo léo từ chối lời mời.|A.smile.wave cross
+11|彼は滑らかに英語を話す。|Anh ấy nói tiếng Anh trôi chảy.|A.smile.mouth speech globe
+12|堂々と意見を述べた。|Đường hoàng trình bày ý kiến.|A.calm.point microphone
+13|健全な体に健全な心が宿る。|Tinh thần lành mạnh trong cơ thể lành mạnh.|A.happy.up dumbbell heart
+14|とびきりおいしいケーキだ。|Bánh ngon hảo hạng.|A.happy.hold cake sparkle
+15|彼女は運動神経が抜群だ。|Cô ấy có khả năng vận động xuất sắc.|A.happy.run medal
+16|猫はすばしっこくて捕まらない。|Con mèo lanh lẹ nên không bắt được.|O cat motion
+17|彼女は恥じらいながら答えた。|Cô ấy e thẹn trả lời.|A.shy.cheek speech
+18|口で言うのはたやすい。|Nói thì dễ.|@/illust/svg/n1-8b06fecf5b.svg
+19|白鳥が悠々と泳いでいる。|Thiên nga thong thả bơi lội.|O water wave
+20|彼はめきめき上達した。|Anh ấy tiến bộ vượt bậc.|A.happy.up chartup
+21|旅館のサービスは至れり尽くせりだった。|Dịch vụ của lữ quán chu đáo tận tình.|A.smile.give cup house

@@ -1,0 +1,27 @@
+1|映画を制作する。|Sản xuất phim.|O film camera
+2|番組を制作する。|Sản xuất chương trình.|@/illust/svg/n2-620259d148.svg
+3|ドアを押さえる。|Giữ cửa.|@/illust/svg/n3-d69742be90.svg
+4|怒りを抑える。|Kìm nén cơn giận.|A.angry.cheek anger
+5|乗り越した分を駅で精算した。|Thanh toán phần đi quá ga ở nhà ga.|@/illust/v/7fdcd5d96ddc.webp
+6|借金を清算した。|Đã thanh toán hết nợ.|A.calm.give coin check
+7|会議は終始なごやかだった。|Cuộc họp từ đầu đến cuối đều hòa nhã.|G.smile.down chair
+8|彼は始終文句を言っている。|Anh ta lúc nào cũng phàn nàn.|@/illust/svg/n1-9bdb2e7d34.svg
+9|危険を冒して山に登った。|Liều mạng leo núi.|A.worried.up mountain warning
+10|他国の領土を侵す。|Xâm phạm lãnh thổ nước khác.|O flag map warning
+11|罪を犯す。|Phạm tội.|@/illust/svg/n2-8d8615620e.svg
+12|1年間の保証。|Bảo hành 1 năm.|@/illust/v/b5863ebf5e09.webp
+13|安全を保障する。|Bảo đảm an toàn.|@/illust/v/58bf2c3a84aa.webp
+14|被害者に補償する。|Bồi thường cho nạn nhân.|@/illust/svg/n1-34c0507c32.svg
+15|利益ばかり追求する会社。|Công ty chỉ theo đuổi lợi nhuận.|@/illust/svg/n1-fd6823eede.svg
+16|記者が政治家の責任を追及した。|Nhà báo truy cứu trách nhiệm chính trị gia.|@/illust/v/a28c6ba55bde.webp
+17|真理を追究する。|Truy tìm chân lý.|@/illust/svg/n1-1c7837e6fa.svg
+18|ごみを分別して捨てる。|Phân loại rác rồi vứt.|A.calm.hold trash
+19|彼はもう分別のある大人だ。|Anh ấy đã là người lớn biết lẽ phải.|A.calm.think scale
+20|彼の心中は察するに余りある。|Nỗi lòng anh ấy thật khó mà hình dung hết.|A.sad.down heart
+21|小説の最後で二人は心中する。|Cuối tiểu thuyết hai người tự sát cùng nhau.|O book brokenheart
+22|彼は日本画の大家だ。|Ông ấy là bậc thầy hội họa Nhật Bản.|A.calm.hold brush crown
+23|大家さんに家賃を払う。|Trả tiền nhà cho chủ nhà.|A.smile.give house coin
+24|市場で魚を買う。|Mua cá ở chợ.|O fish veg coin
+25|海外の市場に進出する。|Mở rộng ra thị trường nước ngoài.|O globe chartup
+26|目下、調査中です。|Hiện đang điều tra.|@/illust/svg/n1-7bcb7a35e4.svg
+27|目下、調査中です。|Hiện đang điều tra.|@/illust/svg/n1-7bcb7a35e4.svg

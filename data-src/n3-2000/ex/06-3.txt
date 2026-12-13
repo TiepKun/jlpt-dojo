@@ -1,0 +1,23 @@
+1|上司に報告する。|Báo cáo với cấp trên.|@/illust/v/478c1a23bac8.webp
+2|部長は部下に優しい。|Trưởng phòng hiền với cấp dưới.|D.smile.happy.give.down tie heart
+3|先輩に仕事を教えてもらった。|Tôi được đàn anh chỉ việc.|@/illust/gen/n3-senpai.webp
+4|名刺に肩書きが書いてある。|Chức danh được ghi trên danh thiếp.|O doc tie check
+5|先輩にアドバイスをもらう。|Nhận lời khuyên từ đàn anh.|@/illust/2129038bf6d5.png
+6|最後に社長からひとことお願いします。|Cuối cùng xin giám đốc nói đôi lời.|A.calm.mouth microphone tie
+7|同僚と昼ご飯を食べる。|Ăn trưa với đồng nghiệp.|D.happy.happy.hold.hold bowl tie
+8|彼とは会社の同期だ。|Tôi và anh ấy vào công ty cùng đợt.|D.smile.smile.wave.wave building calendar
+9|夏に一週間の休暇を取る。|Mùa hè tôi nghỉ phép một tuần.|A.happy.wave sun suitcase
+10|明日はオフだから、映画を見に行く。|Mai được nghỉ nên tôi đi xem phim.|A.happy.hold film ticket
+11|責任を取る。|Chịu trách nhiệm.|@/illust/v/70cf8c84be61.webp
+12|プレッシャーを感じる。|Cảm thấy áp lực.|@/illust/svg/n2-b1728f0ff4.svg
+13|給料が安いことに不満がある。|Tôi bất mãn vì lương thấp.|A.angry.head coin minus
+14|上司の命令で出張に行った。|Tôi đi công tác theo lệnh cấp trên.|D.angry.calm.point.down suitcase tie
+15|上司の指示に従う。|Làm theo chỉ thị cấp trên.|@/illust/v/381398b3cda3.webp
+16|若い頃はずいぶん苦労した。|Hồi trẻ tôi đã rất vất vả.|A.sad.carry box sweat
+17|一日中歩いて、くたくただ。|Đi bộ cả ngày nên rã rời.|C.sleepy.down shoe sweat
+18|計算ミスをした。|Tính toán sai.|@/illust/svg/n3-0217c5e2e4.svg
+19|結果を報告する。|Báo cáo kết quả.|@/illust/v/397b62d5b218.webp
+20|金曜日に会社の飲み会がある。|Thứ Sáu có buổi nhậu công ty.|G.happy.laugh.happy cup moon
+21|新入社員の歓迎会を開いた。|Chúng tôi tổ chức tiệc chào mừng nhân viên mới.|G.happy.happy.happy cup flower
+22|この店は二時間飲み放題だ。|Quán này uống thoải mái trong hai tiếng.|O cup clock plus
+23|部長にビールをつぐ。|Rót bia cho trưởng phòng.|D.smile.happy.give.hold cup tie

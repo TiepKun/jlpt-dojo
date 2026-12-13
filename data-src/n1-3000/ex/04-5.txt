@@ -1,0 +1,27 @@
+1|新しい機種のスマホを買った。|Tôi mua điện thoại mẫu mới.|A.happy.hold phone sparkle
+2|社員全員に端末を配った。|Phát thiết bị đầu cuối cho toàn bộ nhân viên.|O phone pc num1
+3|最先端の技術を使っている。|Sử dụng công nghệ tiên tiến nhất.|O robot rocket sparkle
+4|性能がいい車。|Xe tính năng tốt.|@/illust/svg/n2-7fdfa194a6.svg
+5|給料がアップした。|Lương tăng.|@/illust/svg/n3-6a36d738aa.svg
+6|アプリをバージョンアップした。|Tôi cập nhật phiên bản ứng dụng.|O phone up gear
+7|新しいソフトを使いこなす。|Sử dụng thành thạo phần mềm mới.|A.happy.hold pc check
+8|仕事用と個人用でスマホを使い分ける。|Dùng điện thoại riêng cho công việc và cá nhân.|A.calm.hold phone phone
+9|機械の手引きを読む。|Đọc sách hướng dẫn máy.|A.calm.hold book gear
+10|現状を正確に把握する。|Nắm chính xác tình hình hiện tại.|@/illust/v/a59243f9e3f7.webp
+11|保険に加入する。|Tham gia bảo hiểm.|A.smile.hold doc shield
+12|サービスの規約をよく読む。|Đọc kỹ điều khoản dịch vụ.|A.calm.hold doc magnifier
+13|スマホは急速に進化している。|Điện thoại thông minh tiến hóa nhanh.|@/illust/v/e59536907790.webp
+14|時代とともに言葉は変遷する。|Ngôn ngữ biến đổi theo thời đại.|O calendar speech motion
+15|動画を配信する。|Phát video trực tuyến.|O camera globe pc
+16|むやみに個人情報を教えてはいけない。|Không được tùy tiện cho biết thông tin cá nhân.|A.angry.point lock phone
+17|授業中にゲームをするなんて、もってのほかだ。|Chơi game trong giờ học là điều không thể chấp nhận.|D.angry.laugh.point.hold phone cross
+18|複数の会社から内定をもらった。|Tôi nhận được thư mời làm việc từ nhiều công ty.|A.happy.hold doc doc
+19|最低限のマナーは守ってほしい。|Mong bạn giữ phép lịch sự tối thiểu.|A.calm.point check heart
+20|貴重な資料を入手した。|Tôi có được tài liệu quý giá.|A.happy.hold doc star
+21|写真がぶれてしまった。|Bức ảnh bị nhòe.|O camera motion dots
+22|匿名で意見を書き込む。|Viết ý kiến ẩn danh.|A.neutral.hold pc mask
+23|ネットで人を中傷してはいけない。|Không được phỉ báng người khác trên mạng.|A.angry.hold pc anger
+24|時間を費やす。|Tốn thời gian.|@/illust/svg/n2-1dd82dcd71.svg
+25|ゲームはほどほどにしなさい。|Chơi game vừa phải thôi.|D.calm.smile.point.hold tv clock
+26|一概に悪いとは言えない。|Không thể nói nhất loạt là xấu.|@/illust/svg/n1-7c389c1005.svg
+27|彼は私の顔をしげしげと見た。|Anh ấy nhìn chằm chằm vào mặt tôi.|D.surprised.shy.point.cheek eye q

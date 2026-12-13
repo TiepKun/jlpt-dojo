@@ -1,0 +1,24 @@
+1|いささか疲れた。|Hơi mệt một chút.|A.sleepy.down sweat
+2|ボールがもろに顔に当たった。|Quả bóng đập thẳng vào mặt.|@/illust/svg/n1-7f6e7d3c6e.svg
+3|もはや手遅れだ。|Đã quá muộn rồi.|@/illust/svg/n1-11f7024c71.svg
+4|さほど難しくなかった。|Không khó lắm.|@/illust/svg/n1-23649ac0f4.svg
+5|彼の行動には何ら問題はない。|Hành động của anh ấy không có vấn đề gì cả.|A.smile.hips check
+6|無論、私も参加します。|Đương nhiên tôi cũng tham gia.|A.happy.up check
+7|何やら外が騒がしい。|Ngoài kia hình như ồn ào gì đó.|A.surprised.point window speaker
+8|何とぞよろしくお願いいたします。|Rất mong được giúp đỡ.|@/illust/svg/n1-95d7e370e9.svg
+9|何分初めてのことなのでご容赦ください。|Dù sao cũng là lần đầu nên xin thông cảm.|A.worried.down sweat
+10|人はとかく他人を批判しがちだ。|Con người hay có khuynh hướng phê phán người khác.|A.angry.point speech
+11|人のことをとやかく言うな。|Đừng nói này nói nọ về người khác.|A.angry.hips speech cross
+12|今日はいやに静かだ。|Hôm nay yên ắng lạ thường.|@/illust/svg/n1-a6afa009dc.svg
+13|今年の冬はことのほか寒い。|Mùa đông năm nay lạnh khác thường.|A.sad.head snow thermo
+14|よほど疲れていたのだろう。|Chắc hẳn là rất mệt.|@/illust/svg/n1-1d64b2f512.svg
+15|いずれにしても連絡します。|Dù thế nào tôi cũng sẽ liên lạc.|A.smile.hold phone
+16|なんと美しい景色だろう。|Phong cảnh đẹp biết bao.|A.happy.wave mountain sparkle
+17|試験前で教室がぴりぴりしている。|Trước giờ thi lớp học căng thẳng.|G.worried.down doc
+18|じかに話す。|Nói trực tiếp.|@/illust/svg/n2-ecda5ec0d4.svg
+19|たいそうなお土産をいただいた。|Đã được nhận món quà quá lớn.|A.surprised.hold gift
+20|不正には断固反対する。|Kiên quyết phản đối gian lận.|A.angry.hips cross
+21|なんと言っても健康が一番だ。|Dù nói thế nào thì sức khỏe vẫn là nhất.|A.happy.up heart medal
+22|なんとしても合格したい。|Muốn đỗ bằng mọi giá.|A.angry.up doc fire
+23|ことによると明日は雪かもしれない。|Rất có thể ngày mai sẽ có tuyết.|A.think.think snow q
+24|にわかに空が暗くなった。|Bầu trời bỗng nhiên tối sầm.|O cloud rain

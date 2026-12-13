@@ -1,0 +1,20 @@
+1|この部屋がとても気に入った。|Tôi rất thích căn phòng này.|C.happy.wave house heart
+2|これは私のお気に入りのカップだ。|Đây là chiếc cốc yêu thích của tôi.|A.happy.hold cup heart
+3|芸術の秋。|Mùa thu nghệ thuật.|@/illust/v/3ac21eece98e.webp
+4|美術館で絵画を見る。|Ngắm tranh ở bảo tàng mỹ thuật.|A.calm.point building star
+5|音楽の才能がある。|Có tài năng âm nhạc.|@/illust/svg/n2-d25390c44c.svg
+6|毎週お茶のけいこに通っている。|Mỗi tuần tôi đi học trà đạo.|A.calm.hold cup book
+7|日本のアニメが好きで、日本語を始めた。|Vì thích anime Nhật nên tôi bắt đầu học tiếng Nhật.|A.happy.hold tv heart
+8|趣味は読書です。|Sở thích là đọc sách.|@/illust/v/c15d3155c92a.webp
+9|店員のおすすめのケーキを買った。|Tôi mua chiếc bánh mà nhân viên gợi ý.|D.smile.happy.point.hold cake star
+10|映画のストーリー。|Cốt truyện phim.|@/illust/svg/n3-d12f22b3f7.svg
+11|人気シリーズ。|Series nổi tiếng.|@/illust/svg/n2-dc94987f03.svg
+12|この映画は名作だ。|Bộ phim này là kiệt tác.|O film star trophy
+13|新商品が登場した。|Sản phẩm mới xuất hiện.|@/illust/svg/n2-4c36a1d8ed.svg
+14|子どもは好奇心が強い。|Trẻ con rất tò mò.|C.surprised.point magnifier q
+15|ピアノのコンクールで一位になった。|Tôi đạt giải nhất cuộc thi piano.|A.happy.up note trophy
+16|展覧会に絵を出品した。|Tôi gửi tranh tham gia triển lãm.|A.happy.hold star building
+17|ピアノを演奏する。|Biểu diễn piano.|@/illust/bca467da0d84.png
+18|電車ではイヤホンで音楽を聞く。|Trên tàu tôi nghe nhạc bằng tai nghe.|A.calm.head note train
+19|大学で講演会が開かれた。|Ở trường đại học có buổi diễn thuyết.|A.calm.mouth microphone stage
+20|大学でテニスのサークルに入った。|Tôi vào câu lạc bộ tennis ở đại học.|G.happy.happy.happy ball school

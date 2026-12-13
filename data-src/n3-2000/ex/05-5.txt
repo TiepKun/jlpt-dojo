@@ -1,0 +1,21 @@
+1|知識を増やす。|Tăng kiến thức.|@/illust/svg/n3-b638793243.svg
+2|内容を理解する。|Hiểu nội dung.|@/illust/svg/n3-53e88b7d8c.svg
+3|合格を目指す。|Nhắm tới thi đỗ.|@/illust/svg/n2-fe98bcaf07.svg
+4|新しい方法を試す。|Thử cách mới.|@/illust/svg/n3-ed37da8b4c.svg
+5|自信を持って話す。|Nói chuyện tự tin.|@/illust/v/d9169553bcef.webp
+6|やる気が出ない。|Không có động lực.|@/illust/v/0a2b8077f451.webp
+7|あと一点で負けて、くやしい。|Thua chỉ một điểm, thật ấm ức.|C.cry.down soccer cross
+8|レベルが高い。|Trình độ cao.|@/illust/svg/n3-f91b53031a.svg
+9|この犬は利口だ。|Con chó này lanh lợi.|O dog star bulb
+10|新しい辞書をさっそく使ってみた。|Tôi dùng ngay cuốn từ điển mới.|A.happy.hold book sparkle
+11|資料にざっと目を通した。|Tôi đọc lướt qua tài liệu.|A.calm.hold doc eye
+12|しっかり勉強すれば合格できる。|Học cẩn thận thì sẽ đỗ.|A.angry.hold book check
+13|じっくり考えてから決めたい。|Tôi muốn suy nghĩ kỹ rồi mới quyết định.|A.calm.think thought check
+14|相当疲れている。|Khá là mệt.|@/illust/svg/n2-328967a64b.svg
+15|テストの結果はまあまあだった。|Kết quả bài kiểm tra tạm được.|A.neutral.hold doc dots
+16|努力すれば必ずできる。|Nếu nỗ lực thì nhất định làm được.|@/illust/svg/n3-ed69852fc5.svg
+17|勉強をなまけて、成績が下がった。|Lười học nên điểm tụt.|C.sleepy.down chartdown book
+18|彼は料理が得意だ。|Anh ấy giỏi nấu ăn.|A.happy.hold pot star
+19|私は数学が苦手だ。|Tôi kém môn toán.|A.worried.head num1 sweat
+20|日本語をマスターする。|Thành thạo tiếng Nhật.|@/illust/v/d22da9aef5f4.webp
+21|電話で問い合わせる。|Liên hệ qua điện thoại.|@/illust/svg/n2-52916e6379.svg
