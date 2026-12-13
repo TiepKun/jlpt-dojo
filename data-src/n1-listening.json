@@ -24,7 +24,8 @@
     "情報管理の規則を作る"
    ],
    "explanation": "「他の部署から一時的に応援を頼めないか、掛け合ってみるよ」: 掛け合う = thương lượng, đề nghị.\nThuê ngoài (外部委託) đã bị gạt vì lo quản lý thông tin."
-  }
+  },
+  "kind": "課題理解"
  },
  {
   "topic": "xa-hoi",
@@ -55,7 +56,8 @@
     "高齢者の外出を減らす"
    ],
    "explanation": "Chuyên gia: 「予約制の乗り合いタクシーなど、需要に応じて柔軟に運行する仕組みに切り替えていくべき」.\nChính quyền gánh hết chi phí là 「難しい」."
-  }
+  },
+  "kind": "ポイント理解"
  },
  {
   "topic": "hoc-tap",
@@ -82,7 +84,8 @@
     "テーマを広げる"
    ],
    "explanation": "Thầy khuyên kiểm tra trước 「先行研究がどの程度あるか」, sinh viên đáp 「来週までに調べて」."
-  }
+  },
+  "kind": "課題理解"
  },
  {
   "topic": "thong-tin",
@@ -113,7 +116,8 @@
     "利用者を増やす広告を出す"
    ],
    "explanation": "「機能を追加するより、まずはそこを簡単にするのが先決か」: 先決 = việc phải làm trước → đơn giản hóa bước đăng ký."
-  }
+  },
+  "kind": "課題理解"
  },
  {
   "topic": "co-the",
@@ -144,7 +148,8 @@
     "ジョギングをやめる"
    ],
    "explanation": "「しばらくは早歩きで体を慣らして」 là lời khuyên đầu tiên. Đi bệnh viện chỉ khi 「痛みが続くようなら」."
-  }
+  },
+  "kind": "課題理解"
  },
  {
   "topic": "tien-mua-sam",
@@ -175,7 +180,8 @@
     "車を売る"
    ],
    "explanation": "Anh chỉ dùng xe cuối tuần nên cả gói tháng lẫn gói tối ngày thường đều không hợp → chị khuyên 「その都度近くのコインパーキングを使ったほうが安くつく」."
-  }
+  },
+  "kind": "ポイント理解"
  },
  {
   "topic": "cong-viec",

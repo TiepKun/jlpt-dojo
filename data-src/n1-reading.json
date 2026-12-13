@@ -23,7 +23,8 @@
     ],
     "explanation": "「それ」 chỉ cả mệnh đề ngay trước: 速さと引き換えに、偶然がもたらす豊かさを手放している(こと)."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "thong-tin",
@@ -49,7 +50,8 @@
     ],
     "explanation": "Câu kết với 「AではなくB にほかならない」: điều được hỏi không phải đúng sai của công nghệ mà chính là ý chí con người muốn biểu đạt gì.\nにほかならない = chính là, không gì khác."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "cong-viec",
@@ -75,7 +77,8 @@
     ],
     "explanation": "「目先の市場価値ばかりを追えば…深く掘り下げる経験を逃しかねない」: 〜かねない = có thể dẫn tới (điều xấu).\nTác giả không lo về việc mất chế độ làm việc suốt đời."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "thien-nhien",
@@ -101,7 +104,8 @@
     ],
     "explanation": "Câu cuối: 「個々の建物の取り組みにとどまらず、街全体で…都市計画の視点が欠かせない」: 〜にとどまらず = không dừng ở; 欠かせない = không thể thiếu."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "hoc-tap",
@@ -127,7 +131,8 @@
     ],
     "explanation": "「誤りを逐一正すことよりも、学習者が安心して挑戦できる場を整えること」: AよりもB → B quan trọng hơn. 逐一 = từng cái một."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "an-uong",
@@ -153,7 +158,8 @@
     ],
     "explanation": "Câu cuối: suy nghĩ về công sức và sinh mạng sau mỗi món ăn 「食品ロスを減らす意識にもつながるはずだ」."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "khai-niem",

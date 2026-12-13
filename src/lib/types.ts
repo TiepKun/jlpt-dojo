@@ -46,11 +46,12 @@ export type Grammar = {
   topic: string;
 };
 
-export type Reading = {id: string; topic: string; text: string; questions: Question[]};
+export type Reading = {id: string; topic: string; kind?: string; text: string; questions: Question[]};
 
 export type Listening = {
   id: string;
   topic: string;
+  kind?: string;
   lines: {speaker: string; text: string}[];
   question: Question;
 };

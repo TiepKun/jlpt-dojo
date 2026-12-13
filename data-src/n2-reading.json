@@ -23,7 +23,8 @@
     ],
     "explanation": "「同僚と気軽に話す機会が減り、孤独を感じるという声も少なくない」→ có người cảm thấy cô đơn.\nThời gian đi làm giảm và thời gian với gia đình tăng là mặt TỐT."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "xa-hoi",
@@ -49,7 +50,8 @@
     ],
     "explanation": "「仕事の確保は依然として大きな課題」: 依然として = vẫn còn → việc tạo chỗ làm cho người chuyển đến."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "thong-tin",
@@ -75,7 +77,8 @@
     ],
     "explanation": "「拡散する前に一度立ち止まること」và kiểm tra nguồn, thời điểm, đối chiếu tài liệu khác → xác minh trước khi lan truyền.\nBài không bảo bỏ điện thoại hay ngừng đăng thông tin."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "co-the",
@@ -101,7 +104,8 @@
     ],
     "explanation": "「そのため」 chỉ lý do ở câu ngay trước: 新しく覚えたことは寝ている間に整理され、記憶として定着する.\nMẹo: từ chỉ thị (それ、その、そのため) thường chỉ nội dung câu liền trước."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "tien-mua-sam",
@@ -127,7 +131,8 @@
     ],
     "explanation": "「毎週一度は履歴を見直す」→ xem lại lịch sử thanh toán định kỳ.\nBài không khuyên bỏ thanh toán không tiền mặt; むしろ ở đây = ngược lại còn có ích."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "giai-tri",
@@ -153,7 +158,8 @@
     ],
     "explanation": "「カウンター席を増やすなど」: ghế quầy là chỗ một người ngồi được → tăng chỗ cho khách đi một mình (歓迎する工夫)."
    }
-  ]
+  ],
+  "kind": "内容理解（短文）"
  },
  {
   "topic": "thong-tin",
