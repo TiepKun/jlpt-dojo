@@ -1,4 +1,43 @@
+1|異性の友達が多い。|Tôi có nhiều bạn khác giới.|G.happy.smile.happy heart dots
+2|彼は初めて恋をした。|Lần đầu anh ấy biết yêu.|A.shy.cheek heart sparkle
+3|彼女に一目ぼれした。|Tôi đã yêu cô ấy ngay từ cái nhìn đầu tiên.|D.shy.smile.cheek.down heart sparkle
+4|長い間、彼に片思いしている。|Tôi yêu đơn phương anh ấy đã lâu.|A.shy.think heart thought
+5|彼女は密かに彼を思っていた。|Cô ấy thầm thương anh ấy.|A.shy.cheek heart lock
+6|彼の優しさに引かれた。|Tôi bị thu hút bởi sự dịu dàng của anh ấy.|D.shy.smile.down.wave heart sparkle
+7|彼は君に気があるみたいだよ。|Hình như anh ấy có tình ý với cậu đấy.|D.laugh.shy.point.cheek heart speech
+8|彼女もまんざらでもない様子だ。|Cô ấy trông cũng không đến nỗi không thích.|C.shy.cheek heart dots
+9|彼女は恥ずかしそうに顔を赤らめた。|Cô ấy đỏ mặt ngượng ngùng.|C.shy.cheek heart sweat
+10|母は優しいまなざしで子どもを見ていた。|Mẹ nhìn con với ánh mắt dịu dàng.|A.happy.carry baby eye
+11|直感でこの人と結婚すると思った。|Trực giác mách bảo tôi sẽ cưới người này.|A.surprised.think bulb ring
+12|勇気を出して彼女に告白した。|Tôi lấy hết can đảm tỏ tình với cô ấy.|D.shy.surprised.give.down heart flower
+13|彼女は私の気持ちを受け止めてくれた。|Cô ấy đã đón nhận tình cảm của tôi.|D.happy.happy.give.hold heart check
+14|二人の出会いは運命だった。|Cuộc gặp gỡ của hai người là định mệnh.|D.happy.happy.wave.wave star heart
+15|彼は二十年間、研究一筋に生きてきた。|Anh ấy sống một lòng với nghiên cứu suốt hai mươi năm.|A.calm.hold magnifier book
+16|二人で愛を育んできた。|Hai người đã cùng vun đắp tình yêu.|D.happy.happy.down.down heart sprout
+17|彼は会うたびに彼女のことをのろける。|Lần nào gặp anh ấy cũng khoe người yêu.|A.happy.mouth heart speech
+18|彼女のことを片時も忘れたことはない。|Tôi chưa bao giờ quên cô ấy dù chỉ một giây.|A.shy.think heart clock
+19|恋人がいたなんて、君も隅に置けないね。|Cậu có người yêu rồi à, thật không thể xem thường.|D.laugh.shy.point.cheek heart sparkle
+20|二人は彼女をめぐって張り合っている。|Hai người ganh đua vì cô ấy.|D.angry.angry.hips.hips heart anger
+21|合格の知らせに有頂天になった。|Tôi ngây ngất khi nhận tin đỗ.|C.happy.up doc sparkle
+22|二人はお揃いの服を着ている。|Hai người mặc đồ đôi.|D.happy.happy.wave.wave shirt heart
+23|友達に二人の仲を冷やかされた。|Bạn bè trêu chọc mối quan hệ của hai đứa.|G.laugh.shy.laugh heart speech
+24|こんな雨の日に山に登るなんて、もの好きだね。|Leo núi vào ngày mưa thế này, thật là lập dị.|D.surprised.happy.point.up rain mountain
+25|話しかけたが、彼女はそっぽを向いた。|Tôi bắt chuyện nhưng cô ấy quay mặt đi.|D.smile.angry.mouth.down speech cross
 26|恋人に束縛されるのは嫌だ。|Ghét bị người yêu trói buộc.|@/illust/svg/n1-77c9055a00.svg
 27|友人の成功に嫉妬した。|Ghen tị với thành công của bạn.|@/illust/46ec8d57ac28.png
+28|夫の浮気が原因で離婚した。|Ly hôn vì chồng ngoại tình.|D.angry.worried.shout.down brokenheart ring
+29|彼のうそが発覚した。|Lời nói dối của anh ta đã bị phát giác.|A.surprised.head magnifier excl
 30|今さら弁解しても遅い。|Giờ biện bạch cũng muộn rồi.|@/illust/svg/n1-9fd80a7a8b.svg
+31|別れた恋人にまだ未練がある。|Tôi vẫn còn lưu luyến người yêu cũ.|A.sad.think brokenheart thought
+32|彼が去って、心にぽっかり穴があいた。|Anh ấy ra đi để lại khoảng trống trong lòng tôi.|A.sad.down brokenheart circle
+33|結婚を前提に付き合っている。|Chúng tôi hẹn hò với tiền đề là kết hôn.|D.happy.happy.down.down ring heart
+34|彼は誠意を持って謝った。|Anh ấy xin lỗi với thành ý.|D.sad.calm.down.down heart handshake
+35|両親のなれそめを聞いた。|Tôi nghe chuyện bố mẹ quen nhau thế nào.|G.happy.happy.happy heart speech
+36|叔母が縁談を持ってきた。|Cô tôi mang đến một lời mai mối.|D.smile.shy.give.down doc ring
+37|二人は七年の交際の末、ゴールインした。|Sau bảy năm hẹn hò, hai người đã kết hôn.|D.happy.happy.wave.wave ring flag
+38|結婚式の日取りが決まった。|Ngày cưới đã được định.|D.happy.happy.point.point calendar ring
+39|結婚式でダンスを披露した。|Chúng tôi trình diễn điệu nhảy trong đám cưới.|D.happy.happy.up.up stage note
 40|式は厳かに行われた。|Buổi lễ diễn ra trang nghiêm.|@/illust/svg/n1-86b587f37f.svg
+41|社員一同、心よりお祝い申し上げます。|Toàn thể nhân viên xin chân thành chúc mừng.|G.smile.smile.smile flower gift
+42|花嫁の目が涙で潤んだ。|Mắt cô dâu rưng rưng.|C.cry.down ring sparkle
+43|二人は寄り添って歩いていた。|Hai người sánh bước bên nhau.|D.happy.happy.down.down heart tree

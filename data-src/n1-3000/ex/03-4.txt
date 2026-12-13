@@ -1,5 +1,20 @@
 1|家でくつろぐ。|Thư giãn ở nhà.|@/illust/v/a700e313775d.webp
+2|家族といると心が安らぐ。|Ở bên gia đình lòng tôi thanh thản.|G.calm.happy.calm heart house
+3|公園は市民の憩う場所だ。|Công viên là nơi người dân nghỉ ngơi thư giãn.|G.calm.calm.happy tree sun
+4|休日は家でだらだらしてしまう。|Ngày nghỉ tôi cứ nằm ườn ở nhà.|C.sleepy.down sofa tv
+5|疲れたので、少し横になった。|Mệt nên tôi nằm xuống một chút.|C.sleepy.down bed zzz
+6|ここで一息入れましょう。|Hãy nghỉ một chút ở đây.|G.calm.happy.calm cup clock
+7|会議の途中でブレイクを取った。|Giữa cuộc họp chúng tôi nghỉ giải lao.|G.calm.calm.calm cup doc
+8|昼休みに一眠りした。|Giờ nghỉ trưa tôi chợp mắt một chút.|C.sleepy.down chair zzz
+9|仕事が一段落した。|Công việc đã xong một giai đoạn.|C.happy.up doc check
+10|ここで一休みしよう。|Nghỉ ngơi một chút ở đây thôi.|A.calm.down chair cup
 11|人ごみに紛れる。|Lẫn vào đám đông.|@/illust/svg/n1-2a96520065.svg
 12|仕事を投げ出す。|Bỏ dở công việc.|@/illust/v/5750d6693c5b.webp
+13|部長は今、外出しております。|Trưởng phòng hiện đang ra ngoài.|A.smile.wave door bag
 14|毎日7時に帰宅する。|Ngày nào tôi cũng về nhà lúc 7 giờ.|@/illust/55ee3cafb21f.jpg
 15|彼は部屋に引きこもっている。|Cậu ấy ru rú trong phòng.|@/illust/svg/n1-0bb2016be4.svg
+16|新しい靴を足に慣らす。|Đi giày mới cho quen chân.|A.smile.run shoe sparkle
+17|猫が日なたで寝ている。|Con mèo đang ngủ chỗ có nắng.|O cat sun zzz
+18|精神的に疲れている。|Tôi mệt mỏi về mặt tinh thần.|C.sad.head heart sweat
+19|彼を心底尊敬している。|Tôi kính trọng anh ấy từ tận đáy lòng.|A.happy.down heart star
+20|休日はもっぱら寝て過ごす。|Ngày nghỉ tôi chủ yếu ngủ.|C.sleepy.down bed calendar

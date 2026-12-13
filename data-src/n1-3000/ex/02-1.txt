@@ -1,7 +1,29 @@
+1|母が家計を管理している。|Mẹ quản lý kinh tế gia đình.|A.calm.hold wallet doc
 2|給料から税金が差し引かれる。|Thuế bị khấu trừ từ lương.|@/illust/svg/n1-dc30fdca1e.svg
+3|今月の手取りは二十万円だ。|Lương thực nhận tháng này là hai trăm nghìn yên.|A.neutral.hold bill coin
 4|旅行のために倹約している。|Tôi đang tiết kiệm để đi du lịch.|@/illust/svg/n1-72e64c80e2.svg
 5|今月は出費がかさんだ。|Tháng này chi tiêu tăng vọt.|@/illust/v/1f17092bf961.webp
 6|費用がかさむ。|Chi phí tăng lên.|@/illust/svg/n1-b2347b8c14.svg
+7|費用の内訳を説明する。|Giải thích chi tiết từng khoản chi phí.|A.calm.point doc coin
+8|うちは夫婦共働きだ。|Nhà tôi hai vợ chồng cùng đi làm.|D.smile.smile.wave.wave tie bag
+9|少ない給料でやり繰りしている。|Tôi xoay sở bằng đồng lương ít ỏi.|A.worried.hold wallet coin
+10|ボーナスはすずめの涙ほどだった。|Tiền thưởng ít ỏi như nước mắt chim sẻ.|A.sad.hold coin minus
+11|人気俳優のギャラは高い。|Cát-xê của diễn viên nổi tiếng cao.|A.happy.hips coin star
+12|むだな出費は極力おさえる。|Hết sức hạn chế chi tiêu lãng phí.|A.angry.hold wallet lock
+13|あの店はセレブに人気がある。|Cửa hàng đó được giới thượng lưu ưa chuộng.|A.happy.hips crown bag
+14|生活にゆとりがある。|Cuộc sống dư dả thư thái.|C.calm.down sofa cup
+15|丸々一日寝ていた。|Tôi ngủ trọn cả một ngày.|C.sleepy.down bed calendar
+16|今、手元に現金がない。|Bây giờ tôi không có tiền mặt trong tay.|A.worried.hold wallet cross
+17|今月は懐が寂しい。|Tháng này hầu bao eo hẹp.|A.sad.hold wallet minus
+18|銀行の利子が低い。|Lãi suất ngân hàng thấp.|O coin percent down
 19|桁を一つ間違えて計算した。|Tôi tính nhầm một hàng chữ số.|@/illust/svg/n1-92a60d212b.svg
 20|男女の割合。|Tỉ lệ nam nữ.|@/illust/svg/n3-0c99a9efba.svg
+21|会議は三時きっかりに始まった。|Cuộc họp bắt đầu đúng ba giờ.|O clock check doc
+22|父は株で損をした。|Bố tôi lỗ vì cổ phiếu.|A.sad.head chartdown coin
+23|弟は何でもかんでも欲しがる。|Em trai cái gì cũng đòi.|C.angry.point box gift
+24|何だかんだと忙しい一年だった。|Hết việc này đến việc khác, một năm thật bận rộn.|A.worried.run calendar doc
+25|人並みの生活ができればいい。|Chỉ cần sống được bình thường như mọi người là đủ.|A.smile.down house equal
+26|老後のためにお金をためる。|Tiết kiệm tiền cho lúc về già.|A.calm.hold coin house
 27|話題が尽きない。|Chuyện không bao giờ hết.|@/illust/svg/n1-7d002ee278.svg
+28|家賃を三か月滞納している。|Tôi nợ tiền nhà ba tháng.|A.worried.hold bill house
+29|借金で首が回らない。|Ngập trong nợ nần, không xoay sở nổi.|C.cry.head coin sweat

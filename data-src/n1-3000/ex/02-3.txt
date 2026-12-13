@@ -1,6 +1,22 @@
+1|風邪で味覚がおかしい。|Bị cảm nên vị giác lạ.|C.sad.mouth bowl q
+2|甘口のカレーを注文した。|Tôi gọi cà ri vị ngọt nhẹ.|A.happy.hold bowl heart
+3|辛口の日本酒が好きだ。|Tôi thích rượu sake vị nồng.|A.happy.hold cup fire
+4|父は辛党で、甘い物は食べない。|Bố tôi thích rượu và đồ cay, không ăn đồ ngọt.|A.happy.hold cup cake
+5|納豆は食わず嫌いだった。|Natto thì tôi ghét dù chưa ăn thử.|A.angry.head bowl cross
+6|祖父は酒を少したしなむ。|Ông tôi nhấm nháp chút rượu.|A.calm.hold cup moon
+7|スプーンでスープをすくう。|Múc súp bằng thìa.|O bowl hand water
+8|そばをすする音が聞こえる。|Nghe tiếng húp mì soba.|A.happy.mouth bowl chopsticks
+9|鍋をみんなでつつく。|Mọi người cùng gắp lẩu.|G.happy.laugh.happy pot chopsticks
+10|糸を歯でかみきる。|Cắn đứt sợi chỉ bằng răng.|A.calm.mouth tooth scissors
 11|薬を飲み込む。|Nuốt thuốc.|@/illust/svg/n2-214efdb036.svg
+12|冷たい水をごくごく飲んだ。|Tôi uống ừng ực cốc nước lạnh.|A.happy.mouth water cup
+13|料理を残らず食べた。|Tôi ăn sạch không chừa món nào.|C.happy.down bowl check
+14|果物の中でも、とりわけいちごが好きだ。|Trong các loại quả, tôi đặc biệt thích dâu.|A.happy.hold veg heart
 15|ひたすら練習する。|Chăm chăm luyện tập.|@/illust/svg/n1-bae860d2ec.svg
 16|野菜がしなびた。|Rau bị héo.|@/illust/svg/n1-3d75a6b985.svg
 17|最後まで粘って逆転した。|Bám trụ đến cùng và lội ngược dòng.|@/illust/svg/n1-292aa72ccc.svg
+18|パンが膨れて大きくなった。|Bánh mì nở to ra.|O burger up sparkle
+19|食事が肉に偏っている。|Bữa ăn thiên về thịt.|O scale fish veg
 20|手紙を添える。|Kèm theo thư.|@/illust/svg/n2-58d30b3ba2.svg
 21|意見がまちまちだ。|Mỗi người một ý.|@/illust/svg/n1-29f4a38b81.svg
+22|休日は読書三昧だ。|Ngày nghỉ tôi đắm chìm trong đọc sách.|A.happy.hold book sofa

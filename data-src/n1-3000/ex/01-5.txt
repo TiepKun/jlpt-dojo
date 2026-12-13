@@ -1,10 +1,29 @@
+1|対人関係で悩む人は多い。|Nhiều người phiền muộn về quan hệ giữa người với người.|G.worried.worried.worried speech q
 2|義理を欠く。|Thiếu tình nghĩa.|@/illust/v/76fda20781f0.webp
 3|会議を円滑に進める。|Tiến hành cuộc họp suôn sẻ.|@/illust/svg/n1-2dbc57c453.svg
+4|人の私生活に踏み込むべきではない。|Không nên xen vào đời tư người khác.|D.angry.worried.point.down house lock
+5|彼女は近所の人から嫌がらせを受けている。|Cô ấy bị hàng xóm quấy rối.|D.laugh.sad.point.down house anger
+6|弟が母に告げ口をした。|Em trai mách lẻo với mẹ.|G.laugh.angry.cry speech excl
+7|ちょっとした行き違いで、けんかになった。|Một chút hiểu nhầm mà thành cãi nhau.|D.angry.angry.point.point q speech
+8|彼は厳しいので、後輩から敬遠されている。|Anh ấy nghiêm khắc nên bị đàn em tránh xa.|D.angry.worried.hips.run cross dots
 9|話がこじれた。|Câu chuyện trở nên rắc rối.|@/illust/svg/n1-cd3b05ac1a.svg
 10|人の作品をけなすな。|Đừng chê bai tác phẩm người khác.|@/illust/svg/n1-d8b05f8f9c.svg
+11|大声で相手を罵った。|Mắng nhiếc đối phương ầm ĩ.|D.shout.cry.point.down anger speech
+12|人の陰口を言うのはよくない。|Nói xấu sau lưng người khác là không tốt.|G.laugh.laugh.sad speech cross
 13|事件に金が絡んでいる。|Tiền bạc dính líu đến vụ việc.|@/illust/v/e124e726cd06.webp
 14|怒りを抑える。|Kìm nén cơn giận.|@/illust/v/347170e88a44.webp
+15|彼女は怒りで声を震わせた。|Cô ấy giận đến run giọng.|C.angry.shout anger motion
 16|人目を気にせず泣いた。|Khóc mà không để ý người khác nhìn.|@/illust/svg/n1-e800b39bea.svg
+17|意地を張らずに謝りなさい。|Đừng ngang bướng nữa, xin lỗi đi.|D.angry.angry.hips.point anger speech
+18|泣いている子どもをなだめた。|Tôi dỗ dành đứa trẻ đang khóc.|D.smile.cry.give.down heart baby
+19|注意されると、彼は開き直った。|Bị nhắc nhở thì anh ta trở mặt bất chấp.|D.angry.laugh.point.hips speech anger
+20|うそをつく人を軽べつする。|Tôi khinh những người nói dối.|A.angry.hips cross speech
+21|仕事は仕事と割り切って考える。|Tôi nghĩ dứt khoát việc nào ra việc đó.|A.calm.hips doc check
+22|彼の親切には下心がありそうだ。|Sự tử tế của anh ta có vẻ có ý đồ.|D.laugh.worried.give.down gift q
 23|素っ気ない返事をされた。|Bị trả lời cộc lốc.|@/illust/svg/n1-e69e3c61bf.svg
+24|彼は相づちを打ちながら話を聞いた。|Anh ấy vừa nghe vừa đệm lời hưởng ứng.|D.smile.happy.mouth.down speech check
+25|赤の他人に財布を拾ってもらった。|Một người hoàn toàn xa lạ nhặt hộ tôi cái ví.|D.smile.surprised.give.down wallet heart
 26|煩わしい手続きが多い。|Nhiều thủ tục phiền phức.|@/illust/svg/n1-933d923ed7.svg
+27|私のことは構わないで、先に行ってください。|Đừng bận tâm đến tôi, cứ đi trước đi.|D.smile.worried.wave.down right heart
 28|きっぱり断った。|Từ chối dứt khoát.|@/illust/svg/n1-696ad41719.svg
+29|くれぐれもお体を大切に。|Xin hãy hết sức giữ gìn sức khỏe.|D.smile.smile.down.down heart medicine

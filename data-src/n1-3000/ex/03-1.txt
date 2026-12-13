@@ -1,7 +1,28 @@
+1|この建物は外観が美しい。|Tòa nhà này bề ngoài rất đẹp.|O building sparkle star
 2|家を設計する。|Thiết kế nhà.|@/illust/v/c468e87a9dd4.webp
+3|着物の図案を考える。|Nghĩ hoa văn cho kimono.|A.calm.hold pen shirt
 4|肩が凝った。|Bị mỏi vai.|@/illust/svg/n1-bc2e9f815f.svg
 5|工夫を凝らした料理。|Món ăn được chăm chút công phu.|@/illust/svg/n1-1daa0ed083.svg
+6|家の土台がしっかりしている。|Móng nhà vững chắc.|O house wall check
+7|古い床が歩くたびにきしむ。|Sàn cũ kêu cót két mỗi khi bước đi.|A.worried.run house speaker
+8|地震に備えて家を補強した。|Gia cố nhà để phòng động đất.|A.smile.hold tool house
+9|店を改装して、明るくした。|Cửa hàng được sửa sang lại cho sáng sủa.|O building tool sparkle
+10|エアコンを据え付ける。|Lắp đặt máy điều hòa.|A.smile.hold tool wind
+11|駅前に店を構えた。|Tôi mở cửa hàng trước ga.|A.happy.hips building train
+12|ドアにがっちり鍵をかけた。|Tôi khóa cửa chắc chắn.|O door lock check
+13|この箱には細かい細工がしてある。|Chiếc hộp này được chạm khắc tỉ mỉ.|O box sparkle star
 14|自然と調和した建物だ。|Đó là tòa nhà hài hòa với thiên nhiên.|@/illust/svg/n1-4a8b7c1d64.svg
 15|会議を仕切る。|Điều hành cuộc họp.|@/illust/svg/n1-3f739eac4a.svg
 16|川を隔てて向かい合う。|Đối diện nhau cách một con sông.|@/illust/svg/n1-b1045d52fd.svg
+17|彼は土地をたくさん所有している。|Ông ấy sở hữu nhiều đất đai.|A.happy.hips map house
+18|丘の上に豪邸が建っている。|Một dinh thự nguy nga nằm trên đồi.|O house crown mountain
+19|門に表札をかける。|Treo biển tên ở cổng.|O door doc house
+20|駅がバリアフリーになった。|Nhà ga đã có thiết kế không rào cản.|O train slope heart
+21|重い扉を開ける。|Mở cánh cửa nặng.|A.angry.hold door motion
+22|出かける前に戸締まりを確認する。|Kiểm tra khóa cửa trước khi ra ngoài.|A.calm.hold key lock
+23|このマンションはセキュリティがしっかりしている。|Chung cư này an ninh chặt chẽ.|O building shield lock
+24|物陰から猫が飛び出した。|Con mèo nhảy ra từ chỗ khuất.|O cat wall motion
+25|近隣の住民と話し合った。|Tôi trao đổi với cư dân lân cận.|G.smile.mouth.smile house speech
 26|まだ改善の余地がある。|Vẫn còn chỗ để cải thiện.|@/illust/svg/n1-a20bdac268.svg
+27|帰りに本屋に立ち寄った。|Trên đường về tôi tạt qua hiệu sách.|A.smile.run book building
+28|ここに住んでかれこれ十年になる。|Tôi sống ở đây đã chừng mười năm.|A.calm.down house calendar

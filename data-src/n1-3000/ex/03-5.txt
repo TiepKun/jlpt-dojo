@@ -1,4 +1,23 @@
+1|駅に近い物件を探している。|Tôi đang tìm căn nhà gần ga.|A.calm.hold doc house
+2|結婚を契機に引っ越した。|Nhân dịp kết hôn, tôi chuyển nhà.|D.happy.happy.carry.carry box ring
+3|先輩の助言に従った。|Tôi làm theo lời khuyên của tiền bối.|D.smile.calm.point.down speech check
+4|引っ越しの手はずを整える。|Sắp đặt mọi thứ cho việc chuyển nhà.|A.calm.hold doc box
+5|引っ越しの費用を見積もる。|Ước tính chi phí chuyển nhà.|A.calm.hold doc coin
 6|手分けして探そう。|Chia nhau ra tìm nào.|@/illust/svg/n1-76eaf6a35a.svg
+7|一晩かけて荷造りをした。|Tôi mất cả đêm đóng gói đồ đạc.|A.sleepy.carry box moon
+8|ガムテープで箱を閉じる。|Đóng thùng bằng băng keo vải.|O box hand check
+9|荷物をロープで縛る。|Buộc hành lý bằng dây thừng.|O box tool hand
+10|皿を新聞紙でくるむ。|Bọc đĩa bằng giấy báo.|O bowl newspaper hand
+11|この荷物はかさ張る。|Hành lý này cồng kềnh.|A.worried.carry box sweat
+12|重い荷物を持ち運ぶのは大変だ。|Mang vác hành lý nặng thật vất vả.|A.worried.carry suitcase sweat
+13|絵が逆さまに掛かっている。|Bức tranh treo ngược.|O star down wall
+14|家具で床を擦ってしまった。|Đồ nội thất cà xước sàn nhà.|A.surprised.head sofa dots
 15|秘密をばらさないで。|Đừng tiết lộ bí mật.|@/illust/svg/n1-e7369b6881.svg
 16|席が埋まった。|Chỗ ngồi đã kín.|@/illust/svg/n3-8dde66a1d3.svg
+17|部屋の雰囲気を一新した。|Tôi đổi mới hoàn toàn không khí căn phòng.|O house sparkle star
+18|仕事で各地を転々とした。|Vì công việc tôi chuyển chỗ khắp nơi.|A.smile.carry suitcase map
+19|この机は耐久性がある。|Chiếc bàn này bền.|O chair shield check
+20|板で棚を作る。|Làm kệ bằng ván.|A.smile.hold tool hammer
 21|道の端を歩く。|Đi mép đường.|@/illust/svg/n2-5c5f46a3f7.svg
+22|この部屋は海に面している。|Căn phòng này hướng ra biển.|O window wave sun
+23|父は単身で大阪に赴任している。|Bố tôi một mình đi làm ở Osaka.|A.sad.wave suitcase train

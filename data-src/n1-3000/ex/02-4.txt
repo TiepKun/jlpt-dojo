@@ -1,9 +1,22 @@
+1|毎日野菜を食べるように心掛けている。|Tôi lưu tâm ăn rau mỗi ngày.|A.smile.hold veg check
 2|ページをめくる。|Lật trang.|@/illust/svg/n3-a1bd15d4e9.svg
 3|朝早く目覚める。|Thức dậy sớm.|@/illust/svg/n2-f8bab5e05f.svg
+4|寝る前にストレッチをする。|Trước khi ngủ tôi tập giãn cơ.|A.calm.up bed sparkle
+5|魚の皮を剝ぐ。|Lột da cá.|O fish knife hand
+6|愛犬と散歩する。|Đi dạo với chú chó cưng.|A.happy.run dog heart
+7|猫がしっぽを立てている。|Con mèo dựng đuôi lên.|O cat up heart
+8|何をやっても長続きしない。|Làm gì cũng không kéo dài được.|A.sad.down calendar cross
+9|ダイエットは三日坊主で終わった。|Ăn kiêng cả thèm chóng chán, kết thúc sớm.|A.laugh.hold cake calendar
 10|効果が持続する。|Hiệu quả kéo dài.|@/illust/svg/n2-3edf95c3cd.svg
+11|今週は私が掃除当番だ。|Tuần này đến lượt tôi trực dọn dẹp.|A.smile.hold brush calendar
 12|神社で手を合わせて拝んだ。|Chắp tay vái ở đền.|@/illust/svg/n1-4347486c03.svg
+13|ゴールデンタイムのドラマを見る。|Xem phim truyền hình giờ vàng.|A.happy.down tv star
+14|準備を怠ると失敗する。|Sao nhãng chuẩn bị thì sẽ thất bại.|A.sleepy.down doc cross
 15|お風呂に浸かる。|Ngâm bồn.|@/illust/v/d9658efb0024.webp
+16|体操で逆立ちの練習をする。|Tập trồng cây chuối trong giờ thể dục.|A.happy.down up motion
 17|髪が乱れる。|Tóc rối.|@/illust/svg/n2-92e8a91e8f.svg
+18|旅行の写真をブログに載せた。|Tôi đăng ảnh du lịch lên blog.|A.happy.hold pc camera
+19|雑誌に写真を投稿した。|Tôi gửi ảnh đăng lên tạp chí.|A.smile.hold camera mail
 20|借金を取り立てる。|Đòi nợ.|@/illust/svg/n1-1ffecb2d45.svg
 21|身の回りのことは自分でしなさい。|Việc của bản thân thì tự làm đi.|@/illust/svg/n1-76dc74b1c0.svg
 22|学んだことを実践する。|Thực hành điều đã học.|@/illust/svg/n1-8edad49808.svg
