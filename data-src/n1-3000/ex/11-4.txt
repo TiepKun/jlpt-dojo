@@ -1,10 +1,27 @@
+1|新しい内閣が発足した。|Nội các mới đã ra mắt.|G.calm.down flag building
+2|会社の体制を見直す。|Xem xét lại thể chế của công ty.|O building gear
+3|彼は次の首相の有力な候補だ。|Ông ấy là ứng viên có thế lực cho chức thủ tướng.|A.smile.wave crown
 4|政府が声明を発表した。|Chính phủ ra tuyên bố.|@/illust/svg/n1-e1f8999c69.svg
+5|大臣が記者会見を行った。|Bộ trưởng đã tổ chức họp báo.|A.calm.mouth microphone camera
 6|社長の意向を確認してから決めよう。|Xác nhận ý của giám đốc rồi hãy quyết.|@/illust/svg/n1-b2b16352ec.svg
+7|彼は失言について弁明した。|Ông ta biện minh về lời lỡ miệng.|A.worried.mouth speech
+8|秘密を友人に明かす。|Tiết lộ bí mật với bạn.|A.shy.mouth lock
+9|彼はチームを率いて優勝した。|Anh ấy dẫn dắt đội giành chức vô địch.|G.happy.up trophy flag
+10|新しい政党を結成した。|Đã thành lập chính đảng mới.|G.happy.up flag
+11|祖父は保守的な考えを持っている。|Ông tôi có suy nghĩ bảo thủ.|O.neutral.hips book
+12|極端な意見は避けたほうがいい。|Nên tránh ý kiến cực đoan.|A.worried.point warning
 13|今は待つのが賢明だ。|Lúc này đợi là sáng suốt.|@/illust/svg/n1-5ef033e3d8.svg
+14|各国の思惑がぶつかる。|Toan tính của các nước va chạm nhau.|O flag flag thought
+15|責任の所在がうやむやになった。|Trách nhiệm thuộc về ai trở nên mập mờ.|A.think.think q cloud
+16|予算案が可決された。|Dự toán ngân sách đã được thông qua.|O ballot check
 17|親の反対を押し切って結婚した。|Bất chấp bố mẹ phản đối mà kết hôn.|@/illust/svg/n1-9ab8404bc5.svg
 18|判断を専門家に委ねる。|Giao phó phán đoán cho chuyên gia.|@/illust/svg/n1-e9a3a6bd00.svg
 19|宝くじに当選した。|Trúng xổ số.|@/illust/090d531d30d4.png
+20|選挙を棄権する人が多い。|Nhiều người bỏ quyền bầu cử.|O ballot cross
 21|秘密を暴露する。|Phơi bày bí mật.|@/illust/svg/n1-24e1e56fa7.svg
 22|敵を欺く。|Lừa kẻ địch.|@/illust/svg/n1-21758e6d98.svg
+23|このような結果になり遺憾に思います。|Lấy làm tiếc vì kết quả như thế này.|A.sad.down doc
+24|政治家が賄賂を受け取った。|Chính trị gia đã nhận hối lộ.|A.angry.give coin bag
 25|親の期待に背いた。|Làm trái kỳ vọng của bố mẹ.|@/illust/svg/n1-a8b6bcbf21.svg
+26|若いときの過ちを反省する。|Hối hận về lỗi lầm thời trẻ.|A.sad.head cross
 27|優勝を狙う。|Nhắm tới chức vô địch.|@/illust/svg/n2-80e3926642.svg

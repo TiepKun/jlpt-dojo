@@ -1,3 +1,16 @@
+1|ふらりと近所の店に入った。|Bất chợt ghé vào cửa hàng gần nhà.|A.calm.down door
+2|背中に汗がじっとりとにじむ。|Lưng ướt nhớp mồ hôi.|A.sad.cheek sweat
+3|彼は問題点をずばりと指摘した。|Anh ấy chỉ thẳng ra vấn đề.|A.calm.point excl
+4|これはまさしく本物だ。|Đây đích thị là hàng thật.|A.surprised.hold ring check
+5|あの日のことがありありと思い出される。|Ngày hôm đó hiện lên rõ mồn một.|A.think.think thought
+6|しばしお待ちください。|Xin vui lòng chờ một chút.|A.smile.down clock
+7|まんまとだまされた。|Đã bị lừa trót lọt.|A.surprised.head speech
+8|彼の話はまるっきりうそだった。|Câu chuyện của anh ta hoàn toàn là dối trá.|A.angry.point cross
+9|英語はてんでだめだ。|Tiếng Anh thì hoàn toàn chịu.|A.sad.head globe cross
+10|一日で終わらせるのはとうてい無理だ。|Làm xong trong một ngày là tuyệt đối không thể.|A.worried.down doc doc
 11|安全第一で作業する。|Làm việc với an toàn là trên hết.|@/illust/svg/n1-431bbde0be.svg
 12|大人でも難しい。まして子どもには無理だ。|Người lớn còn khó, huống chi trẻ con.|@/illust/svg/n1-7ec88ac253.svg
+13|努めて明るく振る舞った。|Đã cố gắng cư xử vui vẻ.|A.smile.wave sweat
+14|野菜をふんだんに使った料理だ。|Món ăn dùng rất nhiều rau.|O veg carrot pot
 15|誠に申し訳ございません。|Thành thật xin lỗi.|@/illust/svg/n1-d93208c659.svg
+16|皆様のご協力を切にお願いします。|Tha thiết mong mọi người hợp tác.|A.worried.down handshake

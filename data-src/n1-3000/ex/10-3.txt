@@ -1,7 +1,29 @@
+1|紫外線から肌を守る。|Bảo vệ da khỏi tia cực tím.|A.smile.hold sun shield
+2|オゾン層が破壊されている。|Tầng ozone đang bị phá hủy.|O globe sun warning
+3|温室効果ガスを減らす。|Giảm khí nhà kính.|O factory cloud down
+4|氷河が溶け始めている。|Sông băng đang bắt đầu tan.|O mountain snow water
+5|騒音に悩まされている。|Đang bị tiếng ồn làm phiền.|A.worried.head speaker
 6|致命的なミスを犯した。|Mắc lỗi chí mạng.|@/illust/svg/n1-04bb46636c.svg
 7|事件の経緯を説明する。|Giải thích đầu đuôi vụ việc.|@/illust/svg/n1-bff84e3f80.svg
+8|被害の拡大を食い止める。|Ngăn chặn thiệt hại lan rộng.|A.angry.give wall fire
+9|両国が協議を重ねた。|Hai nước đã nhiều lần thảo luận.|O handshake flag
 10|両者の言い分を聞く。|Nghe lý lẽ của cả hai bên.|@/illust/svg/n1-7745e5e6b3.svg
+11|水は熱すると気体になる。|Nước khi đun nóng sẽ thành thể khí.|O water fire cloud
+12|細菌が増殖する。|Vi khuẩn sinh sôi.|O microbe microbe plus
+13|外来種が生態系を壊す。|Loài ngoại lai phá vỡ hệ sinh thái.|O fish leaf warning
+14|失敗の要因を分析する。|Phân tích nguyên nhân thất bại.|A.think.think magnifier chartdown
 15|問題が生じる。|Phát sinh vấn đề.|@/illust/svg/n2-37256ed74b.svg
 16|膨大な資料を整理した。|Sắp xếp lượng tài liệu đồ sộ.|@/illust/svg/n1-f478472c5c.svg
 17|効果が顕著に表れた。|Hiệu quả thể hiện rõ rệt.|@/illust/svg/n1-1d40f33550.svg
+18|根本的な解決が必要だ。|Cần một giải pháp triệt để.|O tree key
+19|問題の本質を見抜く。|Nhìn thấu bản chất vấn đề.|A.think.point eye magnifier
+20|早急な対策が求められる。|Cần có biện pháp khẩn cấp.|O excl clock doc
+21|前例のない事態だ。|Đây là tình huống chưa có tiền lệ.|A.surprised.head q excl
 22|長さが等しい。|Độ dài bằng nhau.|@/illust/svg/n2-cd4a86a05b.svg
+23|彼は試合を放棄した。|Anh ấy bỏ trận đấu.|A.sad.down trophy cross
+24|やみくもに勉強しても効果はない。|Học mù quáng thì không hiệu quả.|A.worried.hold book q
+25|気長に待ちましょう。|Hãy kiên nhẫn chờ nhé.|A.calm.down clock
+26|会社は危機を脱した。|Công ty đã thoát khỏi khủng hoảng.|O building chartup
+27|いかなる理由があっても暴力はいけない。|Dù bất cứ lý do gì cũng không được dùng bạo lực.|A.angry.hips cross
+28|過酷な環境で働く。|Làm việc trong môi trường khắc nghiệt.|A.sad.carry sun sweat
+29|町の至るところに花が咲いている。|Hoa nở khắp mọi nơi trong thành phố.|O city flower flower

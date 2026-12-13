@@ -1,3 +1,20 @@
 1|梅雨はうっとうしい。|Mùa mưa thật khó chịu.|@/illust/v/8ab3f5183fbd.webp
 2|切ない恋の歌。|Bài hát về mối tình day dứt.|@/illust/v/ab3bda81e4ad.webp
+3|やるせない気持ちになった。|Cảm thấy buồn bã bất lực.|A.sad.down cloud
+4|彼の態度はしゃくに障る。|Thái độ của hắn làm tôi bực mình.|A.angry.hips anger
+5|試験に落ちてへこんでいる。|Đang suy sụp vì trượt thi.|A.sad.down doc cross
+6|失敗をくよくよしても仕方がない。|Buồn phiền vì thất bại cũng chẳng ích gì.|A.sad.think cross
+7|迷惑をかけて心苦しい。|Áy náy vì làm phiền.|A.worried.down sweat
+8|努力がすべてむなしく終わった。|Mọi nỗ lực đều kết thúc vô ích.|A.sad.down trash
+9|月曜日の朝は憂うつだ。|Sáng thứ hai thật chán nản.|A.sad.down calendar rain
+10|惨めな思いをした。|Đã cảm thấy thảm hại.|A.cry.down rain
+11|彼は昔のことを根に持っている。|Anh ta vẫn để bụng chuyện cũ.|A.angry.think anger
+12|友達の成功をねたむ。|Ghen tị với thành công của bạn.|A.angry.down trophy
+13|兄に劣等感を持っている。|Có mặc cảm tự ti với anh trai.|A.sad.down medal
+14|都会で孤独を感じる。|Cảm thấy cô đơn ở thành phố.|A.sad.down city
+15|光が水の中で屈折する。|Ánh sáng khúc xạ trong nước.|O sun water
+16|今日は出かける気が向かない。|Hôm nay không có hứng ra ngoài.|A.sleepy.down sofa
 17|未熟な点も多いですが、頑張ります。|Còn nhiều điểm non kém nhưng tôi sẽ cố gắng.|@/illust/svg/n1-75b1232c65.svg
+18|怒られないかとびくびくしている。|Nơm nớp lo bị mắng.|A.worried.head sweat
+19|新人はおどおどしていた。|Người mới trông lúng túng rụt rè.|A.worried.down tie sweat
+20|言いたいことが言えずもやもやする。|Không nói được điều muốn nói nên bứt rứt.|A.worried.think cloud

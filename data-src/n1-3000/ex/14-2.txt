@@ -1,1 +1,22 @@
-
+1|彼は頭が切れる弁護士だ。|Ông ấy là luật sư sắc sảo.|A.calm.point bulb scale
+2|恩人には頭が上がらない。|Không dám ngẩng đầu trước ân nhân.|A.shy.down heart
+3|難しい問題に頭を抱える。|Ôm đầu trước vấn đề khó.|A.worried.head q
+4|少し頭を冷やしてから話そう。|Bình tĩnh lại rồi hãy nói chuyện.|A.calm.down water
+5|他人の問題に首を突っ込むな。|Đừng xía mũi vào chuyện người khác.|A.surprised.point magnifier
+6|首を長くして返事を待つ。|Nóng lòng mong chờ thư trả lời.|A.worried.up mail
+7|彼の説明に皆が首をひねった。|Ai cũng thắc mắc trước lời giải thích của anh ấy.|G.think.think q
+8|父はなかなか首を縦に振らない。|Bố mãi không chịu gật đầu đồng ý.|A.angry.hips cross
+9|今では世界の一流選手と肩を並べる。|Giờ đã sánh vai với các tuyển thủ hàng đầu thế giới.|G.happy.up medal
+10|母はいつも弟の肩を持つ。|Mẹ lúc nào cũng bênh em trai.|A.smile.give heart
+11|のどから手が出るほど欲しい。|Thèm muốn đến phát điên.|A.surprised.point gift
+12|忙しくて手が足りない。|Bận quá nên thiếu người.|A.worried.carry box box
+13|仕事が多くて家事まで手が回らない。|Nhiều việc quá nên không xuể việc nhà.|A.worried.head laundry pc
+14|悪い仲間と手を切った。|Đã cắt đứt quan hệ với đám bạn xấu.|A.calm.hips scissors
+15|この仕事は私の手に余る。|Công việc này quá sức tôi.|A.worried.carry weight
+16|息子のいたずらは手に負えない。|Trò nghịch của con trai không thể xoay xở nổi.|A.worried.head baby
+17|相手が強すぎて手も足も出なかった。|Đối thủ quá mạnh nên bất lực.|A.cry.down trophy
+18|反抗期の娘に手を焼いている。|Bó tay với cô con gái tuổi nổi loạn.|A.worried.head anger
+19|魚は足が早いので早く食べて。|Cá nhanh hỏng nên hãy ăn sớm.|O fish clock
+20|旅行で予算から足が出た。|Chuyến du lịch vượt ngân sách.|A.worried.hold wallet suitcase
+21|一日中歩いて足が棒になった。|Đi bộ cả ngày chân cứng đơ.|A.sad.down shoe
+22|チームの足を引っ張りたくない。|Không muốn kéo chân cả đội.|A.worried.down flag

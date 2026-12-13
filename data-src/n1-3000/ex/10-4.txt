@@ -1,3 +1,28 @@
+1|果てしない海が広がっている。|Biển rộng mênh mông vô tận.|O wave ship
+2|限りない可能性を秘めている。|Mang trong mình khả năng vô hạn.|A.happy.up star sparkle
+3|壮大な景色に感動した。|Cảm động trước phong cảnh hùng vĩ.|A.happy.wave mountain
 4|はかない夢だった。|Đó là giấc mộng phù du.|@/illust/svg/n1-a2a0ca3445.svg
+5|自分の悩みがちっぽけに思えた。|Nỗi lo của mình bỗng thấy thật nhỏ bé.|A.calm.down mountain
+6|新しい文化を創造する。|Sáng tạo nền văn hóa mới.|A.happy.hold brush sparkle
+7|窓の外は一面の雪だった。|Ngoài cửa sổ là tuyết phủ khắp nơi.|O window snow
+8|ここは見晴らしがいい。|Ở đây tầm nhìn đẹp.|A.happy.point mountain
+9|霧で山がかすんでいる。|Núi mờ đi trong sương.|O mountain cloud
 10|空が赤く染まる。|Bầu trời nhuộm đỏ.|@/illust/svg/n2-db031dd3f0.svg
+11|木材を日にさらす。|Phơi gỗ dưới nắng.|O tree sun
+12|古い橋が朽ちている。|Cây cầu cũ đã mục nát.|O river warning
+13|アフリカ大陸を旅した。|Đã du lịch lục địa châu Phi.|O globe plane
+14|この地形は川によって作られた。|Địa hình này được tạo nên bởi dòng sông.|O mountain river
+15|起伏の多い道を走る。|Chạy trên con đường nhiều dốc nhấp nhô.|A.worried.run slope sweat
+16|山の頂上に着いた。|Đã lên tới đỉnh núi.|A.happy.up mountain flag
+17|とがった鉛筆で書く。|Viết bằng bút chì nhọn.|O pen
+18|山々が連なっている。|Núi non trải dài nối tiếp nhau.|O mountain mountain mountain
+19|自然の恵みに感謝する。|Biết ơn ân huệ của thiên nhiên.|A.smile.hold veg sun
 20|変化に富んだ景色。|Phong cảnh giàu biến hóa.|@/illust/svg/n1-fff96d0ac7.svg
+21|鳥が空で群れている。|Chim tụ đàn trên trời.|O wave cloud
+22|小鳥がさえずっている。|Chim nhỏ đang hót líu lo.|O tree note
+23|地球は太陽系の惑星の一つだ。|Trái đất là một hành tinh của hệ mặt trời.|O globe sun star
+24|オリオン座は冬の星座だ。|Chòm Orion là chòm sao mùa đông.|O star star moon
+25|今夜は満月だ。|Đêm nay trăng tròn.|O moon
+26|宇宙は謎に満ちている。|Vũ trụ đầy bí ẩn.|O rocket star q
+27|夕日で影が長く伸びた。|Bóng đổ dài dưới ánh hoàng hôn.|A.calm.down sun
+28|不思議な現象が起きた。|Đã xảy ra một hiện tượng kỳ lạ.|A.surprised.point sparkle q

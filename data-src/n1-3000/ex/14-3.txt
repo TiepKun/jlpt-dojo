@@ -1,1 +1,17 @@
-
+1|階段を上ると息が切れる。|Leo cầu thang là mệt đứt hơi.|A.sad.run stairs sweat
+2|満員電車は息が詰まる。|Tàu chật kín thật ngột ngạt.|A.sad.down train
+3|息の長い人気商品だ。|Đây là sản phẩm được ưa chuộng lâu dài.|O box star calendar
+4|たまには息を抜くことも大切だ。|Thỉnh thoảng xả hơi cũng quan trọng.|A.calm.hold cup sofa
+5|仕事が一段落して息をついた。|Công việc tạm xong nên thở phào.|A.calm.down pc check
+6|美しい景色に息をのんだ。|Nín thở trước phong cảnh đẹp.|A.surprised.head mountain sparkle
+7|娘の帰りが遅くて気が気でない。|Con gái về muộn nên bồn chồn.|A.worried.head clock
+8|謝ってもらって気が済んだ。|Được xin lỗi nên thấy nhẹ lòng.|A.calm.down check
+9|彼とは馬が合う。|Tôi với anh ấy tâm đầu ý hợp.|G.happy.wave heart
+10|株価がうなぎ登りだ。|Giá cổ phiếu tăng vọt.|O chartup up
+11|子どもに高級時計は猫に小判だ。|Cho trẻ con đồng hồ đắt tiền là phí của.|O cat coin clock
+12|彼女は初対面では猫をかぶる。|Cô ấy giả nai khi mới gặp.|A.shy.cheek cat
+13|年末は猫の手も借りたいほど忙しい。|Cuối năm bận túi bụi.|A.worried.carry box cat
+14|猿も木から落ちるというから気をつけて。|Nhân vô thập toàn nên hãy cẩn thận.|O tree down
+15|あの二人は犬猿の仲だ。|Hai người đó ghét nhau như chó với mèo.|O dog anger
+16|どの案にも一長一短がある。|Phương án nào cũng có ưu có khuyết.|O plus minus
+17|自転車通勤は運動にもなって一石二鳥だ。|Đi làm bằng xe đạp vừa vận động, một công đôi việc.|A.happy.run bike check

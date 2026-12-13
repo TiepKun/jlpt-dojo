@@ -1,7 +1,29 @@
+1|交差点で車同士が衝突した。|Hai xe va chạm nhau ở ngã tư.|O car car quake
+2|けが人が病院に搬送された。|Người bị thương được chuyển đến bệnh viện.|O ambulance hospital
 3|水の中でもがいた。|Vùng vẫy trong nước.|@/illust/svg/n1-718cecbf79.svg
 4|多くの犠牲を払って得た平和。|Hòa bình có được nhờ nhiều hy sinh.|@/illust/svg/n1-39f6cc95ac.svg
+5|無謀な運転は事故のもとだ。|Lái xe liều lĩnh là nguồn gốc tai nạn.|O car warning
+6|ひき逃げ事件が起きた。|Đã xảy ra vụ đâm xe rồi bỏ chạy.|O car police
+7|男は何も言わずに立ち去った。|Người đàn ông bỏ đi không nói lời nào.|A.neutral.run door
+8|すぐに警察に通報した。|Đã báo cảnh sát ngay.|A.worried.hold phone police
+9|消防車が出動した。|Xe cứu hỏa đã xuất động.|O fire car
+10|犯行の証拠が見つかった。|Đã tìm thấy bằng chứng phạm tội.|A.think.hold magnifier doc
+11|その話には根拠がない。|Câu chuyện đó không có căn cứ.|A.think.think doc q
+12|過去の記憶を消し去りたい。|Muốn xóa sạch ký ức quá khứ.|A.sad.head thought cross
 13|年齢をごまかす。|Khai man tuổi.|@/illust/svg/n1-d44153b1b3.svg
 14|工事の騒音が睡眠を妨害している。|Tiếng ồn công trình cản trở giấc ngủ.|@/illust/svg/n1-7b9d2ae7e8.svg
 15|あわや大事故になるところだった。|Suýt nữa thành tai nạn lớn.|@/illust/svg/n1-72ad3c5915.svg
+16|命に別状はない。|Không nguy hiểm đến tính mạng.|A.calm.down hospital check
+17|遺体の身元が判明した。|Đã xác định được nhân thân của thi thể.|O doc magnifier police
+18|当人に直接聞いてみよう。|Hãy hỏi trực tiếp đương sự.|A.think.point speech
+19|痛ましい事故だった。|Đó là một tai nạn đau lòng.|A.cry.down car
 20|不正に憤る。|Phẫn nộ trước sự bất chính.|@/illust/svg/n1-406a8a4bcc.svg
 21|うそを見抜かれた。|Bị nhìn thấu lời nói dối.|@/illust/svg/n1-16d7b0394d.svg
+22|事故の原因を究明する。|Điều tra làm rõ nguyên nhân tai nạn.|A.think.hold magnifier car
+23|指紋が犯人のものと合致した。|Dấu vân tay trùng khớp với hung thủ.|O hand magnifier check
+24|犯人が警察に自首した。|Hung thủ đã ra đầu thú với cảnh sát.|A.sad.down police
+25|手抜き工事が問題になった。|Công trình làm ẩu đã thành vấn đề.|O building hammer warning
+26|事故の状況を再現する。|Tái hiện tình huống vụ tai nạn.|O car film
+27|被害者に損害を賠償する。|Bồi thường thiệt hại cho nạn nhân.|A.sad.give coin
+28|再三注意したのに聞かない。|Đã nhắc nhở nhiều lần mà không nghe.|A.angry.point speech speech
+29|飲酒運転が後を絶たない。|Lái xe khi say rượu không bao giờ dứt.|O car cup warning

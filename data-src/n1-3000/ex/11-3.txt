@@ -1,8 +1,34 @@
+1|この町は治安がいい。|Thị trấn này an ninh tốt.|O city police shield
 2|世論調査。|Thăm dò dư luận.|@/illust/v/357cac045e6c.webp
+3|表向きは平和だが問題が多い。|Bề ngoài thì yên bình nhưng nhiều vấn đề.|A.smile.hips mask
+4|試合で優位に立つ。|Chiếm ưu thế trong trận đấu.|A.happy.up chartup
+5|けがというハンデを乗り越えた。|Đã vượt qua bất lợi là chấn thương.|A.happy.run bandage
 6|所得の格差が広がっている。|Chênh lệch thu nhập đang mở rộng.|@/illust/v/524e0a8792ba.webp
+7|判定に不服を申し立てる。|Phản đối kết quả phán quyết.|A.angry.point doc
+8|新商品を大々的に宣伝する。|Quảng cáo rầm rộ sản phẩm mới.|O speaker tv star
+9|誇大な広告に注意。|Cẩn thận với quảng cáo phóng đại.|O speaker warning
+10|ネットのデマを信じてはいけない。|Không được tin tin đồn nhảm trên mạng.|O phone speech cross
+11|地震の速報が流れた。|Tin nóng về động đất đã được phát.|O tv quake excl
+12|情報がすみずみまで行き渡る。|Thông tin lan tỏa đến mọi ngóc ngách.|O speaker globe
+13|言語は民族のアイデンティティーだ。|Ngôn ngữ là bản sắc của dân tộc.|O flag speech
+14|学生が主体となって祭りを運営する。|Sinh viên đóng vai trò chủ thể điều hành lễ hội.|G.happy.up flag
 15|地域社会に貢献したい。|Muốn đóng góp cho cộng đồng.|@/illust/svg/n1-cb0d8963b2.svg
+16|名誉ある賞をいただいた。|Được nhận giải thưởng vinh dự.|A.happy.hold trophy
 17|被害が全国に及ぶ。|Thiệt hại lan khắp cả nước.|@/illust/svg/n2-358f207d48.svg
+18|天候に恵まれた一日だった。|Một ngày được trời ban thời tiết đẹp.|A.happy.wave sun
+19|彼は多くの土地を有している。|Anh ấy sở hữu nhiều đất đai.|O house map key
 20|また出直します。|Tôi sẽ quay lại sau.|@/illust/svg/n2-f2222c6019.svg
+21|本をカテゴリー別に並べる。|Sắp xếp sách theo thể loại.|O book book book
+22|会場は不穏な空気に包まれた。|Hội trường bao trùm bầu không khí bất ổn.|G.worried.down warning
+23|部屋の空気がよどんでいる。|Không khí trong phòng ngột ngạt ứ đọng.|O window cloud
 24|母は息子の将来を案じている。|Mẹ lo cho tương lai con trai.|@/illust/svg/n1-7cb2d8991e.svg
 25|あなたに同感です。|Tôi cùng ý với bạn.|@/illust/svg/n2-bba359d936.svg
+26|なあなあで済ませてはいけない。|Không được giải quyết xuề xòa cho qua.|A.angry.hips cross
+27|会社の弱点が露呈した。|Điểm yếu của công ty đã bị phơi bày.|O building eye warning
 28|自分に暗示をかけて緊張をほぐす。|Tự ám thị để bớt căng thẳng.|@/illust/svg/n1-757722444e.svg
+29|合格の朗報が届いた。|Tin vui đỗ đạt đã đến.|A.happy.hold mail sparkle
+30|新しいスターが出現した。|Một ngôi sao mới đã xuất hiện.|O star stage sparkle
+31|この地方特有の料理だ。|Đây là món ăn đặc trưng của vùng này.|O bowl map
+32|映画の予告を見た。|Đã xem đoạn giới thiệu phim.|O film tv
+33|新しい法律が施行された。|Luật mới đã được thi hành.|O doc hammer
+34|彼は優しく、且つ厳しい先生だ。|Thầy ấy vừa hiền vừa nghiêm.|A.smile.point book
