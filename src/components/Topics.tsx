@@ -200,7 +200,6 @@ export const KIND_VI: Record<string, string> = {
   '内容理解（中文）': 'Hiểu nội dung – đoạn vừa',
   '内容理解（長文）': 'Hiểu nội dung – đoạn dài',
   '内容理解（長文の一部）': 'Hiểu nội dung – đoạn dài',
-  '統合理解': 'Hiểu tổng hợp (so sánh 2 bài/ý kiến)',
   '主張理解（長文）': 'Hiểu quan điểm – đoạn dài',
   '主張理解（長文の一部）': 'Hiểu quan điểm – đoạn dài',
   '情報検索': 'Tìm thông tin',
@@ -209,6 +208,7 @@ export const KIND_VI: Record<string, string> = {
   '概要理解': 'Hiểu khái quát (ý chính)',
   '発話表現': 'Diễn đạt bằng lời (chọn câu nói)',
   '即時応答': 'Phản xạ tức thì (đáp lại một câu)',
+  '統合理解': 'Hiểu tổng hợp (so sánh 2 bài/ý kiến)',
 };
 
 /** Gom bài theo dạng đề (kind), theo thứ tự xuất hiện trong KIND_VI. */
