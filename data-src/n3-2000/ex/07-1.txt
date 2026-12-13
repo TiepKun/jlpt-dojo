@@ -1,10 +1,29 @@
+1|旅行の日にちが決まった。|Ngày đi du lịch đã được quyết định.|A.happy.point calendar suitcase
 2|日帰り旅行。|Chuyến đi trong ngày.|@/illust/svg/n2-0a4188b17c.svg
+3|日帰りではなく、泊まりで行く。|Không đi về trong ngày mà ở lại qua đêm.|O bed moon suitcase
+4|ホテルに二泊宿泊した。|Tôi lưu trú ở khách sạn hai đêm.|O building bed moon
+5|日本に三年滞在している。|Tôi đã ở Nhật ba năm.|A.smile.wave flag calendar
 6|団体で旅行する。|Du lịch theo đoàn.|@/illust/svg/n3-12a7e11511.svg
+7|京都のツアーに参加した。|Tôi tham gia tour du lịch Kyoto.|G.happy.happy.happy flag camera
+8|夏休みにあちこち旅行した。|Kỳ nghỉ hè tôi đi du lịch khắp nơi.|A.happy.hold map suitcase
 9|京都を観光した。|Tôi đã tham quan Kyoto.|@/illust/v/ae9034a1051f.webp
 10|留学の費用。|Chi phí du học.|@/illust/svg/n2-d940b6ba3a.svg
 11|予算が足りない。|Không đủ ngân sách.|@/illust/svg/n2-eb0b9b5792.svg
 12|駅に9時集合。|Tập trung ở ga lúc 9 giờ.|@/illust/f8dd3e84b8c3.png
+13|五時に駅で解散した。|Chúng tôi giải tán ở ga lúc năm giờ.|G.happy.wave.wave train clock
+14|温泉のある旅館に泊まった。|Tôi ở lữ quán có suối nước nóng.|O house water moon
+15|新婚旅行で五つ星ホテルに泊まった。|Tuần trăng mật chúng tôi ở khách sạn năm sao.|O building star ring
+16|ホテルはどこも満室だった。|Khách sạn nào cũng hết phòng.|A.sad.down building cross
+17|三時にホテルにチェックインする。|Nhận phòng khách sạn lúc ba giờ.|A.smile.hold key building
 18|台風が近づいている。|Bão đang đến gần.|@/illust/v/9336b5e6e45e.webp
 19|予約を取り消す。|Hủy đặt chỗ.|@/illust/v/ecd8c5e8c59c.webp
 20|注文を追加する。|Gọi thêm món.|@/illust/v/8d6041d24373.webp
+21|持ち物に名前を書いておく。|Viết tên lên đồ đạc cá nhân.|O bag pen check
+22|お金が足りるかどうか心配だ。|Tôi lo không biết tiền có đủ không.|A.worried.hold wallet q
+23|スーツケースに荷物をつめる。|Xếp đồ vào vali.|A.smile.carry suitcase shirt
 24|携帯電話の使用禁止。|Cấm dùng điện thoại.|@/illust/svg/n2-7f416cfb42.svg
+25|定年後は船旅を楽しみたい。|Sau khi nghỉ hưu tôi muốn đi du lịch tàu thủy.|O ship wave sun
+26|日本とベトナムの時差は二時間だ。|Chênh lệch giờ giữa Nhật và Việt Nam là hai tiếng.|O clock globe num1
+27|空港で円をドルに両替した。|Tôi đổi yên sang đô la ở sân bay.|A.smile.hold coin plane
+28|一ドルは何円ですか。|Một đô la là bao nhiêu yên?|O coin equal q
+29|大統領が来日した。|Tổng thống đã đến Nhật Bản.|A.smile.wave plane flag

@@ -1,4 +1,24 @@
 1|パソコンの画面が暗い。|Màn hình máy tính bị tối.|@/illust/v/cc9b1e681615.webp
+2|メールの件名を書き忘れた。|Tôi quên viết tiêu đề email.|A.surprised.head mail pc
+3|新しいメールを受信した。|Tôi nhận được email mới.|O mail pc down
+4|メールを送信する。|Gửi email.|O mail pc up
+5|すぐに返信してください。|Hãy trả lời ngay.|A.smile.hold phone mail
+6|海外の友達とメールのやり取りをしている。|Tôi trao đổi email với bạn nước ngoài.|D.happy.happy.hold.hold mail globe
+7|パソコンで住所を入力する。|Nhập địa chỉ vào máy tính.|A.calm.hold pc house
+8|ひらがなを漢字に変換する。|Chuyển chữ hiragana sang kanji.|O pc right doc
+9|ここで改行してください。|Hãy xuống dòng ở đây.|O doc down pc
 10|計画を見直す。|Xem xét lại kế hoạch.|@/illust/svg/n2-84db32f5bf.svg
 11|予定を変更する。|Thay đổi lịch trình.|@/illust/v/59c2a7299604.webp
+12|画像を保存する。|Lưu hình ảnh.|O camera pc down
+13|文章の中に写真を挿入する。|Chèn ảnh vào văn bản.|O doc camera plus
+14|メールに資料を添付した。|Tôi đính kèm tài liệu vào email.|O mail doc plus
+15|いらないファイルを削除した。|Tôi xóa các tệp không cần thiết.|O doc trash pc
 16|データを保存する。|Lưu dữ liệu.|@/illust/svg/n3-d6349e45b5.svg
+17|メールを新規作成する。|Tạo email mới.|O mail pc sparkle
+18|登録が完了しました。|Đăng ký đã hoàn tất.|O pc check sparkle
+19|毎日ブログを書いている。|Ngày nào tôi cũng viết blog.|A.happy.hold pc pen
+20|マウスが動かない。|Chuột máy tính không di chuyển.|A.worried.head pc cross
+21|ここをクリックしてください。|Hãy nhấp chuột vào đây.|O pc hand check
+22|プロバイダーを変えた。|Tôi đổi nhà cung cấp mạng.|O pc globe right
+23|アプリをダウンロードする。|Tải ứng dụng xuống.|O phone down check
+24|ノートパソコンを持って出かける。|Mang máy tính xách tay ra ngoài.|A.smile.carry pc bag

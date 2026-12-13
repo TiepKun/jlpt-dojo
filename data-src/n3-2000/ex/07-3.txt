@@ -1,12 +1,23 @@
+1|姉はおしゃれで、服をたくさん持っている。|Chị tôi điệu đà, có rất nhiều quần áo.|A.happy.hips shirt sparkle
 2|甘い物を好む。|Thích đồ ngọt.|@/illust/svg/n2-3d87837732.svg
+3|この色は私の好みではない。|Màu này không hợp gu tôi.|A.neutral.head shirt cross
 4|今年流行の色。|Màu đang thịnh hành năm nay.|@/illust/svg/n3-5352744015.svg
+5|今年はこの色がはやりだ。|Năm nay màu này đang thịnh hành.|O shirt star chartup
 6|カタログを見て注文した。|Xem catalogue rồi đặt hàng.|@/illust/eabd37725597.png
 7|無料のサンプル。|Mẫu thử miễn phí.|@/illust/svg/n2-0b7c1dc5e5.svg
+8|なくした財布を探している。|Tôi đang tìm cái ví bị mất.|A.worried.hold magnifier wallet
 9|その服、よく似合う。|Bộ đó rất hợp với bạn.|@/illust/svg/n3-126a51cb6f.svg
 10|サイズがぴったりだ。|Kích cỡ vừa khít.|@/illust/svg/n3-392b991214.svg
+11|高級な時計をもらった。|Tôi được tặng chiếc đồng hồ cao cấp.|A.happy.hold clock crown
 12|有名なブランドのかばん。|Túi hàng hiệu.|@/illust/v/06fba4d4a4c2.webp
+13|これは本物のダイヤだ。|Đây là kim cương thật.|O ring sparkle check
+14|このバッグはにせ物だった。|Chiếc túi này là hàng giả.|A.angry.hold bag cross
 15|1年間の保証。|Bảo hành 1 năm.|@/illust/v/b5863ebf5e09.webp
 16|バーゲンセールで服を買う。|Mua quần áo đợt giảm giá.|@/illust/v/beb6a6ad9d4d.webp
+17|サイズが合わないので、取り替えてもらった。|Vì không vừa cỡ nên tôi được đổi.|D.smile.smile.give.give shirt right
 18|指輪をはめる。|Đeo nhẫn.|@/illust/v/b89fba80b68c.webp
+19|眼鏡を外して顔を洗う。|Tháo kính ra rửa mặt.|A.smile.head eye water
 20|髪をカットする。|Cắt tóc.|@/illust/v/6b49b3e40977.webp
+21|美容院でパーマをかけた。|Tôi uốn tóc ở tiệm làm tóc.|A.happy.head mirror sparkle
 22|髪を茶色に染める。|Nhuộm tóc nâu.|@/illust/v/f48e285d53c9.webp
+23|この靴のサイズはいくつですか。|Đôi giày này cỡ bao nhiêu?|O shoe ruler q

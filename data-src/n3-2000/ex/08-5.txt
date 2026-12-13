@@ -1,8 +1,23 @@
+1|病院は患者でいっぱいだ。|Bệnh viện đầy bệnh nhân.|G.sad.sad.sad hospital dots
+2|医者に診察してもらった。|Tôi được bác sĩ khám.|D.calm.worried.hold.down hospital magnifier
 3|病院で検査を受ける。|Xét nghiệm ở bệnh viện.|@/illust/09adc5a1f57f.png
 4|歯の治療をする。|Chữa răng.|@/illust/svg/n3-07d702670e.svg
+5|年に一回、健康診断を受ける。|Mỗi năm tôi khám sức khỏe một lần.|A.calm.down hospital calendar
+6|内科で風邪を診てもらう。|Khám cảm ở khoa nội.|A.sad.down hospital thermo
+7|けがをしたので外科に行った。|Bị thương nên tôi đến khoa ngoại.|A.cry.down hospital bandage
+8|子どもを小児科に連れて行った。|Tôi đưa con đến khoa nhi.|D.worried.sad.carry.down baby hospital
+9|海外旅行の保険に入った。|Tôi mua bảo hiểm du lịch nước ngoài.|A.smile.hold doc shield
+10|病院に保険証を持って行く。|Mang thẻ bảo hiểm đến bệnh viện.|A.calm.hold doc hospital
 11|この薬はよく効く。|Thuốc này rất hiệu nghiệm.|@/illust/svg/n3-b63411bab1.svg
+12|腕に注射をした。|Tôi được tiêm vào cánh tay.|C.worried.down medicine hospital
+13|疲れた子どもをおんぶして帰った。|Tôi cõng đứa con mệt mỏi về nhà.|A.smile.carry baby house
+14|母親が赤ちゃんをだっこしている。|Người mẹ đang bế em bé.|A.happy.carry baby heart
 15|栄養のある食事。|Bữa ăn bổ dưỡng.|@/illust/v/6eca91f19efc.webp
 16|体力が回復した。|Thể lực đã hồi phục.|@/illust/svg/n2-fba0ed7c8f.svg
+17|ここに住んでいることを証明する書類が必要だ。|Cần giấy tờ chứng minh tôi sống ở đây.|A.calm.hold doc house
 18|そっとドアを閉める。|Nhẹ nhàng đóng cửa.|@/illust/svg/n3-4e287eb1fc.svg
+19|注射の間、じっとしていてください。|Trong khi tiêm hãy giữ yên.|C.worried.down medicine dots
 20|手術を受ける。|Phẫu thuật.|@/illust/v/f9fde0aa73e7.webp
+21|看護師が足に包帯を巻いてくれた。|Y tá băng chân cho tôi.|D.smile.sad.give.down bandage hospital
 22|首にマフラーを巻く。|Quấn khăn quanh cổ.|@/illust/v/fb1f35514b62.webp
+23|祖父は九十歳まで長生きした。|Ông tôi sống thọ đến chín mươi tuổi.|A.happy.wave heart sparkle

@@ -1,4 +1,17 @@
 1|卵アレルギーがある。|Tôi bị dị ứng trứng.|@/illust/v/b98ab16c8f2b.webp
+2|春は花粉症でつらい。|Mùa xuân khổ sở vì dị ứng phấn hoa.|C.cry.down flower mask
+3|帰ったらうがいをしよう。|Về nhà thì súc họng đi.|A.smile.mouth water cup
+4|手洗いをしっかりしましょう。|Hãy rửa tay kỹ.|A.smile.hold hand water
+5|くしゃみが止まらない。|Hắt hơi mãi không dừng.|C.surprised.mouth wind sweat
+6|風邪で鼻水が出る。|Bị cảm nên chảy nước mũi.|C.sad.down water thermo
+7|風邪のときはマスクをする。|Khi bị cảm thì đeo khẩu trang.|A.calm.down mask thermo
+8|風邪で熱があって、つらい。|Bị cảm sốt nên khó chịu.|C.cry.down thermo bed
 9|蚊に刺されてかゆい。|Bị muỗi đốt ngứa quá.|@/illust/v/190f7d84316b.webp
+10|かゆみを止める薬を塗った。|Tôi bôi thuốc chống ngứa.|A.worried.hold medicine hand
+11|蚊に刺されたところをかく。|Gãi chỗ bị muỗi đốt.|A.worried.head hand dots
+12|目をこすってはいけない。|Không được dụi mắt.|A.sleepy.head eye cross
+13|パソコンの仕事で肩がこった。|Làm việc với máy tính nên mỏi vai.|A.worried.head pc sweat
+14|肩こりがひどい。|Đau mỏi vai nặng.|C.cry.head sweat warning
 15|熱があって体がだるい。|Bị sốt nên người uể oải.|@/illust/v/5ff34dce93fb.webp
+16|熱はないが、体にだるさがある。|Không sốt nhưng người uể oải.|C.sleepy.down bed thermo
 17|肩をマッサージする。|Mát-xa vai.|@/illust/v/cb999d8ee082.webp

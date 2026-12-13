@@ -1,4 +1,22 @@
 1|体の調子がいい。|Thể trạng tốt.|@/illust/svg/n3-6c980ffb31.svg
+2|授業中に大きなあくびをした。|Tôi ngáp to trong giờ học.|C.sleepy.mouth book zzz
+3|しゃっくりが止まらない。|Nấc mãi không dừng.|C.surprised.mouth dots excl
+4|赤ちゃんがよだれを出している。|Em bé đang chảy nước dãi.|C.happy.down baby water
+5|顔ににきびができた。|Trên mặt nổi mụn.|C.sad.cheek mirror dots
+6|テストの結果が気になる。|Tôi bận tâm về kết quả bài kiểm tra.|A.worried.think doc q
+7|人の目を気にしないで。|Đừng bận tâm ánh mắt người khác.|D.smile.worried.wave.down eye heart
+8|父は白髪が増えた。|Tóc bạc của bố nhiều lên.|A.calm.head mirror up
+9|庭の草を抜く。|Nhổ cỏ trong vườn.|A.smile.hold leaf sprout
+10|春になって、草が生えてきた。|Sang xuân cỏ mọc lên.|O sprout sun leaf
+11|顔のしみが気になる。|Tôi để ý vết nám trên mặt.|A.worried.cheek mirror dots
 12|シャツのしわを伸ばす。|Là phẳng nếp nhăn áo.|@/illust/svg/n2-0bb0f92241.svg
+13|海で日焼けした。|Đi biển bị cháy nắng.|C.worried.cheek sun wave
+14|転んで、ひざに傷ができた。|Ngã nên đầu gối bị xước.|C.cry.down bandage warning
+15|父は酔っぱらって帰ってきた。|Bố say rượu về nhà.|A.sleepy.hold cup moon
+16|駅で酔っぱらいが寝ている。|Một người say rượu đang ngủ ở ga.|C.sleepy.down cup zzz
+17|朝から何も食べていなくて、おなかがぺこぺこだ。|Từ sáng chưa ăn gì nên đói meo.|C.sad.down rice sweat
+18|走ったので、のどがからからだ。|Chạy nên khát khô cổ.|C.worried.mouth water sun
+19|夏までにダイエットしたい。|Tôi muốn giảm cân trước mùa hè.|A.angry.down scale weight
+20|このケーキはカロリーが高い。|Chiếc bánh này nhiều ca-lo.|O cake up warning
 21|試験を明日に控えている。|Kỳ thi sắp diễn ra ngày mai.|@/illust/svg/n1-2f1be0aeeb.svg
 22|つい食べすぎた。|Lỡ ăn quá nhiều.|@/illust/v/6cb85083b654.webp
