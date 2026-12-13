@@ -1,9 +1,18 @@
+1|人ごみの中で友達とはぐれた。|Tôi lạc bạn giữa đám đông.|G.worried.smile.smile q dots
 2|都会の生活。|Cuộc sống thành thị.|@/illust/svg/n2-7e26297356.svg
+3|休みの日は町をぶらぶらする。|Ngày nghỉ tôi lang thang trong phố.|A.happy.run building tree
 4|駅前をうろうろする。|Đi lòng vòng trước ga.|@/illust/svg/n2-270b9f05db.svg
 5|店の前を通りかかる。|Tình cờ đi ngang qua cửa hàng.|@/illust/svg/n2-77c6b1ff8f.svg
+6|話に夢中で、駅を通り過ぎてしまった。|Mải nói chuyện nên đi quá ga.|D.surprised.laugh.head.mouth train right
 7|駅から徒歩5分。|Đi bộ 5 phút từ ga.|@/illust/1dd7e4d13a18.png
 8|反対の方向。|Hướng ngược lại.|@/illust/v/2363699c5aab.webp
+9|道が混んでいたので、遠回りした。|Đường đông nên tôi đi vòng.|A.worried.hold car map
 10|近道をして帰る。|Đi đường tắt về nhà.|@/illust/svg/n3-2cc25f1225.svg
+11|家から駅までの距離は二キロだ。|Khoảng cách từ nhà đến ga là hai km.|O house train ruler
+12|子どもがボールを追いかけている。|Đứa trẻ đuổi theo quả bóng.|A.happy.run ball motion
+13|走って、やっと友達に追いついた。|Chạy mãi mới đuổi kịp bạn.|D.happy.smile.run.run motion check
 14|前の車を追い越す。|Vượt xe phía trước.|@/illust/svg/n2-eaa6a64ae0.svg
+15|この道の突き当たりを右に曲がってください。|Hãy rẽ phải ở cuối con đường này.|A.smile.point map right
 16|立ち止まって考える。|Dừng lại suy nghĩ.|@/illust/svg/n2-7ee2480f3a.svg
+17|猫が道を横切った。|Con mèo băng qua đường.|O cat motion car
 18|駅で彼を見かけた。|Tôi bắt gặp anh ấy ở ga.|@/illust/svg/n3-dd39154853.svg

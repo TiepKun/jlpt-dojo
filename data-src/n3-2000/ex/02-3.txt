@@ -1,1 +1,19 @@
+1|なべでスープを作る。|Nấu súp bằng nồi.|O pot fire veg
+2|フライパンで卵を焼く。|Rán trứng bằng chảo.|O pot egg fire
+3|新しい包丁はよく切れる。|Con dao mới cắt rất ngọt.|O knife veg sparkle
+4|まな板の上で野菜を切る。|Thái rau trên thớt.|O knife veg carrot
+5|おたまでみそ汁をよそう。|Múc canh miso bằng muôi.|O bowl pot water
+6|しゃもじでご飯をよそう。|Xới cơm bằng thìa xới cơm.|O rice bowl hand
+7|砂糖を大さじ一杯入れる。|Cho một thìa to đường.|O bowl num1 plus
+8|炊飯器のスイッチを入れ忘れた。|Tôi quên bật nồi cơm điện.|A.surprised.head rice clock
+9|流し台に皿がたまっている。|Bát đĩa chồng chất ở bồn rửa.|O water bowl box
+10|電子レンジで弁当を温める。|Hâm nóng cơm hộp bằng lò vi sóng.|O box fire clock
+11|ガスレンジの火を消すのを忘れないで。|Đừng quên tắt lửa bếp ga.|O fire pot warning
+12|調味料は棚の上にある。|Gia vị ở trên kệ.|O box bowl up
+13|サラダ油でいためる。|Xào bằng dầu ăn.|O pot veg fire
+14|この店では外国の食品が買える。|Ở cửa hàng này có thể mua thực phẩm nước ngoài.|O globe box veg
 15|牛乳を切らしている。|Hết sữa rồi.|@/illust/svg/n3-142c5b56c7.svg
+16|牛乳がくさっていた。|Sữa đã bị hỏng.|O milk cross warning
+17|魚をアルミホイルで包んで焼く。|Gói cá bằng giấy bạc rồi nướng.|O fish fire box
+18|残ったご飯をラップして冷蔵庫に入れた。|Tôi bọc màng thức ăn cơm thừa và cho vào tủ lạnh.|O rice box snow
+19|レストランでおしぼりが出てきた。|Ở nhà hàng họ mang ra khăn ướt.|O hand water cup

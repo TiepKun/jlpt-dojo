@@ -1,4 +1,33 @@
+1|部屋がちらかっている。|Căn phòng bừa bộn.|O box shirt book
+2|おもちゃを片付けなさい。|Dọn đồ chơi đi.|A.smile.carry box check
 3|清潔なタオル。|Khăn sạch.|@/illust/v/c88fef117207.webp
+4|玄関を掃く。|Quét cửa ra vào.|A.smile.hold brush door
+5|ほうきで落ち葉を集める。|Gom lá rụng bằng chổi.|A.smile.hold brush leaf
+6|ちりとりでごみを取る。|Hốt rác bằng cái hốt rác.|O brush trash box
+7|掃除機をかける。|Hút bụi.|A.smile.hold tool sofa
+8|テーブルをふく。|Lau bàn.|A.smile.hold hand chair
+9|ぞうきんで床をふく。|Lau sàn bằng giẻ.|A.smile.down water hand
+10|バケツに水をくむ。|Múc nước vào xô.|O water box hand
+11|タオルをしぼる。|Vắt khăn.|A.smile.hold water hand
 12|ジュースをこぼした。|Làm đổ nước ép.|@/illust/v/4537c7dd1d5d.webp
+13|洗剤で食器を洗う。|Rửa bát bằng nước rửa.|O bowl water sparkle
+14|お風呂にかびが生えた。|Phòng tắm bị mốc.|O water microbe warning
+15|本棚の上にほこりがたまっている。|Bụi bám trên giá sách.|O book cloud dots
+16|毎晩歯をみがく。|Tối nào tôi cũng đánh răng.|A.smile.mouth tooth brush
+17|ブラシで靴を洗う。|Chà giày bằng bàn chải.|O shoe brush water
+18|石けんのあわで手を洗う。|Rửa tay bằng bọt xà phòng.|O hand water sparkle
+19|生ごみが臭う。|Rác hữu cơ bốc mùi.|C.worried.head trash cloud
+20|雨が降りそうなので、洗濯物を入れた。|Trời có vẻ sắp mưa nên tôi cất đồ giặt vào.|A.worried.carry laundry rain
+21|シャツの汚れが落ちない。|Vết bẩn trên áo không sạch được.|A.worried.hold shirt dots
+22|布団を外に干す。|Phơi chăn nệm ngoài trời.|O laundry sun bed
+23|冬は空気が乾燥する。|Mùa đông không khí khô.|O snow wind water
+24|洗濯物をたたむ。|Gấp quần áo.|A.smile.hold shirt laundry
+25|シャツにアイロンをかける。|Là áo sơ mi.|A.smile.hold iron shirt
 26|布団を敷く。|Trải nệm.|@/illust/svg/n2-8cc42d7277.svg
+27|夫婦で育児をしている。|Hai vợ chồng cùng nuôi con.|D.happy.happy.carry.carry baby heart
+28|毎朝七時に子どもを起こす。|Sáng nào tôi cũng đánh thức con lúc bảy giờ.|D.smile.sleepy.point.down clock bed
+29|針に糸を通す。|Xỏ chỉ vào kim.|A.calm.hold hand dots
 30|針と糸。|Kim và chỉ.|@/illust/svg/n2-8471dcf223.svg
+31|生ごみは火曜日に出す。|Rác hữu cơ đổ vào thứ Ba.|O trash calendar veg
+32|空き缶はこの箱に入れてください。|Hãy bỏ vỏ lon vào hộp này.|O trash box check
+33|朝八時までにごみを出してください。|Hãy đổ rác trước tám giờ sáng.|A.smile.carry trash clock

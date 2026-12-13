@@ -1,6 +1,25 @@
+1|来年、大学を受験する。|Năm sau tôi thi đại học.|A.angry.hold doc school
+2|受験生は毎日遅くまで勉強している。|Thí sinh ngày nào cũng học đến khuya.|A.worried.hold book moon
 3|試験に合格した。|Tôi đã thi đỗ.|@/illust/4fd078e9e475.jpg
+4|先生が問題用紙を配る。|Thầy phát đề thi.|D.calm.smile.give.hold doc pen
+5|ここに氏名を書いてください。|Hãy viết họ tên vào đây.|A.calm.hold doc pen
 6|シャツを裏返す。|Lộn trái áo.|@/illust/svg/n2-c26b2630b3.svg
+7|次の問いに答えなさい。|Hãy trả lời câu hỏi sau.|O doc q pen
+8|数学の問題を解く。|Giải bài toán.|A.calm.think doc pen
+9|全部正解だった。|Tôi trả lời đúng hết.|C.happy.up doc check
+10|正確な時間を教えてください。|Cho tôi biết giờ chính xác.|O clock check equal
+11|彼は難しい問題もすらすら解く。|Bài khó anh ấy cũng giải vèo vèo.|A.happy.hold doc pen
 12|ちっとも面白くない。|Chẳng thú vị chút nào.|@/illust/svg/n3-225bff3bc1.svg
+13|試験でカンニングをしてはいけない。|Không được quay cóp trong giờ thi.|A.shy.point doc cross
 14|ぎりぎり間に合った。|Kịp sát nút.|@/illust/svg/n3-12a3a8c697.svg
+15|時間が十分余った。|Thừa mười phút.|A.calm.down clock check
+16|適当な答えを選びなさい。|Hãy chọn câu trả lời phù hợp.|A.calm.point doc check
+17|でたらめな答えを書いてしまった。|Tôi lỡ viết câu trả lời linh tinh.|A.worried.head doc q
+18|作文の間違いを直す。|Sửa lỗi trong bài văn.|A.calm.hold doc pen
+19|彼女は語学に優れている。|Cô ấy giỏi ngoại ngữ.|C.happy.hips globe star
 20|実力を発揮する。|Phát huy thực lực.|@/illust/svg/n3-d67d90b54d.svg
 21|試験の結果が出た。|Đã có kết quả thi.|@/illust/svg/n3-a0ae681f80.svg
+22|反対意見は少数だった。|Ý kiến phản đối chỉ là số ít.|G.smile.smile.worried minus ballot
+23|合格の可能性は五十パーセントだ。|Khả năng đỗ là năm mươi phần trăm.|O percent doc q
+24|最後まであきらめないで。|Đừng bỏ cuộc cho đến cuối cùng.|A.angry.up flag up
+25|掲示板で結果を確認した。|Tôi xem kết quả trên bảng thông báo.|A.surprised.point doc check

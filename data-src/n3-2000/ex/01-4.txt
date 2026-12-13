@@ -1,14 +1,27 @@
+1|話すときは相手の目を見なさい。|Khi nói chuyện hãy nhìn vào mắt người đối diện.|D.smile.smile.mouth.down eye speech
 2|困っている人を助ける。|Giúp người gặp khó khăn.|@/illust/v/d2d42a4026cc.webp
+3|手伝ってくれて、本当に助かった。|Cảm ơn đã giúp, nhờ vậy tôi đỡ quá.|D.happy.smile.down.give handshake heart
 4|家族を支える。|Nâng đỡ gia đình.|@/illust/svg/n2-f8018ca53d.svg
 5|友達を映画に誘った。|Tôi đã rủ bạn đi xem phim.|@/illust/svg/n3-ffb7fe5e0a.svg
+6|駅の前で友達と待ち合わせた。|Tôi hẹn gặp bạn ở trước ga.|D.smile.happy.wave.wave train clock
 7|電池を交換する。|Thay pin.|@/illust/719c03e57892.png
+8|留学生と地元の人の交流会があった。|Đã có buổi giao lưu giữa du học sinh và người địa phương.|G.happy.smile.happy globe handshake
 9|誘いを断った。|Tôi đã từ chối lời mời.|@/illust/v/1c26c16960d4.webp
 10|銀行にお金を預ける。|Gửi tiền vào ngân hàng.|@/illust/v/a4bceb046044.webp
 11|荷物を預かってもらう。|Nhờ giữ hộ hành lý.|@/illust/svg/n3-bf12fc6c61.svg
 12|孫をかわいがる。|Cưng chiều cháu.|@/illust/svg/n2-3c106b47cc.svg
+13|孫を甘やかしてはいけない。|Không nên nuông chiều cháu.|D.happy.happy.give.down baby cake
+14|子犬がずっと後ろをついて来る。|Con chó con cứ đi theo sau mãi.|A.surprised.run dog heart
 15|赤ちゃんを抱く。|Bế em bé.|@/illust/v/12bd82873c42.webp
 16|知らない人に話しかけられた。|Bị người lạ bắt chuyện.|@/illust/v/a237382e6c30.webp
 17|信号を無視する。|Vượt đèn đỏ.|@/illust/v/d80d2dc2b631.webp
 18|名前を呼ばれて振り向く。|Bị gọi tên nên ngoảnh lại.|@/illust/svg/n2-a641d346ef.svg
+19|先生から辞書をいただいた。|Tôi nhận được quyển từ điển từ thầy.|D.smile.happy.give.hold book heart
+20|部長がお土産をくださった。|Trưởng phòng đã cho tôi quà.|D.smile.happy.give.hold gift tie
+21|お客様にパンフレットを差し上げた。|Tôi biếu khách hàng tờ quảng cáo.|D.smile.smile.give.hold doc tie
+22|毎朝、金魚にえさをやる。|Sáng nào tôi cũng cho cá vàng ăn.|A.smile.give fish water
+23|この本は子どもたちに夢を与えた。|Cuốn sách này mang lại ước mơ cho trẻ em.|G.happy.happy.happy book star
 24|私はいつもあなたの味方だ。|Tôi luôn đứng về phía bạn.|@/illust/svg/n2-afc50dc05e.svg
+25|人の悪口を言うのはやめよう。|Thôi nói xấu người khác đi.|D.angry.sad.mouth.down speech cross
+26|我々は全力で頑張ります。|Chúng tôi sẽ cố gắng hết sức.|G.angry.angry.angry flag up
 27|先生のまねをする。|Bắt chước thầy giáo.|@/illust/svg/n2-af517cdde9.svg

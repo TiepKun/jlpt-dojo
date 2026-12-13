@@ -1,5 +1,18 @@
+1|書類に名字と名前を書いてください。|Hãy viết họ và tên vào giấy tờ.|A.smile.hold doc pen
+2|ここに性別と年齢を書いてください。|Hãy ghi giới tính và tuổi vào đây.|A.calm.hold doc pen
+3|年齢に関係なく、誰でも参加できる。|Không phân biệt tuổi tác, ai cũng tham gia được.|G.smile.happy.smile check flag
 4|高齢の両親と住んでいる。|Tôi sống cùng bố mẹ đã cao tuổi.|@/illust/svg/n3-bf54e7675d.svg
+5|電車で老人に席を譲った。|Tôi nhường ghế cho người già trên tàu.|D.smile.happy.point.down chair train
+6|幼児は無料で入れます。|Trẻ nhỏ được vào miễn phí.|C.happy.wave baby ticket
 7|ご出身はどちらですか。|Bạn quê ở đâu?|@/illust/svg/n3-6e70ee23b3.svg
+8|私は大阪生まれの東京育ちだ。|Tôi sinh ra ở Osaka, lớn lên ở Tokyo.|A.smile.point map house
+9|彼は育ちがいいので、言葉がていねいだ。|Anh ấy được nuôi dạy tốt nên ăn nói lịch sự.|A.smile.hips tie star
 10|行儀が悪い。|Cư xử vô phép.|@/illust/v/55fd6a600a48.webp
 11|食事のマナー。|Phép lịch sự khi ăn.|@/illust/9a459cea045e.png
+12|これは個人の問題だ。|Đây là vấn đề cá nhân.|C.calm.down q lock
+13|メールアドレスを教えてください。|Cho tôi biết địa chỉ email.|D.smile.smile.hold.hold mail phone
 14|本人が来てください。|Mời chính chủ đến.|@/illust/svg/n3-576268c467.svg
+15|兄は三十歳だが、まだ独身だ。|Anh tôi ba mươi tuổi nhưng vẫn độc thân.|C.calm.down house heart
+16|母は主婦で、毎日家事をしている。|Mẹ tôi là nội trợ, ngày nào cũng làm việc nhà.|A.smile.hold laundry house
+17|大学を出てから、しばらくフリーターをしていた。|Ra trường xong, tôi làm thêm tự do một thời gian.|A.neutral.carry box coin
+18|仕事を辞めて、今は無職だ。|Tôi đã nghỉ việc, giờ không có việc làm.|A.sad.down building cross

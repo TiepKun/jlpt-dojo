@@ -1,7 +1,25 @@
+1|この店は品物が多い。|Cửa hàng này nhiều hàng hóa.|O box bag building
 2|現金で払う。|Trả bằng tiền mặt.|@/illust/v/396b75fe5b42.webp
+3|クレジットカードで払う。|Trả bằng thẻ tín dụng.|A.smile.hold wallet check
+4|お支払いは一回払いでよろしいですか。|Quý khách thanh toán một lần được không ạ?|D.smile.smile.mouth.hold bill num1
 5|合計で3千円です。|Tổng cộng 3.000 yên.|@/illust/svg/n2-6454fb96a5.svg
+6|代金は商品と引き換えに払う。|Tiền hàng trả khi nhận hàng.|D.smile.smile.give.give box coin
+7|このシャツは税込三千円だ。|Áo này giá ba nghìn yên đã gồm thuế.|O shirt coin percent
+8|会社に請求書を送った。|Tôi đã gửi phiếu yêu cầu thanh toán cho công ty.|O doc mail coin
+9|領収書をください。|Cho tôi xin hóa đơn.|D.smile.smile.hold.give doc bill
+10|人気のパンはもう売り切れだ。|Loại bánh mì được ưa chuộng đã bán hết.|O burger cross building
+11|その商品はただ今品切れです。|Sản phẩm đó hiện đã hết hàng.|O box cross dots
+12|この店の日替わり定食は安い。|Suất ăn thay đổi theo ngày của quán này rẻ.|O bowl calendar coin
 13|学生割引がある。|Có giảm giá cho sinh viên.|@/illust/v/7e884bc1a992.webp
+14|閉店前は弁当が半額になる。|Trước giờ đóng cửa cơm hộp giảm nửa giá.|O box percent clock
+15|今日はスーパーの特売日だ。|Hôm nay là ngày hạ giá của siêu thị.|O bag percent calendar
 16|たった100円。|Chỉ vỏn vẹn 100 yên.|@/illust/svg/n3-8ad81ccd82.svg
 17|買わないと損、買えば得。|Không mua thì thiệt, mua thì lời.|@/illust/svg/n2-135baf964c.svg
 18|損をした。|Bị thiệt.|@/illust/v/495f7d817b61.webp
 19|おまけをもらった。|Được tặng kèm.|@/illust/svg/n2-7645574ffa.svg
+20|使わない物を買うのはむだだ。|Mua đồ không dùng là lãng phí.|A.sad.hold box cross
+21|むだづかいをやめて、貯金しよう。|Bỏ tiêu hoang phí đi, tiết kiệm thôi.|A.angry.point wallet coin
+22|帰りに本屋に寄った。|Trên đường về tôi ghé hiệu sách.|A.smile.run book building
+23|買い物のついでに銀行に行った。|Nhân tiện đi mua sắm, tôi ghé ngân hàng.|A.smile.carry bag building
+24|レジ袋は要りません。|Tôi không cần túi ni lông.|D.smile.smile.wave.hold bag cross
+25|この店の定休日は水曜日だ。|Ngày nghỉ cố định của quán là thứ Tư.|O door calendar cross

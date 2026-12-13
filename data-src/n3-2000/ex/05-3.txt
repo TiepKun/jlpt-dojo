@@ -1,10 +1,31 @@
+1|兄は法学部の学生だ。|Anh tôi là sinh viên khoa luật.|A.smile.hold book school
+2|文系の大学に進む。|Tôi học lên trường thuộc khối xã hội.|A.happy.hold book doc
+3|理系の学生は実験が多い。|Sinh viên khối tự nhiên có nhiều thí nghiệm.|A.calm.hold microbe magnifier
+4|大学で英文学科を選んだ。|Tôi chọn bộ môn văn học Anh ở đại học.|A.happy.hold book globe
 5|大学で経済を専攻した。|Ở đại học tôi học chuyên ngành kinh tế.|@/illust/v/14d51a7f63a2.webp
+6|前期の試験が終わった。|Kỳ thi học kỳ đầu đã xong.|C.happy.up doc check
+7|私立大学は学費が高い。|Học phí trường tư cao.|O school coin up
+8|奨学金をもらって留学した。|Tôi đi du học nhờ học bổng.|A.happy.hold coin plane
+9|弟は公立の高校に通っている。|Em trai tôi học trường cấp ba công lập.|A.smile.run school flag
+10|私立の中学を受験した。|Tôi thi vào trường cấp hai tư thục.|A.worried.hold doc school
+11|山田教授の講義はおもしろい。|Bài giảng của giáo sư Yamada thú vị.|A.smile.point book stage
+12|教授が経済について講義する。|Giáo sư giảng về kinh tế.|A.calm.mouth chartup school
+13|あの先生はえらい学者だそうだ。|Nghe nói thầy ấy là học giả tầm cỡ.|A.calm.hips crown book
 14|ゼミで発表の準備をする。|Chuẩn bị thuyết trình ở lớp chuyên đề.|@/illust/svg/n1-308a68d20b.svg
 15|論文のテーマ。|Chủ đề luận văn.|@/illust/v/3437b8bad267.webp
+16|入学の手続きをする。|Làm thủ tục nhập học.|A.calm.hold doc school
 17|書類に日付を入れる。|Điền ngày vào giấy tờ.|@/illust/d2aee2e6d770.jpg
 18|筆者の考えを読み取る。|Nắm bắt suy nghĩ của tác giả.|@/illust/svg/n2-59446ad0df.svg
 19|話の内容。|Nội dung câu chuyện.|@/illust/svg/n3-2b9e240f04.svg
 20|レポートをまとめる。|Tổng hợp báo cáo.|@/illust/svg/n3-2f06218259.svg
 21|レポートを仕上げる。|Hoàn thiện báo cáo.|@/illust/svg/n2-fb4ae7b81d.svg
+22|レポートを金曜日までに提出してください。|Hãy nộp báo cáo trước thứ Sáu.|D.calm.smile.point.give doc calendar
+23|卒業後の進路を考える。|Suy nghĩ về con đường sau khi tốt nghiệp.|A.worried.think map school
+24|大学院で研究を続けたい。|Tôi muốn tiếp tục nghiên cứu ở cao học.|A.smile.hold book magnifier
 25|大学に進学したい。|Tôi muốn học lên đại học.|@/illust/v/14d51a7f63a2.webp
+26|大学に入って一人暮らしを始めた。|Vào đại học tôi bắt đầu sống một mình.|A.happy.carry box house
+27|週末はレストランでアルバイトをしている。|Cuối tuần tôi làm thêm ở nhà hàng.|A.smile.carry bowl coin
+28|このアルバイトは時給千二百円だ。|Việc làm thêm này lương giờ một nghìn hai trăm yên.|O coin clock num1
+29|大学の寮に住んでいる。|Tôi sống trong ký túc xá đại học.|O building bed school
+30|病気で一年休学した。|Tôi nghỉ học một năm vì bệnh.|A.sad.down hospital calendar
 31|病気で学校を退学した。|Vì bệnh nên đã thôi học.|@/illust/v/cc50089ff2ef.webp
