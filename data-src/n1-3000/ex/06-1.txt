@@ -1,0 +1,7 @@
+7|夜の公園は人気がない。|Công viên ban đêm vắng bóng người.|@/illust/svg/n1-64e7d95289.svg
+9|道路を整備する。|Sửa sang đường sá.|@/illust/v/c4b3797862dd.webp
+10|インフラの整備が遅れている。|Xây dựng hạ tầng còn chậm.|@/illust/svg/n1-dbf97d45fb.svg
+14|新しい職場に溶け込んだ。|Hòa nhập với nơi làm việc mới.|@/illust/svg/n1-679366c422.svg
+15|趣のある庭。|Khu vườn có nét riêng.|@/illust/svg/n1-765bf0dd04.svg
+18|よその家。|Nhà người khác.|@/illust/svg/n2-e34883af0a.svg
+25|若干の変更があります。|Có một vài thay đổi nhỏ.|@/illust/svg/n1-87b25b4cf5.svg

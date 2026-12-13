@@ -1,0 +1,7 @@
+4|研究に打ち込んでいる。|Đang miệt mài nghiên cứu.|@/illust/svg/n1-3e63dce78a.svg
+5|責任を負う。|Gánh trách nhiệm.|@/illust/svg/n2-b71ddfedd5.svg
+11|ご注文を承ります。|Xin nhận đơn đặt hàng.|@/illust/svg/n2-098da82a87.svg
+14|新商品を企画する。|Lên kế hoạch sản phẩm mới.|@/illust/v/007ed367bfcc.webp
+16|仕事を分担する。|Phân chia công việc.|@/illust/svg/n2-543831113e.svg
+32|毎日同じでマンネリになっている。|Ngày nào cũng như nhau nên thành nhàm chán.|@/illust/svg/n1-37495b81ea.svg
+36|趣味と実益を兼ねる。|Vừa là sở thích vừa có lợi.|@/illust/svg/n2-c3f68d829a.svg

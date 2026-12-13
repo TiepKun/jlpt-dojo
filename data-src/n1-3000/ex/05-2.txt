@@ -1,0 +1,7 @@
+4|経費を節約する。|Tiết kiệm kinh phí.|@/illust/svg/n2-07aeb66188.svg
+7|災害地に医師が派遣された。|Bác sĩ được điều tới vùng thiên tai.|@/illust/v/511711f1bf6c.webp
+9|早めに席を確保した。|Giữ chỗ ngồi sớm.|@/illust/svg/n1-adff74176e.svg
+14|信頼関係を築くには時間がかかる。|Xây dựng lòng tin cần thời gian.|@/illust/svg/n1-abfea0be24.svg
+17|王に仕える。|Phục vụ nhà vua.|@/illust/svg/n1-7f5231bb54.svg
+18|経費を削減する。|Cắt giảm chi phí.|@/illust/svg/n1-d7b28aaf5d.svg
+20|新しい技術の特許を取った。|Lấy bằng sáng chế cho công nghệ mới.|@/illust/v/ceecc99f1b39.webp

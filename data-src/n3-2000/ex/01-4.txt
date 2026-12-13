@@ -1,0 +1,14 @@
+2|困っている人を助ける。|Giúp người gặp khó khăn.|@/illust/v/d2d42a4026cc.webp
+4|家族を支える。|Nâng đỡ gia đình.|@/illust/svg/n2-f8018ca53d.svg
+5|友達を映画に誘った。|Tôi đã rủ bạn đi xem phim.|@/illust/svg/n3-ffb7fe5e0a.svg
+7|電池を交換する。|Thay pin.|@/illust/719c03e57892.png
+9|誘いを断った。|Tôi đã từ chối lời mời.|@/illust/v/1c26c16960d4.webp
+10|銀行にお金を預ける。|Gửi tiền vào ngân hàng.|@/illust/v/a4bceb046044.webp
+11|荷物を預かってもらう。|Nhờ giữ hộ hành lý.|@/illust/svg/n3-bf12fc6c61.svg
+12|孫をかわいがる。|Cưng chiều cháu.|@/illust/svg/n2-3c106b47cc.svg
+15|赤ちゃんを抱く。|Bế em bé.|@/illust/v/12bd82873c42.webp
+16|知らない人に話しかけられた。|Bị người lạ bắt chuyện.|@/illust/v/a237382e6c30.webp
+17|信号を無視する。|Vượt đèn đỏ.|@/illust/v/d80d2dc2b631.webp
+18|名前を呼ばれて振り向く。|Bị gọi tên nên ngoảnh lại.|@/illust/svg/n2-a641d346ef.svg
+24|私はいつもあなたの味方だ。|Tôi luôn đứng về phía bạn.|@/illust/svg/n2-afc50dc05e.svg
+27|先生のまねをする。|Bắt chước thầy giáo.|@/illust/svg/n2-af517cdde9.svg

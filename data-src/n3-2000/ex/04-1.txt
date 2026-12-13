@@ -1,0 +1,4 @@
+10|駅が混雑している。|Nhà ga đông đúc.|@/illust/91ab7202ce7b.png
+15|入場無料。|Vào cửa miễn phí.|@/illust/v/27cb9b2a6718.webp
+25|コンクリートの建物。|Tòa nhà bê tông.|@/illust/v/7873649a6c0a.webp
+29|町の中心。|Trung tâm thị trấn.|@/illust/svg/n3-073bb411d3.svg

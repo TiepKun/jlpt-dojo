@@ -1,0 +1,7 @@
+4|雪の道で滑った。|Tôi trượt chân trên đường tuyết.|@/illust/v/0638c74f039a.webp
+5|電池が切れた。|Hết pin.|@/illust/v/c0d90e3241a5.webp
+7|締め切りが迫る。|Hạn chót đến gần.|@/illust/svg/n2-63f6db4a2b.svg
+9|鳥が飛んでいる。|Chim đang bay.|@/illust/v/e80489c17f93.webp
+12|話が弾んだ。|Câu chuyện rôm rả.|@/illust/svg/n1-d90d1b504f.svg
+13|試験を明日に控えている。|Kỳ thi sắp diễn ra ngày mai.|@/illust/svg/n1-2f1be0aeeb.svg
+15|ハンドルを回す。|Xoay tay lái.|@/illust/v/f5329c0756b5.webp

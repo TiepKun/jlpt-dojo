@@ -1,0 +1,6 @@
+3|本場のイタリア料理を食べた。|Ăn món Ý chính gốc.|@/illust/svg/n1-78f876f9c0.svg
+4|主要な都市。|Các thành phố chính.|@/illust/svg/n2-11d5d3de86.svg
+16|この仕事は根気を要する。|Việc này đòi hỏi kiên nhẫn.|@/illust/svg/n1-6edf8318a5.svg
+19|細部に着目する。|Chú ý đến chi tiết.|@/illust/svg/n1-fbecff5b4d.svg
+20|動物と触れ合う。|Tiếp xúc với động vật.|@/illust/svg/n1-9cbdc3b23d.svg
+23|予備の電池。|Pin dự phòng.|@/illust/v/c0d90e3241a5.webp

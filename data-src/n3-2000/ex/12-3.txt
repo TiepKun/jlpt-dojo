@@ -1,0 +1,6 @@
+1|月の表面。|Bề mặt mặt trăng.|@/illust/svg/n3-c2525fb4fc.svg
+2|立派な建物。|Tòa nhà bề thế.|@/illust/svg/n3-2592ba9ca1.svg
+3|赤い服は目立つ。|Áo đỏ nổi bật.|@/illust/svg/n2-bd48445a3f.svg
+6|意見が異なる。|Ý kiến khác nhau.|@/illust/svg/n2-75f1b61ede.svg
+14|多少の違いはある。|Có chút khác biệt.|@/illust/svg/n2-fdc7d39711.svg
+16|セーターが縮んだ。|Áo len bị co.|@/illust/v/9adf1da9dc08.webp

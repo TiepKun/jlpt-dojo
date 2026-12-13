@@ -1,0 +1,12 @@
+1|豊かな自然。|Thiên nhiên phong phú.|@/illust/svg/n3-9387d62dab.svg
+2|資源を大切にする。|Trân trọng tài nguyên.|@/illust/v/e2b5f29eb4cc.webp
+3|いろいろな種類の花。|Nhiều loại hoa.|@/illust/v/2e996c2836f9.webp
+4|花が枯れた。|Hoa đã héo.|@/illust/svg/n2-7ceeaed239.svg
+5|桜が散る。|Hoa anh đào rụng.|@/illust/v/3d6fbe091920.webp
+7|悩みの種が尽きない。|Mối phiền muộn không bao giờ hết.|@/illust/v/7ea77e3f3c8f.webp
+8|いい考えが浮かぶ。|Nảy ra ý hay.|@/illust/v/e07e33f1cfd4.webp
+9|太陽が沈む。|Mặt trời lặn.|@/illust/v/6e66ad7d4ffa.webp
+11|船が沈んだ。|Tàu bị chìm.|@/illust/v/76981539db97.webp
+20|10年後の自分を想像する。|Tưởng tượng về bản thân 10 năm sau.|@/illust/v/4c9e62307bbb.webp
+21|空を見上げる。|Ngước nhìn bầu trời.|@/illust/v/0dbf378b7275.webp
+22|山の上から町を見下ろす。|Nhìn xuống thị trấn từ đỉnh núi.|@/illust/svg/n2-76345cdde6.svg

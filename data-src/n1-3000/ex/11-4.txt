@@ -1,0 +1,10 @@
+4|政府が声明を発表した。|Chính phủ ra tuyên bố.|@/illust/svg/n1-e1f8999c69.svg
+6|社長の意向を確認してから決めよう。|Xác nhận ý của giám đốc rồi hãy quyết.|@/illust/svg/n1-b2b16352ec.svg
+13|今は待つのが賢明だ。|Lúc này đợi là sáng suốt.|@/illust/svg/n1-5ef033e3d8.svg
+17|親の反対を押し切って結婚した。|Bất chấp bố mẹ phản đối mà kết hôn.|@/illust/svg/n1-9ab8404bc5.svg
+18|判断を専門家に委ねる。|Giao phó phán đoán cho chuyên gia.|@/illust/svg/n1-e9a3a6bd00.svg
+19|宝くじに当選した。|Trúng xổ số.|@/illust/090d531d30d4.png
+21|秘密を暴露する。|Phơi bày bí mật.|@/illust/svg/n1-24e1e56fa7.svg
+22|敵を欺く。|Lừa kẻ địch.|@/illust/svg/n1-21758e6d98.svg
+25|親の期待に背いた。|Làm trái kỳ vọng của bố mẹ.|@/illust/svg/n1-a8b6bcbf21.svg
+27|優勝を狙う。|Nhắm tới chức vô địch.|@/illust/svg/n2-80e3926642.svg

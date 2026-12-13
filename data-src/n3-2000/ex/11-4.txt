@@ -1,0 +1,11 @@
+2|合格を祈る。|Cầu mong thi đỗ.|@/illust/v/a130c90cdfa0.webp
+3|希望の会社に入れた。|Tôi vào được công ty mình mong muốn.|@/illust/svg/n3-fe7770269b.svg
+4|幸せを願う。|Cầu mong hạnh phúc.|@/illust/svg/n2-f8a5b5cab2.svg
+6|寒さを感じる。|Cảm thấy lạnh.|@/illust/v/90ccea4f226a.webp
+8|案外簡単だった。|Dễ không ngờ.|@/illust/svg/n3-347b8398d1.svg
+9|うっかり忘れた。|Sơ ý quên mất.|@/illust/9bfbdc85eb97.png
+10|どうかよろしくお願いします。|Xin hãy giúp đỡ.|@/illust/svg/n2-8f6584f8e6.svg
+12|なんとなく不安だ。|Không hiểu sao thấy bất an.|@/illust/svg/n2-d9913db981.svg
+14|わざわざ来てくれた。|Mất công đến tận đây.|@/illust/svg/n2-8c1c4aebc9.svg
+16|ふと思い出した。|Chợt nhớ ra.|@/illust/svg/n2-75231c00de.svg
+17|いったい何があったの。|Rốt cuộc đã có chuyện gì?|@/illust/svg/n3-9c95d774e1.svg

@@ -1,0 +1,4 @@
+1|パソコンの画面が暗い。|Màn hình máy tính bị tối.|@/illust/v/cc9b1e681615.webp
+10|計画を見直す。|Xem xét lại kế hoạch.|@/illust/svg/n2-84db32f5bf.svg
+11|予定を変更する。|Thay đổi lịch trình.|@/illust/v/59c2a7299604.webp
+16|データを保存する。|Lưu dữ liệu.|@/illust/svg/n3-d6349e45b5.svg

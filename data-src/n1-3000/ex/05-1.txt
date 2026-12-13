@@ -1,0 +1,11 @@
+1|彼は将来有望な選手だ。|Cậu ấy là tuyển thủ có triển vọng.|@/illust/svg/n1-714a3aadd5.svg
+8|試合に臨む。|Bước vào trận đấu.|@/illust/svg/n1-4fce455ba8.svg
+10|この欄に名前を書いてください。|Hãy viết tên vào ô này.|@/illust/svg/n1-974fbe411d.svg
+12|SNSのプロフィールを更新した。|Cập nhật hồ sơ mạng xã hội.|@/illust/svg/n1-0045607522.svg
+14|三か国語を駆使して働く。|Làm việc thông thạo ba thứ tiếng.|@/illust/svg/n1-c672196a41.svg
+15|事情を考慮する。|Cân nhắc hoàn cảnh.|@/illust/svg/n2-2f2d7151dd.svg
+16|教育に携わる。|Làm trong ngành giáo dục.|@/illust/svg/n1-b71406bf42.svg
+17|社会人としての心構えを学ぶ。|Học tinh thần của người đi làm.|@/illust/svg/n1-3f04376840.svg
+20|その記事は事実を誇張している。|Bài báo đó phóng đại sự thật.|@/illust/svg/n1-cabc07cc6d.svg
+24|露骨にいやな顔をした。|Lộ rõ vẻ khó chịu.|@/illust/svg/n1-f91b730da1.svg
+30|原則として、遅刻は認めない。|Về nguyên tắc, không chấp nhận đi muộn.|@/illust/svg/n1-7ad0c326ee.svg

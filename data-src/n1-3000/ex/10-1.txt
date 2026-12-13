@@ -1,0 +1,5 @@
+7|景気が停滞している。|Kinh tế đang đình trệ.|@/illust/svg/n1-d7c76b8b0d.svg
+10|ダムを造る。|Xây đập.|@/illust/7271fdbbc397.png
+11|風が強まる。|Gió mạnh lên.|@/illust/svg/n3-fe84f91e16.svg
+20|やけに暑い日だ。|Ngày nóng quá ư.|@/illust/v/ba25400ff298.webp
+23|話を遮る。|Ngắt lời.|@/illust/svg/n1-b89b5726de.svg

@@ -1,0 +1,7 @@
+2|現金で払う。|Trả bằng tiền mặt.|@/illust/v/396b75fe5b42.webp
+5|合計で3千円です。|Tổng cộng 3.000 yên.|@/illust/svg/n2-6454fb96a5.svg
+13|学生割引がある。|Có giảm giá cho sinh viên.|@/illust/v/7e884bc1a992.webp
+16|たった100円。|Chỉ vỏn vẹn 100 yên.|@/illust/svg/n3-8ad81ccd82.svg
+17|買わないと損、買えば得。|Không mua thì thiệt, mua thì lời.|@/illust/svg/n2-135baf964c.svg
+18|損をした。|Bị thiệt.|@/illust/v/495f7d817b61.webp
+19|おまけをもらった。|Được tặng kèm.|@/illust/svg/n2-7645574ffa.svg

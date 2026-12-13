@@ -1,0 +1,11 @@
+1|知識を増やす。|Tăng kiến thức.|@/illust/svg/n3-b638793243.svg
+2|内容を理解する。|Hiểu nội dung.|@/illust/svg/n3-53e88b7d8c.svg
+3|合格を目指す。|Nhắm tới thi đỗ.|@/illust/svg/n2-fe98bcaf07.svg
+4|新しい方法を試す。|Thử cách mới.|@/illust/svg/n3-ed37da8b4c.svg
+5|自信を持って話す。|Nói chuyện tự tin.|@/illust/v/d9169553bcef.webp
+6|やる気が出ない。|Không có động lực.|@/illust/v/0a2b8077f451.webp
+8|レベルが高い。|Trình độ cao.|@/illust/svg/n3-f91b53031a.svg
+14|相当疲れている。|Khá là mệt.|@/illust/svg/n2-328967a64b.svg
+16|努力すれば必ずできる。|Nếu nỗ lực thì nhất định làm được.|@/illust/svg/n3-ed69852fc5.svg
+20|日本語をマスターする。|Thành thạo tiếng Nhật.|@/illust/v/d22da9aef5f4.webp
+21|電話で問い合わせる。|Liên hệ qua điện thoại.|@/illust/svg/n2-52916e6379.svg

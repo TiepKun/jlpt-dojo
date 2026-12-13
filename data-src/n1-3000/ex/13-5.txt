@@ -1,0 +1,7 @@
+6|穴を掘る。|Đào hố.|@/illust/v/fcf2eca81f13.webp
+8|山の上から町を見下ろす。|Nhìn xuống thị trấn từ đỉnh núi.|@/illust/svg/n2-76345cdde6.svg
+11|電話の声が途切れた。|Tiếng điện thoại bị ngắt quãng.|@/illust/svg/n1-59fd807eaa.svg
+12|彼からの連絡が途絶えた。|Liên lạc từ anh ấy đã đứt.|@/illust/svg/n1-d1cf039cc9.svg
+14|今回だけは見逃してやる。|Lần này tha cho đấy.|@/illust/v/8898ccde6fb4.webp
+15|二本の線が交わる点を求めよ。|Tìm giao điểm của hai đường thẳng.|@/illust/svg/n1-08cfc0d45b.svg
+16|冗談を交えて説明した。|Giải thích có xen lẫn câu đùa.|@/illust/svg/n1-8faab4906a.svg

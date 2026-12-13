@@ -1,0 +1,10 @@
+2|食事と健康は密接な関係がある。|Ăn uống và sức khỏe có quan hệ mật thiết.|@/illust/svg/n1-31e91ab88c.svg
+9|偏見を持たずに接する。|Đối xử không thiên kiến.|@/illust/svg/n1-5fe5e56092.svg
+12|二人の証言が食い違う。|Lời khai hai người vênh nhau.|@/illust/svg/n1-8c6a0d0d4c.svg
+14|他人の生活に干渉しない。|Không can thiệp vào đời người khác.|@/illust/svg/n1-f53794f720.svg
+18|彼は名刺を差し出した。|Anh ấy chìa danh thiếp ra.|@/illust/svg/n1-5d52663f45.svg
+20|行く手を阻む。|Chặn đường.|@/illust/svg/n1-ba05a8d3ff.svg
+22|彼は助けを拒んだ。|Anh ta khước từ sự giúp đỡ.|@/illust/svg/n1-a4ee69e19a.svg
+24|窮地に追い込む。|Dồn vào thế bí.|@/illust/svg/n2-bf7df04271.svg
+26|規則を改める。|Sửa đổi quy định.|@/illust/svg/n2-8cf4105e3c.svg
+27|解決策を模索している。|Đang tìm tòi giải pháp.|@/illust/svg/n1-6de1ebf6e2.svg

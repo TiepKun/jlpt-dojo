@@ -1,0 +1,10 @@
+1|目を覚ます。|Tỉnh giấc.|@/illust/svg/n3-119effeeed.svg
+3|夜が明けた。|Trời đã sáng.|@/illust/svg/n3-8f4cd893c5.svg
+4|出かける支度をする。|Chuẩn bị đi ra ngoài.|@/illust/svg/n2-85b08eb6a2.svg
+9|靴をそろえる。|Xếp giày ngay ngắn.|@/illust/svg/n3-a4e2a5335d.svg
+13|友達とおしゃべりする。|Tán gẫu với bạn bè.|@/illust/671626714d1d.png
+17|相変わらず忙しい。|Vẫn bận như mọi khi.|@/illust/v/5bac31c9086d.webp
+18|週末はたいてい家にいる。|Cuối tuần thường ở nhà.|@/illust/svg/n3-658eef479e.svg
+22|ランチセット。|Suất ăn trưa.|@/illust/v/51b88ac4bc40.webp
+23|猫の頭をなでる。|Vuốt đầu con mèo.|@/illust/v/d1beda796c08.webp
+24|ぐっすり眠った。|Ngủ say.|@/illust/svg/n3-101c16b457.svg

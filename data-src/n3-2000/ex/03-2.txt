@@ -1,0 +1,7 @@
+3|小銭がない。|Tôi không có tiền lẻ.|@/illust/svg/n3-86497bf329.svg
+10|電気を節約する。|Tiết kiệm điện.|@/illust/svg/n3-98bc85d7c6.svg
+14|料金を支払う。|Trả phí.|@/illust/v/2282a9760e3a.webp
+16|お勘定をお願いします。|Cho tôi thanh toán.|@/illust/svg/n2-e21a781fd9.svg
+21|お金をためる。|Tích tiền.|@/illust/svg/n3-29e92900aa.svg
+22|ストレスがたまる。|Căng thẳng tích tụ.|@/illust/svg/n3-0f9dc1ce55.svg
+23|ATMでお金を引き出す。|Rút tiền ở ATM.|@/illust/svg/n2-ee7e766c99.svg

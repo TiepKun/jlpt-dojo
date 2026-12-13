@@ -1,0 +1,9 @@
+3|条件のいい仕事。|Công việc điều kiện tốt.|@/illust/v/0ddf7147d63c.webp
+4|アルバイトを募集する。|Tuyển nhân viên làm thêm.|@/illust/v/850ce7152c00.webp
+7|明日、会社の面接がある。|Ngày mai có buổi phỏng vấn ở công ty.|@/illust/69bc7e0c9e8d.png
+10|資格を取る。|Lấy chứng chỉ.|@/illust/svg/n3-90962d84c8.svg
+11|服装に気をつける。|Chú ý trang phục.|@/illust/v/2be1fad9a7b3.webp
+12|あなたの長所は何ですか。|Ưu điểm của bạn là gì?|@/illust/svg/n2-9782692ccd.svg
+13|短所を直す。|Khắc phục nhược điểm.|@/illust/svg/n2-9e1508ccfe.svg
+20|荷物を受け取る。|Nhận hàng.|@/illust/v/8f89714eeafe.webp
+27|情報を得る。|Có được thông tin.|@/illust/svg/n3-6c592bfe0c.svg

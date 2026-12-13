@@ -1,0 +1,7 @@
+3|水の中でもがいた。|Vùng vẫy trong nước.|@/illust/svg/n1-718cecbf79.svg
+4|多くの犠牲を払って得た平和。|Hòa bình có được nhờ nhiều hy sinh.|@/illust/svg/n1-39f6cc95ac.svg
+13|年齢をごまかす。|Khai man tuổi.|@/illust/svg/n1-d44153b1b3.svg
+14|工事の騒音が睡眠を妨害している。|Tiếng ồn công trình cản trở giấc ngủ.|@/illust/svg/n1-7b9d2ae7e8.svg
+15|あわや大事故になるところだった。|Suýt nữa thành tai nạn lớn.|@/illust/svg/n1-72ad3c5915.svg
+20|不正に憤る。|Phẫn nộ trước sự bất chính.|@/illust/svg/n1-406a8a4bcc.svg
+21|うそを見抜かれた。|Bị nhìn thấu lời nói dối.|@/illust/svg/n1-16d7b0394d.svg

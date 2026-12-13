@@ -1,0 +1,12 @@
+1|気持ちが伝わった。|Tình cảm đã được truyền đạt.|@/illust/svg/n3-13e971a587.svg
+2|変なうわさを聞いた。|Tôi nghe một tin đồn lạ.|@/illust/15eaec69384e.png
+3|新聞の記事を読む。|Đọc bài báo.|@/illust/v/80d01c6b59f4.webp
+8|相手の立場で考える。|Suy nghĩ từ góc độ của đối phương.|@/illust/svg/n2-eb20e7251b.svg
+10|重大なミス。|Lỗi nghiêm trọng.|@/illust/svg/n2-0844b8fa1c.svg
+11|重要な会議。|Cuộc họp quan trọng.|@/illust/25979d8837cd.png
+13|くだらない話。|Chuyện vớ vẩn.|@/illust/svg/n2-094f1093e1.svg
+16|新しい商品。|Mặt hàng mới.|@/illust/v/61f0d641007b.webp
+19|世界が注目している。|Cả thế giới đang chú ý.|@/illust/svg/n3-aca5e9d825.svg
+20|新曲がヒットした。|Bài hát mới ăn khách.|@/illust/f5c94c17e24e.png
+23|やっと終わった。|Cuối cùng cũng xong.|@/illust/svg/n3-681a35aa51.svg
+24|結局行かなかった。|Rốt cuộc đã không đi.|@/illust/svg/n2-833bc3d494.svg

@@ -1,0 +1,4 @@
+1|体の調子がいい。|Thể trạng tốt.|@/illust/svg/n3-6c980ffb31.svg
+12|シャツのしわを伸ばす。|Là phẳng nếp nhăn áo.|@/illust/svg/n2-0bb0f92241.svg
+21|試験を明日に控えている。|Kỳ thi sắp diễn ra ngày mai.|@/illust/svg/n1-2f1be0aeeb.svg
+22|つい食べすぎた。|Lỡ ăn quá nhiều.|@/illust/v/6cb85083b654.webp

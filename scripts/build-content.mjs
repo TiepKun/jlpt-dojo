@@ -3,6 +3,7 @@
 // Nghĩa và ví dụ do nhóm tự soạn; sách chỉ dùng để chọn danh sách từ.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import {vocabTopic, grammarTopic, VOCAB_TOPICS, VOCAB_FALLBACK, GRAMMAR_TOPICS, GRAMMAR_FALLBACK} from './topics.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -60,7 +61,8 @@ for (const level of ['N3', 'N2', 'N1']) {
   content[level].vocab = vocab;
   console.log(level, 'vocab', vocab.length);
 }
-// grammar TSV: pattern, structure, meaning, example, exampleVi, quizStem, đúng, sai1, sai2, sai3[, giải thích]
+// grammar TSV: pattern, structure, meaning, example, exampleVi, quizStem, đúng, sai1, sai2, sai3[, giải thích[, cảnh SVG]]
+// {lv}-grammar-2.tsv: mẫu bổ sung theo danh sách jtest.net (tự viết ví dụ), cột 12 là cảnh vẽ bằng tools/svg-illust/build_books.py
 // kanji TSV: char, hanViet, on, kun, meaning, words
 const readTsv = prefix =>
   fs.readdirSync(src).filter(f => f.startsWith(prefix)).sort()
@@ -76,7 +78,7 @@ for (const level of ['N3', 'N2', 'N1']) {
       id: `${level}-g${i}`, pattern: r[0], structure: r[1], meaning: r[2], example: r[3], exampleVi: r[4],
       quiz: {stem: r[5], options: r.slice(6, 10), ...(r[10] ? {explanation: r[10]} : {})},
       topic: override.get(r[0]) ?? grammarTopic({meaning: r[2]}),
-      ...(checked.has(`${level}|g|${r[0]}`) ? {image: checked.get(`${level}|g|${r[0]}`)} : {}),
+      ...(checked.has(`${level}|g|${r[0]}`) ? {image: checked.get(`${level}|g|${r[0]}`)} : r[11] ? {image: `/illust/g2/${lv}-${crypto.createHash('sha1').update(r[0]).digest('hex').slice(0, 10)}.svg`} : {}),
     }));
     console.log(level, 'grammar', content[level].grammar.length);
   }

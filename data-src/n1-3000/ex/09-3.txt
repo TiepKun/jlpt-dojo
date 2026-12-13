@@ -1,0 +1,8 @@
+5|少数民族。|Dân tộc thiểu số.|@/illust/v/0d65536e63f2.webp
+8|言葉の起源を調べる。|Tìm hiểu nguồn gốc từ ngữ.|@/illust/svg/n1-7d16356979.svg
+9|法律で定められている。|Được quy định bởi pháp luật.|@/illust/svg/n1-755f5038da.svg
+14|おびただしい数の鳥。|Vô số chim.|@/illust/svg/n1-4dd2a6821f.svg
+16|権力を持つと人は変わる。|Có quyền lực thì con người thay đổi.|@/illust/svg/n1-92b6cbfb96.svg
+18|参加は強制ではありません。|Việc tham gia không bắt buộc.|@/illust/v/23e4f9cfe9b9.webp
+24|機械の仕組みを理解する。|Hiểu cách máy vận hành.|@/illust/svg/n1-eeb5665a30.svg
+30|愛に飢える。|Khao khát tình yêu.|@/illust/svg/n2-0ec3a3eb30.svg

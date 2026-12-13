@@ -1,0 +1,6 @@
+1|身長は170センチです。|Tôi cao 170 cm.|@/illust/v/b09e48f4656f.webp
+2|背が伸びた。|Cao lên.|@/illust/svg/n3-8f1b0507e9.svg
+3|体温を測る。|Đo nhiệt độ cơ thể.|@/illust/v/3487f637239d.webp
+4|体重が3キロ増えた。|Tôi tăng 3 kg.|@/illust/v/239e2c219dd4.webp
+13|テストの結果を見てため息をついた。|Nhìn kết quả bài thi, tôi thở dài.|@/illust/v/dc3cb70a3ca3.webp
+16|睡眠不足だ。|Thiếu ngủ.|@/illust/v/fffaae507360.webp

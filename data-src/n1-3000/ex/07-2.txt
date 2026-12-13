@@ -1,0 +1,4 @@
+1|歩きすぎてくたびれた。|Đi bộ nhiều quá nên mệt lử.|@/illust/svg/n2-6e723f7a6f.svg
+5|体力が衰える。|Thể lực suy giảm.|@/illust/svg/n2-efea3e26dd.svg
+13|涙で文字がぼやけた。|Nước mắt làm chữ nhòe đi.|@/illust/svg/n1-a4b106d9cb.svg
+14|めっきり寒くなった。|Trời lạnh hẳn đi.|@/illust/svg/n1-a01b5eca66.svg

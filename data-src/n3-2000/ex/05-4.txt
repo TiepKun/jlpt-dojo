@@ -1,0 +1,6 @@
+3|試験に合格した。|Tôi đã thi đỗ.|@/illust/4fd078e9e475.jpg
+6|シャツを裏返す。|Lộn trái áo.|@/illust/svg/n2-c26b2630b3.svg
+12|ちっとも面白くない。|Chẳng thú vị chút nào.|@/illust/svg/n3-225bff3bc1.svg
+14|ぎりぎり間に合った。|Kịp sát nút.|@/illust/svg/n3-12a3a8c697.svg
+20|実力を発揮する。|Phát huy thực lực.|@/illust/svg/n3-d67d90b54d.svg
+21|試験の結果が出た。|Đã có kết quả thi.|@/illust/svg/n3-a0ae681f80.svg

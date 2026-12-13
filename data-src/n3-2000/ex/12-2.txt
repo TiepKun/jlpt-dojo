@@ -1,0 +1,10 @@
+1|いい印象を与える。|Gây ấn tượng tốt.|@/illust/svg/n3-3626b62185.svg
+3|様子を見る。|Theo dõi tình hình.|@/illust/svg/n2-25c84115e5.svg
+4|明るい表情。|Nét mặt tươi tắn.|@/illust/v/0e2ace3bd287.webp
+6|いい雰囲気の店。|Quán có không khí dễ chịu.|@/illust/svg/n2-37ccf92f52.svg
+8|かっこいい車。|Chiếc xe ngầu.|@/illust/svg/n3-4fecb06077.svg
+10|上品な話し方。|Cách nói chuyện thanh lịch.|@/illust/svg/n2-537967b1be.svg
+12|地味な色のスーツ。|Bộ vest màu trầm.|@/illust/svg/n3-a9bba49bdc.svg
+13|派手な服。|Quần áo sặc sỡ.|@/illust/svg/n3-5480a8fdd5.svg
+18|普通の生活。|Cuộc sống bình thường.|@/illust/svg/n3-042aebebdb.svg
+23|にやにや笑う。|Cười nhăn nhở.|@/illust/svg/n2-ee542338ca.svg

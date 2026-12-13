@@ -20,6 +20,8 @@ export type Vocab = {
   source?: string;
   /** Bộ 2500 từ N2: từ mở rộng đi kèm một từ chính. */
   related?: boolean;
+  /** Bộ từ theo sách N3/N1: từ đồng nghĩa (syn), trái nghĩa (ant), liên quan (rel): [loại, từ, cách đọc, nghĩa]. */
+  rel?: [string, string, string, string][];
 };
 
 export type Kanji = {

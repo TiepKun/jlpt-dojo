@@ -1,0 +1,5 @@
+2|駅まで車に乗せてもらった。|Tôi được cho đi nhờ xe đến ga.|@/illust/svg/n3-f96ced7383.svg
+7|道が渋滞している。|Đường đang tắc.|@/illust/07c4a60611fc.png
+11|列に並ぶ。|Xếp hàng.|@/illust/v/b42efdb6e5d1.webp
+17|急なカーブ。|Khúc cua gấp.|@/illust/v/695db6180d6f.webp
+24|車に猫がひかれた。|Con mèo bị xe cán.|@/illust/svg/n2-f0c9d1fcb1.svg

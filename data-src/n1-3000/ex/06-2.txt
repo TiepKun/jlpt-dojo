@@ -1,0 +1,8 @@
+8|ビザを申請する。|Xin visa.|@/illust/v/0d851dea6058.webp
+11|使用済みの電池を回収している。|Đang thu hồi pin đã qua sử dụng.|@/illust/v/27b8ff4401e5.webp
+12|その制度は廃止された。|Chế độ đó đã bị bãi bỏ.|@/illust/svg/n1-44c7fa6a59.svg
+14|防犯カメラを設置する。|Lắp camera an ninh.|@/illust/svg/n2-6acff87f42.svg
+15|トラブルに素早く対処する。|Đối phó nhanh với sự cố.|@/illust/v/69596135db97.webp
+16|相談窓口を設けた。|Lập quầy tư vấn.|@/illust/v/e47a449ffb3f.webp
+17|制度の是非を問う。|Đặt câu hỏi về đúng sai của chế độ.|@/illust/svg/n1-392a137206.svg
+18|専門家の見解を聞く。|Nghe quan điểm chuyên gia.|@/illust/svg/n1-eff3bdaddd.svg

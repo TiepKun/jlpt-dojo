@@ -96,8 +96,8 @@ export function kanjiCharQ(k: Kanji, pool: Kanji[]): Question {
   };
 }
 
-export function kanjiPractice(items: Kanji[], n = 10): Question[] {
-  return shuffle(items).slice(0, n).map((k, i) => (i % 2 ? kanjiCharQ(k, items) : kanjiMeaningQ(k, items)));
+export function kanjiPractice(items: Kanji[], pool: Kanji[] = items, n = 10): Question[] {
+  return shuffle(items).slice(0, n).map((k, i) => (i % 2 ? kanjiCharQ(k, pool) : kanjiMeaningQ(k, pool)));
 }
 
 /** 表記: chữ hiragana → chọn cách viết kanji đúng. Phương án nhiễu ưu tiên từ có chung chữ kanji. */

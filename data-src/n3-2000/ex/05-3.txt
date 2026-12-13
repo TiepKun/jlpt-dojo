@@ -1,0 +1,10 @@
+5|大学で経済を専攻した。|Ở đại học tôi học chuyên ngành kinh tế.|@/illust/v/14d51a7f63a2.webp
+14|ゼミで発表の準備をする。|Chuẩn bị thuyết trình ở lớp chuyên đề.|@/illust/svg/n1-308a68d20b.svg
+15|論文のテーマ。|Chủ đề luận văn.|@/illust/v/3437b8bad267.webp
+17|書類に日付を入れる。|Điền ngày vào giấy tờ.|@/illust/d2aee2e6d770.jpg
+18|筆者の考えを読み取る。|Nắm bắt suy nghĩ của tác giả.|@/illust/svg/n2-59446ad0df.svg
+19|話の内容。|Nội dung câu chuyện.|@/illust/svg/n3-2b9e240f04.svg
+20|レポートをまとめる。|Tổng hợp báo cáo.|@/illust/svg/n3-2f06218259.svg
+21|レポートを仕上げる。|Hoàn thiện báo cáo.|@/illust/svg/n2-fb4ae7b81d.svg
+25|大学に進学したい。|Tôi muốn học lên đại học.|@/illust/v/14d51a7f63a2.webp
+31|病気で学校を退学した。|Vì bệnh nên đã thôi học.|@/illust/v/cc50089ff2ef.webp

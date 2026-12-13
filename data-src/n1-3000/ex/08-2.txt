@@ -1,0 +1,6 @@
+1|フォーマルな服装で来てください。|Hãy mặc trang phục trang trọng.|@/illust/v/efe920decdac.webp
+10|情報をキャッチする。|Nắm bắt thông tin.|@/illust/v/ec0ec6bb478d.webp
+12|新しい時計を見せびらかす。|Khoe chiếc đồng hồ mới.|@/illust/svg/n1-e07123909e.svg
+14|今どきの若者は…と言われる。|Hay bị nói "giới trẻ thời nay thì…".|@/illust/svg/n1-d2f14f0427.svg
+18|淡い色のシャツ。|Áo sơ mi màu nhạt.|@/illust/svg/n1-66d1f2d6e5.svg
+20|インパクトのある広告。|Quảng cáo gây ấn tượng mạnh.|@/illust/svg/n1-8121967144.svg

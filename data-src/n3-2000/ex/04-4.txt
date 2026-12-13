@@ -1,0 +1,3 @@
+11|料金を払い戻す。|Hoàn lại tiền phí.|@/illust/svg/n2-e680700afe.svg
+20|いすから立ち上がる。|Đứng dậy khỏi ghế.|@/illust/svg/n2-9a35916fdb.svg
+23|ブレーキをかける。|Phanh lại.|@/illust/v/a16f8a20ea03.webp

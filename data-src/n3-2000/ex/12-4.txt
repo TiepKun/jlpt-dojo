@@ -1,0 +1,7 @@
+1|現代の社会。|Xã hội hiện đại.|@/illust/svg/n3-b8c80b480c.svg
+4|偉大な人物。|Nhân vật vĩ đại.|@/illust/svg/n2-5432975b4e.svg
+6|約束を守るのは当たり前だ。|Giữ lời hứa là điều đương nhiên.|@/illust/svg/n3-53bfd80f23.svg
+11|技術が進歩した。|Kỹ thuật đã tiến bộ.|@/illust/v/bd431492aff4.webp
+13|パワーのあるエンジン。|Động cơ mạnh mẽ.|@/illust/v/844a683de6fe.webp
+16|3年が経った。|3 năm đã trôi qua.|@/illust/svg/n2-2142b32728.svg
+18|この町は漁業が盛んだ。|Thị trấn này phát triển nghề cá.|@/illust/v/fb93136dd9fe.webp

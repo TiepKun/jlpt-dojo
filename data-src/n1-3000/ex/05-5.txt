@@ -1,0 +1,3 @@
+4|問題の解決を図る。|Tìm cách giải quyết vấn đề.|@/illust/svg/n1-5c595f1f63.svg
+9|二社が共同で開発した。|Hai công ty cùng phát triển.|@/illust/svg/n1-1a7685f049.svg
+13|承知しました。|Tôi đã rõ.|@/illust/svg/n2-cdb15a879e.svg

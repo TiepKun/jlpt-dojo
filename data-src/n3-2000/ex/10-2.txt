@@ -1,0 +1,7 @@
+1|怪しい人。|Người khả nghi.|@/illust/svg/n2-15f4469732.svg
+3|酔って暴れる。|Say rượu quậy phá.|@/illust/v/3559da59c80f.webp
+4|一位を争う。|Tranh ngôi đầu.|@/illust/v/c16605899345.webp
+7|人を疑う。|Nghi ngờ người khác.|@/illust/svg/n2-1ef88d205a.svg
+10|子どもがいたずらをした。|Bọn trẻ nghịch ngợm.|@/illust/0c4587dc7ff5.png
+13|財布を盗まれた。|Bị trộm ví.|@/illust/v/074b5dd390ec.webp
+18|犯人が捕まった。|Thủ phạm đã bị bắt.|@/illust/svg/n3-1eecd0eed1.svg

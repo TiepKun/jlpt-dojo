@@ -1,0 +1,8 @@
+5|電車に駆け込む。|Chạy vội lên tàu.|@/illust/svg/n2-f2b488883d.svg
+10|料金を改定する。|Điều chỉnh mức phí.|@/illust/svg/n2-b88d2507aa.svg
+12|気を引き締めて試験に臨む。|Tập trung tinh thần bước vào thi.|@/illust/svg/n1-2f27a0a768.svg
+13|模範的な学生。|Sinh viên mẫu mực.|@/illust/svg/n1-247a826a34.svg
+15|足音が遠ざかっていった。|Tiếng bước chân xa dần.|@/illust/svg/n1-b036cf9757.svg
+19|川に沿って歩く。|Đi dọc bờ sông.|@/illust/svg/n2-f7d5de339b.svg
+21|机を壁に寄せる。|Kéo bàn sát tường.|@/illust/v/99293f2f4c0c.webp
+24|駅前は駐車が規制されている。|Trước ga bị hạn chế đỗ xe.|@/illust/svg/n1-ca420fe411.svg

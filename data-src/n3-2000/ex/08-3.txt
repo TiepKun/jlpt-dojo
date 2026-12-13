@@ -1,0 +1,4 @@
+1|卵アレルギーがある。|Tôi bị dị ứng trứng.|@/illust/v/b98ab16c8f2b.webp
+9|蚊に刺されてかゆい。|Bị muỗi đốt ngứa quá.|@/illust/v/190f7d84316b.webp
+15|熱があって体がだるい。|Bị sốt nên người uể oải.|@/illust/v/5ff34dce93fb.webp
+17|肩をマッサージする。|Mát-xa vai.|@/illust/v/cb999d8ee082.webp

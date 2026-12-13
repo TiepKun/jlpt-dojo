@@ -1,0 +1,7 @@
+6|致命的なミスを犯した。|Mắc lỗi chí mạng.|@/illust/svg/n1-04bb46636c.svg
+7|事件の経緯を説明する。|Giải thích đầu đuôi vụ việc.|@/illust/svg/n1-bff84e3f80.svg
+10|両者の言い分を聞く。|Nghe lý lẽ của cả hai bên.|@/illust/svg/n1-7745e5e6b3.svg
+15|問題が生じる。|Phát sinh vấn đề.|@/illust/svg/n2-37256ed74b.svg
+16|膨大な資料を整理した。|Sắp xếp lượng tài liệu đồ sộ.|@/illust/svg/n1-f478472c5c.svg
+17|効果が顕著に表れた。|Hiệu quả thể hiện rõ rệt.|@/illust/svg/n1-1d40f33550.svg
+22|長さが等しい。|Độ dài bằng nhau.|@/illust/svg/n2-cd4a86a05b.svg

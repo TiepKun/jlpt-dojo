@@ -1,0 +1,5 @@
+5|旅行先で彼と出会った。|Tôi gặp anh ấy trong chuyến đi.|@/illust/svg/n3-ac9772e1b8.svg
+6|彼女と付き合っている。|Tôi đang hẹn hò với cô ấy.|@/illust/svg/n3-629b66efdf.svg
+11|親に言い返す。|Cãi lại bố mẹ.|@/illust/svg/n1-c808c8adcf.svg
+16|秘密を守る。|Giữ bí mật.|@/illust/v/f8e10372cd84.webp
+23|神の存在。|Sự tồn tại của thần linh.|@/illust/svg/n2-1814f6ee38.svg

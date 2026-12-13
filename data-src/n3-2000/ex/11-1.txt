@@ -1,0 +1,6 @@
+1|個性を大切にする。|Coi trọng cá tính.|@/illust/svg/n2-b4f1d10d97.svg
+6|積極的に発言する。|Phát biểu chủ động.|@/illust/svg/n3-d54783b882.svg
+7|消極的な態度。|Thái độ thụ động.|@/illust/svg/n3-0a6e223fbc.svg
+13|そそっかしい人。|Người hấp tấp.|@/illust/svg/n2-166277eb63.svg
+15|意地悪をしないで。|Đừng chơi xấu.|@/illust/svg/n3-4ce3c5fbcc.svg
+28|手先が器用だ。|Khéo tay.|@/illust/v/23fbec03cc2f.webp

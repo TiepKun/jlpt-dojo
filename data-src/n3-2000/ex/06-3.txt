@@ -1,0 +1,8 @@
+1|上司に報告する。|Báo cáo với cấp trên.|@/illust/v/478c1a23bac8.webp
+3|先輩に仕事を教えてもらった。|Tôi được đàn anh chỉ việc.|@/illust/gen/n3-senpai.webp
+5|先輩にアドバイスをもらう。|Nhận lời khuyên từ đàn anh.|@/illust/2129038bf6d5.png
+11|責任を取る。|Chịu trách nhiệm.|@/illust/v/70cf8c84be61.webp
+12|プレッシャーを感じる。|Cảm thấy áp lực.|@/illust/svg/n2-b1728f0ff4.svg
+15|上司の指示に従う。|Làm theo chỉ thị cấp trên.|@/illust/v/381398b3cda3.webp
+18|計算ミスをした。|Tính toán sai.|@/illust/svg/n3-0217c5e2e4.svg
+19|結果を報告する。|Báo cáo kết quả.|@/illust/v/397b62d5b218.webp

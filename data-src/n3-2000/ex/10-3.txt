@@ -1,0 +1,12 @@
+2|事故が発生した。|Xảy ra tai nạn.|@/illust/svg/n2-b5efb986c8.svg
+3|命を大切にする。|Trân trọng sinh mạng.|@/illust/svg/n3-681db18c64.svg
+8|情報が混乱している。|Thông tin hỗn loạn.|@/illust/3216abca99d9.png
+11|事故を防ぐ。|Phòng tránh tai nạn.|@/illust/v/f9c397c0e7b7.webp
+12|再び訪れる。|Lại đến thăm.|@/illust/svg/n2-b363590d24.svg
+13|わざと負ける。|Cố tình thua.|@/illust/v/c25cf0cc3f8f.webp
+15|互いに助け合う。|Giúp đỡ lẫn nhau.|@/illust/svg/n3-1232c49dfd.svg
+16|疑問に思う。|Thấy nghi ngờ.|@/illust/8d3c1cd950c2.jpg
+17|プールに飛び込む。|Nhảy xuống hồ bơi.|@/illust/v/0428914a5eff.webp
+18|川でおぼれる。|Chết đuối ở sông.|@/illust/svg/n2-c39cd70beb.svg
+21|祖父が亡くなった。|Ông tôi đã qua đời.|@/illust/svg/n3-6bf0e66979.svg
+22|偶然会った。|Tình cờ gặp.|@/illust/svg/n2-5f69eaea5f.svg

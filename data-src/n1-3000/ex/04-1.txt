@@ -1,0 +1,5 @@
+4|目標を掲げる。|Nêu ra mục tiêu.|@/illust/v/15c18d98842b.webp
+5|館内での撮影は禁じられている。|Cấm chụp ảnh trong tòa nhà.|@/illust/svg/n1-f75000ddd7.svg
+6|欠席者は棄権と見なします。|Người vắng mặt bị coi như bỏ quyền.|@/illust/svg/n1-bbb9152c4b.svg
+7|ボランティアを募る。|Chiêu mộ tình nguyện viên.|@/illust/svg/n1-eec204ad30.svg
+20|先生に間違いを指摘された。|Bị thầy chỉ ra lỗi sai.|@/illust/svg/n1-292a53a546.svg

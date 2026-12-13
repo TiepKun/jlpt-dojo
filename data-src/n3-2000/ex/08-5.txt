@@ -1,0 +1,8 @@
+3|病院で検査を受ける。|Xét nghiệm ở bệnh viện.|@/illust/09adc5a1f57f.png
+4|歯の治療をする。|Chữa răng.|@/illust/svg/n3-07d702670e.svg
+11|この薬はよく効く。|Thuốc này rất hiệu nghiệm.|@/illust/svg/n3-b63411bab1.svg
+15|栄養のある食事。|Bữa ăn bổ dưỡng.|@/illust/v/6eca91f19efc.webp
+16|体力が回復した。|Thể lực đã hồi phục.|@/illust/svg/n2-fba0ed7c8f.svg
+18|そっとドアを閉める。|Nhẹ nhàng đóng cửa.|@/illust/svg/n3-4e287eb1fc.svg
+20|手術を受ける。|Phẫu thuật.|@/illust/v/f9fde0aa73e7.webp
+22|首にマフラーを巻く。|Quấn khăn quanh cổ.|@/illust/v/fb1f35514b62.webp

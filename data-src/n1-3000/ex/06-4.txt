@@ -1,0 +1,6 @@
+2|部品を製造する。|Chế tạo linh kiện.|@/illust/svg/n2-3740ee1813.svg
+7|港町として栄えた。|Thịnh vượng như một thành phố cảng.|@/illust/svg/n1-c671fcdd00.svg
+8|記憶がよみがえる。|Ký ức sống lại.|@/illust/svg/n1-490c220ee5.svg
+12|各自に仕事を割り当てた。|Phân công việc cho từng người.|@/illust/svg/n1-ba41c38f07.svg
+13|急速な経済成長を遂げた。|Đạt tăng trưởng kinh tế nhanh chóng.|@/illust/svg/n1-108f9ce772.svg
+15|製品の欠陥。|Lỗi sản phẩm.|@/illust/v/426b18dce6a5.webp

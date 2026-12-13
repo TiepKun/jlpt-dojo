@@ -1,0 +1,5 @@
+1|日常生活。|Cuộc sống thường ngày.|@/illust/svg/n2-e509a3dfd6.svg
+6|友達を見送る。|Tiễn bạn.|@/illust/v/09ac67f6a730.webp
+15|ひもをほどく。|Tháo dây.|@/illust/svg/n2-20f004dd0c.svg
+19|ペットボトルをリサイクルする。|Tái chế chai nhựa.|@/illust/v/99197ce7271f.webp
+20|荷物をどける。|Dời hành lý ra.|@/illust/svg/n2-bcbec337d2.svg

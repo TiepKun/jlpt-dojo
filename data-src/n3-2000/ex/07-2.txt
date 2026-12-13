@@ -1,0 +1,7 @@
+2|試合で大活躍した。|Tỏa sáng trong trận đấu.|@/illust/svg/n3-46512ca87e.svg
+7|試合の前半が終わった。|Hiệp một của trận đấu đã kết thúc.|@/illust/svg/n3-8555aaf0cc.svg
+8|ポイントをまとめる。|Tóm tắt ý chính.|@/illust/v/8e26610dabf8.webp
+15|大きな拍手が起きた。|Tiếng vỗ tay vang lên.|@/illust/5aa76a672ede.png
+17|選手と握手した。|Tôi đã bắt tay cầu thủ.|@/illust/5052e6da7a55.jpg
+21|毎朝トレーニングする。|Tập luyện mỗi sáng.|@/illust/svg/n3-d34cf836c3.svg
+24|プロの選手になりたい。|Muốn trở thành cầu thủ chuyên nghiệp.|@/illust/v/fe54087787a4.webp

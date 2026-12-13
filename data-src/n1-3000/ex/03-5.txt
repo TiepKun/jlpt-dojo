@@ -1,0 +1,4 @@
+6|手分けして探そう。|Chia nhau ra tìm nào.|@/illust/svg/n1-76eaf6a35a.svg
+15|秘密をばらさないで。|Đừng tiết lộ bí mật.|@/illust/svg/n1-e7369b6881.svg
+16|席が埋まった。|Chỗ ngồi đã kín.|@/illust/svg/n3-8dde66a1d3.svg
+21|道の端を歩く。|Đi mép đường.|@/illust/svg/n2-5c5f46a3f7.svg

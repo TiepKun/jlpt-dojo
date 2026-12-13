@@ -1,0 +1,7 @@
+2|条件を満たす。|Đáp ứng điều kiện.|@/illust/svg/n1-9df0660db4.svg
+6|状況を見極めてから動く。|Nhìn kỹ tình hình rồi mới hành động.|@/illust/svg/n1-4d07f9a3b9.svg
+8|見当がつかない。|Không đoán được.|@/illust/svg/n2-f95c01f548.svg
+10|門をくぐって中に入った。|Đi qua cổng vào bên trong.|@/illust/svg/n1-f7ae7fe189.svg
+11|長年の夢がかなった。|Ước mơ nhiều năm đã thành hiện thực.|@/illust/svg/n1-6ba19b694c.svg
+15|条件は申し分ない。|Điều kiện không chê vào đâu được.|@/illust/svg/n1-ccfade3e50.svg
+20|いずれわかる。|Sớm muộn sẽ biết.|@/illust/svg/n2-e04e86df3c.svg

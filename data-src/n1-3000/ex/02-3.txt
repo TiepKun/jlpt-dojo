@@ -1,0 +1,6 @@
+11|薬を飲み込む。|Nuốt thuốc.|@/illust/svg/n2-214efdb036.svg
+15|ひたすら練習する。|Chăm chăm luyện tập.|@/illust/svg/n1-bae860d2ec.svg
+16|野菜がしなびた。|Rau bị héo.|@/illust/svg/n1-3d75a6b985.svg
+17|最後まで粘って逆転した。|Bám trụ đến cùng và lội ngược dòng.|@/illust/svg/n1-292aa72ccc.svg
+20|手紙を添える。|Kèm theo thư.|@/illust/svg/n2-58d30b3ba2.svg
+21|意見がまちまちだ。|Mỗi người một ý.|@/illust/svg/n1-29f4a38b81.svg

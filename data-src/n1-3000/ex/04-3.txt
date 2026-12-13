@@ -1,0 +1,5 @@
+6|判断の基準。|Tiêu chí phán đoán.|@/illust/svg/n2-c3119536f0.svg
+12|大事なメールを見落としていた。|Tôi đã bỏ sót email quan trọng.|@/illust/svg/n1-29ccf6108a.svg
+14|案の定失敗した。|Quả nhiên thất bại.|@/illust/svg/n2-7b085a89f0.svg
+17|反則で失格になった。|Bị loại vì phạm luật.|@/illust/svg/n2-94f3888399.svg
+19|平気な顔をしていたが、内心は不安だった。|Mặt tỏ ra bình thản nhưng trong lòng lo lắng.|@/illust/svg/n1-8ac23c0773.svg

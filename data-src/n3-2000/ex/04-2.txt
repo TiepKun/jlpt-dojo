@@ -1,0 +1,9 @@
+2|都会の生活。|Cuộc sống thành thị.|@/illust/svg/n2-7e26297356.svg
+4|駅前をうろうろする。|Đi lòng vòng trước ga.|@/illust/svg/n2-270b9f05db.svg
+5|店の前を通りかかる。|Tình cờ đi ngang qua cửa hàng.|@/illust/svg/n2-77c6b1ff8f.svg
+7|駅から徒歩5分。|Đi bộ 5 phút từ ga.|@/illust/1dd7e4d13a18.png
+8|反対の方向。|Hướng ngược lại.|@/illust/v/2363699c5aab.webp
+10|近道をして帰る。|Đi đường tắt về nhà.|@/illust/svg/n3-2cc25f1225.svg
+14|前の車を追い越す。|Vượt xe phía trước.|@/illust/svg/n2-eaa6a64ae0.svg
+16|立ち止まって考える。|Dừng lại suy nghĩ.|@/illust/svg/n2-7ee2480f3a.svg
+18|駅で彼を見かけた。|Tôi bắt gặp anh ấy ở ga.|@/illust/svg/n3-dd39154853.svg

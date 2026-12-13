@@ -1,0 +1,8 @@
+7|部屋の温度を一定に保つ。|Giữ nhiệt độ phòng ổn định.|@/illust/svg/n1-70e4cfaec9.svg
+10|透き通った水。|Nước trong vắt.|@/illust/v/c26bb415c923.webp
+14|気持ちがたるんでいる。|Tinh thần đang chùng xuống.|@/illust/svg/n1-fc3b584a98.svg
+16|努力の成果が出た。|Thành quả nỗ lực đã đến.|@/illust/svg/n1-f69592df47.svg
+19|計画が現実味を帯びてきた。|Kế hoạch bắt đầu mang tính thực tế.|@/illust/svg/n1-df727ce7c2.svg
+23|奥に引っ込む。|Lui vào trong.|@/illust/svg/n2-5765d3ff3c.svg
+27|油断して試合に負けた。|Chủ quan nên thua trận.|@/illust/svg/n1-baf9982788.svg
+29|父は最近急に老けた。|Dạo này bố bỗng già hẳn đi.|@/illust/svg/n1-4c3c3a2b5c.svg

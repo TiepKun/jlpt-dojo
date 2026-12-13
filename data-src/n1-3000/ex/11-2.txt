@@ -1,0 +1,8 @@
+1|ナイフで脅す。|Đe dọa bằng dao.|@/illust/svg/n2-ef9e091681.svg
+9|責任を逃れることはできない。|Không thể trốn tránh trách nhiệm.|@/illust/svg/n1-65f1c40217.svg
+10|途中で逃げ出す。|Bỏ chạy giữa chừng.|@/illust/svg/n2-6798991e9b.svg
+11|チャンスを逃した。|Bỏ lỡ cơ hội.|@/illust/svg/n1-a43b61c995.svg
+27|故障の原因を突き止めた。|Đã tìm ra nguyên nhân hỏng hóc.|@/illust/svg/n1-92760093ac.svg
+31|事件の手がかりが見つかった。|Đã tìm ra manh mối vụ án.|@/illust/svg/n1-215a21a9ea.svg
+34|研究が行き詰まった。|Nghiên cứu bế tắc.|@/illust/svg/n1-e6722aeb29.svg
+37|電話もしくはメールで連絡してください。|Hãy liên lạc bằng điện thoại hoặc email.|@/illust/svg/n1-da144a5b99.svg

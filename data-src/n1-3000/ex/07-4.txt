@@ -1,0 +1,6 @@
+12|こんな例はまれだ。|Trường hợp này hiếm gặp.|@/illust/svg/n1-6bceba611b.svg
+16|緊張を和らげる。|Làm dịu căng thẳng.|@/illust/svg/n1-1e795bbc7c.svg
+19|提案に同意する。|Đồng ý với đề xuất.|@/illust/svg/n2-9ef89de15e.svg
+20|病院の面会時間は夜八時までだ。|Giờ thăm bệnh viện đến 8 giờ tối.|@/illust/v/ace8b5711da5.webp
+23|全力を尽くす。|Dốc hết sức.|@/illust/svg/n1-dfa01ef2b4.svg
+26|手術後の経過は順調だ。|Diễn biến sau phẫu thuật tốt đẹp.|@/illust/svg/n1-293e7a70fd.svg

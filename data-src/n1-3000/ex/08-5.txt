@@ -1,0 +1,5 @@
+4|抽選で選ぶ。|Chọn bằng bốc thăm.|@/illust/v/89cf88ca7b8a.webp
+5|市場を一社が独占している。|Một công ty độc chiếm thị trường.|@/illust/svg/n1-c47b73428c.svg
+15|この話はフィクションです。|Câu chuyện này là hư cấu.|@/illust/svg/n1-b0fbaf6e79.svg
+19|仕事に誇りを持っている。|Tự hào về công việc của mình.|@/illust/svg/n1-da80488e4f.svg
+21|ファンがホテルに押しかけた。|Người hâm mộ kéo đến khách sạn.|@/illust/svg/n1-65e189058d.svg

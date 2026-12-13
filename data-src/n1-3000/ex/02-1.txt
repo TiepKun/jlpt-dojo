@@ -1,0 +1,7 @@
+2|給料から税金が差し引かれる。|Thuế bị khấu trừ từ lương.|@/illust/svg/n1-dc30fdca1e.svg
+4|旅行のために倹約している。|Tôi đang tiết kiệm để đi du lịch.|@/illust/svg/n1-72e64c80e2.svg
+5|今月は出費がかさんだ。|Tháng này chi tiêu tăng vọt.|@/illust/v/1f17092bf961.webp
+6|費用がかさむ。|Chi phí tăng lên.|@/illust/svg/n1-b2347b8c14.svg
+19|桁を一つ間違えて計算した。|Tôi tính nhầm một hàng chữ số.|@/illust/svg/n1-92a60d212b.svg
+20|男女の割合。|Tỉ lệ nam nữ.|@/illust/svg/n3-0c99a9efba.svg
+27|話題が尽きない。|Chuyện không bao giờ hết.|@/illust/svg/n1-7d002ee278.svg

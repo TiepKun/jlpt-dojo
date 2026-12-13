@@ -1,0 +1,4 @@
+2|この車の特徴。|Đặc trưng của chiếc xe này.|@/illust/svg/n3-e402af9ce8.svg
+4|花柄のワンピースを買った。|Mua váy liền họa tiết hoa.|@/illust/svg/n1-b62b64491d.svg
+11|道の幅が狭い。|Đường hẹp.|@/illust/svg/n3-613c7cd675.svg
+17|部屋がすっきりした。|Căn phòng gọn gàng.|@/illust/0e948e8adc7b.png

@@ -1,0 +1,7 @@
+2|ボールがもろに顔に当たった。|Quả bóng đập thẳng vào mặt.|@/illust/svg/n1-7f6e7d3c6e.svg
+3|もはや手遅れだ。|Đã quá muộn rồi.|@/illust/svg/n1-11f7024c71.svg
+4|さほど難しくなかった。|Không khó lắm.|@/illust/svg/n1-23649ac0f4.svg
+8|何とぞよろしくお願いいたします。|Rất mong được giúp đỡ.|@/illust/svg/n1-95d7e370e9.svg
+12|今日はいやに静かだ。|Hôm nay yên ắng lạ thường.|@/illust/svg/n1-a6afa009dc.svg
+14|よほど疲れていたのだろう。|Chắc hẳn là rất mệt.|@/illust/svg/n1-1d64b2f512.svg
+18|じかに話す。|Nói trực tiếp.|@/illust/svg/n2-ecda5ec0d4.svg

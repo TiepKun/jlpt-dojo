@@ -1,0 +1,7 @@
+3|芸術の秋。|Mùa thu nghệ thuật.|@/illust/v/3ac21eece98e.webp
+5|音楽の才能がある。|Có tài năng âm nhạc.|@/illust/svg/n2-d25390c44c.svg
+8|趣味は読書です。|Sở thích là đọc sách.|@/illust/v/c15d3155c92a.webp
+10|映画のストーリー。|Cốt truyện phim.|@/illust/svg/n3-d12f22b3f7.svg
+11|人気シリーズ。|Series nổi tiếng.|@/illust/svg/n2-dc94987f03.svg
+13|新商品が登場した。|Sản phẩm mới xuất hiện.|@/illust/svg/n2-4c36a1d8ed.svg
+17|ピアノを演奏する。|Biểu diễn piano.|@/illust/bca467da0d84.png

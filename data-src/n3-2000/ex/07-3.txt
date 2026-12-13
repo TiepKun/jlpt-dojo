@@ -1,0 +1,12 @@
+2|甘い物を好む。|Thích đồ ngọt.|@/illust/svg/n2-3d87837732.svg
+4|今年流行の色。|Màu đang thịnh hành năm nay.|@/illust/svg/n3-5352744015.svg
+6|カタログを見て注文した。|Xem catalogue rồi đặt hàng.|@/illust/eabd37725597.png
+7|無料のサンプル。|Mẫu thử miễn phí.|@/illust/svg/n2-0b7c1dc5e5.svg
+9|その服、よく似合う。|Bộ đó rất hợp với bạn.|@/illust/svg/n3-126a51cb6f.svg
+10|サイズがぴったりだ。|Kích cỡ vừa khít.|@/illust/svg/n3-392b991214.svg
+12|有名なブランドのかばん。|Túi hàng hiệu.|@/illust/v/06fba4d4a4c2.webp
+15|1年間の保証。|Bảo hành 1 năm.|@/illust/v/b5863ebf5e09.webp
+16|バーゲンセールで服を買う。|Mua quần áo đợt giảm giá.|@/illust/v/beb6a6ad9d4d.webp
+18|指輪をはめる。|Đeo nhẫn.|@/illust/v/b89fba80b68c.webp
+20|髪をカットする。|Cắt tóc.|@/illust/v/6b49b3e40977.webp
+22|髪を茶色に染める。|Nhuộm tóc nâu.|@/illust/v/f48e285d53c9.webp

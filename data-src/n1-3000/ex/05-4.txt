@@ -1,0 +1,8 @@
+1|言葉を慎む。|Thận trọng lời nói.|@/illust/svg/n1-3f5ce0e2fa.svg
+2|立場をわきまえる。|Biết rõ vị trí của mình.|@/illust/svg/n1-a7218935d3.svg
+14|彼は後輩から慕われている。|Anh ấy được đàn em yêu mến.|@/illust/svg/n1-1a86ae2840.svg
+16|上司の指示を仰ぐ。|Xin chỉ thị của cấp trên.|@/illust/v/6dcbd178c77b.webp
+17|良心がとがめる。|Lương tâm cắn rứt.|@/illust/svg/n1-bc5ebdff94.svg
+19|子どもとも対等に話すようにしている。|Tôi cố gắng nói chuyện bình đẳng với cả con trẻ.|@/illust/svg/n1-0a53df81d4.svg
+26|理屈ではわかっても、気持ちが追いつかない。|Lý thì hiểu nhưng cảm xúc không theo kịp.|@/illust/svg/n1-83cb2f7526.svg
+29|このまま引き下がるわけにはいかない。|Không thể cứ thế mà rút lui.|@/illust/svg/n1-924ded68e0.svg

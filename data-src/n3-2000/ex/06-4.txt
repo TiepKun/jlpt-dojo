@@ -1,0 +1,11 @@
+3|営業を担当する。|Phụ trách kinh doanh.|@/illust/svg/n2-c6bd99b98e.svg
+5|レストランを経営する。|Kinh doanh nhà hàng.|@/illust/v/7e7b7a8d55e5.webp
+6|新聞に広告を出す。|Đăng quảng cáo trên báo.|@/illust/v/a292a377f122.webp
+10|乗り越した分を駅で精算した。|Thanh toán phần đi quá ga ở nhà ga.|@/illust/v/7fdcd5d96ddc.webp
+13|旅行の日程を決める。|Quyết định lịch trình du lịch.|@/illust/svg/n2-e595a5b1a9.svg
+15|試合が延期された。|Trận đấu bị hoãn.|@/illust/svg/n2-261a5755dd.svg
+16|携帯を忘れた。|Quên điện thoại.|@/illust/v/b522ea7ba0ba.webp
+17|みんなで協力する。|Mọi người hợp tác.|@/illust/v/bf28a0931b84.webp
+18|説明を省略する。|Lược bỏ phần giải thích.|@/illust/svg/n3-82281ff034.svg
+19|荷物を車に積む。|Chất hành lý lên xe.|@/illust/svg/n3-38e53813ad.svg
+20|子どもの成長は早い。|Trẻ con lớn nhanh.|@/illust/a9a0e915a1eb.jpg

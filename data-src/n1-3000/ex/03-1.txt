@@ -1,0 +1,7 @@
+2|家を設計する。|Thiết kế nhà.|@/illust/v/c468e87a9dd4.webp
+4|肩が凝った。|Bị mỏi vai.|@/illust/svg/n1-bc2e9f815f.svg
+5|工夫を凝らした料理。|Món ăn được chăm chút công phu.|@/illust/svg/n1-1daa0ed083.svg
+14|自然と調和した建物だ。|Đó là tòa nhà hài hòa với thiên nhiên.|@/illust/svg/n1-4a8b7c1d64.svg
+15|会議を仕切る。|Điều hành cuộc họp.|@/illust/svg/n1-3f739eac4a.svg
+16|川を隔てて向かい合う。|Đối diện nhau cách một con sông.|@/illust/svg/n1-b1045d52fd.svg
+26|まだ改善の余地がある。|Vẫn còn chỗ để cải thiện.|@/illust/svg/n1-a20bdac268.svg

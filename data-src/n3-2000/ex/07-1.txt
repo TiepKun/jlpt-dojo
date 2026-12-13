@@ -1,0 +1,10 @@
+2|日帰り旅行。|Chuyến đi trong ngày.|@/illust/svg/n2-0a4188b17c.svg
+6|団体で旅行する。|Du lịch theo đoàn.|@/illust/svg/n3-12a7e11511.svg
+9|京都を観光した。|Tôi đã tham quan Kyoto.|@/illust/v/ae9034a1051f.webp
+10|留学の費用。|Chi phí du học.|@/illust/svg/n2-d940b6ba3a.svg
+11|予算が足りない。|Không đủ ngân sách.|@/illust/svg/n2-eb0b9b5792.svg
+12|駅に9時集合。|Tập trung ở ga lúc 9 giờ.|@/illust/f8dd3e84b8c3.png
+18|台風が近づいている。|Bão đang đến gần.|@/illust/v/9336b5e6e45e.webp
+19|予約を取り消す。|Hủy đặt chỗ.|@/illust/v/ecd8c5e8c59c.webp
+20|注文を追加する。|Gọi thêm món.|@/illust/v/8d6041d24373.webp
+24|携帯電話の使用禁止。|Cấm dùng điện thoại.|@/illust/svg/n2-7f416cfb42.svg

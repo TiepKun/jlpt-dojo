@@ -1,0 +1,5 @@
+3|期間限定のキャンペーン中だ。|Đang có chiến dịch giới hạn thời gian.|@/illust/svg/n1-9484ac80fe.svg
+13|代金を一括で支払った。|Tôi trả hết tiền một lần.|@/illust/svg/n1-0b8447a8b1.svg
+19|細やかな気配りに感動した。|Cảm động trước sự quan tâm chu đáo.|@/illust/svg/n1-3d40bc71e0.svg
+21|すかさず反論した。|Phản bác ngay lập tức.|@/illust/svg/n1-136763c89c.svg
+24|古い車を下取りに出した。|Tôi đem xe cũ đi đổi bù tiền.|@/illust/svg/n1-731739af8e.svg

@@ -1,0 +1,14 @@
+1|思い出を語る。|Kể kỷ niệm.|@/illust/svg/n2-bad4f36b31.svg
+3|それぞれ意見が違う。|Mỗi người một ý.|@/illust/svg/n3-5071a204cf.svg
+5|山に囲まれた町。|Thị trấn bao quanh bởi núi.|@/illust/svg/n3-e73fbf279a.svg
+8|期待に応える。|Đáp ứng kỳ vọng.|@/illust/v/e7d471f02c1b.webp
+10|差別をなくす。|Xóa bỏ phân biệt đối xử.|@/illust/svg/n2-ace4b49939.svg
+11|体力の限界。|Giới hạn thể lực.|@/illust/svg/n2-0e786d4db4.svg
+12|日本語が通じた。|Tiếng Nhật đã được hiểu.|@/illust/svg/n3-6f6cfd56ee.svg
+15|仕事は順調だ。|Công việc thuận lợi.|@/illust/svg/n2-b60c21a539.svg
+18|態度が悪い。|Thái độ tệ.|@/illust/v/9933079c8f3e.webp
+19|助けを求める。|Cầu cứu.|@/illust/svg/n2-959408aff4.svg
+20|結論を出す。|Đưa ra kết luận.|@/illust/svg/n2-bf3d45c044.svg
+21|コップをひっくり返す。|Làm đổ cốc.|@/illust/svg/n2-059ff02dda.svg
+23|地図を広げる。|Trải bản đồ.|@/illust/v/533643c723a7.webp
+25|ボランティアに参加する。|Tham gia tình nguyện.|@/illust/v/c3a805f16fc5.webp

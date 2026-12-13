@@ -1,0 +1,6 @@
+6|速やかに避難してください。|Hãy sơ tán nhanh chóng.|@/illust/v/0b7cb3a368fe.webp
+20|台風が九州を襲った。|Bão ập vào Kyushu.|@/illust/v/e3426f8210b0.webp
+23|森林の破壊が進んでいる。|Rừng đang bị tàn phá.|@/illust/svg/n1-c68831a06b.svg
+24|畑を荒らす。|Phá hoại ruộng.|@/illust/v/908035d9f1dc.webp
+36|井戸から水をくむ。|Múc nước từ giếng.|@/illust/v/042cceb88cc2.webp
+37|電車は一時間後に復旧した。|Tàu điện hoạt động lại sau một giờ.|@/illust/svg/n1-d296445951.svg

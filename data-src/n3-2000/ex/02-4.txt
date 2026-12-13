@@ -1,0 +1,11 @@
+2|皿を割ってしまった。|Lỡ làm vỡ đĩa.|@/illust/v/2b03aadb6c60.webp
+4|塩を加える。|Thêm muối.|@/illust/svg/n2-66485ba1d7.svg
+7|野菜を煮る。|Ninh rau.|@/illust/b44c0f4c268b.png
+8|卵をゆでる。|Luộc trứng.|@/illust/svg/n3-84832d828e.svg
+9|まんじゅうを蒸す。|Hấp bánh bao.|@/illust/3eac2b41a72f.png
+17|スイカを冷やす。|Làm lạnh dưa hấu.|@/illust/7e226b5194d0.png
+18|お茶がぬるくなった。|Trà nguội rồi.|@/illust/v/7b2bafe92783.webp
+20|お湯を沸かす。|Đun nước sôi.|@/illust/301b8d2527b5.png
+21|お茶を注ぐ。|Rót trà.|@/illust/v/6310a1d7c274.webp
+23|手間がかかる。|Tốn công.|@/illust/svg/n2-b1e4e6bec7.svg
+27|お菓子を一つつまんだ。|Tôi nhón một cái bánh.|@/illust/v/83c620dbe9fc.webp

@@ -1,0 +1,7 @@
+12|週に一度外食する。|Mỗi tuần ăn ngoài một lần.|@/illust/7ebfc70f4b0e.png
+15|食欲がない。|Không thấy thèm ăn.|@/illust/209a60bbe5d3.png
+16|コーヒーを注文した。|Tôi đã gọi cà phê.|@/illust/v/8d6041d24373.webp
+19|料理を味わう。|Thưởng thức món ăn.|@/illust/svg/n2-f15233d050.svg
+21|メモを残す。|Để lại lời nhắn.|@/illust/svg/n3-f871cd3a93.svg
+23|捨てるのはもったいない。|Vứt đi thì phí.|@/illust/svg/n3-f2238f9449.svg
+27|栄養のバランス。|Cân bằng dinh dưỡng.|@/illust/v/ab61defe7951.webp
