@@ -1,6 +1,28 @@
 1|個性を大切にする。|Coi trọng cá tính.|@/illust/svg/n2-b4f1d10d97.svg
+2|彼はまじめな学生だ。|Cậu ấy là sinh viên chăm chỉ.|A.calm.hold book pen
+3|母は朝から晩まで働く働き者だ。|Mẹ tôi là người chăm làm từ sáng đến tối.|A.smile.carry laundry sun
+4|正直に話してください。|Hãy nói thật đi.|D.calm.worried.point.mouth speech heart
+5|あの子は素直で、よく話を聞く。|Đứa bé đó ngoan, hay nghe lời.|D.smile.happy.mouth.down heart check
 6|積極的に発言する。|Phát biểu chủ động.|@/illust/svg/n3-d54783b882.svg
 7|消極的な態度。|Thái độ thụ động.|@/illust/svg/n3-0a6e223fbc.svg
+8|彼女はほがらかで、みんなに好かれている。|Cô ấy vui tính nên ai cũng quý.|C.laugh.wave sun heart
+9|この犬は人なつこい。|Con chó này dễ làm thân.|O dog heart sparkle
+10|祖父はおだやかな人だ。|Ông tôi là người điềm đạm.|A.calm.down cup heart
+11|弟はのん気で、試験の前でも遊んでいる。|Em trai vô tư, trước kỳ thi vẫn chơi.|C.laugh.down ball doc
+12|彼女はおとなしくて、あまり話さない。|Cô ấy trầm tính, ít nói.|A.shy.down book dots
 13|そそっかしい人。|Người hấp tấp.|@/illust/svg/n2-166277eb63.svg
+14|いいかげんな仕事をしてはいけない。|Không được làm việc qua loa.|A.angry.point doc cross
 15|意地悪をしないで。|Đừng chơi xấu.|@/illust/svg/n3-4ce3c5fbcc.svg
+16|わがままを言わないで。|Đừng đòi hỏi ích kỷ thế.|D.angry.cry.point.down cake cross
+17|人の物を勝手に使わないでください。|Đừng tự tiện dùng đồ của người khác.|A.angry.point bag cross
+18|列に割り込むなんて、図々しい。|Chen hàng thì thật trơ trẽn.|G.angry.laugh.angry dots excl
+19|後輩に生意気なことを言われた。|Tôi bị đàn em nói hỗn.|D.angry.laugh.head.mouth speech anger
+20|彼はけちで、お金を全然使わない。|Anh ta keo kiệt, không tiêu tiền gì cả.|A.angry.hold wallet lock
+21|しつこく電話をかけてくる。|Gọi điện dai dẳng.|A.angry.head phone excl
+22|この包丁は鋭い。|Con dao này sắc.|O knife sparkle warning
+23|この包丁は切れ味が鈍い。|Con dao này cùn.|O knife cross dots
+24|この問題は単純だ。|Vấn đề này đơn giản.|O doc check num1
+25|彼はいつも話がオーバーだ。|Anh ấy lúc nào nói cũng phóng đại.|D.laugh.surprised.point.down speech up
+26|自分の欠点を直したい。|Tôi muốn sửa khuyết điểm của mình.|A.worried.think mirror cross
+27|つめをかむくせがある。|Tôi có tật cắn móng tay.|A.worried.mouth hand dots
 28|手先が器用だ。|Khéo tay.|@/illust/v/23fbec03cc2f.webp

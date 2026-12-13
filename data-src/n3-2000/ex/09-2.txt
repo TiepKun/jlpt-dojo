@@ -1,6 +1,24 @@
 1|予想が当たった。|Dự đoán đã đúng.|@/illust/v/9c01dc4dd5b1.webp
+2|天気予報によると、明日は雨だ。|Theo dự báo thời tiết, mai trời mưa.|O tv rain calendar
 3|今日は湿度が高い。|Hôm nay độ ẩm cao.|@/illust/v/2a8ccbdd59e7.webp
 4|梅雨は湿気が多い。|Mùa mưa nhiều hơi ẩm.|@/illust/v/6194610c63d1.webp
+5|午後からくもってきた。|Từ chiều trời bắt đầu nhiều mây.|O cloud sun clock
+6|嵐で木が倒れた。|Cây đổ vì bão.|O wind rain tree
+7|強風で電車が止まった。|Tàu dừng vì gió mạnh.|O wind train cross
+8|大雨で川があふれた。|Sông tràn vì mưa to.|O rain river warning
+9|かばんにいつも折りたたみ傘を入れている。|Trong túi tôi luôn có ô gấp.|A.smile.hold umbrella bag
+10|雨なので傘をさして歩く。|Trời mưa nên tôi che ô đi.|A.smile.hold umbrella rain
+11|帰りににわか雨に降られた。|Trên đường về bị mưa rào.|A.surprised.run rain cloud
 12|突然雨が降り出した。|Đột nhiên trời đổ mưa.|@/illust/svg/n3-fd52f20822.svg
+13|外に出たとたんに雨が降り出した。|Vừa ra ngoài thì mưa đổ xuống.|A.surprised.head rain door
+14|雨で服がぬれてしまった。|Quần áo bị ướt vì mưa.|C.sad.down rain shirt
+15|夏休みはあっという間に終わった。|Kỳ nghỉ hè trôi qua chẳng mấy chốc.|A.surprised.head calendar motion
+16|やっと雨が止んだ。|Cuối cùng mưa cũng tạnh.|C.happy.up sun cloud
+17|雪がところどころ残っている。|Tuyết còn sót lại chỗ này chỗ kia.|O snow dots tree
 18|雪が積もった。|Tuyết đã phủ dày.|@/illust/v/bd86195df2f6.webp
+19|今日は快晴で、富士山がよく見える。|Hôm nay trời trong xanh, nhìn rõ núi Phú Sĩ.|O sun mountain sparkle
+20|夜空に星がかがやいている。|Sao sáng lấp lánh trên bầu trời đêm.|O star moon sparkle
 21|太陽がまぶしい。|Mặt trời chói mắt.|@/illust/svg/n3-3edc011865.svg
+22|晴れのち雨。|Nắng, sau đó mưa.|O sun right rain
+23|天気予報が当たった。|Dự báo thời tiết đã đúng.|C.happy.point tv check
+24|私のふるさとは海の近くにある。|Quê tôi ở gần biển.|A.happy.point wave house

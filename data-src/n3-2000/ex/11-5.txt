@@ -1,11 +1,21 @@
+1|気持ちを言葉で表現するのは難しい。|Diễn đạt cảm xúc bằng lời thật khó.|A.worried.mouth heart speech
+2|大勢の前で話すとあがってしまう。|Nói trước đông người là tôi run.|C.worried.mouth microphone sweat
+3|この絵は春の喜びを表現している。|Bức tranh này thể hiện niềm vui mùa xuân.|O flower star heart
+4|面接であがって、うまく話せなかった。|Hồi hộp khi phỏng vấn nên không nói được tốt.|A.worried.mouth tie sweat
+5|時間がなくて、あせった。|Không có thời gian nên tôi cuống lên.|A.worried.run clock sweat
+6|結果を待つ間、そわそわしていた。|Trong lúc đợi kết quả tôi bồn chồn không yên.|A.worried.think doc clock
 7|痛いのを我慢した。|Tôi đã chịu đau.|@/illust/f4c6a69204c9.png
 8|息子の自慢をする。|Khoe về con trai.|@/illust/v/eb6924ae855f.webp
 9|政治に関心がない。|Không quan tâm chính trị.|@/illust/svg/n2-26a69e2a6a.svg
 10|機嫌がいい。|Tâm trạng tốt.|@/illust/svg/n2-f2c43ead52.svg
+11|彼女は寒くても平気な顔をしている。|Trời lạnh mà cô ấy vẫn bình thản.|C.smile.hips snow check
 12|本気で考える。|Suy nghĩ nghiêm túc.|@/illust/svg/n2-2039d93611.svg
 13|道に迷った。|Tôi bị lạc đường.|@/illust/v/4851ce35359f.webp
+14|迷いを捨てて、前に進もう。|Gạt bỏ do dự, tiến lên phía trước thôi.|A.angry.run right flag
 15|その意見には微妙な違いがある。|Ý kiến đó có khác biệt tinh tế.|@/illust/svg/n1-22cd81a4a1.svg
 16|魅力のある人。|Người có sức hút.|@/illust/svg/n2-3193e48d95.svg
 17|お酒を飲むと本音が出る。|Uống rượu vào thì lộ ra lòng thật.|@/illust/svg/n1-15e247435f.svg
 18|昨日よりはましだ。|Khá hơn hôm qua.|@/illust/svg/n3-17d48e7009.svg
+19|うれしくて涙が出た。|Vui quá nên nước mắt trào ra.|C.cry.down heart sparkle
+20|罪を憎んで人を憎まず。|Ghét tội chứ không ghét người.|A.calm.think heart cross
 21|カウンセリングを受ける。|Được tư vấn tâm lý.|@/illust/06d7b442ab26.png

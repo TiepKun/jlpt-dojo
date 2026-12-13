@@ -1,10 +1,25 @@
 1|いい印象を与える。|Gây ấn tượng tốt.|@/illust/svg/n3-3626b62185.svg
+2|人を外見で判断してはいけない。|Không được đánh giá người qua vẻ bề ngoài.|A.calm.point mirror cross
 3|様子を見る。|Theo dõi tình hình.|@/illust/svg/n2-25c84115e5.svg
 4|明るい表情。|Nét mặt tươi tắn.|@/illust/v/0e2ace3bd287.webp
+5|最近、彼の姿を見ない。|Gần đây không thấy bóng dáng anh ấy.|A.worried.think q eye
 6|いい雰囲気の店。|Quán có không khí dễ chịu.|@/illust/svg/n2-37ccf92f52.svg
+7|幼い頃、よくこの公園で遊んだ。|Hồi nhỏ tôi hay chơi ở công viên này.|C.happy.run ball tree
 8|かっこいい車。|Chiếc xe ngầu.|@/illust/svg/n3-4fecb06077.svg
+9|言葉づかいに気をつけなさい。|Hãy chú ý cách ăn nói.|D.angry.shy.point.down speech warning
 10|上品な話し方。|Cách nói chuyện thanh lịch.|@/illust/svg/n2-537967b1be.svg
+11|下品な冗談は嫌いだ。|Tôi ghét những trò đùa thô tục.|A.angry.head speech cross
 12|地味な色のスーツ。|Bộ vest màu trầm.|@/illust/svg/n3-a9bba49bdc.svg
 13|派手な服。|Quần áo sặc sỡ.|@/illust/svg/n3-5480a8fdd5.svg
+14|彼はスマートで、スーツが似合う。|Anh ấy thanh mảnh, mặc vest rất hợp.|A.smile.hips tie sparkle
+15|彼女のお母さんは美人だ。|Mẹ cô ấy là người đẹp.|A.happy.cheek sparkle flower
+16|ハンサムな俳優が出ている。|Có diễn viên đẹp trai xuất hiện.|A.happy.wave film star
+17|不思議な夢を見た。|Tôi đã mơ một giấc mơ kỳ lạ.|C.surprised.think thought q
 18|普通の生活。|Cuộc sống bình thường.|@/illust/svg/n3-042aebebdb.svg
+19|朝の空気はさわやかだ。|Không khí buổi sáng thật dễ chịu.|C.happy.up sun leaf
+20|シャワーを浴びてさっぱりした。|Tắm vòi sen xong thấy sảng khoái.|C.happy.up water sparkle
+21|彼女はにっこり笑った。|Cô ấy mỉm cười.|C.happy.wave heart sparkle
+22|子どもたちがにこにこしている。|Bọn trẻ đang tươi cười.|G.happy.happy.happy sun heart
 23|にやにや笑う。|Cười nhăn nhở.|@/illust/svg/n2-ee542338ca.svg
+24|祖母は毎日いきいきと過ごしている。|Bà tôi ngày nào cũng sống tràn đầy sức sống.|A.happy.up flower sun
+25|彼は英語がぺらぺらだ。|Anh ấy nói tiếng Anh lưu loát.|A.happy.mouth speech globe

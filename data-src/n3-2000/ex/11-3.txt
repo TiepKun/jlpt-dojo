@@ -1,9 +1,20 @@
+1|同じ料理ばかりであきた。|Toàn món giống nhau nên chán.|A.neutral.down bowl dots
+2|子どもが薬を飲むのを嫌がる。|Đứa trẻ không chịu uống thuốc.|C.cry.down pill cross
 3|試験に落ちて落ち込む。|Thi trượt nên suy sụp.|@/illust/v/94f88f0ae726.webp
+4|試験に落ちて、がっかりした。|Thi trượt nên tôi thất vọng.|C.sad.down doc cross
+5|ペットが死んで、とても悲しんでいる。|Thú cưng chết nên tôi rất đau buồn.|C.cry.down cat brokenheart
+6|雨の中で子猫が鳴いていて、かわいそうだ。|Mèo con kêu trong mưa, thật tội nghiệp.|O cat rain sweat
 7|気の毒な話。|Câu chuyện đáng thương.|@/illust/svg/n2-8161616661.svg
 8|仕事がきつい。|Công việc vất vả.|@/illust/v/79d72b6c66b0.webp
+9|地震の恐怖を忘れられない。|Không quên được nỗi sợ động đất.|C.worried.down quake thought
 10|その知らせにショックを受けた。|Bị sốc vì tin đó.|@/illust/svg/n3-3a4876688a.svg
 11|言ったことを後悔する。|Hối hận vì điều đã nói.|@/illust/a7becfde947d.png
 12|進路に悩む。|Trăn trở về con đường tương lai.|@/illust/v/fa2a20e5896f.webp
+13|悩みがあったら、相談してね。|Có điều trăn trở thì trao đổi nhé.|D.smile.worried.mouth.down speech heart
+14|一人で外国に住むのは不安だ。|Sống một mình ở nước ngoài thật bất an.|A.worried.think globe q
 15|人に迷惑をかけないで。|Đừng làm phiền người khác.|@/illust/2c7613a60515.png
+16|手続きが面倒だ。|Thủ tục thật phiền.|A.worried.hold doc sweat
 17|料理は面倒くさい。|Nấu ăn thật phiền.|@/illust/svg/n2-f5684b6bdc.svg
+18|父は何かぶつぶつ言っている。|Bố đang lầm bầm gì đó.|A.angry.mouth speech dots
 19|いちいち文句を言う。|Cái gì cũng phàn nàn.|@/illust/svg/n2-f9dc604a15.svg
+20|工事の音がやかましい。|Tiếng công trình ầm ĩ.|C.angry.head tool speaker

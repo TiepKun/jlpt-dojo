@@ -1,4 +1,18 @@
+1|この着物は模様が美しい。|Hoa văn của chiếc kimono này đẹp.|O shirt flower sparkle
 2|この車の特徴。|Đặc trưng của chiếc xe này.|@/illust/svg/n3-e402af9ce8.svg
+3|この町の特色は古い建物だ。|Nét đặc sắc của thị trấn này là những tòa nhà cổ.|O building star city
 4|花柄のワンピースを買った。|Mua váy liền họa tiết hoa.|@/illust/svg/n1-b62b64491d.svg
+5|花柄のワンピースを買った。|Tôi mua váy liền họa tiết hoa.|A.happy.hold shirt flower
+6|水玉のネクタイをしている。|Anh ấy đeo cà vạt chấm bi.|A.smile.hips tie circle
+7|しまのシャツが好きだ。|Tôi thích áo kẻ sọc.|A.happy.hold shirt heart
+8|紙をたてに折る。|Gấp giấy theo chiều dọc.|O doc up down
+9|ベッドの横に机を置く。|Đặt bàn cạnh giường.|O bed chair right
+10|絵がななめになっている。|Bức tranh bị nghiêng.|O star slope wall
 11|道の幅が狭い。|Đường hẹp.|@/illust/svg/n3-613c7cd675.svg
+12|ストライプのシャツを着る。|Mặc áo sơ mi kẻ sọc.|A.smile.down shirt sparkle
+13|無地のTシャツを着る。|Mặc áo phông trơn.|A.calm.down shirt check
+14|シンプルなデザインが好きだ。|Tôi thích thiết kế đơn giản.|A.smile.hold box check
+15|真っ赤なりんごがなっている。|Những quả táo đỏ rực đang treo trên cây.|O tree veg sparkle
+16|みんなの意見がばらばらだ。|Ý kiến mọi người rời rạc.|G.angry.surprised.worried speech q
 17|部屋がすっきりした。|Căn phòng gọn gàng.|@/illust/0e948e8adc7b.png
+18|素敵なドレスですね。|Chiếc váy tuyệt quá nhỉ.|D.happy.shy.point.hips shirt sparkle

@@ -1,5 +1,17 @@
 1|日本の夏は蒸し暑い。|Mùa hè Nhật oi bức.|@/illust/v/7be79342a2ec.webp
+2|温度計を見ると、三十五度だった。|Nhìn nhiệt kế thấy ba mươi lăm độ.|A.surprised.point thermo sun
 3|経験がプラスになる。|Kinh nghiệm sẽ có ích.|@/illust/svg/n3-3dcca24602.svg
 4|マイナスのイメージ。|Hình ảnh tiêu cực.|@/illust/svg/n3-90f9efc637.svg
+5|寒くて池の水が凍った。|Lạnh đến mức nước ao đóng băng.|O snow water thermo
+6|ジュースに氷を入れる。|Cho đá vào nước ép.|O cup snow sparkle
 7|ビールがよく冷えている。|Bia đã rất lạnh.|@/illust/v/7ebc0405dd5f.webp
+8|この店のラーメンはけっこうおいしい。|Ramen quán này khá ngon.|A.happy.hold bowl check
+9|事故で非常に多くの人がけがをした。|Rất nhiều người bị thương trong vụ tai nạn.|O ambulance warning up
+10|今日は夏日で、半そででも暑い。|Hôm nay trên hai lăm độ, mặc áo cộc tay vẫn nóng.|C.worried.head sun thermo
+11|真夏日が一週間続いている。|Ngày nóng trên ba mươi độ kéo dài cả tuần.|O sun thermo calendar
+12|猛暑日は外に出ないほうがいい。|Ngày cực nóng tốt nhất đừng ra ngoài.|C.worried.head sun warning
+13|明日の朝は冬日になるそうだ。|Nghe nói sáng mai nhiệt độ xuống dưới không độ.|O snow thermo down
+14|北海道では真冬日が続いている。|Ở Hokkaido ngày giá rét kéo dài.|O snow thermo mountain
+15|今年は暖冬で雪が少ない。|Năm nay đông ấm nên ít tuyết.|O snow sun minus
+16|冷夏で米がよくできなかった。|Mùa hè mát nên lúa không tốt.|O rice cloud chartdown
 17|せっかく作ったのに。|Đã cất công làm vậy mà.|@/illust/svg/n2-a43d1ddc3e.svg
