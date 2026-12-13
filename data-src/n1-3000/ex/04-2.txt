@@ -1,2 +1,27 @@
+1|彼は勤勉な学生だ。|Cậu ấy là sinh viên chăm chỉ.|A.calm.hold book pen
+2|部活に夢中で、勉強がおろそかになった。|Mải câu lạc bộ nên sao nhãng việc học.|A.happy.run ball book
+3|子どもには自主的に勉強してほしい。|Tôi muốn con tự giác học.|A.smile.hold book check
+4|社長自ら客を迎えた。|Đích thân giám đốc ra đón khách.|D.smile.smile.wave.down tie building
+5|努力すれば、結果は自ずからついてくる。|Nỗ lực thì kết quả sẽ tự khắc đến.|A.happy.up stairs trophy
+6|音がうるさくて、気が散る。|Tiếng ồn làm tôi bị phân tâm.|A.worried.head speaker book
+7|弟は宿題が多いとぶうぶう言っている。|Em trai càu nhàu vì nhiều bài tập.|A.angry.mouth book anger
 8|練習しないと腕が鈍る。|Không luyện thì tay nghề kém đi.|@/illust/svg/n1-7f416a7ed0.svg
+9|彼は一心に絵を描いている。|Anh ấy chuyên tâm vẽ tranh.|A.calm.hold pen star
+10|試験が近づくと、がぜんやる気が出た。|Gần đến kỳ thi bỗng nhiên tôi hăng hái hẳn.|A.angry.up book fire
+11|詩を暗唱する。|Đọc thuộc lòng bài thơ.|A.calm.mouth book note
+12|詳しくは資料を参照してください。|Chi tiết xin tham khảo tài liệu.|A.calm.point doc magnifier
+13|彼はフランス語に堪能だ。|Anh ấy thành thạo tiếng Pháp.|A.happy.mouth globe star
+14|問題をすらすら解いた。|Tôi giải bài trôi chảy.|A.happy.hold doc pen
+15|難しい問題は後回しにする。|Để bài khó làm sau.|A.calm.point doc right
 16|突き詰めて考えると答えは一つだ。|Nghĩ đến cùng thì đáp án chỉ có một.|@/illust/svg/n1-20818e0bf9.svg
+17|話の要点をまとめる。|Tóm tắt điểm chính của câu chuyện.|A.calm.hold doc check
+18|発表の主旨を説明する。|Giải thích ý chính của bài phát biểu.|A.calm.point stage doc
+19|英語のつづりを間違えた。|Tôi viết sai chính tả tiếng Anh.|A.worried.hold doc cross
+20|毎日計算ドリルをする。|Ngày nào cũng làm sách bài tập tính toán.|A.calm.hold book num1
+21|好きな詩を書き写した。|Tôi chép lại bài thơ yêu thích.|A.calm.hold pen note
+22|「急がば回れ」ということわざがある。|Có câu tục ngữ "Dục tốc bất đạt".|A.smile.point book speech
+23|努力が結果に結び付いた。|Nỗ lực đã gắn liền với kết quả.|A.happy.up stairs trophy
+24|このクラスは進度が速い。|Lớp này tiến độ nhanh.|O book motion clock
+25|マラソン大会でびりだった。|Tôi về bét trong cuộc thi chạy marathon.|A.sad.run flag sweat
+26|文房具店でノートを買う。|Mua vở ở cửa hàng văn phòng phẩm.|O pen ruler book
+27|先生が個別に指導してくれる。|Thầy hướng dẫn riêng cho từng người.|D.calm.smile.point.hold book pen

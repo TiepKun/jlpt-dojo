@@ -1,8 +1,30 @@
+1|このバスの路線は便利だ。|Tuyến xe buýt này tiện lợi.|O bus map check
+2|沿線に住宅が増えた。|Nhà ở dọc tuyến tàu đã tăng lên.|O train house up
+3|最寄りの駅まで歩いて五分だ。|Đi bộ đến ga gần nhất mất năm phút.|A.smile.run train clock
+4|電車の先頭の車両に乗る。|Lên toa đầu tàu.|O train flag left
 5|電車に駆け込む。|Chạy vội lên tàu.|@/illust/svg/n2-f2b488883d.svg
+6|みんなでバスに乗り込んだ。|Mọi người cùng lên xe buýt.|G.happy.happy.happy bus door
+7|朝の電車はぎゅうぎゅうだ。|Tàu buổi sáng chật ních.|G.worried.worried.worried train sweat
+8|人が多くて身動きが取れない。|Đông người quá không nhúc nhích được.|G.worried.worried.worried dots sweat
+9|この電車は回送です。|Chuyến tàu này chạy không đón khách.|O train cross right
 10|料金を改定する。|Điều chỉnh mức phí.|@/illust/svg/n2-b88d2507aa.svg
+11|平日の昼は客がまばらだ。|Trưa ngày thường khách thưa thớt.|O chair dots building
 12|気を引き締めて試験に臨む。|Tập trung tinh thần bước vào thi.|@/illust/svg/n1-2f27a0a768.svg
 13|模範的な学生。|Sinh viên mẫu mực.|@/illust/svg/n1-247a826a34.svg
+14|名古屋を経て大阪へ向かう。|Đi qua Nagoya để đến Osaka.|O train map right
 15|足音が遠ざかっていった。|Tiếng bước chân xa dần.|@/illust/svg/n1-b036cf9757.svg
+16|道に迷って、やっと旅館にたどり着いた。|Lạc đường mãi mới đến được lữ quán.|A.worried.run map house
+17|車は山道に差しかかった。|Chiếc xe tiến đến đường núi.|O car mountain slope
+18|サービスエリアで休憩した。|Chúng tôi nghỉ ở trạm dừng chân.|O car cup building
 19|川に沿って歩く。|Đi dọc bờ sông.|@/illust/svg/n2-f7d5de339b.svg
+20|新幹線は時速三百キロで走る。|Tàu Shinkansen chạy ba trăm km một giờ.|O train motion num1
 21|机を壁に寄せる。|Kéo bàn sát tường.|@/illust/v/99293f2f4c0c.webp
+22|延々と続く行列に並んだ。|Tôi xếp hàng trong dòng người kéo dài bất tận.|G.sleepy.sleepy.sleepy dots clock
+23|駅で昔の友達に出くわした。|Tôi tình cờ gặp bạn cũ ở ga.|D.surprised.surprised.wave.wave train excl
 24|駅前は駐車が規制されている。|Trước ga bị hạn chế đỗ xe.|@/illust/svg/n1-ca420fe411.svg
+25|大雪で電車が不通になった。|Tàu bị gián đoạn vì tuyết lớn.|O snow train cross
+26|雪で車が立ち往生した。|Xe bị kẹt lại vì tuyết.|A.worried.down car snow
+27|工事中なので回り道をした。|Đang thi công nên tôi đi đường vòng.|A.neutral.hold car map
+28|運転中のよそ見は危ない。|Nhìn chỗ khác khi lái xe rất nguy hiểm.|A.surprised.point car warning
+29|橋が老朽化している。|Cây cầu đang xuống cấp.|O river warning dots
+30|古いお寺を修復する。|Phục hồi ngôi chùa cũ.|A.smile.hold tool house

@@ -1,5 +1,22 @@
+1|この学校は百年前に創立された。|Ngôi trường này được thành lập cách đây một trăm năm.|O school calendar flag
+2|会社の創立五十周年を祝った。|Chúng tôi kỷ niệm năm mươi năm thành lập công ty.|G.happy.happy.happy building cake
+3|この学校は礼儀を重んじる。|Trường này coi trọng lễ nghĩa.|D.smile.smile.down.down school heart
 4|目標を掲げる。|Nêu ra mục tiêu.|@/illust/v/15c18d98842b.webp
 5|館内での撮影は禁じられている。|Cấm chụp ảnh trong tòa nhà.|@/illust/svg/n1-f75000ddd7.svg
 6|欠席者は棄権と見なします。|Người vắng mặt bị coi như bỏ quyền.|@/illust/svg/n1-bbb9152c4b.svg
 7|ボランティアを募る。|Chiêu mộ tình nguyện viên.|@/illust/svg/n1-eec204ad30.svg
+8|姉は共学の高校に通っている。|Chị tôi học trường cấp ba nam nữ học chung.|G.smile.happy.smile school heart
+9|この大学には三万人の学生が在籍している。|Trường đại học này có ba vạn sinh viên đang theo học.|O school num1 dots
+10|参加者の総数は五百人だった。|Tổng số người tham gia là năm trăm.|G.smile.smile.smile num1 flag
+11|来年の春に卒業する見込みだ。|Tôi dự kiến tốt nghiệp vào mùa xuân năm sau.|A.happy.think school calendar
+12|博士課程に進む。|Học lên chương trình tiến sĩ.|A.calm.hold book school
+13|毎週ピアノのレッスンを受ける。|Mỗi tuần tôi học một buổi piano.|D.smile.happy.point.hold note book
+14|成功はひとえに皆さんのおかげです。|Thành công này hoàn toàn nhờ mọi người.|D.happy.smile.down.down heart trophy
+15|多数決で決めよう。|Hãy quyết định theo đa số.|G.smile.happy.smile ballot hand
+16|会議で意見を言うよう指名された。|Tôi bị chỉ định phát biểu ý kiến trong cuộc họp.|D.calm.surprised.point.head speech doc
+17|計画が会議で承認された。|Kế hoạch đã được thông qua trong cuộc họp.|A.happy.hold doc check
+18|漫然と授業を聞いていてはだめだ。|Nghe giảng một cách vô định thì không được.|C.sleepy.down book dots
+19|彼は率先して掃除を始めた。|Anh ấy tiên phong bắt đầu dọn dẹp.|A.happy.hold brush flag
 20|先生に間違いを指摘された。|Bị thầy chỉ ra lỗi sai.|@/illust/svg/n1-292a53a546.svg
+21|会社の名称が変わった。|Tên gọi công ty đã thay đổi.|O building doc right
+22|卒業後も恩師と連絡を取っている。|Sau khi tốt nghiệp tôi vẫn liên lạc với người thầy đáng kính.|D.happy.calm.down.down heart book

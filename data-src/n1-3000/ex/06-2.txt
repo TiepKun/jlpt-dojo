@@ -1,8 +1,24 @@
+1|公的な機関に相談する。|Tham vấn cơ quan công.|A.calm.mouth building doc
+2|部長は公用で出張中だ。|Trưởng phòng đang đi công tác vì việc công.|A.calm.carry suitcase building
+3|市の条例で路上喫煙が禁止されている。|Theo quy định của thành phố, hút thuốc trên đường bị cấm.|O city doc cross
+4|現行の制度を見直す。|Xem xét lại chế độ hiện hành.|A.calm.hold doc magnifier
+5|過去の事例を調べる。|Tra cứu các trường hợp trước đây.|A.calm.hold magnifier doc
+6|地方の実情を知る必要がある。|Cần biết tình hình thực tế ở địa phương.|A.calm.think map magnifier
+7|彼は市長選挙に立候補した。|Ông ấy ra ứng cử chức thị trưởng.|A.happy.hold ballot microphone
 8|ビザを申請する。|Xin visa.|@/illust/v/0d851dea6058.webp
+9|該当する項目に丸をつけてください。|Hãy khoanh tròn vào mục tương ứng.|O doc circle pen
+10|大臣が被災地を視察した。|Bộ trưởng thị sát vùng bị thiên tai.|A.calm.point quake magnifier
 11|使用済みの電池を回収している。|Đang thu hồi pin đã qua sử dụng.|@/illust/v/27b8ff4401e5.webp
 12|その制度は廃止された。|Chế độ đó đã bị bãi bỏ.|@/illust/svg/n1-44c7fa6a59.svg
+13|アンケートに回答する。|Trả lời phiếu khảo sát.|A.calm.hold doc pen
 14|防犯カメラを設置する。|Lắp camera an ninh.|@/illust/svg/n2-6acff87f42.svg
 15|トラブルに素早く対処する。|Đối phó nhanh với sự cố.|@/illust/v/69596135db97.webp
 16|相談窓口を設けた。|Lập quầy tư vấn.|@/illust/v/e47a449ffb3f.webp
 17|制度の是非を問う。|Đặt câu hỏi về đúng sai của chế độ.|@/illust/svg/n1-392a137206.svg
 18|専門家の見解を聞く。|Nghe quan điểm chuyên gia.|@/illust/svg/n1-eff3bdaddd.svg
+19|うちの課長は融通が利かない。|Trưởng nhóm của tôi không linh hoạt.|A.angry.hips doc lock
+20|環境問題は身近な問題だ。|Vấn đề môi trường là vấn đề gần gũi.|O leaf house heart
+21|予算が大幅に削減された。|Ngân sách bị cắt giảm đáng kể.|O coin chartdown scissors
+22|革新的な技術が生まれた。|Một công nghệ mang tính đổi mới đã ra đời.|O robot bulb sparkle
+23|おおかたの人がその案に賛成した。|Phần lớn mọi người tán thành phương án đó.|G.happy.happy.happy hand check
+24|計画の大まかな流れを説明する。|Giải thích sơ bộ tiến trình kế hoạch.|A.calm.point doc map

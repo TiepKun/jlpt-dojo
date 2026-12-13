@@ -1,11 +1,33 @@
 1|彼は将来有望な選手だ。|Cậu ấy là tuyển thủ có triển vọng.|@/illust/svg/n1-714a3aadd5.svg
+2|弊社の製品をご紹介します。|Xin giới thiệu sản phẩm của công ty chúng tôi.|A.smile.point box building
+3|新卒の学生を採用する。|Tuyển sinh viên mới tốt nghiệp.|D.smile.happy.give.hold doc school
+4|会社の概要を説明する。|Giải thích khái quát về công ty.|A.calm.point building doc
+5|彼は仕事に情熱を持っている。|Anh ấy có nhiệt huyết với công việc.|A.angry.up fire heart
+6|面接では身だしなみが大切だ。|Khi phỏng vấn, diện mạo rất quan trọng.|A.smile.hips tie mirror
+7|気合を入れて試合に臨む。|Lấy khí thế bước vào trận đấu.|A.angry.up fire flag
 8|試合に臨む。|Bước vào trận đấu.|@/illust/svg/n1-4fce455ba8.svg
+9|説明は簡潔にしてください。|Xin hãy giải thích ngắn gọn.|A.calm.point doc check
 10|この欄に名前を書いてください。|Hãy viết tên vào ô này.|@/illust/svg/n1-974fbe411d.svg
+11|住所は同上です。|Địa chỉ như trên.|O doc equal up
 12|SNSのプロフィールを更新した。|Cập nhật hồ sơ mạng xã hội.|@/illust/svg/n1-0045607522.svg
+13|基本の仕事にプラスアルファの工夫をする。|Làm thêm một chút sáng tạo ngoài công việc cơ bản.|O doc plus star
 14|三か国語を駆使して働く。|Làm việc thông thạo ba thứ tiếng.|@/illust/svg/n1-c672196a41.svg
 15|事情を考慮する。|Cân nhắc hoàn cảnh.|@/illust/svg/n2-2f2d7151dd.svg
 16|教育に携わる。|Làm trong ngành giáo dục.|@/illust/svg/n1-b71406bf42.svg
 17|社会人としての心構えを学ぶ。|Học tinh thần của người đi làm.|@/illust/svg/n1-3f04376840.svg
+18|彼ははきはきと答えた。|Anh ấy trả lời rõ ràng dứt khoát.|A.happy.mouth speech check
+19|客の前では礼儀正しく振る舞う。|Cư xử lịch sự trước mặt khách.|A.smile.down tie heart
 20|その記事は事実を誇張している。|Bài báo đó phóng đại sự thật.|@/illust/svg/n1-cabc07cc6d.svg
+21|面接官が代わる代わる質問した。|Các giám khảo thay phiên nhau đặt câu hỏi.|G.calm.calm.calm q speech
+22|昼休みに同僚と雑談する。|Giờ nghỉ trưa tôi nói chuyện phiếm với đồng nghiệp.|D.laugh.happy.mouth.mouth cup speech
+23|彼は鋭い洞察力を持っている。|Anh ấy có khả năng thấu hiểu sâu sắc.|A.calm.think eye bulb
 24|露骨にいやな顔をした。|Lộ rõ vẻ khó chịu.|@/illust/svg/n1-f91b730da1.svg
+25|手紙を開封する。|Mở phong thư.|A.smile.hold mail scissors
+26|先輩に仕事をあっせんしてもらった。|Tôi được tiền bối giới thiệu việc làm.|D.smile.happy.give.hold doc handshake
+27|彼は百年に一人の逸材だ。|Anh ấy là nhân tài trăm năm có một.|A.happy.hips star crown
+28|新人の歓迎会を開く。|Tổ chức tiệc chào mừng nhân viên mới.|G.happy.happy.happy cup flower
+29|正規の社員として採用された。|Tôi được tuyển làm nhân viên chính thức.|A.happy.hold doc tie
 30|原則として、遅刻は認めない。|Về nguyên tắc, không chấp nhận đi muộn.|@/illust/svg/n1-7ad0c326ee.svg
+31|計画はおおむね順調だ。|Kế hoạch nhìn chung thuận lợi.|A.smile.hold doc chartup
+32|今は売り手市場で、就職しやすい。|Hiện nay là thị trường người lao động có lợi thế nên dễ xin việc.|O chartup tie building
+33|つきましては、ご出席をお願いいたします。|Vì vậy, kính mong quý vị tham dự.|O mail doc flower

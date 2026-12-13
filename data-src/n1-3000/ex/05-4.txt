@@ -1,8 +1,30 @@
 1|言葉を慎む。|Thận trọng lời nói.|@/illust/svg/n1-3f5ce0e2fa.svg
 2|立場をわきまえる。|Biết rõ vị trí của mình.|@/illust/svg/n1-a7218935d3.svg
+3|仕事を一から十まで教えてもらった。|Tôi được dạy việc từ A đến Z.|D.smile.calm.point.hold doc num1
+4|気兼ねなく何でも聞いてください。|Đừng ngại, cứ hỏi bất cứ điều gì.|D.smile.shy.wave.mouth speech q
+5|先輩を待たせるのは気が引ける。|Tôi ngại để tiền bối phải đợi.|A.shy.down clock sweat
+6|年配の方に席を譲った。|Tôi nhường ghế cho người lớn tuổi.|D.smile.happy.point.down chair heart
+7|彼の技術にはみんな一目置いている。|Mọi người đều nể tài kỹ thuật của anh ấy.|G.surprised.happy.surprised tool star
+8|ちょっとペンを拝借できますか。|Cho tôi mượn cái bút một chút được không ạ?|D.shy.smile.mouth.give pen hand
+9|社長は寛大な人だ。|Giám đốc là người rộng lượng.|A.happy.down heart crown
+10|今回だけは大目に見てあげよう。|Lần này thôi, cho qua vậy.|D.smile.shy.wave.down heart check
+11|新人の成長は長い目で見よう。|Hãy nhìn sự trưởng thành của người mới về lâu dài.|A.calm.think sprout calendar
+12|先生が生徒に注意を促した。|Thầy nhắc nhở học sinh chú ý.|D.angry.worried.point.down warning school
+13|私の提案は却下された。|Đề xuất của tôi đã bị bác bỏ.|A.sad.hold doc cross
 14|彼は後輩から慕われている。|Anh ấy được đàn em yêu mến.|@/illust/svg/n1-1a86ae2840.svg
+15|ご協力いただき、恐れ入ります。|Xin cảm ơn quý vị đã hợp tác.|D.shy.smile.down.down handshake heart
 16|上司の指示を仰ぐ。|Xin chỉ thị của cấp trên.|@/illust/v/6dcbd178c77b.webp
 17|良心がとがめる。|Lương tâm cắn rứt.|@/illust/svg/n1-bc5ebdff94.svg
+18|正社員に準じる待遇を受ける。|Được đãi ngộ tương đương nhân viên chính thức.|O tie equal check
 19|子どもとも対等に話すようにしている。|Tôi cố gắng nói chuyện bình đẳng với cả con trẻ.|@/illust/svg/n1-0a53df81d4.svg
+20|先輩にため口をきいてはいけない。|Không được nói trống không với tiền bối.|D.angry.laugh.point.mouth speech cross
+21|彼は客にぞんざいな態度をとった。|Anh ta có thái độ thất lễ với khách.|A.laugh.hips cup cross
+22|厳しい部長は少し煙たい存在だ。|Trưởng phòng nghiêm khắc là người hơi khiến tôi gò bó.|D.angry.worried.hips.down tie sweat
+23|前置きはこのくらいにして、本題に入ります。|Lời mở đầu đến đây thôi, xin vào vấn đề chính.|A.calm.mouth microphone right
+24|部長の説明はくどい。|Lời giải thích của trưởng phòng dài dòng.|G.sleepy.mouth.sleepy speech zzz
+25|満員電車は息苦しい。|Tàu chật kín thật ngột ngạt.|G.worried.worried.worried train sweat
 26|理屈ではわかっても、気持ちが追いつかない。|Lý thì hiểu nhưng cảm xúc không theo kịp.|@/illust/svg/n1-83cb2f7526.svg
+27|彼はいつもへりくだった話し方をする。|Anh ấy lúc nào cũng nói năng khiêm nhường.|A.shy.down speech heart
+28|おだてられて、つい引き受けてしまった。|Được tâng bốc nên tôi lỡ nhận lời.|D.laugh.shy.point.cheek doc star
 29|このまま引き下がるわけにはいかない。|Không thể cứ thế mà rút lui.|@/illust/svg/n1-924ded68e0.svg
+30|上司のパワハラに悩んでいる。|Tôi phiền muộn vì bị cấp trên quấy rối bằng quyền lực.|D.angry.cry.shout.down anger tie

@@ -1,7 +1,38 @@
+1|彼はこの仕事に適性がある。|Anh ấy có tố chất phù hợp với công việc này.|A.happy.hips doc check
+2|静かな部屋だと仕事がはかどる。|Phòng yên tĩnh thì công việc tiến triển thuận lợi.|A.happy.hold pc chartup
+3|新しい事業を手掛ける。|Bắt tay vào kinh doanh mới.|A.angry.hold tool building
 4|研究に打ち込んでいる。|Đang miệt mài nghiên cứu.|@/illust/svg/n1-3e63dce78a.svg
 5|責任を負う。|Gánh trách nhiệm.|@/illust/svg/n2-b71ddfedd5.svg
+6|先方の都合を聞いてから決める。|Hỏi lịch bên đối tác rồi mới quyết định.|A.calm.mouth phone calendar
+7|今日の会議の議題は予算だ。|Chủ đề thảo luận hôm nay là ngân sách.|G.calm.calm.calm doc coin
+8|部長は計画を了承した。|Trưởng phòng đã chấp thuận kế hoạch.|D.calm.happy.down.hold doc check
+9|こちらから御社へ出向きます。|Chúng tôi sẽ đích thân đến quý công ty.|A.smile.run building bag
+10|お手数をおかけしてすみません。|Xin lỗi vì đã làm phiền anh.|D.shy.smile.down.down heart sweat
 11|ご注文を承ります。|Xin nhận đơn đặt hàng.|@/illust/svg/n2-098da82a87.svg
+12|例の件はどうなりましたか。|Việc đã nói hôm trước thế nào rồi?|D.smile.calm.mouth.down doc q
+13|取り急ぎご報告まで。|Xin báo cáo vắn tắt.|O mail clock check
 14|新商品を企画する。|Lên kế hoạch sản phẩm mới.|@/illust/v/007ed367bfcc.webp
+15|三年生のクラスを受け持つ。|Phụ trách lớp năm ba.|A.smile.hold book school
 16|仕事を分担する。|Phân chia công việc.|@/illust/svg/n2-543831113e.svg
+17|他の部署と連携して仕事を進める。|Phối hợp với bộ phận khác để tiến hành công việc.|G.smile.smile.smile handshake gear
+18|彼は会社の借金の連帯保証人になった。|Anh ấy đứng ra bảo lãnh liên đới khoản nợ của công ty.|A.worried.hold doc coin
+19|新しい機能をシステムに組み込む。|Tích hợp chức năng mới vào hệ thống.|O pc gear plus
+20|会議の前に根回しをしておく。|Vận động trước khi họp.|D.smile.smile.mouth.down speech doc
+21|毎朝八時に出社する。|Sáng nào tôi cũng đến công ty lúc tám giờ.|A.smile.run building clock
+22|部長の代理で会議に出た。|Tôi thay mặt trưởng phòng dự họp.|A.calm.hold doc tie
+23|電話を部長に取り次ぐ。|Chuyển điện thoại cho trưởng phòng.|D.smile.calm.give.hold phone tie
+24|後輩に仕事をバトンタッチした。|Tôi bàn giao công việc cho đàn em.|D.smile.happy.give.hold doc right
+25|大手企業からオファーが来た。|Có lời mời từ một doanh nghiệp lớn.|A.happy.hold mail building
+26|部長は部下の失敗に立腹した。|Trưởng phòng nổi giận vì sai sót của cấp dưới.|D.angry.sad.shout.down anger doc
+27|機械を使って作業の負担を軽減する。|Dùng máy để giảm bớt gánh nặng công việc.|O robot down weight
+28|この仕事には多くの労力が必要だ。|Công việc này cần nhiều công sức.|G.worried.worried.worried sweat tool
+29|今月のノルマを達成した。|Tôi đã hoàn thành chỉ tiêu tháng này.|C.happy.up chartup check
+30|新入りに仕事を教える。|Dạy việc cho người mới.|D.smile.smile.point.hold doc pc
+31|彼は決して弱音を吐かない。|Anh ấy không bao giờ than vãn.|A.angry.hips flag heart
 32|毎日同じでマンネリになっている。|Ngày nào cũng như nhau nên thành nhàm chán.|@/illust/svg/n1-37495b81ea.svg
+33|彼は上の空で話を聞いていた。|Anh ấy nghe chuyện một cách lơ đãng.|A.sleepy.think cloud speech
+34|子どもはいやいや宿題をした。|Đứa trẻ miễn cưỡng làm bài tập.|A.sad.hold book pen
+35|プロジェクトの打ち上げをした。|Chúng tôi liên hoan tổng kết dự án.|G.happy.laugh.happy cup star
 36|趣味と実益を兼ねる。|Vừa là sở thích vừa có lợi.|@/illust/svg/n2-c3f68d829a.svg
+37|夜ふかしすると、仕事に差し支える。|Thức khuya sẽ ảnh hưởng đến công việc.|C.sleepy.down moon doc
+38|失敗から教訓を学んだ。|Tôi đã rút ra bài học từ thất bại.|A.calm.think book bulb

@@ -1,7 +1,25 @@
+1|彼は医者を志している。|Anh ấy có chí hướng làm bác sĩ.|A.angry.up hospital star
 2|条件を満たす。|Đáp ứng điều kiện.|@/illust/svg/n1-9df0660db4.svg
+3|推薦入試の枠は十名だ。|Chỉ tiêu tuyển thẳng là mười người.|O doc num1 box
+4|偏差値の高い大学を目指す。|Nhắm đến trường đại học có điểm chuẩn cao.|A.angry.point school chartup
+5|物の善し悪しを見分ける。|Phân biệt cái tốt cái xấu.|A.calm.hold magnifier scale
 6|状況を見極めてから動く。|Nhìn kỹ tình hình rồi mới hành động.|@/illust/svg/n1-4d07f9a3b9.svg
+7|この学校は独自の教育を行っている。|Trường này thực hiện phương pháp giáo dục riêng.|O school star sparkle
 8|見当がつかない。|Không đoán được.|@/illust/svg/n2-f95c01f548.svg
+9|彼は自分の信念を貫いた。|Anh ấy kiên trì theo đuổi niềm tin của mình đến cùng.|A.angry.hips flag up
 10|門をくぐって中に入った。|Đi qua cổng vào bên trong.|@/illust/svg/n1-f7ae7fe189.svg
 11|長年の夢がかなった。|Ước mơ nhiều năm đã thành hiện thực.|@/illust/svg/n1-6ba19b694c.svg
+12|ついに勝利を手中に収めた。|Cuối cùng chiến thắng đã nằm trong tay.|C.happy.up trophy hand
+13|話し合いはすんなりまとまった。|Cuộc thảo luận đi đến thống nhất suôn sẻ.|G.happy.smile.happy handshake check
+14|運転免許を取得した。|Tôi đã lấy được bằng lái xe.|A.happy.hold doc car
 15|条件は申し分ない。|Điều kiện không chê vào đâu được.|@/illust/svg/n1-ccfade3e50.svg
+16|成績優秀者は学費が免除される。|Người có thành tích xuất sắc được miễn học phí.|A.happy.hold coin cross
+17|書類に不備があった。|Giấy tờ có thiếu sót.|A.worried.hold doc warning
+18|貴校の教育方針に共感しました。|Tôi đồng cảm với phương châm giáo dục của quý trường.|A.smile.down school heart
+19|経験がないのは不利だ。|Không có kinh nghiệm là bất lợi.|A.worried.down scale minus
 20|いずれわかる。|Sớm muộn sẽ biết.|@/illust/svg/n2-e04e86df3c.svg
+21|仮に失敗しても、また挑戦すればいい。|Giả sử có thất bại thì cứ thử lại.|A.smile.up stairs flag
+22|失恋から立ち直った。|Tôi đã gượng dậy sau thất tình.|C.happy.up brokenheart sun
+23|彼は首席で大学を卒業した。|Anh ấy tốt nghiệp đại học thủ khoa.|A.happy.hips medal school
+24|雲をつかむような話で、よくわからない。|Câu chuyện viển vông, tôi chẳng hiểu gì.|A.surprised.think cloud q
+25|サークルの勧誘を受けた。|Tôi được mời gia nhập câu lạc bộ.|D.happy.surprised.give.down doc flag
