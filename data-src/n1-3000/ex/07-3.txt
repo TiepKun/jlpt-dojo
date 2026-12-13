@@ -1,5 +1,23 @@
+1|夜中にぜん息の発作が起きた。|Nửa đêm lên cơn hen suyễn.|C.cry.mouth moon warning
 2|全身が痛い。|Đau khắp người.|@/illust/v/cb218811bbd8.webp
+3|えびを食べたら、じんましんが出た。|Ăn tôm thì bị nổi mề đay.|C.worried.head fish dots
+4|転んで腕にあざができた。|Ngã nên tay bị bầm tím.|A.sad.down bandage dots
+5|新しい化粧品で肌がかぶれた。|Da bị dị ứng vì mỹ phẩm mới.|C.worried.cheek lipstick dots
+6|猫に手を引っかかれた。|Tôi bị mèo cào vào tay.|A.cry.hold cat hand
+7|貧血で倒れそうになった。|Thiếu máu nên suýt ngã.|C.sleepy.head dots warning
+8|虫歯がずきずき痛む。|Răng sâu đau nhức nhối.|C.cry.cheek tooth warning
+9|二日酔いで頭ががんがんする。|Say rượu hôm qua nên đầu nhức như búa bổ.|C.cry.head cup warning
+10|車に酔って、胃がむかむかする。|Say xe nên dạ dày khó chịu.|C.worried.mouth car sweat
+11|汗がじわりとにじんできた。|Mồ hôi dần dần rịn ra.|C.worried.head sweat sun
+12|煙でむせてしまった。|Tôi bị sặc vì khói.|C.cry.mouth cloud fire
+13|立ち仕事で足がむくむ。|Đứng làm việc nên chân bị phù.|A.worried.down shoe sweat
+14|眼鏡のフレームがゆがんでいる。|Gọng kính bị méo.|O eye motion warning
+15|最近おなかが出っ張ってきた。|Dạo này bụng phình ra.|A.worried.down scale up
 16|年を取って涙もろくなった。|Có tuổi nên dễ rơi nước mắt.|@/illust/svg/n1-9f115b6bb2.svg
 17|汗がシャツににじんでいる。|Mồ hôi thấm qua áo.|@/illust/svg/n1-b354ecc450.svg
+18|冷たい水が虫歯にしみる。|Nước lạnh làm răng sâu ê buốt.|C.cry.cheek tooth water
+19|足首を捻挫した。|Tôi bị bong gân cổ chân.|C.cry.down bandage shoe
 20|教育費が家計を圧迫している。|Chi phí giáo dục đang đè nặng tài chính gia đình.|@/illust/v/c4d8b1a06af9.webp
+21|指にとげが刺さった。|Bị dằm đâm vào ngón tay.|A.cry.hold hand warning
+22|夢かと思って、ほおをつねった。|Tưởng nằm mơ nên tôi véo má.|C.surprised.cheek thought sparkle
 23|母が背中をさすってくれた。|Mẹ xoa lưng cho tôi.|@/illust/svg/n1-8e862ee0bc.svg

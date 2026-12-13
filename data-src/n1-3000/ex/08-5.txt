@@ -1,5 +1,33 @@
+1|その映画は来月公開される。|Bộ phim đó sẽ công chiếu tháng sau.|O film calendar star
+2|劇場でミュージカルが上演されている。|Nhạc kịch đang được công diễn ở nhà hát.|O stage note star
+3|コンサートのチケットを前売りで買った。|Tôi mua vé hòa nhạc bán trước.|A.happy.hold ticket note
 4|抽選で選ぶ。|Chọn bằng bốc thăm.|@/illust/v/89cf88ca7b8a.webp
 5|市場を一社が独占している。|Một công ty độc chiếm thị trường.|@/illust/svg/n1-c47b73428c.svg
+6|衛星放送でサッカーを見る。|Xem bóng đá trên truyền hình vệ tinh.|O tv soccer globe
+7|その映画は来週テレビで放映される。|Bộ phim đó tuần sau được chiếu trên tivi.|O tv film calendar
+8|このドラマは視聴率が高い。|Bộ phim truyền hình này có tỉ lệ người xem cao.|O tv chartup star
+9|無名の俳優が主役に選ばれた。|Một diễn viên vô danh được chọn đóng vai chính.|A.surprised.point film star
+10|その歌手は海外でも知名度が高い。|Ca sĩ đó có độ nổi tiếng cao cả ở nước ngoài.|A.happy.hold microphone globe
+11|彼の態度に好感を持った。|Tôi có thiện cảm với thái độ của anh ấy.|D.smile.happy.down.down heart sparkle
+12|その歌手は若者に絶大な人気がある。|Ca sĩ đó cực kỳ được giới trẻ yêu thích.|G.happy.shout.happy microphone heart
+13|映画のシナリオを書く。|Viết kịch bản phim.|A.calm.hold pen film
+14|しょせん人生は一度きりだ。|Xét cho cùng đời người chỉ có một lần.|A.calm.think calendar heart
 15|この話はフィクションです。|Câu chuyện này là hư cấu.|@/illust/svg/n1-b0fbaf6e79.svg
+16|動物のドキュメンタリーを見た。|Tôi xem phim tài liệu về động vật.|A.happy.down tv cat
+17|この物語は実在の人物がモデルだ。|Câu chuyện này lấy nhân vật có thật làm hình mẫu.|O book star check
+18|映画界の巨匠が新作を発表した。|Bậc thầy làng điện ảnh công bố tác phẩm mới.|A.happy.hips film crown
 19|仕事に誇りを持っている。|Tự hào về công việc của mình.|@/illust/svg/n1-da80488e4f.svg
+20|チケット売り場に客が殺到した。|Khách đổ xô đến quầy bán vé.|G.surprised.shout.surprised ticket motion
 21|ファンがホテルに押しかけた。|Người hâm mộ kéo đến khách sạn.|@/illust/svg/n1-65e189058d.svg
+22|会場は物々しい警備だった。|Hội trường được canh gác nghiêm ngặt.|O police shield building
+23|会場に飲み物を持ち込まないでください。|Đừng mang đồ uống vào hội trường.|O cup building cross
+24|ちょっとした誤解から騒動が起きた。|Một chút hiểu lầm mà gây náo động.|G.angry.shout.surprised excl speech
+25|会場から大きな拍手が湧き起こった。|Tràng pháo tay lớn vang lên từ khán phòng.|G.happy.happy.happy stage sparkle
+26|みんなが彼女の引退を惜しんだ。|Mọi người đều tiếc nuối việc cô ấy giải nghệ.|G.sad.sad.sad microphone flower
+27|彼はドラマに出演している。|Anh ấy đang tham gia diễn xuất một bộ phim truyền hình.|A.happy.wave tv film
+28|番組に人気歌手がゲストで来た。|Ca sĩ nổi tiếng đến chương trình làm khách mời.|D.happy.smile.wave.hold microphone tv
+29|この映画は戦争をリアルに描いている。|Bộ phim này khắc họa chiến tranh chân thực.|O film warning fire
+30|彼は先生の物まねが上手だ。|Cậu ấy bắt chước thầy giáo rất giỏi.|G.laugh.laugh.laugh speech sparkle
+31|立体的な映像に驚いた。|Tôi ngạc nhiên với hình ảnh ba chiều.|A.surprised.point film sparkle
+32|彼のこっけいなしぐさにみんな笑った。|Mọi người cười vì cử chỉ khôi hài của anh ấy.|G.laugh.laugh.laugh sparkle excl
+33|彼は芸を磨くために毎日練習している。|Anh ấy luyện tập mỗi ngày để trau dồi tài nghệ.|A.angry.up stage star

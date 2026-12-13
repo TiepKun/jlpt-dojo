@@ -1,6 +1,22 @@
+1|国境で紛争が起きた。|Xung đột nổ ra ở biên giới.|O flag fire warning
+2|政府が市場に介入した。|Chính phủ can thiệp vào thị trường.|O building chartdown hand
 3|部下に無理な残業を強いてはいけない。|Không được ép cấp dưới làm thêm vô lý.|@/illust/svg/n1-2768695905.svg
 4|被災地を支援する。|Hỗ trợ vùng bị thiên tai.|@/illust/svg/n1-a85878a790.svg
+5|話し合いは打ち切られた。|Cuộc đàm phán bị chấm dứt.|O speech scissors cross
+6|両国は協定に合意した。|Hai nước nhất trí về hiệp định.|D.happy.happy.give.give handshake doc
+7|長い争いの末、二人は和解した。|Sau thời gian dài tranh chấp, hai người đã hòa giải.|D.happy.happy.give.give handshake heart
 8|新しい制度を確立する。|Thiết lập chế độ mới.|@/illust/svg/n1-82279b0566.svg
+9|クラス全員が結束して優勝した。|Cả lớp đoàn kết và giành chức vô địch.|G.happy.happy.happy trophy handshake
+10|新しい理論を唱える。|Đề xướng lý thuyết mới.|A.calm.mouth bulb speech
+11|彼は研究に一生を捧げた。|Ông ấy cống hiến cả đời cho nghiên cứu.|A.calm.hold magnifier heart
+12|先生は努力の大切さを説いた。|Thầy giảng giải về tầm quan trọng của nỗ lực.|A.calm.mouth book stairs
+13|大会の開催が危ぶまれている。|Việc tổ chức giải đấu đang bị lo ngại.|O flag warning q
+14|あと少しで危うく事故になるところだった。|Chỉ chút nữa là gặp tai nạn nguy hiểm.|A.surprised.head car warning
 15|雷におびえる犬。|Con chó sợ sấm.|@/illust/v/5e9df5bd2c53.webp
+16|人ごみで子どもを見失った。|Tôi mất dấu con giữa đám đông.|A.worried.hold magnifier baby
+17|反対を押し切って工事を強行した。|Bất chấp phản đối, công trình vẫn bị ép thi công.|O tool warning anger
+18|相手チームが攻撃を仕掛けてきた。|Đội đối thủ phát động tấn công.|D.angry.worried.run.down soccer motion
 19|極めて重要な問題だ。|Vấn đề cực kỳ quan trọng.|@/illust/svg/n1-880e735c74.svg
+20|この指輪は二人の愛の証だ。|Chiếc nhẫn này là minh chứng tình yêu của hai người.|O ring heart sparkle
 21|結論に至る。|Đi đến kết luận.|@/illust/svg/n2-e511a394f8.svg
+22|授業を抜け出して遊びに行った。|Tôi lẻn ra khỏi lớp đi chơi.|A.laugh.run school door

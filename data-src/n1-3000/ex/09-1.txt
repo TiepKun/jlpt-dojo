@@ -1,6 +1,25 @@
+1|このお寺の見所は庭だ。|Điểm đáng xem của ngôi chùa này là khu vườn.|O house tree star
+2|地元の人しか知らない穴場に行った。|Tôi đến một địa điểm chỉ người địa phương mới biết.|A.happy.point map star
 3|本場のイタリア料理を食べた。|Ăn món Ý chính gốc.|@/illust/svg/n1-78f876f9c0.svg
 4|主要な都市。|Các thành phố chính.|@/illust/svg/n2-11d5d3de86.svg
+5|事前に予約しておく。|Đặt chỗ từ trước.|A.smile.hold phone calendar
+6|お名前はかねがね伺っております。|Tôi đã nghe danh anh từ lâu.|D.smile.smile.down.down handshake speech
+7|このガイドブックは観光地を網羅している。|Cuốn sách hướng dẫn này bao quát đủ các điểm du lịch.|A.happy.hold book map
+8|会員には特典がある。|Hội viên có ưu đãi đặc biệt.|A.happy.hold ticket gift
+9|料金は前払いです。|Phí phải trả trước.|O coin calendar check
+10|うかうかしていると、チケットが売り切れるよ。|Lơ là là vé bán hết đấy.|D.worried.sleepy.point.down ticket clock
+11|手っ取り早く英語を覚えたい。|Tôi muốn học tiếng Anh nhanh gọn.|A.happy.hold book motion
+12|オプションで観光ツアーを付けた。|Tôi chọn thêm tour tham quan tùy chọn.|A.smile.point map plus
+13|ホテルのグレードを上げた。|Tôi nâng hạng khách sạn.|O building up star
+14|保護者同伴なら子どもも入れる。|Có phụ huynh đi cùng thì trẻ em cũng vào được.|D.happy.happy.wave.wave baby ticket
+15|台風のため、旅行は急きょ中止になった。|Vì bão, chuyến du lịch đột ngột bị hủy.|O typhoon suitcase cross
 16|この仕事は根気を要する。|Việc này đòi hỏi kiên nhẫn.|@/illust/svg/n1-6edf8318a5.svg
+17|彼は画家と称して、高い絵を売っていた。|Hắn tự xưng là họa sĩ và bán tranh giá cao.|A.laugh.hold star coin
+18|見知らぬ人に声をかけられた。|Tôi bị một người lạ bắt chuyện.|D.smile.surprised.wave.down q speech
 19|細部に着目する。|Chú ý đến chi tiết.|@/illust/svg/n1-fbecff5b4d.svg
 20|動物と触れ合う。|Tiếp xúc với động vật.|@/illust/svg/n1-9cbdc3b23d.svg
+21|一人旅の利点は自由なことだ。|Ưu điểm của du lịch một mình là được tự do.|A.happy.wave suitcase sparkle
+22|この町は緯度が高く、冬は寒い。|Thị trấn này vĩ độ cao nên mùa đông lạnh.|O globe snow ruler
 23|予備の電池。|Pin dự phòng.|@/illust/v/c0d90e3241a5.webp
+24|身軽な服装で山に登る。|Leo núi với trang phục gọn nhẹ.|A.happy.run mountain bag
+25|台風の日に海に行くなんて無茶だ。|Đi biển vào ngày bão thật liều lĩnh.|D.angry.laugh.point.run typhoon wave

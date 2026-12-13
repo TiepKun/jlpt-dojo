@@ -1,10 +1,30 @@
+1|二人は長年の親交がある。|Hai người có tình bạn thân thiết lâu năm.|D.happy.happy.give.give handshake heart
 2|食事と健康は密接な関係がある。|Ăn uống và sức khỏe có quan hệ mật thiết.|@/illust/svg/n1-31e91ab88c.svg
+3|彼は手伝いを申し出た。|Anh ấy đề nghị giúp đỡ.|D.smile.surprised.point.down hand heart
+4|双方の意見を聞く。|Lắng nghe ý kiến cả hai bên.|D.calm.calm.mouth.mouth speech scale
+5|二人が交互に運転した。|Hai người luân phiên lái xe.|D.smile.smile.hold.hold car motion
+6|好ましい結果が出た。|Đã có kết quả đáng mong đợi.|A.happy.hold doc check
+7|両国の利害が一致した。|Lợi ích của hai nước trùng khớp.|O flag handshake equal
+8|人の失敗には寛容でありたい。|Tôi muốn khoan dung với thất bại của người khác.|D.smile.sad.give.down heart check
 9|偏見を持たずに接する。|Đối xử không thiên kiến.|@/illust/svg/n1-5fe5e56092.svg
+10|人前で侮辱されて腹が立った。|Bị xỉ nhục trước mặt mọi người nên tôi nổi giận.|D.laugh.angry.point.shout anger speech
+11|二人の話がかみ合わない。|Câu chuyện của hai người không ăn khớp.|D.worried.worried.mouth.mouth speech q
 12|二人の証言が食い違う。|Lời khai hai người vênh nhau.|@/illust/svg/n1-8c6a0d0d4c.svg
+13|値段の駆け引きをする。|Mặc cả giá.|D.laugh.angry.hold.hold coin handshake
 14|他人の生活に干渉しない。|Không can thiệp vào đời người khác.|@/illust/svg/n1-f53794f720.svg
+15|子どもたちがおもちゃを取り合っている。|Bọn trẻ tranh giành đồ chơi.|D.angry.angry.hold.hold box anger
+16|二人の意見は相反している。|Ý kiến của hai người trái ngược nhau.|D.angry.angry.point.point neq speech
+17|それは正当な理由だ。|Đó là lý do chính đáng.|A.calm.hold doc check
 18|彼は名刺を差し出した。|Anh ấy chìa danh thiếp ra.|@/illust/svg/n1-5d52663f45.svg
+19|記者たちが大臣を取り囲んだ。|Các phóng viên vây quanh bộ trưởng.|G.shout.calm.shout microphone camera
 20|行く手を阻む。|Chặn đường.|@/illust/svg/n1-ba05a8d3ff.svg
+21|その決定に異議を唱えた。|Tôi phản đối quyết định đó.|A.angry.up hand cross
 22|彼は助けを拒んだ。|Anh ta khước từ sự giúp đỡ.|@/illust/svg/n1-a4ee69e19a.svg
+23|問題の核心に触れる。|Chạm đến cốt lõi vấn đề.|A.calm.point circle magnifier
 24|窮地に追い込む。|Dồn vào thế bí.|@/illust/svg/n2-bf7df04271.svg
+25|その国は国際社会から孤立している。|Đất nước đó bị cô lập khỏi cộng đồng quốc tế.|O flag globe cross
 26|規則を改める。|Sửa đổi quy định.|@/illust/svg/n2-8cf4105e3c.svg
 27|解決策を模索している。|Đang tìm tòi giải pháp.|@/illust/svg/n1-6de1ebf6e2.svg
+28|国連で会議が開かれた。|Hội nghị được tổ chức tại Liên Hợp Quốc.|O globe flag building
+29|事件の様子を克明に記録した。|Ghi chép tỉ mỉ tình hình vụ việc.|A.calm.hold book pen
+30|交渉が振り出しに戻った。|Cuộc đàm phán quay về điểm xuất phát.|O handshake left flag

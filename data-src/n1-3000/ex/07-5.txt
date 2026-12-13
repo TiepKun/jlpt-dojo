@@ -1,8 +1,31 @@
+1|人を容姿で判断してはいけない。|Không được đánh giá người qua ngoại hình.|A.calm.point mirror cross
+2|若い人の肌ははりがある。|Da người trẻ có độ đàn hồi.|C.happy.cheek sparkle heart
+3|乾燥で顔の皮膚が突っ張る。|Do khô nên da mặt căng.|C.worried.cheek wind dots
+4|この髪は艶がある。|Mái tóc này bóng mượt.|C.happy.head sparkle mirror
+5|赤ちゃんの肌はつやつやだ。|Da em bé bóng mịn.|A.happy.carry baby sparkle
+6|クリームで肌に潤いを与える。|Dưỡng ẩm cho da bằng kem.|A.smile.cheek water sparkle
 7|部屋の温度を一定に保つ。|Giữ nhiệt độ phòng ổn định.|@/illust/svg/n1-70e4cfaec9.svg
+8|このクリームを塗ると肌がしっとりする。|Bôi kem này da sẽ mềm mại ẩm mượt.|A.happy.cheek water heart
+9|このコートは雨をはじく。|Chiếc áo khoác này chống nước mưa.|A.happy.down shirt rain
 10|透き通った水。|Nước trong vắt.|@/illust/v/c26bb415c923.webp
+11|彼女は大きな瞳をしている。|Cô ấy có đôi mắt to.|C.happy.cheek eye sparkle
+12|驚いて何度もまばたきした。|Ngạc nhiên đến mức chớp mắt liên tục.|C.surprised.head eye excl
+13|目をつぶって、深呼吸する。|Nhắm mắt hít thở sâu.|C.calm.down wind heart
 14|気持ちがたるんでいる。|Tinh thần đang chùng xuống.|@/illust/svg/n1-fc3b584a98.svg
+15|今の努力がのちのち役に立つ。|Nỗ lực bây giờ sau này sẽ có ích.|A.smile.hold book calendar
 16|努力の成果が出た。|Thành quả nỗ lực đã đến.|@/illust/svg/n1-f69592df47.svg
+17|若さを保つひけつを教えてください。|Hãy chỉ cho tôi bí quyết giữ trẻ.|D.surprised.happy.mouth.point key heart
+18|彼女は生まれつき髪が茶色い。|Tóc cô ấy bẩm sinh đã màu nâu.|A.smile.head baby sparkle
 19|計画が現実味を帯びてきた。|Kế hoạch bắt đầu mang tính thực tế.|@/illust/svg/n1-df727ce7c2.svg
+20|髪を切ったら、印象ががらっと変わった。|Cắt tóc xong ấn tượng thay đổi hoàn toàn.|A.happy.head scissors sparkle
+21|生まれ変わったら、鳥になりたい。|Nếu được tái sinh, tôi muốn làm chim.|A.happy.think cloud thought
+22|体を後ろに反らす。|Ngửa người ra sau.|A.happy.up motion sparkle
 23|奥に引っ込む。|Lui vào trong.|@/illust/svg/n2-5765d3ff3c.svg
+24|彼女はすらりとした美人だ。|Cô ấy là người đẹp thon thả.|A.happy.hips sparkle star
+25|ほっそりした指をしている。|Cô ấy có ngón tay thon gọn.|A.happy.hold hand sparkle
+26|背が低いことにコンプレックスがある。|Tôi mặc cảm vì thấp.|A.sad.down ruler minus
 27|油断して試合に負けた。|Chủ quan nên thua trận.|@/illust/svg/n1-baf9982788.svg
+28|過剰な期待は禁物だ。|Kỳ vọng quá mức là điều tối kỵ.|A.worried.think star up
 29|父は最近急に老けた。|Dạo này bố bỗng già hẳn đi.|@/illust/svg/n1-4c3c3a2b5c.svg
+30|彼はお金に執着している。|Anh ta bám víu vào tiền bạc.|A.angry.hold coin lock
+31|父は頭がはげてきた。|Bố tôi bắt đầu hói đầu.|A.sad.head mirror sweat

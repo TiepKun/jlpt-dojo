@@ -1,7 +1,30 @@
+1|兄はがっしりした体つきだ。|Anh trai tôi có thân hình vạm vỡ.|A.happy.hips dumbbell up
+2|彼はがっしりした体の選手だ。|Anh ấy là vận động viên thân hình chắc nịch.|A.angry.hips dumbbell medal
 3|たくましく生きる。|Sống mạnh mẽ.|@/illust/svg/n1-fcf2492194.svg
+4|毎朝走って体を鍛えている。|Sáng nào tôi cũng chạy bộ rèn luyện cơ thể.|A.happy.run shoe sun
+5|毎晩腹筋を百回する。|Tối nào tôi cũng tập cơ bụng một trăm lần.|A.angry.up dumbbell num1
+6|ドレスを作るためにスリーサイズを測る。|Đo số đo ba vòng để may váy.|A.smile.hold ruler shirt
+7|お風呂の後に体重計に乗る。|Sau khi tắm thì đứng lên cân.|A.worried.down scale water
+8|運動して体脂肪を減らす。|Vận động để giảm mỡ cơ thể.|A.happy.run chartdown sweat
+9|今日は紫外線指数が高い。|Hôm nay chỉ số tia cực tím cao.|O sun chartup warning
 10|道の脇。|Bên đường.|@/illust/v/40a842e72349.webp
+11|赤ちゃんの足をくすぐると笑う。|Cù chân em bé là bé cười.|D.laugh.laugh.give.down baby sparkle
 12|肩をもんであげる。|Xoa bóp vai cho.|@/illust/svg/n1-708c8d8362.svg
+13|運動は脳にもいい。|Vận động cũng tốt cho não.|A.happy.run bulb heart
+14|彼は左利きだ。|Anh ấy thuận tay trái.|A.smile.pointl pen left
 15|検査の結果は正常だった。|Kết quả kiểm tra bình thường.|@/illust/v/a8ad0ce8b365.webp
+16|検査の結果が芳しくない。|Kết quả xét nghiệm không khả quan.|A.worried.hold doc chartdown
+17|祖母はすこぶる元気だ。|Bà tôi cực kỳ khỏe mạnh.|C.happy.hips heart up
+18|長寿の秘訣は笑うことだ。|Bí quyết trường thọ là cười.|A.laugh.wave heart sparkle
+19|面接で自己紹介をした。|Tôi giới thiệu bản thân trong buổi phỏng vấn.|A.smile.mouth tie speech
 20|スマホに依存している若者が多い。|Nhiều người trẻ lệ thuộc vào điện thoại.|@/illust/v/8bcd2989adb3.webp
 21|疲労が蓄積している。|Mệt mỏi đang tích tụ.|@/illust/v/1c4e04efccdc.webp
+22|言葉の意味を定義する。|Định nghĩa ý nghĩa của từ.|A.calm.hold book doc
+23|使用頻度の高い単語から覚える。|Nhớ từ có tần suất sử dụng cao trước.|O book chartup num1
+24|彼は重い荷物を軽々と持ち上げた。|Anh ấy nhẹ nhàng nhấc bổng hành lý nặng.|A.happy.up box sparkle
+25|年とともに体が老化する。|Cơ thể lão hóa theo tuổi tác.|A.sad.down calendar chartdown
+26|老いても夢を持ち続けたい。|Dù già đi tôi vẫn muốn tiếp tục có ước mơ.|A.happy.think star heart
 27|生理的に受け付けない。|Về mặt bản năng không chịu nổi.|@/illust/svg/n1-b67ede9a6c.svg
+28|台所は衛生に気をつける。|Trong bếp cần chú ý vệ sinh.|A.smile.hold water sparkle
+29|健康全般について医者に相談した。|Tôi hỏi ý kiến bác sĩ về sức khỏe tổng quát.|D.calm.worried.mouth.down hospital speech
+30|五感を使って料理を楽しむ。|Tận hưởng món ăn bằng năm giác quan.|A.happy.cheek bowl eye

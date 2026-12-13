@@ -1,8 +1,30 @@
+1|国家の安全を守る。|Bảo vệ an ninh quốc gia.|O flag shield globe
+2|中国は経済大国になった。|Trung Quốc đã trở thành cường quốc kinh tế.|O globe chartup crown
+3|母国の家族に電話する。|Gọi điện cho gia đình ở tổ quốc.|A.happy.mouth phone flag
+4|島の領土をめぐって争う。|Tranh chấp lãnh thổ hòn đảo.|O map flag anger
 5|少数民族。|Dân tộc thiểu số.|@/illust/v/0d65536e63f2.webp
+6|万人に受け入れられる考えはない。|Không có ý tưởng nào được tất cả mọi người chấp nhận.|G.smile.angry.worried speech q
+7|日本は四つの大きな島から成り立っている。|Nhật Bản được cấu thành từ bốn hòn đảo lớn.|O map num1 globe
 8|言葉の起源を調べる。|Tìm hiểu nguồn gốc từ ngữ.|@/illust/svg/n1-7d16356979.svg
 9|法律で定められている。|Được quy định bởi pháp luật.|@/illust/svg/n1-755f5038da.svg
+10|彼は必ず勝つと断言した。|Anh ấy khẳng định nhất định sẽ thắng.|A.angry.mouth trophy check
+11|彼女の日本語は目覚ましい進歩を遂げた。|Tiếng Nhật của cô ấy tiến bộ đáng nể.|A.happy.up chartup star
+12|若い彼らの未来は前途洋々だ。|Tương lai của những người trẻ ấy tươi sáng.|G.happy.happy.happy sun star
+13|新しい会社は前途多難だ。|Công ty mới có tương lai nhiều khó khăn.|A.worried.think building warning
 14|おびただしい数の鳥。|Vô số chim.|@/illust/svg/n1-4dd2a6821f.svg
+15|雨は依然として降り続いている。|Mưa vẫn tiếp tục rơi như trước.|O rain cloud clock
 16|権力を持つと人は変わる。|Có quyền lực thì con người thay đổi.|@/illust/svg/n1-92b6cbfb96.svg
+17|会社の実権は会長が握っている。|Thực quyền của công ty nằm trong tay chủ tịch.|A.calm.hips key crown
 18|参加は強制ではありません。|Việc tham gia không bắt buộc.|@/illust/v/23e4f9cfe9b9.webp
+19|その国では王が崇拝されている。|Ở đất nước đó nhà vua được tôn thờ.|G.calm.calm.calm crown star
+20|新しいシステムに移行する。|Chuyển đổi sang hệ thống mới.|O pc right gear
+21|その国は軍事に多くの予算を使っている。|Đất nước đó chi nhiều ngân sách cho quân sự.|O flag coin shield
+22|武器を捨てて話し合おう。|Hãy vứt bỏ vũ khí và đối thoại.|D.calm.calm.give.give handshake cross
+23|事態は深刻だ。|Tình hình nghiêm trọng.|O warning excl chartdown
 24|機械の仕組みを理解する。|Hiểu cách máy vận hành.|@/illust/svg/n1-eeb5665a30.svg
+25|フランス革命について学ぶ。|Học về cách mạng Pháp.|A.calm.hold book flag
+26|首都で暴動が起きた。|Bạo động nổ ra ở thủ đô.|G.angry.shout.angry fire city
+27|市場の動向を見守る。|Theo dõi xu hướng thị trường.|A.calm.hold chartup magnifier
+28|子どもに善悪を教える。|Dạy trẻ biết thiện ác.|D.calm.smile.point.down check cross
+29|みんなの意見は一様ではない。|Ý kiến mọi người không đồng nhất.|G.smile.angry.worried speech neq
 30|愛に飢える。|Khao khát tình yêu.|@/illust/svg/n2-0ec3a3eb30.svg

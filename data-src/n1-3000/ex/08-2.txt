@@ -1,6 +1,29 @@
 1|フォーマルな服装で来てください。|Hãy mặc trang phục trang trọng.|@/illust/v/efe920decdac.webp
+2|休日はラフな服装で過ごす。|Ngày nghỉ tôi mặc đồ thoải mái.|A.calm.down shirt sofa
+3|パーティーのために着飾った。|Tôi ăn diện để dự tiệc.|A.happy.hips shirt sparkle
+4|白い壁に赤い花が映える。|Hoa đỏ nổi bật trên bức tường trắng.|O flower wall sparkle
+5|このネックレスが服を引き立てる。|Sợi dây chuyền này tôn bộ quần áo lên.|A.happy.cheek ring shirt
+6|彼は粋な着こなしをしている。|Anh ấy mặc đồ rất sành điệu.|A.happy.hips tie sparkle
+7|彼女には気品がある。|Cô ấy có khí chất thanh lịch.|A.calm.hips crown flower
+8|多様な価値観を認める。|Công nhận những giá trị quan đa dạng.|G.smile.happy.smile globe heart
+9|彼女はセールを目ざとく見つける。|Cô ấy tinh mắt phát hiện đợt giảm giá.|A.happy.point eye percent
 10|情報をキャッチする。|Nắm bắt thông tin.|@/illust/v/ec0ec6bb478d.webp
+11|人気のチケットをゲットした。|Tôi đã có được tấm vé đang hot.|A.happy.up ticket sparkle
 12|新しい時計を見せびらかす。|Khoe chiếc đồng hồ mới.|@/illust/svg/n1-e07123909e.svg
+13|二人は性格が似通っている。|Hai người có tính cách giống nhau.|D.smile.smile.wave.wave equal heart
 14|今どきの若者は…と言われる。|Hay bị nói "giới trẻ thời nay thì…".|@/illust/svg/n1-d2f14f0427.svg
+15|この鍋は何にでも使えて重宝している。|Cái nồi này dùng được vào mọi việc nên rất tiện.|A.happy.hold pot check
+16|肌の露出が多い服は避ける。|Tránh quần áo hở da nhiều.|A.neutral.point shirt cross
+17|出かける前に念入りに化粧をする。|Trang điểm kỹ lưỡng trước khi ra ngoài.|A.smile.head mirror lipstick
 18|淡い色のシャツ。|Áo sơ mi màu nhạt.|@/illust/svg/n1-66d1f2d6e5.svg
+19|タイトなスカートをはく。|Mặc váy bó sát.|A.happy.hips shirt sparkle
 20|インパクトのある広告。|Quảng cáo gây ấn tượng mạnh.|@/illust/svg/n1-8121967144.svg
+21|彼の才能は際立っている。|Tài năng của anh ấy nổi bật hẳn.|A.happy.hips star sparkle
+22|靴のひもがほどけた。|Dây giày bị tuột.|O shoe motion warning
+23|長い髪を一つに束ねる。|Buộc mái tóc dài thành một túm.|A.smile.head hand sparkle
+24|ズボンのすそがほころびた。|Gấu quần bị sút chỉ.|O shirt dots scissors
+25|シャツを裏返しに着ていた。|Tôi mặc ngược mặt trái áo sơ mi.|A.surprised.head shirt motion
+26|古い家をリフォームした。|Tôi cải tạo lại ngôi nhà cũ.|O house tool sparkle
+27|そでを折り返して着る。|Xắn tay áo lên mặc.|A.smile.hold shirt up
+28|パールのネックレスをつける。|Đeo dây chuyền ngọc trai.|A.happy.cheek ring sparkle
+29|ドレスを着た姉は見違えるほどきれいだった。|Chị tôi mặc váy đẹp đến mức không nhận ra.|D.surprised.happy.point.hips shirt sparkle
