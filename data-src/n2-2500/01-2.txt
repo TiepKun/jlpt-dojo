@@ -1,0 +1,23 @@
+友人|ゆうじん|Bạn bè, người bạn|大学時代の友人と久しぶりに会った。|Lâu lắm mới gặp lại bạn thời đại học.|D.happy.happy.wave.wave sparkle
+仲|なか|Tình cảm, mối quan hệ|あの二人は昔から仲がいい。|Hai người đó từ xưa đã thân nhau.|D.happy.happy.give.give heart
+縁|えん|Duyên, duyên phận|不思議な縁で同じ会社に入った。|Nhờ một duyên kỳ lạ mà chúng tôi vào cùng công ty.|D.smile.surprised heart building
+ニックネーム||Biệt danh|彼のニックネームは「ハカセ」だ。|Biệt danh của cậu ấy là "Tiến sĩ".|D.laugh.shy.point.down speech star
+大半|たいはん|Phần lớn, đa số|クラスの大半が賛成した。|Phần lớn lớp đã tán thành.|G.happy.happy.smile check percent
+恵まれる|めぐまれる|Được ban cho, may mắn có|私はいい友達に恵まれている。|Tôi may mắn có những người bạn tốt.|G.happy.laugh.happy sparkle
+頼る|たよる|Trông cậy, dựa vào|困ったときは、いつも兄を頼っている。|Lúc khó khăn tôi luôn dựa vào anh trai.|D.worried.smile.give.hips sweat shield
+頼もしい|たのもしい|Đáng tin cậy|新しい部長はとても頼もしい人だ。|Trưởng phòng mới là người rất đáng tin cậy.|A.happy.hips shield star
+見習う|みならう|Noi gương, học theo|先輩の働き方を見習いたい。|Tôi muốn học theo cách làm việc của tiền bối.|D.smile.happy.hold.point book star
+打ち明ける|うちあける|Thổ lộ, tâm sự|悩みを親友に打ち明けた。|Tôi đã tâm sự nỗi lo với bạn thân.|D.sad.calm.mouth.down speech heart
+励ます|はげます|Động viên, khích lệ|試合に負けた友達を励ました。|Tôi động viên người bạn thua trận.|D.happy.cry.up.down star sweat
+あえて||Cố ý, dám|あえて厳しいことを言わせてもらう。|Tôi xin phép mạnh dạn nói điều khó nghe.|A.neutral.point speech excl
+なぐさめる||An ủi, vỗ về|振られた友人を一晩中なぐさめた。|Tôi an ủi người bạn bị bỏ rơi suốt cả đêm.|D.calm.cry.give.down brokenheart
+察する|さっする|Thấu hiểu, đoán ra|彼女の表情から気持ちを察した。|Tôi đoán được tâm trạng cô ấy qua nét mặt.|D.think.sad.think.down thought eye
+思いやり|おもいやり|Sự quan tâm, cảm thông|彼は思いやりのある優しい人だ。|Anh ấy là người hiền, biết quan tâm người khác.|D.smile.happy.give.down heart umbrella
+何気ない|なにげない|Bình thường, vô tình|何気ない一言で友達を傷つけてしまった。|Một câu nói vô tình đã làm bạn tổn thương.|D.neutral.sad.mouth.down speech brokenheart
+からかう||Trêu chọc|弟は妹をからかってばかりいる。|Em trai suốt ngày trêu em gái.|D.laugh.angry.point.hips anger
+幹事|かんじ|Người tổ chức|今年の忘年会の幹事を任された。|Tôi được giao làm người tổ chức tiệc cuối năm.|A.happy.hold doc cup
+呼び出す|よびだす|Gọi ra, triệu tập|放課後、先生に呼び出された。|Sau giờ học tôi bị thầy gọi lên.|D.neutral.worried.wave.down excl
+盛り上がる|もりあがる|Sôi nổi, hào hứng|パーティーは夜遅くまで盛り上がった。|Bữa tiệc sôi nổi đến tận khuya.|G.laugh.happy.laugh note sparkle
+あきれる||Chán ngán, ngỡ ngàng|彼のわがままにはあきれた。|Tôi ngán ngẩm trước sự ích kỷ của anh ta.|A.neutral.hips sweat dots
+ふざける||Đùa giỡn, nghịch ngợm|授業中にふざけて先生に叱られた。|Đùa nghịch trong giờ học nên bị thầy mắng.|D.laugh.laugh.up.wave motion
+久しい|ひさしい|Lâu, đã lâu|故郷を離れて久しい。|Đã lâu rồi kể từ khi rời quê.|A.calm.think house calendar

@@ -1,0 +1,23 @@
+炊事（する）|すいじ（する）|Nấu nướng|キャンプで炊事を担当した。|Đi cắm trại tôi phụ trách nấu ăn.|A.happy.hold pot tent
+献立|こんだて|Thực đơn|一週間の献立を考えた。|Tôi nghĩ thực đơn cho một tuần.|A.think.hold doc rice
+リクエスト（する）||Yêu cầu|子どものリクエストでハンバーグを作った。|Theo yêu cầu của con, tôi làm thịt viên.|D.happy.smile.up.hold burger
+流し|ながし|Bồn rửa|使った皿を流しに置いた。|Tôi để đĩa đã dùng vào bồn rửa.|O bowl water
+ちぎる||Xé|レタスを手でちぎった。|Tôi xé rau xà lách bằng tay.|A.smile.hold leaf
+冷ます|さます|Làm nguội|スープを少し冷ましてから飲む。|Để súp nguội bớt rồi mới uống.|A.calm.mouth bowl wind
+煮える|にえる|Chín (khi nấu)|じゃがいもがよく煮えた。|Khoai tây đã chín kỹ.|O pot fire
+味付け（する）|あじつけ（する）|Nêm nếm|この料理は味付けが薄い。|Món này nêm nhạt.|A.think.mouth pot
+薄める|うすめる|Pha loãng|ジュースを水で薄めた。|Tôi pha loãng nước ép bằng nước.|O cup water
+甘み|あまみ|Vị ngọt|このトマトは甘みが強い。|Cà chua này rất ngọt.|O veg sparkle
+工夫（する）|くふう（する）|Nghĩ cách, sáng tạo|残り物を工夫して料理した。|Tôi sáng tạo nấu từ đồ ăn thừa.|A.think.hold pot bulb
+添える|そえる|Bày kèm|ステーキに野菜を添えた。|Tôi bày kèm rau với bít tết.|O bowl carrot
+挟む|はさむ|Kẹp|パンにハムを挟んだ。|Tôi kẹp giăm bông vào bánh mì.|O burger
+加減（する）|かげん（する）|Điều chỉnh (mức độ)|火加減に気をつけてください。|Hãy chú ý độ lửa.|O fire gear
+固まる|かたまる|Đông cứng lại|ゼリーが冷蔵庫で固まった。|Thạch đã đông trong tủ lạnh.|O bowl snow
+なめる||Liếm; coi thường|子どもがあめをなめている。|Đứa trẻ đang ngậm kẹo.|A.happy.mouth star
+臭い|くさい|Hôi, thối|この生ごみ、臭い！|Rác thải này hôi quá!|A.angry.cheek trash wind
+冷める|さめる|Nguội|料理が冷めないうちに食べて。|Ăn khi đồ ăn còn chưa nguội nhé.|O bowl snow
+余分な|よぶんな|Thừa|余分な油を紙でふき取った。|Tôi thấm dầu thừa bằng giấy.|O water minus
+容器|ようき|Hộp đựng|残ったカレーを容器に入れた。|Tôi cho cà ri thừa vào hộp.|O box bowl
+賞味期限|しょうみきげん|Hạn sử dụng (ngon nhất)|牛乳の賞味期限が切れていた。|Sữa đã quá hạn sử dụng.|O milk calendar
+手作り|てづくり|Tự tay làm|手作りのケーキをもらった。|Tôi được tặng bánh tự làm.|A.happy.hold cake heart
+もてなす||Tiếp đãi|お客さんを手料理でもてなした。|Tôi đãi khách bằng món tự nấu.|D.happy.happy.give.down pot

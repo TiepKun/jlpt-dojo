@@ -1,0 +1,28 @@
+習い事|ならいごと|Học thêm (năng khiếu)|娘はピアノの習い事をしている。|Con gái tôi học thêm piano.|A.happy.hold note
+こだわる||Câu nệ, kỹ tính|彼はコーヒーの味にこだわる。|Anh ấy rất kỹ tính về vị cà phê.|A.think.hold cup magnifier
+こだわり||Sự cầu kỳ|この店は材料にこだわりがある。|Quán này rất chăm chút nguyên liệu.|O veg star
+凝る|こる|Say mê; mỏi (vai)|最近、料理に凝っている。|Dạo này tôi mê nấu ăn.|A.happy.hold pot heart
+熱中（する）|ねっちゅう（する）|Say mê|弟はゲームに熱中している。|Em trai đang say mê trò chơi.|A.happy.hold phone fire
+コレクション（する）||Sưu tầm|切手のコレクションをしている。|Tôi sưu tầm tem.|O mail mail star
+多彩な|たさいな|Đa dạng|彼女は多彩な趣味を持っている。|Cô ấy có nhiều sở thích đa dạng.|O note camera book
+素人|しろうと|Người nghiệp dư|素人とは思えない料理だ。|Món ăn không giống của người nghiệp dư chút nào.|A.surprised.hold pot
+初心者|しょしんしゃ|Người mới|初心者向けのクラスに入った。|Tôi vào lớp dành cho người mới.|A.shy.hold book sprout
+本格的な|ほんかくてきな|Thực thụ|本格的にギターを習い始めた。|Tôi bắt đầu học guitar nghiêm túc.|A.angry.hold note star
+名人|めいじん|Bậc thầy|祖父は釣りの名人だ。|Ông tôi là bậc thầy câu cá.|A.happy.hold fish crown
+共通（する）|きょうつう（する）|Chung|二人には共通の趣味がある。|Hai người có sở thích chung.|D.happy.happy.give.give equal
+ブーム||Cơn sốt|今、キャンプがブームだ。|Giờ cắm trại đang là cơn sốt.|O tent up
+アウトドア||Hoạt động ngoài trời|週末はアウトドアを楽しむ。|Cuối tuần tôi tận hưởng hoạt động ngoài trời.|O tent mountain
+編み物|あみもの|Đan len|冬は編み物をする。|Mùa đông tôi đan len.|A.calm.hold shirt
+手品|てじな|Ảo thuật|手品を見せて子どもを喜ばせた。|Tôi biểu diễn ảo thuật cho bọn trẻ vui.|A.happy.up sparkle q
+占い|うらない|Bói toán|雑誌の占いを読む。|Tôi đọc mục bói toán trên tạp chí.|A.think.hold star moon
+手話|しゅわ|Ngôn ngữ ký hiệu|手話を習っている。|Tôi đang học ngôn ngữ ký hiệu.|A.smile.up hand
+伝統|でんとう|Truyền thống|伝統の祭りを守る。|Gìn giữ lễ hội truyền thống.|O flag house
+作法|さほう|Lễ nghi|茶道の作法を習った。|Tôi học lễ nghi trà đạo.|A.calm.hold cup
+撮影（する）|さつえい（する）|Chụp, quay|富士山を撮影した。|Tôi chụp ảnh núi Phú Sĩ.|A.happy.hold camera mountain
+レンズ||Ống kính|カメラのレンズをふいた。|Tôi lau ống kính máy ảnh.|O camera sparkle
+宝くじ|たからくじ|Vé số|宝くじを十枚買った。|Tôi mua mười tờ vé số.|A.happy.hold ticket coin
+当たる|あたる|Trúng; đụng|宝くじが当たった！|Tôi trúng xổ số rồi!|A.laugh.up ticket sparkle
+コツ||Bí quyết|上手に写真を撮るコツを教えて。|Chỉ tôi bí quyết chụp ảnh đẹp với.|A.happy.point camera bulb
+瞬間|しゅんかん|Khoảnh khắc|ゴールの瞬間を撮った。|Tôi chụp được khoảnh khắc ghi bàn.|O camera soccer
+組み合わせる|くみあわせる|Kết hợp|二つの色を組み合わせた。|Tôi phối hai màu với nhau.|O jigsaw plus
+身近（な）|みぢか（な）|Gần gũi|身近な材料で作れる。|Có thể làm từ nguyên liệu gần gũi.|O house heart

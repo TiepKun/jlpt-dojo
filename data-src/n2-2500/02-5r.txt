@@ -1,0 +1,27 @@
+今|いま|Bây giờ|今、何時ですか。|Bây giờ mấy giờ?|O clock q
+目下|もっか|Hiện tại|目下、調査中です。|Hiện đang điều tra.|O magnifier clock
+現代|げんだい|Hiện đại|現代の若者はスマホが必須だ。|Giới trẻ hiện đại không thể thiếu điện thoại.|A.happy.hold phone
+昔|むかし|Ngày xưa|昔、この町は小さな村だった。|Ngày xưa thị trấn này là ngôi làng nhỏ.|O house left
+以前|いぜん|Trước đây|以前ここに住んでいた。|Trước đây tôi sống ở đây.|O house left
+経歴|けいれき|Lý lịch, quá trình|彼の経歴を調べた。|Tôi tìm hiểu lý lịch của anh ấy.|O doc magnifier
+歳月|さいげつ|Năm tháng|十年の歳月が流れた。|Mười năm đã trôi qua.|O calendar river
+時間|じかん|Thời gian|時間がない。|Không có thời gian.|O clock minus
+期間|きかん|Thời hạn|セールの期間は一週間だ。|Đợt giảm giá kéo dài một tuần.|O calendar percent
+日程|にってい|Lịch trình|旅行の日程を決めた。|Tôi quyết định lịch trình du lịch.|O calendar map
+予定|よてい|Dự định|週末の予定は？|Cuối tuần có dự định gì?|O calendar q
+年齢|ねんれい|Tuổi|年齢は関係ない。|Tuổi tác không quan trọng.|O cake equal
+時代|じだい|Thời đại|時代は変わった。|Thời đại đã thay đổi.|O clock globe
+一年中|いちねんじゅう|Quanh năm|ここは一年中暖かい。|Nơi đây ấm quanh năm.|O sun calendar
+常に|つねに|Luôn luôn|常に笑顔でいる。|Luôn nở nụ cười.|A.happy.down sparkle
+午後|ごご|Buổi chiều|午後から雨が降る。|Từ chiều trời sẽ mưa.|O clock rain
+後ほど|のちほど|Lát nữa|後ほどお電話します。|Lát nữa tôi sẽ gọi.|A.smile.hold phone clock
+もうすぐ||Sắp|もうすぐ夏休みだ。|Sắp nghỉ hè rồi.|O sun calendar
+そのうち||Rồi sẽ, chẳng mấy chốc|そのうち慣れるよ。|Rồi sẽ quen thôi.|A.smile.hips check
+将来|しょうらい|Tương lai|将来は医者になりたい。|Tương lai tôi muốn làm bác sĩ.|A.happy.think hospital star
+もう||Đã… rồi|もう寝た。|Đã ngủ rồi.|O bed zzz
+まだ||Vẫn chưa|まだ終わっていない。|Vẫn chưa xong.|O doc cross
+事前に|じぜんに|Trước|事前に連絡してください。|Hãy liên lạc trước.|O phone calendar
+準備|じゅんび|Chuẩn bị|旅行の準備をした。|Tôi chuẩn bị đi du lịch.|A.smile.hold suitcase check
+伝統的|でんとうてき|Mang tính truyền thống|伝統的な料理を食べた。|Tôi ăn món truyền thống.|O bowl flag
+一時的に|いちじてきに|Tạm thời|一時的に店を閉める。|Tạm thời đóng cửa hàng.|O building stopwatch
+生涯|しょうがい|Cả đời|生涯忘れない思い出だ。|Kỷ niệm cả đời không quên.|A.calm.cheek heart star

@@ -18,6 +18,8 @@ export type Vocab = {
   topic: string;
   /** Where the word was seen: "sách", "đề 7/2026"… */
   source?: string;
+  /** Bộ 2500 từ N2: từ mở rộng đi kèm một từ chính. */
+  related?: boolean;
 };
 
 export type Kanji = {

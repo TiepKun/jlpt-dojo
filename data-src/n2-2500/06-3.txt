@@ -1,0 +1,32 @@
+ビジネス||Kinh doanh|ビジネスで日本語を使う。|Dùng tiếng Nhật trong kinh doanh.|A.smile.hold bag building
+就く|つく|Nhận (việc)|教師の仕事に就いた。|Tôi nhận công việc giáo viên.|A.happy.point book school
+生きがい|いきがい|Lẽ sống|仕事が私の生きがいだ。|Công việc là lẽ sống của tôi.|A.happy.up heart sparkle
+やりがい||Đáng làm|この仕事はやりがいがある。|Công việc này rất đáng làm.|A.happy.hips star check
+抱く|いだく|Ôm ấp (ước mơ)|子どものころから夢を抱いている。|Tôi ôm ấp ước mơ từ nhỏ.|A.calm.hold star heart
+打ち合わせ（する）|うちあわせ（する）|Họp bàn|午後に客と打ち合わせがある。|Chiều nay có buổi bàn bạc với khách.|D.smile.smile.mouth.mouth doc
+アポイント||Cuộc hẹn|取引先にアポイントを取った。|Tôi đặt lịch hẹn với đối tác.|A.smile.hold phone calendar
+応対（する）|おうたい（する）|Tiếp, ứng đối|受付で客の応対をする。|Tôi tiếp khách ở quầy lễ tân.|D.smile.smile.down.wave speech
+伝言（する）|でんごん（する）|Lời nhắn|部長に伝言をお願いします。|Nhờ anh nhắn lại cho trưởng phòng.|A.smile.hold phone doc
+改めて|あらためて|Lần nữa, dịp khác|改めてご連絡します。|Tôi sẽ liên lạc lại sau.|A.smile.hold phone calendar
+じかに||Trực tiếp|社長にじかに話した。|Tôi nói trực tiếp với giám đốc.|D.smile.neutral.mouth.down speech
+プロジェクト||Dự án|新しいプロジェクトが始まった。|Dự án mới đã bắt đầu.|G.happy.happy.happy rocket
+意図（する）|いと（する）|Ý đồ|質問の意図がわからない。|Tôi không hiểu ý đồ câu hỏi.|A.worried.think q
+新たな|あらたな|Mới|新たな目標を立てた。|Tôi đặt ra mục tiêu mới.|A.happy.point flag sparkle
+組む|くむ|Kết hợp, lập (nhóm)|先輩とチームを組んだ。|Tôi lập nhóm với tiền bối.|D.happy.happy.give.give handshake
+取り引き（する）|とりひき（する）|Giao dịch|海外の会社と取り引きしている。|Chúng tôi giao dịch với công ty nước ngoài.|D.smile.smile.give.give handshake globe
+依頼（する）|いらい（する）|Yêu cầu, nhờ|仕事の依頼を受けた。|Tôi nhận yêu cầu công việc.|D.smile.smile.give.hold doc
+任せる|まかせる|Giao phó|その仕事は私に任せてください。|Việc đó cứ giao cho tôi.|A.happy.hips check
+引き受ける|ひきうける|Nhận lời|難しい仕事を引き受けた。|Tôi nhận một việc khó.|A.angry.hold box check
+こなす||Xử lý gọn|多くの仕事を一人でこなす。|Một mình xử lý gọn nhiều việc.|A.happy.carry doc check
+成果|せいか|Thành quả|努力の成果が出た。|Nỗ lực đã có thành quả.|A.happy.up trophy
+達成（する）|たっせい（する）|Đạt được|今月の目標を達成した。|Đã đạt mục tiêu tháng này.|A.happy.up flag check
+作業（する）|さぎょう（する）|Làm việc, thao tác|作業中は手袋をしてください。|Khi làm việc hãy đeo găng tay.|A.neutral.hold tool
+保留（する）|ほりゅう（する）|Bảo lưu, tạm hoãn|その件は保留にしましょう。|Việc đó hãy tạm hoãn.|O doc stopwatch
+やり直す|やりなおす|Làm lại|間違えたので最初からやり直した。|Sai nên tôi làm lại từ đầu.|A.worried.hold doc left
+件|けん|Vụ, việc|例の件はどうなりましたか。|Việc kia sao rồi?|O doc q
+急用|きゅうよう|Việc gấp|急用ができて早退した。|Có việc gấp nên tôi về sớm.|A.worried.run clock excl
+至急|しきゅう|Khẩn cấp|至急連絡してください。|Hãy liên lạc gấp.|O phone excl
+手順|てじゅん|Trình tự, quy trình|手順どおりに作業する。|Làm việc theo đúng quy trình.|O num1 stairs
+移動（する）|いどう（する）|Di chuyển|会議室に移動した。|Tôi di chuyển sang phòng họp.|A.smile.run right door
+大工|だいく|Thợ mộc|大工さんが家を建てている。|Thợ mộc đang dựng nhà.|A.happy.hold hammer house
+ガードマン||Bảo vệ|ガードマンが入り口に立っている。|Bảo vệ đứng ở lối vào.|A.neutral.hips police door

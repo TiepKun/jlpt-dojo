@@ -1,0 +1,29 @@
+講義|こうぎ|Bài giảng|講義をノートに書いた。|Tôi ghi bài giảng vào vở.|A.think.hold book pen
+受講生|じゅこうせい|Học viên|受講生は二十人だ。|Có hai mươi học viên.|G.smile.smile.smile book
+精神|せいしん|Tinh thần|精神を集中する。|Tập trung tinh thần.|A.calm.up sparkle
+研究|けんきゅう|Nghiên cứu|大学で研究している。|Tôi nghiên cứu ở đại học.|A.think.hold magnifier book
+大学|だいがく|Đại học|大学に合格した。|Tôi đỗ đại học.|A.happy.up school
+怠ける|なまける|Lười biếng|勉強を怠けてしまった。|Tôi đã lười học.|A.sleepy.down book zzz
+無気力|むきりょく|Thờ ơ, uể oải|最近、無気力になっている。|Gần đây tôi uể oải.|A.sleepy.down batterylow
+意欲的|いよくてき|Hăng hái|意欲的に取り組む。|Bắt tay vào làm hăng hái.|A.happy.up fire
+浮かぶ|うかぶ|Nảy ra; nổi|いい考えが浮かんだ。|Nảy ra ý hay.|A.surprised.up bulb
+創造|そうぞう|Sáng tạo|新しい文化を創造する。|Sáng tạo văn hóa mới.|A.happy.up brush sparkle
+発明家|はつめいか|Nhà phát minh|有名な発明家の話を読んだ。|Tôi đọc chuyện về nhà phát minh nổi tiếng.|A.happy.hold bulb gear
+データ||Dữ liệu|データを集めた。|Tôi thu thập dữ liệu.|O chartup pc
+受け止める|うけとめる|Đón nhận|意見を真剣に受け止める。|Đón nhận ý kiến nghiêm túc.|A.calm.hold speech
+受諾する|じゅだくする|Chấp nhận|申し出を受諾した。|Tôi chấp nhận lời đề nghị.|A.calm.down doc check
+学生|がくせい|Sinh viên|学生時代は楽しかった。|Thời sinh viên thật vui.|A.happy.hold book school
+構内|こうない|Trong khuôn viên|駅の構内は禁煙だ。|Trong ga cấm hút thuốc.|O train cross
+論文|ろんぶん|Luận văn|論文を書いている。|Tôi đang viết luận văn.|A.think.hold doc pen
+学術会議|がくじゅつかいぎ|Hội nghị học thuật|学術会議に出席した。|Tôi dự hội nghị học thuật.|G.neutral.neutral.neutral doc
+豊富な|ほうふな|Phong phú|経験が豊富だ。|Kinh nghiệm phong phú.|O star star plus
+感情的な|かんじょうてきな|Cảm tính|感情的にならないで。|Đừng nóng nảy cảm tính.|A.angry.hips fire
+論理|ろんり|Logic|論理的に考える。|Suy nghĩ logic.|O gear bulb
+引く|ひく|Kéo; trích; tra|辞書を引く。|Tra từ điển.|A.think.hold book
+編纂|へんさん|Biên soạn|辞書を編纂する。|Biên soạn từ điển.|O book pen
+要約|ようやく|Tóm tắt|文章を要約した。|Tôi tóm tắt văn bản.|O doc minus
+概要|がいよう|Khái quát|計画の概要を説明する。|Giải thích khái quát kế hoạch.|O doc chartup
+はっきりした||Rõ ràng|はっきりした答えがほしい。|Tôi muốn câu trả lời rõ ràng.|O check excl
+明白な|めいはくな|Minh bạch|それは明白な事実だ。|Đó là sự thật hiển nhiên.|O check sparkle
+例|れい|Ví dụ|例を挙げてください。|Hãy nêu ví dụ.|O doc num1
+直筆|じきひつ|Bút tích|作家の直筆の手紙。|Lá thư viết tay của nhà văn.|O mail pen

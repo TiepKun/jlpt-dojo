@@ -1,0 +1,31 @@
+立場|たちば|Lập trường|相手の立場で考える。|Suy nghĩ từ lập trường đối phương.|D.think.smile.think.down scale
+身分|みぶん|Thân phận|身分を証明する。|Chứng minh thân phận.|O doc check
+上司|じょうし|Cấp trên|上司に報告した。|Tôi báo cáo cấp trên.|D.smile.neutral.give.hips doc
+敬語|けいご|Kính ngữ|敬語を正しく使う。|Dùng kính ngữ đúng.|A.calm.down speech
+尊敬|そんけい|Tôn kính|父を尊敬している。|Tôi kính trọng bố.|D.happy.smile.down.hips star
+敬服|けいふく|Khâm phục|彼の努力に敬服する。|Khâm phục nỗ lực của anh ấy.|A.calm.down star
+軽蔑|けいべつ|Khinh miệt|人を軽蔑してはいけない。|Không được khinh miệt người khác.|D.laugh.sad.hips.down down
+正確な|せいかくな|Chính xác|正確な時間を教えて。|Cho tôi biết giờ chính xác.|O clock check
+妥当な|だとうな|Thỏa đáng|妥当な値段だ。|Giá cả thỏa đáng.|O coin check
+手助け|てだすけ|Giúp đỡ|お年寄りの手助けをした。|Tôi giúp đỡ người già.|D.smile.happy.give.down hand
+横柄|おうへい|Ngạo mạn|店員の横柄な態度に怒った。|Tôi giận vì thái độ ngạo mạn của nhân viên.|D.laugh.angry.hips.hips anger
+謙遜する|けんそんする|Khiêm tốn|彼は謙遜して何も言わなかった。|Anh ấy khiêm tốn không nói gì.|A.shy.down dots
+態度|たいど|Thái độ|態度が悪い。|Thái độ không tốt.|A.angry.hips cross
+考え|かんがえ|Suy nghĩ|いい考えがある。|Tôi có ý hay.|A.happy.think bulb
+疎遠|そえん|Xa cách|昔の友達と疎遠になった。|Xa cách với bạn cũ.|D.sad.sad.down.down right
+服従する|ふくじゅうする|Phục tùng|命令に服従する。|Phục tùng mệnh lệnh.|D.angry.sad.point.down down
+従属する|じゅうぞくする|Lệ thuộc|大国に従属しない。|Không lệ thuộc vào nước lớn.|O globe down
+背く|そむく|Làm trái|親の期待に背いた。|Tôi làm trái kỳ vọng của bố mẹ.|A.sad.run left
+同意する|どういする|Đồng ý|彼の意見に同意した。|Tôi đồng ý với ý kiến anh ấy.|D.smile.smile.down.down check
+返事|へんじ|Hồi âm|メールの返事を書いた。|Tôi viết thư trả lời.|A.smile.hold mail
+反対|はんたい|Phản đối|その計画に反対だ。|Tôi phản đối kế hoạch đó.|A.angry.hips cross
+賛成|さんせい|Tán thành|みんな賛成した。|Mọi người đều tán thành.|G.happy.happy.happy check
+謝る|あやまる|Xin lỗi|遅れて謝った。|Tôi xin lỗi vì đến muộn.|A.sad.head sweat
+謝罪する|しゃざいする|Tạ lỗi|社長が謝罪した。|Giám đốc đã tạ lỗi.|A.sad.down microphone
+お詫び|おわび|Lời xin lỗi|お詫びの手紙を書いた。|Tôi viết thư xin lỗi.|O mail sweat
+悪口|わるくち|Nói xấu|人の悪口を言わない。|Không nói xấu người khác.|D.laugh.sad.mouth.down speech cross
+一流|いちりゅう|Hạng nhất|一流のホテルに泊まった。|Tôi ở khách sạn hạng nhất.|O building num1
+喜び|よろこび|Niềm vui|合格の喜びを家族と分けた。|Tôi chia vui đỗ đạt với gia đình.|G.laugh.happy.laugh sparkle
+我慢|がまん|Chịu đựng|痛みを我慢する。|Chịu đựng cơn đau.|A.angry.hips sweat
+達人|たつじん|Bậc thầy|料理の達人。|Bậc thầy nấu ăn.|A.happy.hold pot crown
+一般社員|いっぱんしゃいん|Nhân viên thường|一般社員として入社した。|Tôi vào công ty làm nhân viên thường.|A.smile.down tie

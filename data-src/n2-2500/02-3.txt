@@ -1,0 +1,27 @@
+好き嫌い|すききらい|Kén ăn, thích ghét|子どもの好き嫌いを直したい。|Tôi muốn sửa tật kén ăn của con.|A.angry.hips veg cross
+好物|こうぶつ|Món khoái khẩu|カレーは私の大好物だ。|Cà ri là món khoái khẩu của tôi.|A.happy.hold bowl heart
+飽きる|あきる|Chán, ngán|毎日同じ料理で飽きてしまった。|Ngày nào cũng một món nên tôi ngán rồi.|A.sleepy.down bowl dots
+物足りない|ものたりない|Thiếu thiếu, chưa đã|このラーメンは量が物足りない。|Bát mì này lượng hơi ít, chưa đã.|A.worried.hold bowl q
+ボリューム||Lượng (khẩu phần)|この店の定食はボリュームがある。|Suất cơm ở quán này rất nhiều.|O burger rice up
+一口|ひとくち|Một miếng|一口食べてみて。|Ăn thử một miếng xem.|D.happy.surprised.give.mouth cake
+かじる||Cắn, gặm|りんごを丸ごとかじった。|Tôi gặm nguyên quả táo.|A.happy.mouth veg
+ひとたび||Một khi|ひとたび食べたら、やめられない味だ。|Một khi đã ăn thì không dừng được.|A.happy.mouth burger sparkle
+うまい||Ngon; giỏi|この店のすしは本当にうまい。|Sushi quán này ngon thật.|A.laugh.cheek sushi sparkle
+いける||Khá, được (ngon)|この新しいお菓子、なかなかいけるね。|Món bánh mới này ăn khá được đấy.|A.happy.mouth cake check
+渋い|しぶい|Chát; trầm, sành điệu|このお茶は少し渋い。|Trà này hơi chát.|A.worried.mouth cup
+くどい||Ngấy; dài dòng|この料理は味がくどい。|Món này vị ngấy quá.|A.sad.mouth pot sweat
+ファミレス||Nhà hàng gia đình|家族でファミレスに行った。|Cả nhà đi nhà hàng gia đình.|G.happy.happy.laugh burger
+フルコース||Bữa ăn đủ món|記念日にフルコースを食べた。|Ngày kỷ niệm chúng tôi ăn bữa đủ món.|D.happy.happy.down.down fish cake cup
+オーダー（する）||Gọi món|メニューを見てオーダーした。|Xem thực đơn rồi gọi món.|D.smile.smile.point.hold doc pen
+催促（する）|さいそく（する）|Hối thúc|料理が来ないので店員に催促した。|Món chưa ra nên tôi giục nhân viên.|D.angry.worried.point.down clock
+会計（する）|かいけい（する）|Thanh toán, tính tiền|お会計をお願いします。|Cho tôi thanh toán.|D.smile.smile.give.hold bill
+バイキング||Tiệc buffet|ホテルの朝食はバイキングだった。|Bữa sáng ở khách sạn là buffet.|O sushi burger cake rice
+トレイ||Khay|食べ終わったらトレイを返してください。|Ăn xong hãy trả lại khay.|A.smile.carry bowl cup
+器|うつわ|Đồ đựng, chén bát|料理に合う器を選んだ。|Tôi chọn bát đĩa hợp với món ăn.|O bowl cup
+重ねる|かさねる|Chồng lên|お皿を重ねて片付けた。|Tôi chồng đĩa lên để dọn.|A.smile.carry bowl bowl
+ずらり[と]||Xếp hàng dài|店の前にお客がずらりと並んでいた。|Trước quán khách xếp hàng dài.|G.smile.smile.smile right
+主食|しゅしょく|Lương thực chính|日本人の主食は米だ。|Lương thực chính của người Nhật là gạo.|O rice chopsticks
+生|なま|Sống, tươi|魚を生で食べる。|Ăn cá sống.|O fish sushi
+なま物|なまもの|Đồ tươi sống|なま物は早めに食べてください。|Đồ tươi sống hãy ăn sớm.|O fish clock
+特製|とくせい|Đặc chế|店の特製ソースが人気だ。|Nước sốt đặc chế của quán được ưa chuộng.|O pot star
+粗末な|そまつな|Đạm bạc; coi rẻ|食べ物を粗末にしてはいけない。|Không được phung phí đồ ăn.|O rice trash cross

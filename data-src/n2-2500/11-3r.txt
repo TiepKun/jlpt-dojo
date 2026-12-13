@@ -1,0 +1,11 @@
+誇らしい|ほこらしい|Tự hào|息子が誇らしい。|Tôi tự hào về con trai.|A.happy.hips medal
+気が弱い|きがよわい|Yếu đuối|気が弱くて断れない。|Yếu đuối nên không từ chối được.|A.worried.down sweat
+強気|つよき|Tự tin, cứng rắn|強気で交渉した。|Đàm phán cứng rắn.|A.angry.hips handshake
+気落ちする|きおちする|Chán nản|失敗して気落ちした。|Thất bại nên chán nản.|A.sad.down
+立ち直る|たちなおる|Vực dậy|失恋から立ち直った。|Tôi đã vực dậy sau thất tình.|A.happy.up heart
+落胆|らくたん|Nản lòng|結果に落胆した。|Nản lòng vì kết quả.|A.sad.head chartdown
+諦め|あきらめ|Sự từ bỏ|諦めが早い。|Dễ từ bỏ.|A.sad.down flag
+面倒な|めんどうな|Phiền phức|面倒な手続き。|Thủ tục phiền phức.|A.sleepy.hold doc doc
+手軽な|てがるな|Đơn giản, tiện|手軽な料理。|Món ăn đơn giản.|O bowl check
+困惑する|こんわくする|Bối rối|突然の質問に困惑した。|Bối rối vì câu hỏi bất ngờ.|A.worried.head q
+恥ずかしい|はずかしい|Xấu hổ|人前で歌うのは恥ずかしい。|Hát trước mặt mọi người thật xấu hổ.|A.shy.cheek microphone

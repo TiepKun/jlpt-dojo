@@ -1,0 +1,23 @@
+大会社|だいがいしゃ|Công ty lớn|大会社に勤めている。|Tôi làm ở công ty lớn.|O building building
+メーカー||Nhà sản xuất|自動車メーカーで働く。|Làm ở hãng sản xuất ô tô.|O factory car
+民営|みんえい|Tư nhân quản lý|鉄道が民営になった。|Đường sắt đã được tư nhân hóa.|O train building
+経営者|けいえいしゃ|Người kinh doanh|若い経営者が増えた。|Ngày càng nhiều nhà kinh doanh trẻ.|A.happy.hips building tie
+社員|しゃいん|Nhân viên|社員は百人いる。|Có một trăm nhân viên.|G.smile.smile.smile tie
+所有者|しょゆうしゃ|Chủ sở hữu|土地の所有者を探す。|Tìm chủ sở hữu mảnh đất.|A.think.hold map magnifier
+幹部|かんぶ|Cán bộ chủ chốt|会社の幹部が集まった。|Lãnh đạo công ty họp mặt.|G.neutral.neutral.neutral tie
+ビル||Tòa nhà|高いビルが建った。|Tòa nhà cao đã xây xong.|O building
+給付|きゅうふ|Trợ cấp|給付金を受け取った。|Tôi nhận tiền trợ cấp.|A.happy.hold bill
+左遷|させん|Giáng chức|地方に左遷された。|Bị giáng chức về địa phương.|A.sad.hold suitcase down
+出世頭|しゅっせがしら|Người thăng tiến nhanh nhất|彼は同期の出世頭だ。|Anh ấy thăng tiến nhanh nhất khóa.|A.happy.up stairs crown
+異動|いどう|Thuyên chuyển|営業部に異動になった。|Tôi bị chuyển sang phòng kinh doanh.|A.smile.hold box right
+単身赴任|たんしんふにん|Đi làm xa nhà một mình|父は単身赴任している。|Bố tôi đi làm xa gia đình.|A.sad.hold suitcase house
+休暇|きゅうか|Kỳ nghỉ|夏の休暇を楽しむ。|Tận hưởng kỳ nghỉ hè.|A.happy.up sun suitcase
+年次休暇|ねんじきゅうか|Nghỉ phép năm|年次休暇を取った。|Tôi nghỉ phép năm.|O calendar sun
+人手不足|ひとでぶそく|Thiếu nhân lực|店は人手不足だ。|Cửa hàng thiếu người.|A.worried.carry box sweat
+アンケート||Bảng khảo sát|アンケートに答えた。|Tôi trả lời bảng khảo sát.|A.think.hold doc pen
+利益|りえき|Lợi nhuận|今年は利益が出た。|Năm nay có lãi.|O coin chartup
+自分|じぶん|Bản thân|自分で決める。|Tự mình quyết định.|A.happy.hips check
+人気|にんき|Được ưa chuộng|この店は人気がある。|Quán này đông khách.|O building heart star
+獲得する|かくとくする|Giành được|金メダルを獲得した。|Giành huy chương vàng.|A.happy.up medal
+失う|うしなう|Mất|自信を失った。|Mất tự tin.|A.sad.down batterylow
+情報|じょうほう|Thông tin|情報を集める。|Thu thập thông tin.|O newspaper pc

@@ -1,0 +1,29 @@
+学ぶ|まなぶ|Học|大学で経済を学んでいる。|Tôi học kinh tế ở đại học.|A.happy.hold book school
+学習（する）|がくしゅう（する）|Học tập|毎日一時間学習する。|Mỗi ngày tôi học một tiếng.|A.think.hold book clock
+学力|がくりょく|Học lực|学力テストを受けた。|Tôi làm bài kiểm tra học lực.|O doc chartup
+教養|きょうよう|Học vấn, hiểu biết|本を読んで教養を身につける。|Đọc sách để trau dồi hiểu biết.|A.calm.hold book bulb
+参考書|さんこうしょ|Sách tham khảo|新しい参考書を買った。|Tôi mua sách tham khảo mới.|O book book star
+書き込む|かきこむ|Viết vào|教科書にメモを書き込んだ。|Tôi ghi chú vào sách giáo khoa.|A.smile.hold book pen
+書き取る|かきとる|Ghi chép (nghe viết)|先生の話を書き取った。|Tôi ghi lại lời thầy giảng.|A.think.hold doc pen
+記号|きごう|Ký hiệu|正しい答えを記号で選びなさい。|Hãy chọn đáp án đúng bằng ký hiệu.|O circle cross check
+図|ず|Hình vẽ, sơ đồ|図を見ながら説明を聞いた。|Tôi vừa xem sơ đồ vừa nghe giải thích.|O chartup map
+下線|かせん|Gạch chân|大事な所に下線を引いた。|Tôi gạch chân chỗ quan trọng.|O doc pen ruler
+法則|ほうそく|Quy luật|自然の法則を学ぶ。|Học quy luật tự nhiên.|O bulb globe
+志す|こころざす|Lập chí, hướng tới|医者を志して勉強している。|Tôi đang học với chí hướng làm bác sĩ.|A.angry.hips hospital star
+徹夜（する）|てつや（する）|Thức trắng đêm|試験の前に徹夜した。|Trước kỳ thi tôi thức trắng đêm.|A.sleepy.hold book moon
+上達（する）|じょうたつ（する）|Tiến bộ|日本語がずいぶん上達した。|Tiếng Nhật đã tiến bộ nhiều.|A.happy.up speech chartup
+こつこつ[と]||Cần cù|毎日こつこつ単語を覚える。|Mỗi ngày tôi cần cù học từ vựng.|A.smile.hold book stairs
+地道な|じみちな|Bền bỉ, đều đặn|地道な努力が実を結んだ。|Nỗ lực bền bỉ đã đơm hoa kết trái.|A.smile.hold sprout stairs
+根気|こんき|Kiên nhẫn|この作業には根気がいる。|Công việc này cần kiên nhẫn.|A.calm.hold jigsaw clock
+効率的な|こうりつてきな|Hiệu quả|効率的に勉強する方法を考えた。|Tôi nghĩ cách học hiệu quả.|A.happy.point gear chartup
+旺盛な|おうせいな|Mạnh mẽ, dồi dào|子どもは好奇心が旺盛だ。|Trẻ con có tính tò mò rất mạnh.|A.surprised.up q sparkle
+基礎|きそ|Nền tảng|まず基礎をしっかり固めよう。|Trước hết hãy củng cố nền tảng.|O wall house
+基本|きほん|Cơ bản|あいさつはマナーの基本だ。|Chào hỏi là phép lịch sự cơ bản.|O num1 check
+除く|のぞく|Trừ ra|日曜を除いて毎日開いている。|Mở cửa hằng ngày trừ Chủ nhật.|O calendar minus
+現状|げんじょう|Hiện trạng|現状を正しく把握する。|Nắm bắt đúng hiện trạng.|O magnifier chartdown
+おろそかな||Sao nhãng|遊んでばかりで勉強をおろそかにした。|Chỉ mải chơi nên sao nhãng học hành.|A.laugh.up ball book
+可能（な）|かのう（な）|Có thể|夢の実現は可能だ。|Có thể thực hiện ước mơ.|O check star
+実現（する）|じつげん（する）|Thực hiện|長年の夢が実現した。|Ước mơ nhiều năm đã thành hiện thực.|A.happy.up star sparkle
+混同（する）|こんどう（する）|Lẫn lộn|二つの言葉を混同しやすい。|Dễ lẫn lộn hai từ này.|A.worried.think q equal
+複数|ふくすう|Số nhiều|答えは複数あります。|Có nhiều đáp án.|O check check check
+活用（する）|かつよう（する）|Tận dụng|インターネットを活用して学ぶ。|Tận dụng internet để học.|A.happy.hold pc book

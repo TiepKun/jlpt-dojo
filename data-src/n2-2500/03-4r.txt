@@ -1,0 +1,17 @@
+元々|もともと|Vốn dĩ|彼は元々静かな人だ。|Anh ấy vốn là người trầm lặng.|A.calm.down dots
+原型|げんけい|Hình dạng ban đầu|車は原型をとどめていない。|Chiếc xe không còn hình dạng ban đầu.|O car q
+排除する|はいじょする|Loại trừ|危険を排除する。|Loại trừ nguy hiểm.|O warning cross
+加える|くわえる|Thêm vào|砂糖を少し加えた。|Thêm chút đường.|O pot plus
+天然素材|てんねんそざい|Chất liệu tự nhiên|天然素材の服を選ぶ。|Chọn quần áo chất liệu tự nhiên.|O shirt leaf
+掲示|けいじ|Niêm yết|掲示板にお知らせを貼った。|Dán thông báo lên bảng tin.|O doc wall
+区分する|くぶんする|Phân chia|ごみを三つに区分する。|Phân rác thành ba loại.|O trash trash trash
+洗い流す|あらいながす|Rửa trôi|泥を水で洗い流した。|Rửa trôi bùn bằng nước.|O water shoe
+浸透する|しんとうする|Thẩm thấu, lan rộng|水が土に浸透する。|Nước thấm vào đất.|O water down
+汚れ|よごれ|Vết bẩn|シャツの汚れが落ちない。|Vết bẩn trên áo không sạch.|O shirt sweat
+知識|ちしき|Kiến thức|料理の知識がある。|Có kiến thức nấu ăn.|O book bulb
+リサイクル||Tái chế|ペットボトルをリサイクルする。|Tái chế chai nhựa.|O trash circle sprout
+新聞紙|しんぶんし|Giấy báo|新聞紙で皿を包む。|Gói đĩa bằng giấy báo.|O newspaper bowl
+サイズ||Kích cỡ|靴のサイズが合わない。|Cỡ giày không vừa.|O shoe ruler
+入れ替わる|いれかわる|Đổi chỗ|二人の席が入れ替わった。|Hai người đổi chỗ ngồi.|O chair right chair
+正常な|せいじょうな|Bình thường|機械は正常に動いている。|Máy chạy bình thường.|O gear check
+狂気|きょうき|Sự điên loạn|映画の狂気の場面が怖かった。|Cảnh điên loạn trong phim thật đáng sợ.|O film warning

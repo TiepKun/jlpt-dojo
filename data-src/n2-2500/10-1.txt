@@ -1,0 +1,33 @@
+騒音|そうおん|Tiếng ồn|工事の騒音で眠れない。|Tiếng ồn công trình làm tôi không ngủ được.|A.angry.head speaker hammer
+続出（する）|ぞくしゅつ（する）|Liên tục xảy ra|雪で事故が続出した。|Tai nạn xảy ra liên tiếp vì tuyết.|O car snow warning
+思わず|おもわず|Bất giác|面白くて思わず笑った。|Buồn cười quá nên tôi bất giác bật cười.|A.laugh.cheek sparkle
+一方|いっぽう|Một chiều; mặt khác|この道は一方通行だ。|Đường này là đường một chiều.|O right car
+対立（する）|たいりつ（する）|Đối lập|二人の意見が対立した。|Ý kiến hai người đối lập nhau.|D.angry.angry.point.point neq
+拒否（する）|きょひ（する）|Từ chối|彼は話し合いを拒否した。|Anh ta từ chối nói chuyện.|D.neutral.angry.give.hips cross
+訴える|うったえる|Kiện; kêu (đau)|隣人を騒音で訴えた。|Tôi kiện hàng xóm vì tiếng ồn.|A.angry.point scale doc
+裁判（する）|さいばん（する）|Xét xử|裁判で無罪になった。|Được tuyên vô tội tại tòa.|O scale hammer
+関わる|かかわる|Liên quan|事件に関わった人を調べる。|Điều tra những người liên quan vụ việc.|G.neutral.worried.neutral magnifier
+はねる||Đâm (xe); bắn|自転車が車にはねられた。|Xe đạp bị ô tô đâm.|O car bike excl
+犯罪|はんざい|Tội phạm|犯罪を防ぐために見回りをする。|Đi tuần để phòng chống tội phạm.|O police warning
+暴れる|あばれる|Làm loạn|酔った男が店で暴れた。|Gã say rượu làm loạn trong quán.|A.shout.up anger excl
+乱暴（な/する）|らんぼう（な/する）|Thô bạo|物を乱暴に扱わないで。|Đừng dùng đồ thô bạo.|A.angry.up box motion
+暴力|ぼうりょく|Bạo lực|暴力は絶対に許されない。|Bạo lực tuyệt đối không được tha thứ.|O hand cross
+おどかす||Dọa|後ろから友達をおどかした。|Tôi dọa bạn từ phía sau.|D.laugh.surprised.up.up excl
+進入（する）|しんにゅう（する）|Tiến vào|車両の進入は禁止です。|Cấm xe đi vào.|O car cross
+のぞく||Nhìn trộm|窓から部屋の中をのぞいた。|Nhìn trộm vào phòng qua cửa sổ.|A.think.cheek window eye
+見知らぬ|みしらぬ|Không quen biết|見知らぬ人に声をかけられた。|Tôi bị người lạ bắt chuyện.|D.surprised.smile.down.wave q
+近寄る|ちかよる|Lại gần|危ないので近寄らないでください。|Nguy hiểm, đừng lại gần.|O warning cross
+縮まる|ちぢまる|Rút ngắn|二人の距離が縮まった。|Khoảng cách giữa hai người rút ngắn.|D.happy.shy.give.give heart
+無理やり|むりやり|Cưỡng ép|無理やり車に乗せられた。|Bị ép lên xe.|D.angry.cry.give.down car
+捜査（する）|そうさ（する）|Điều tra|警察が事件を捜査している。|Cảnh sát đang điều tra vụ án.|A.think.hold magnifier police
+確定（する）|かくてい（する）|Xác định|犯人が確定した。|Đã xác định được hung thủ.|O police check
+明らかな|あきらかな|Rõ ràng|それは明らかな間違いだ。|Đó rõ ràng là sai lầm.|O cross excl
+一致（する）|いっち（する）|Trùng khớp|指紋が一致した。|Dấu vân tay trùng khớp.|O hand equal hand
+自ら|みずから|Tự mình|犯人は自ら警察に行った。|Hung thủ tự mình đến đồn cảnh sát.|A.sad.run police
+居場所|いばしょ|Chỗ ở, nơi ở|犯人の居場所がわかった。|Đã biết chỗ ở của hung thủ.|O map house magnifier
+持ち主|もちぬし|Chủ sở hữu|落とし物の持ち主を探す。|Tìm chủ nhân của đồ đánh rơi.|A.think.hold wallet q
+あくまで[も]||Đến cùng; chỉ là|これはあくまでも私の意見です。|Đây chỉ là ý kiến của tôi.|A.smile.point speech
+実に|じつに|Thật sự|実にすばらしい作品だ。|Thật sự là tác phẩm tuyệt vời.|O star sparkle
+困難（な）|こんなん（な）|Khó khăn|困難を乗り越えた。|Đã vượt qua khó khăn.|A.angry.up wall mountain
+改める|あらためる|Sửa đổi|悪い習慣を改める。|Sửa thói quen xấu.|A.calm.hips cross right check
+ようやく||Cuối cùng cũng|ようやく事件が解決した。|Cuối cùng vụ án cũng được giải quyết.|A.happy.up check

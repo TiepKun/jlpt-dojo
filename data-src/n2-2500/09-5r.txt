@@ -1,0 +1,11 @@
+肌荒れ|はだあれ|Da sần sùi|寝不足で肌荒れした。|Thiếu ngủ nên da sần sùi.|A.sad.cheek mirror
+手間|てま|Công sức|手間がかかる料理だ。|Món ăn tốn công.|A.worried.hold pot clock
+整備する|せいびする|Bảo dưỡng|車を整備した。|Tôi bảo dưỡng xe.|A.smile.hold tool car
+性能|せいのう|Tính năng|このパソコンは性能がいい。|Máy tính này tính năng tốt.|O pc star
+予想外|よそうがい|Ngoài dự kiến|予想外の結果だった。|Kết quả ngoài dự kiến.|A.surprised.cheek excl
+減少する|げんしょうする|Giảm|人口が減少している。|Dân số đang giảm.|O chartdown
+痩せる|やせる|Gầy đi|三キロ痩せた。|Tôi gầy đi 3 cân.|A.happy.hips weight down
+体重|たいじゅう|Cân nặng|体重を量る。|Cân trọng lượng.|O weight
+激しい|はげしい|Dữ dội|激しい雨が降った。|Mưa dữ dội.|O rain wind
+突然|とつぜん|Đột nhiên|突然電気が消えた。|Đột nhiên mất điện.|O bulb excl
+投影する|とうえいする|Phóng chiếu|映像をスクリーンに投影する。|Chiếu hình lên màn ảnh.|O film right tv

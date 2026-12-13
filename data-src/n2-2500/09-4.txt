@@ -1,0 +1,27 @@
+病む|やむ|Mắc bệnh|心を病む人が増えている。|Người mắc bệnh tâm lý đang tăng.|A.sad.down brokenheart
+負傷（する）|ふしょう（する）|Bị thương|事故で三人が負傷した。|Ba người bị thương trong tai nạn.|O bandage ambulance
+重体|じゅうたい|Nguy kịch|けが人は重体だ。|Người bị thương đang nguy kịch.|O hospital warning
+熱中症|ねっちゅうしょう|Say nắng, sốc nhiệt|熱中症に気をつけて水を飲もう。|Hãy uống nước để phòng sốc nhiệt.|A.sleepy.down sun water
+細菌|さいきん|Vi khuẩn|細菌が入らないように手を洗う。|Rửa tay để vi khuẩn không xâm nhập.|O microbe hand
+つまずく||Vấp|石につまずいて転んだ。|Tôi vấp đá rồi ngã.|A.surprised.run excl
+医療|いりょう|Y tế|医療の技術が進んだ。|Kỹ thuật y tế đã tiến bộ.|O hospital gear
+高度（な）|こうど（な）|Cao, tiên tiến|高度な手術を受けた。|Tôi được phẫu thuật kỹ thuật cao.|O hospital star
+実績|じっせき|Thành tích thực tế|この病院は手術の実績が多い。|Bệnh viện này có nhiều thành tích phẫu thuật.|O hospital chartup
+負担（する）|ふたん（する）|Gánh nặng, chi trả|医療費の三割を負担する。|Tự chi trả 30% viện phí.|A.worried.carry coin
+適用（する）|てきよう（する）|Áp dụng|保険が適用された。|Được áp dụng bảo hiểm.|O doc shield check
+手当て|てあて|Sơ cứu; trợ cấp|けがの手当てをした。|Tôi sơ cứu vết thương.|D.smile.cry.give.down bandage
+尽くす|つくす|Dốc hết sức|医師は全力を尽くした。|Bác sĩ đã dốc hết sức.|A.angry.hips hospital fire
+薬品|やくひん|Dược phẩm, hóa chất|薬品は子どもの手の届かない所に置く。|Để hóa chất ngoài tầm tay trẻ em.|O medicine warning
+作用（する）|さよう（する）|Tác dụng|この薬は痛みを抑える作用がある。|Thuốc này có tác dụng giảm đau.|O pill check
+目安|めやす|Mức chừng|一日の水分は二リットルが目安だ。|Lượng nước mỗi ngày khoảng chừng hai lít.|O water ruler
+副作用|ふくさよう|Tác dụng phụ|この薬は副作用が少ない。|Thuốc này ít tác dụng phụ.|O pill warning
+余計[に]|よけい[に]|Càng thêm|薬を飲んだら余計に気分が悪くなった。|Uống thuốc xong lại càng khó chịu hơn.|A.sad.down pill down
+余計な|よけいな|Thừa thãi|余計な心配はしないで。|Đừng lo lắng thừa thãi.|D.smile.worried.hips.down cross
+もむ||Xoa bóp|肩をもんであげた。|Tôi bóp vai cho.|D.happy.calm.give.down hand
+告げる|つげる|Thông báo|医者が病名を告げた。|Bác sĩ báo tên bệnh.|D.neutral.surprised.mouth.down doc
+覚悟（する）|かくご（する）|Chuẩn bị tinh thần|手術を受ける覚悟を決めた。|Tôi đã sẵn sàng tinh thần để phẫu thuật.|A.angry.hips hospital
+看病（する）|かんびょう（する）|Chăm người bệnh|母が一晩中看病してくれた。|Mẹ chăm tôi ốm suốt đêm.|D.smile.sleepy.give.down bed heart
+配慮（する）|はいりょ（する）|Quan tâm, lưu ý|患者の気持ちに配慮する。|Quan tâm đến cảm xúc bệnh nhân.|D.smile.sad.give.down heart
+遺伝（する）|いでん（する）|Di truyền|目の色は親から遺伝する。|Màu mắt di truyền từ bố mẹ.|D.smile.smile.down.down eye equal
+克服（する）|こくふく（する）|Khắc phục|病気を克服した。|Tôi đã chiến thắng bệnh tật.|A.happy.up medal
+リハビリ||Phục hồi chức năng|けがの後、リハビリを続けている。|Sau chấn thương tôi vẫn tập phục hồi.|A.angry.run hospital

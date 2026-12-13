@@ -1,0 +1,18 @@
+些細な|ささいな|Nhỏ nhặt|些細なミスに気をつける。|Chú ý cả lỗi nhỏ nhặt.|O magnifier dots
+つまらない||Nhàm chán, vặt vãnh|つまらない話だ。|Câu chuyện nhàm chán.|A.sleepy.down zzz
+重大な|じゅうだいな|Nghiêm trọng|重大な事故が起きた。|Tai nạn nghiêm trọng đã xảy ra.|O car warning excl
+はっきり||Rõ ràng|はっきり言ってください。|Hãy nói rõ ràng.|A.neutral.mouth speech check
+断る|ことわる|Từ chối|誘いを断った。|Tôi từ chối lời rủ.|D.happy.neutral.give.hips cross
+見下す|みくだす|Khinh thường|人を見下す態度はよくない。|Thái độ khinh người là không tốt.|D.laugh.sad.hips.down down
+叱る|しかる|Mắng|母に叱られた。|Bị mẹ mắng.|D.angry.cry.point.head excl
+沈黙する|ちんもくする|Im lặng|彼は長い間沈黙した。|Anh ấy im lặng hồi lâu.|A.neutral.down dots
+信じる|しんじる|Tin|君の言葉を信じる。|Tôi tin lời cậu.|D.smile.happy.give.down heart
+原因|げんいん|Nguyên nhân|火事の原因を調べる。|Điều tra nguyên nhân vụ cháy.|O fire magnifier
+和解する|わかいする|Làm hòa|二人はやっと和解した。|Cuối cùng hai người đã làm hòa.|D.happy.happy.give.give handshake
+喧嘩|けんか|Cãi nhau|兄弟でよく喧嘩する。|Anh em hay cãi nhau.|D.angry.angry.point.point anger
+借りる|かりる|Mượn|友達に本を借りた。|Tôi mượn sách của bạn.|D.happy.smile.hold.give book
+居心地が悪い|いごこちがわるい|Thấy không thoải mái|知らない人ばかりで居心地が悪い。|Toàn người lạ nên không thoải mái.|A.worried.down sweat
+めちゃくちゃ||Lộn xộn, hỏng bét|部屋がめちゃくちゃだ。|Phòng lộn xộn hết cả.|O box shirt book
+無駄にする|むだにする|Lãng phí|時間を無駄にした。|Tôi đã lãng phí thời gian.|O clock trash
+憎む|にくむ|Căm ghét|罪を憎んで人を憎まず。|Ghét tội chứ không ghét người.|A.angry.hips anger
+追放する|ついほうする|Trục xuất|彼はチームから追放された。|Anh ta bị trục xuất khỏi đội.|D.angry.cry.point.run door

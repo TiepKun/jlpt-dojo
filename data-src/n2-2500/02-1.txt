@@ -1,0 +1,27 @@
+一人住まい|ひとりずまい|Sống một mình|大学に入ってから一人住まいを始めた。|Vào đại học tôi bắt đầu sống một mình.|A.happy.wave house key
+賃貸|ちんたい|Cho thuê (nhà)|今は賃貸マンションに住んでいる。|Hiện tôi sống ở căn hộ thuê.|O building key bill
+敷金|しききん|Tiền cọc (thuê nhà)|引っ越すときに敷金が返ってきた。|Khi chuyển đi tôi được trả lại tiền cọc.|D.smile.happy.give.hold bill house
+更新（する）|こうしん（する）|Gia hạn, cập nhật|来月、部屋の契約を更新する。|Tháng sau tôi gia hạn hợp đồng thuê phòng.|A.smile.hold doc calendar
+ローン||Khoản vay|三十年のローンで家を買った。|Tôi mua nhà bằng khoản vay 30 năm.|A.worried.hold house bill
+決まり|きまり|Quy định|ごみは決まりどおりに出してください。|Hãy đổ rác đúng quy định.|O doc check trash
+一戸建て|いっこだて|Nhà riêng|いつか庭のある一戸建てに住みたい。|Một ngày nào đó tôi muốn sống trong căn nhà riêng có vườn.|O house tree flower
+マイホーム||Nhà của mình|ついにマイホームを手に入れた。|Cuối cùng tôi đã có ngôi nhà của riêng mình.|A.happy.up house sparkle
+我が家|わがや|Nhà mình|やっぱり我が家がいちばん落ち着く。|Quả nhiên nhà mình là nơi thoải mái nhất.|A.calm.down house heart
+家屋|かおく|Nhà cửa|地震で多くの家屋が倒れた。|Nhiều nhà cửa bị đổ do động đất.|O house house quake
+屋根|やね|Mái nhà|屋根の上に猫がいる。|Có con mèo trên mái nhà.|O house cat
+洗面所|せんめんじょ|Phòng rửa mặt|洗面所で顔を洗った。|Tôi rửa mặt ở phòng rửa mặt.|A.sleepy.mouth mirror water
+物置|ものおき|Kho để đồ|古い道具は物置にしまってある。|Đồ cũ được cất trong kho.|O box box tool
+間取り|まどり|Sơ đồ bố trí phòng|この部屋は間取りがいい。|Căn phòng này bố trí rất hợp lý.|A.think.hold map house
+空間|くうかん|Không gian|家具を減らして広い空間を作った。|Bớt đồ đạc để tạo không gian rộng.|O window sofa
+奥|おく|Phía trong, sâu bên trong|引き出しの奥から古い写真が出てきた。|Từ góc sâu ngăn kéo lòi ra tấm ảnh cũ.|A.surprised.hold box camera
+手前|てまえ|Phía bên này|駅の手前で降りてください。|Hãy xuống ngay trước nhà ga.|A.point.smile train left
+南向き|みなみむき|Hướng nam|南向きの部屋は日当たりがいい。|Phòng hướng nam rất nhiều nắng.|O window sun
+温もり|ぬくもり|Hơi ấm|木の家には温もりがある。|Ngôi nhà gỗ có hơi ấm.|A.calm.hold house heart
+頑丈な|がんじょうな|Vững chắc|この机は頑丈で長く使える。|Cái bàn này chắc chắn, dùng được lâu.|O chair hammer shield
+点検（する）|てんけん（する）|Kiểm tra, bảo dưỡng|ガスの点検に業者が来た。|Thợ đến kiểm tra ga.|A.think.hold tool check
+停止（する）|ていし（する）|Ngừng hoạt động|地震でエレベーターが停止した。|Thang máy ngừng vì động đất.|O building cross
+物音|ものおと|Tiếng động|夜中に変な物音がした。|Nửa đêm có tiếng động lạ.|A.surprised.cheek moon excl
+防犯|ぼうはん|Phòng chống tội phạm|防犯のために鍵を二つつけた。|Để phòng trộm tôi lắp hai ổ khóa.|O door lock shield
+ぞっと（する）||Rùng mình, rợn người|夜道で後ろから足音がしてぞっとした。|Đi đường đêm nghe tiếng chân phía sau, tôi rợn cả người.|A.surprised.cheek moon sweat
+警備（する）|けいび（する）|Bảo vệ, canh gác|ビルの入り口を警備員が警備している。|Bảo vệ canh gác lối vào tòa nhà.|A.neutral.hips building police
+新築（する）|しんちく（する）|Mới xây|新築のマンションに引っ越した。|Tôi chuyển đến căn hộ mới xây.|O building sparkle

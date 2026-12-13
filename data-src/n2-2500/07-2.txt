@@ -1,0 +1,23 @@
+格好|かっこう|Dáng vẻ, trang phục|その格好で出かけるの？|Đi ra ngoài với bộ dạng đó à?|A.surprised.down shirt q
+持ち物|もちもの|Đồ mang theo|持ち物に名前を書いてください。|Hãy ghi tên lên đồ mang theo.|O bag key pen
+身につける|みにつける|Mặc, đeo; học được|彼女はいつもネックレスを身につけている。|Cô ấy lúc nào cũng đeo dây chuyền.|A.happy.cheek ring
+センス||Gu thẩm mỹ|彼は服のセンスがいい。|Anh ấy có gu ăn mặc.|A.happy.hips shirt star
+ダサい||Quê mùa|そのシャツはちょっとダサい。|Cái áo đó hơi quê.|A.worried.down shirt cross
+いまひとつ||Chưa được lắm|このデザインはいまひとつだ。|Thiết kế này chưa được lắm.|A.think.think shirt minus
+スタイル||Dáng người, phong cách|彼女はスタイルがいい。|Cô ấy dáng đẹp.|A.happy.hips sparkle
+足元（足下）|あしもと|Dưới chân|足元に気をつけてください。|Hãy cẩn thận dưới chân.|O shoe warning
+ウエスト||Vòng eo|ウエストが少しきつい。|Vòng eo hơi chật.|A.worried.hips ruler
+見た目|みため|Vẻ bề ngoài|見た目より中身が大切だ。|Nội dung quan trọng hơn vẻ ngoài.|A.smile.down mirror heart
+人目|ひとめ|Ánh mắt người đời|人目を気にせず好きな服を着る。|Mặc đồ mình thích, không để ý người khác.|A.happy.hips eye shirt
+色彩|しきさい|Màu sắc|この絵は色彩が豊かだ。|Bức tranh này màu sắc phong phú.|O brush flower star
+華やかな|はなやかな|Rực rỡ, lộng lẫy|パーティーに華やかなドレスで行った。|Tôi mặc váy lộng lẫy đi dự tiệc.|A.happy.cheek sparkle flower
+鮮やかな|あざやかな|Tươi tắn, sắc nét|鮮やかな赤いシャツを買った。|Tôi mua chiếc áo đỏ tươi.|O shirt sparkle
+統一（する）|とういつ（する）|Thống nhất|色を白で統一した。|Thống nhất màu trắng.|O shirt shirt equal
+フリーサイズ||Một cỡ cho tất cả|このセーターはフリーサイズだ。|Áo len này là size tự do.|O shirt check
+ぶかぶか（な/する）||Rộng thùng thình|兄のズボンはぶかぶかだ。|Quần của anh trai rộng thùng thình.|A.surprised.hips shirt
+生地|きじ|Vải|この生地は柔らかい。|Loại vải này mềm.|O shirt scissors
+綿|めん|Vải cotton, bông|綿のシャツは着心地がいい。|Áo cotton mặc dễ chịu.|O shirt cloud
+オーダーメイド||Đặt may|オーダーメイドのスーツを作った。|Tôi may bộ vest đặt riêng.|A.happy.hips tie ruler
+サングラス||Kính râm|夏はサングラスが必要だ。|Mùa hè cần kính râm.|A.happy.hips sun eye
+（ボタンが）取れる|（ボタンが）とれる|(Cúc) bị bung|シャツのボタンが取れた。|Cúc áo sơ mi bị bung.|O shirt circle
+浴衣|ゆかた|Yukata|夏祭りに浴衣を着ていった。|Tôi mặc yukata đi lễ hội mùa hè.|A.happy.wave flower moon

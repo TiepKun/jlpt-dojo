@@ -1,0 +1,20 @@
+故郷|こきょう|Quê hương|故郷の母に電話した。|Tôi gọi điện cho mẹ ở quê.|A.calm.hold phone house
+地元|じもと|Địa phương (quê)|地元の野菜を使った料理だ。|Đây là món dùng rau của địa phương.|O carrot house
+離れる|はなれる|Rời xa|大学進学で親元を離れた。|Vào đại học tôi xa bố mẹ.|A.sad.wave house right
+つかむ||Nắm, nắm bắt|チャンスをつかんで成功した。|Nắm lấy cơ hội và thành công.|A.happy.up star hand
+帰省（する）|きせい（する）|Về quê|お盆に帰省する人が多い。|Dịp Obon nhiều người về quê.|A.happy.hold suitcase train
+アクセス（する）||Đường đi; truy cập|ここは空港へのアクセスがいい。|Từ đây đi sân bay rất tiện.|O plane right map
+改善（する）|かいぜん（する）|Cải thiện|町の交通が改善された。|Giao thông của thị trấn đã được cải thiện.|O bus up check
+行事|ぎょうじ|Sự kiện, lễ hội|夏祭りは町の大切な行事だ。|Lễ hội mùa hè là sự kiện quan trọng của thị trấn.|G.happy.laugh.happy flag note
+はるか（な）||Xa xôi|はるか遠くに山が見える。|Thấy núi ở tít đằng xa.|O mountain cloud
+誇り|ほこり|Niềm tự hào|この町に生まれたことを誇りに思う。|Tôi tự hào được sinh ra ở thị trấn này.|A.happy.hips flag star
+載る|のる|Được đăng|地元の店が雑誌に載った。|Cửa hàng địa phương được lên tạp chí.|O book star
+宣伝（する）|せんでん（する）|Quảng cáo|町の魅力をネットで宣伝した。|Quảng bá sức hút của thị trấn trên mạng.|A.happy.hold speaker
+作成（する）|さくせい（する）|Soạn, tạo|観光マップを作成した。|Tôi làm bản đồ du lịch.|A.smile.hold map pen
+見慣れる|みなれる|Nhìn quen mắt|見慣れた景色が懐かしい。|Cảnh quen thuộc thật đáng nhớ.|O house tree heart
+近郊|きんこう|Ngoại ô|東京近郊に住んでいる。|Tôi sống ở ngoại ô Tokyo.|O city tree house
+描く|えがく|Vẽ, miêu tả|故郷の風景を絵に描いた。|Tôi vẽ phong cảnh quê nhà.|A.happy.hold brush mountain
+若者|わかもの|Giới trẻ|この町は若者が少ない。|Thị trấn này ít người trẻ.|G.happy.laugh.happy star
+Uターン（する）|ユーターン（する）|Về quê lập nghiệp|東京からUターンして就職した。|Tôi từ Tokyo về quê đi làm.|A.happy.hold left house
+行き来（する）|いきき（する）|Đi lại qua lại|二つの町を毎日行き来している。|Ngày nào tôi cũng đi lại giữa hai thị trấn.|O left train right
+担う|になう|Gánh vác|若者が町の未来を担っている。|Người trẻ đang gánh vác tương lai thị trấn.|A.angry.carry city star

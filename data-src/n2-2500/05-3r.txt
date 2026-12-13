@@ -1,0 +1,26 @@
+領域|りょういき|Lĩnh vực, vùng|新しい領域に挑戦する。|Thử sức lĩnh vực mới.|O map flag
+限度|げんど|Giới hạn|我慢にも限度がある。|Chịu đựng cũng có giới hạn.|O ruler warning
+宿題|しゅくだい|Bài tập về nhà|宿題を忘れた。|Tôi quên bài tập.|A.worried.head book
+テーマ||Chủ đề|作文のテーマを決めた。|Tôi chọn chủ đề bài văn.|O doc bulb
+文章|ぶんしょう|Văn bản|文章を書くのが得意だ。|Tôi giỏi viết văn.|A.happy.hold pen doc
+解答用紙|かいとうようし|Phiếu trả lời|解答用紙を回収する。|Thu phiếu trả lời.|O doc check
+合う|あう|Hợp, khớp|答えが合っていた。|Đáp án đã đúng.|O doc check
+外れる|はずれる|Trật, không trúng|予想が外れた。|Dự đoán bị trật.|O cross q
+言う|いう|Nói|本当のことを言う。|Nói sự thật.|A.smile.mouth speech
+意見|いけん|Ý kiến|意見を言ってください。|Hãy nói ý kiến.|A.happy.up speech
+記述|きじゅつ|Mô tả, viết|記述問題が難しい。|Câu hỏi tự luận khó.|O doc pen
+悩む|なやむ|Phiền não|進路について悩んでいる。|Tôi đang băn khoăn về con đường tương lai.|A.worried.think q
+黙る|だまる|Im lặng|彼は黙ってしまった。|Anh ấy im bặt.|A.neutral.down dots
+限定する|げんていする|Giới hạn|人数を限定する。|Giới hạn số người.|O doc circle
+曖昧な|あいまいな|Mơ hồ|曖昧な返事をした。|Trả lời mơ hồ.|A.worried.mouth q
+少しも|すこしも|Không chút nào|少しも疲れていない。|Không mệt chút nào.|A.happy.hips check
+よく||Thường; tốt|よく図書館に行く。|Tôi hay đến thư viện.|A.happy.run book
+試合|しあい|Trận đấu|明日、サッカーの試合がある。|Mai có trận bóng đá.|O soccer flag
+締め切り|しめきり|Hạn chót|締め切りは明日だ。|Hạn chót là ngày mai.|O calendar excl
+一生懸命|いっしょうけんめい|Hết sức|一生懸命走った。|Chạy hết sức.|A.angry.run sweat
+一度に|いちどに|Một lượt|一度に全部は覚えられない。|Không thể nhớ hết một lượt.|O book book book
+終わり|おわり|Kết thúc|今日の授業は終わりです。|Buổi học hôm nay kết thúc.|O school check
+完了|かんりょう|Hoàn tất|作業が完了した。|Công việc đã hoàn tất.|O check sparkle
+答案|とうあん|Bài làm|答案を提出した。|Tôi nộp bài làm.|A.smile.give doc
+受験|じゅけん|Dự thi|大学を受験する。|Tôi thi đại học.|A.angry.hold pen school
+確かな|たしかな|Chắc chắn|確かな情報だ。|Thông tin chắc chắn.|O doc check

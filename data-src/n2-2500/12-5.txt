@@ -1,0 +1,26 @@
+それで||Vì vậy|雨が降った。それで試合は中止になった。|Trời mưa. Vì vậy trận đấu bị hủy.|O rain right cross
+そこで||Do đó (nên làm)|道がわからなかった。そこで人に聞いた。|Tôi không biết đường. Do đó tôi hỏi người khác.|A.think.point map right
+すると||Thế là|ボタンを押した。すると扉が開いた。|Tôi bấm nút. Thế là cửa mở.|O hand right door
+なぜなら||Bởi vì|今日は休む。なぜなら熱があるからだ。|Hôm nay tôi nghỉ. Bởi vì tôi bị sốt.|A.sad.down thermo
+というのも||Là vì|最近忙しい。というのも引っ越すからだ。|Dạo này bận. Là vì sắp chuyển nhà.|A.worried.carry box house
+つまり||Tức là|彼は母の兄、つまり私のおじだ。|Ông ấy là anh của mẹ, tức là cậu tôi.|O equal check
+いわゆる||Cái gọi là|彼はいわゆる天才だ。|Anh ấy là cái gọi là thiên tài.|A.happy.hips bulb star
+その上|そのうえ|Hơn nữa|この店は安い。その上おいしい。|Quán này rẻ. Hơn nữa còn ngon.|O coin plus star
+そればかりか||Không chỉ thế|彼は遅れた。そればかりか謝らなかった。|Anh ta đến muộn. Không chỉ thế còn không xin lỗi.|A.angry.hips clock plus
+しかも||Hơn nữa|安くて、しかも品質がいい。|Rẻ, mà hơn nữa chất lượng tốt.|O coin plus medal
+また||Ngoài ra, cũng|彼は歌手であり、また俳優でもある。|Anh ấy là ca sĩ, đồng thời cũng là diễn viên.|O microphone plus film
+しかし||Tuy nhiên|努力した。しかし失敗した。|Đã cố gắng. Tuy nhiên đã thất bại.|O up right down
+ところが||Thế nhưng|晴れると思った。ところが雨が降った。|Tưởng trời nắng. Thế nhưng mưa.|O sun right rain
+それでも||Dù vậy|雨だ。それでも試合は行う。|Trời mưa. Dù vậy trận đấu vẫn diễn ra.|O rain right soccer
+（それ）にもかかわらず||Mặc dù vậy|熱があった。にもかかわらず彼は出社した。|Bị sốt. Mặc dù vậy anh ấy vẫn đi làm.|A.sad.run thermo building
+そうはいっても||Dù nói vậy|そうはいっても、すぐには無理だ。|Dù nói vậy nhưng ngay lập tức thì không thể.|A.worried.think speech cross
+それにしては||Vậy mà, so với thế thì|初めてだって？それにしては上手だね。|Lần đầu à? So với thế thì giỏi đấy.|D.surprised.shy.point.down star
+一方|いっぽう|Mặt khác|兄は明るい。一方、弟はおとなしい。|Anh trai vui tính. Mặt khác em trai trầm tính.|D.laugh.calm.up.down scale
+ただ||Có điều|いい部屋だ。ただ駅から遠い。|Phòng tốt. Có điều xa ga.|O house check train
+ただし||Tuy nhiên (điều kiện)|入場無料。ただし予約が必要です。|Vào cửa miễn phí. Tuy nhiên cần đặt trước.|O ticket check excl
+なお||Ngoài ra, xin lưu ý|なお、詳細は後日お知らせします。|Ngoài ra, chi tiết sẽ được thông báo sau.|O doc plus
+または||Hoặc|ペンまたは鉛筆で書いてください。|Hãy viết bằng bút mực hoặc bút chì.|O pen q pen
+それとも||Hay là|コーヒーにする？それとも紅茶？|Cà phê nhé? Hay là trà?|O cup q cup
+ところで||Nhân tiện|ところで、明日の予定は？|Nhân tiện, mai anh có kế hoạch gì?|D.smile.think.point.down calendar q
+さて||Nào, bây giờ thì|さて、次の話題に移りましょう。|Nào, chuyển sang chủ đề tiếp theo.|A.smile.point right
+それでは||Vậy thì|それでは会議を始めます。|Vậy thì chúng ta bắt đầu cuộc họp.|A.smile.wave doc

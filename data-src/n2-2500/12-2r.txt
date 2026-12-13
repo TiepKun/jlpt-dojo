@@ -1,0 +1,7 @@
+むかつく||Bực mình|彼の言葉にむかついた。|Tôi bực mình với lời anh ta.|A.angry.hips anger
+怒り|いかり|Cơn giận|怒りを抑える。|Kìm cơn giận.|A.angry.hips fire
+忙しい|いそがしい|Bận rộn|今週は忙しい。|Tuần này bận.|A.worried.run doc
+信じられない|しんじられない|Không thể tin được|信じられない話だ。|Câu chuyện không thể tin được.|A.surprised.cheek excl
+難聴|なんちょう|Khiếm thính|難聴の人のために字幕をつける。|Gắn phụ đề cho người khiếm thính.|O speaker cross
+噂|うわさ|Tin đồn|変な噂が広がった。|Tin đồn lạ lan ra.|D.laugh.surprised.mouth.cheek speech
+辛辣|しんらつ|Cay nghiệt|辛辣な意見を言われた。|Tôi bị nói lời cay nghiệt.|D.angry.sad.mouth.down speech

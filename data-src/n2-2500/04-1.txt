@@ -1,0 +1,24 @@
+街|まち|Phố, khu phố|夜の街はにぎやかだ。|Phố về đêm thật nhộn nhịp.|O city moon
+都市|とし|Thành phố, đô thị|東京は世界有数の大都市だ。|Tokyo là một trong những đô thị lớn của thế giới.|O city building
+下町|したまち|Khu phố cổ|下町には古い店が多い。|Khu phố cổ có nhiều cửa hàng lâu đời.|O house house flag
+土地|とち|Đất đai|この辺りは土地の値段が高い。|Đất quanh đây đắt.|O map coin
+活気|かっき|Sức sống, nhộn nhịp|朝の市場は活気にあふれている。|Chợ buổi sáng tràn đầy sức sống.|G.happy.laugh.happy fish sparkle
+人通り|ひとどおり|Lượng người qua lại|この道は夜になると人通りが少ない。|Đường này về đêm ít người qua lại.|O moon city dots
+絶える|たえる|Dứt hẳn|夜中になって人の声が絶えた。|Nửa đêm tiếng người dứt hẳn.|O moon speaker cross
+坂|さか|Con dốc|家の前に急な坂がある。|Trước nhà có con dốc gắt.|O slope
+辺り|あたり|Quanh đây|この辺りにコンビニはありますか。|Quanh đây có cửa hàng tiện lợi không?|A.think.point map q
+付近|ふきん|Khu vực lân cận|駅付近で事故があった。|Có tai nạn gần nhà ga.|O train car warning
+住宅|じゅうたく|Nhà ở|駅の近くに新しい住宅が建った。|Gần ga mới xây nhà ở.|O house house building
+地区|ちく|Khu vực, quận|この地区は緑が多い。|Khu này nhiều cây xanh.|O map tree
+エリア||Khu vực|この店は配達エリアが広い。|Cửa hàng này giao hàng khu vực rộng.|O map circle
+中間|ちゅうかん|Khoảng giữa|二つの駅の中間に家がある。|Nhà nằm giữa hai ga.|O train house train
+境|さかい|Ranh giới|川が二つの町の境になっている。|Con sông là ranh giới giữa hai thị trấn.|O house river house
+斜め＜な＞|ななめ＜な＞|Chéo, nghiêng|銀行は駅の斜め前にある。|Ngân hàng nằm chéo phía trước ga.|O building slope
+抽選（する）|ちゅうせん（する）|Bốc thăm|抽選で旅行券が当たった。|Bốc thăm trúng phiếu du lịch.|A.happy.up ticket sparkle
+避難（する）|ひなん（する）|Lánh nạn|地震の後、学校に避難した。|Sau động đất, tôi lánh nạn ở trường học.|G.worried.worried.worried school
+訓練（する）|くんれん（する）|Huấn luyện, diễn tập|町で防災訓練があった。|Thị trấn có buổi diễn tập phòng chống thiên tai.|G.neutral.neutral.neutral fire warning
+見回る|みまわる|Đi tuần tra|警察官が夜の町を見回っている。|Cảnh sát đi tuần phố về đêm.|A.neutral.hips police moon
+築く|きずく|Xây dựng, gây dựng|地域の人と信頼関係を築いた。|Tôi xây dựng quan hệ tin cậy với người trong vùng.|D.smile.smile.give.give handshake wall
+見当|けんとう|Phỏng đoán|彼がどこにいるか見当もつかない。|Tôi không đoán được anh ấy ở đâu.|A.worried.think map q
+落書き（する）|らくがき（する）|Vẽ bậy|壁に落書きをしてはいけない。|Không được vẽ bậy lên tường.|O wall pen cross
+強化（する）|きょうか（する）|Tăng cường|駅前の警備を強化した。|Tăng cường an ninh trước nhà ga.|O shield up

@@ -1,0 +1,21 @@
+政治|せいじ|Chính trị|政治に関心がある。|Tôi quan tâm chính trị.|O building flag
+統治する|とうちする|Thống trị|王が国を統治した。|Nhà vua cai trị đất nước.|A.calm.hips crown
+看板|かんばん|Biển hiệu|店の看板が大きい。|Biển hiệu cửa hàng rất to.|O flag building
+記者|きしゃ|Phóng viên|記者が質問した。|Phóng viên đặt câu hỏi.|A.smile.hold microphone
+失言|しつげん|Lỡ lời|大臣の失言が問題になった。|Phát ngôn hớ của bộ trưởng thành vấn đề.|A.surprised.mouth microphone excl
+議会|ぎかい|Nghị viện|議会で予算が決まった。|Ngân sách được quyết định ở nghị viện.|O building ballot
+話し合い|はなしあい|Cuộc thảo luận|家族で話し合いをした。|Gia đình đã bàn bạc với nhau.|G.think.smile.think speech
+候補者|こうほしゃ|Ứng cử viên|候補者が演説する。|Ứng cử viên diễn thuyết.|A.happy.wave microphone ballot
+正当|せいとう|Chính đáng|正当な理由がある。|Có lý do chính đáng.|O scale check
+違法|いほう|Phạm pháp|違法な駐車。|Đỗ xe trái phép.|O car cross
+考え方|かんがえかた|Cách nghĩ|考え方が違う。|Cách nghĩ khác nhau.|D.think.think.think.think thought
+法律|ほうりつ|Pháp luật|法律を守る。|Tuân thủ pháp luật.|O scale book
+憲法|けんぽう|Hiến pháp|憲法を学ぶ。|Học hiến pháp.|O book flag
+要点|ようてん|Điểm chính|話の要点をまとめる。|Tóm tắt điểm chính câu chuyện.|O doc star
+不成立|ふせいりつ|Không thành|交渉は不成立に終わった。|Cuộc đàm phán không thành.|O handshake cross
+秘密|ひみつ|Bí mật|これは二人の秘密だ。|Đây là bí mật của hai ta.|D.shy.shy.mouth.mouth lock
+手放す|てばなす|Buông bỏ|車を手放した。|Tôi bán chiếc xe đi.|A.sad.give car
+批判|ひはん|Phê phán|政府を批判する。|Phê phán chính phủ.|A.angry.point building
+世論|よろん|Dư luận|世論調査をした。|Đã thăm dò dư luận.|O doc percent
+称賛|しょうさん|Khen ngợi|彼の勇気は称賛された。|Lòng dũng cảm của anh ấy được khen ngợi.|G.happy.happy.happy star
+無関係|むかんけい|Không liên quan|私は事件と無関係だ。|Tôi không liên quan đến vụ việc.|A.neutral.hips cross

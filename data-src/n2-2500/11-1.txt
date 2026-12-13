@@ -1,0 +1,29 @@
+人柄|ひとがら|Tính tình|彼の人柄にひかれた。|Tôi bị thu hút bởi tính tình anh ấy.|A.happy.down heart star
+性質|せいしつ|Tính chất|この金属は熱に強い性質がある。|Kim loại này có tính chịu nhiệt.|O fire shield
+向く|むく|Phù hợp; quay về|彼は営業に向いている。|Anh ấy hợp với việc kinh doanh.|A.happy.hips check
+温厚な|おんこうな|Hòa nhã|父は温厚な性格だ。|Bố tôi có tính cách hòa nhã.|A.calm.down heart
+社交的な|しゃこうてきな|Hòa đồng|彼女は社交的でだれとでも話せる。|Cô ấy hòa đồng, nói chuyện được với mọi người.|G.happy.laugh.happy speech
+活発な|かっぱつな|Hoạt bát|活発な子どもたちが遊んでいる。|Lũ trẻ hoạt bát đang chơi.|A.laugh.run ball
+頑固（な）|がんこ（な）|Bướng bỉnh|祖父は頑固で意見を変えない。|Ông tôi bướng, không đổi ý.|A.angry.hips cross
+素朴な|そぼくな|Mộc mạc|村の人々は素朴で優しい。|Người làng mộc mạc và hiền lành.|A.smile.hold veg house
+無邪気（な）|むじゃき（な）|Ngây thơ|子どもの無邪気な笑顔。|Nụ cười ngây thơ của trẻ.|A.laugh.up sparkle
+謙虚な|けんきょな|Khiêm tốn|成功しても謙虚な人だ。|Thành công vẫn là người khiêm tốn.|A.shy.down trophy
+無口（な）|むくち（な）|Ít nói|兄は無口だが優しい。|Anh trai ít nói nhưng hiền.|A.neutral.down dots
+人見知り（する）|ひとみしり（する）|Ngại người lạ|娘は人見知りする。|Con gái tôi ngại người lạ.|A.shy.cheek sweat
+おく病（な）|おくびょう（な）|Nhát gan|弟はおく病で暗い所が怖い。|Em trai nhát gan, sợ chỗ tối.|A.cry.cheek moon
+大胆な|だいたんな|Táo bạo|大胆なデザインの服だ。|Bộ đồ có thiết kế táo bạo.|A.happy.hips shirt sparkle
+なれなれしい||Suồng sã|初対面なのになれなれしい人だ。|Mới gặp lần đầu mà đã suồng sã.|D.laugh.worried.give.down sweat
+厚かましい|あつかましい|Trơ trẽn|厚かましいお願いですが…|Đây là lời nhờ vả hơi trơ trẽn nhưng…|D.shy.surprised.give.down sweat
+欲張り（な）|よくばり（な）|Tham lam|欲張りな人はお菓子を全部取った。|Người tham lam lấy hết bánh kẹo.|A.laugh.carry cake cake
+ねばり強い|ねばりづよい|Kiên trì|彼はねばり強く交渉した。|Anh ấy đàm phán kiên trì.|A.angry.hips stairs
+大ざっぱな|おおざっぱな|Đại khái, cẩu thả|彼は性格が大ざっぱだ。|Anh ta tính tình đại khái.|A.laugh.down box dots
+だらしない||Lôi thôi|部屋がだらしなく散らかっている。|Phòng bừa bãi lôi thôi.|A.sleepy.down shirt box
+ルーズな||Lề mề, lỏng lẻo|彼は時間にルーズだ。|Anh ta không đúng giờ.|A.sleepy.down clock
+短気（な）|たんき（な）|Nóng nảy|短気な人はすぐ怒る。|Người nóng tính dễ nổi giận.|A.angry.hips anger fire
+ひきょう（な）||Hèn hạ|うそをつくのはひきょうだ。|Nói dối là hèn hạ.|A.laugh.hips cross
+プライド||Lòng tự trọng|彼はプライドが高い。|Anh ấy có lòng tự trọng cao.|A.neutral.hips crown
+典型的な|てんけいてきな|Điển hình|典型的な日本の家だ。|Ngôi nhà Nhật Bản điển hình.|O house check
+要領|ようりょう|Sự lanh lợi, cách làm|彼女は要領がいい。|Cô ấy làm việc khéo léo.|A.happy.hold doc check
+乗り|のり|Sự hòa nhập, hăng hái|今日の客は乗りがいい。|Khán giả hôm nay rất nhiệt.|G.laugh.laugh.laugh note
+物事|ものごと|Sự việc|物事を前向きに考える。|Suy nghĩ tích cực về mọi việc.|A.happy.think thought
+反面|はんめん|Mặt khác|便利な反面、高い。|Tiện lợi nhưng mặt khác lại đắt.|O check scale cross

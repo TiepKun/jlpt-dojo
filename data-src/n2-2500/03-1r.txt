@@ -1,0 +1,18 @@
+夕暮れ|ゆうぐれ|Hoàng hôn|夕暮れの海を見た。|Tôi ngắm biển lúc hoàng hôn.|O sun wave
+早朝|そうちょう|Sáng sớm|早朝に散歩する。|Tôi đi dạo sáng sớm.|A.happy.run sun
+古い|ふるい|Cũ|古い家に住んでいる。|Tôi sống trong ngôi nhà cũ.|O house dots
+新人|しんじん|Người mới|新人を教育する。|Đào tạo người mới.|D.smile.happy.point.down sprout
+食品|しょくひん|Thực phẩm|食品の安全を守る。|Đảm bảo an toàn thực phẩm.|O veg shield
+洗濯物|せんたくもの|Đồ giặt|洗濯物を干した。|Tôi phơi đồ.|O laundry sun
+サボる||Trốn (việc, học)|授業をサボった。|Tôi trốn học.|A.laugh.run school
+欠席する|けっせきする|Vắng mặt|風邪で会議を欠席した。|Tôi vắng họp vì cảm.|A.sad.down mask cross
+記事|きじ|Bài báo|面白い記事を読んだ。|Tôi đọc bài báo thú vị.|A.happy.hold newspaper
+本文|ほんぶん|Nội dung chính|本文をよく読みなさい。|Hãy đọc kỹ nội dung chính.|O doc eye
+隙間|すきま|Khe hở|ドアの隙間から光がもれる。|Ánh sáng lọt qua khe cửa.|O door sun
+休憩|きゅうけい|Nghỉ giải lao|十分休憩しましょう。|Nghỉ mười phút nhé.|A.calm.hold cup clock
+きびきび||Nhanh nhẹn|きびきび動く。|Hoạt động nhanh nhẹn.|A.happy.run motion
+近辺|きんぺん|Vùng lân cận|駅の近辺で家を探す。|Tìm nhà gần ga.|O train house
+中心|ちゅうしん|Trung tâm|町の中心に駅がある。|Ga nằm ở trung tâm thị trấn.|O circle train
+片付ける|かたづける|Dọn dẹp|部屋を片付けた。|Tôi dọn phòng.|A.smile.carry box sparkle
+乱す|みだす|Làm rối|風が髪を乱した。|Gió làm rối tóc.|A.surprised.head wind
+調整する|ちょうせいする|Điều chỉnh|日程を調整した。|Tôi điều chỉnh lịch trình.|O calendar gear

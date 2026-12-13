@@ -1,0 +1,9 @@
+旅行|りょこう|Du lịch|家族旅行に行った。|Đi du lịch cùng gia đình.|G.happy.happy.happy suitcase
+旅人|たびびと|Lữ khách|旅人が村に着いた。|Lữ khách đến ngôi làng.|A.smile.carry bag map
+指定席|していせき|Ghế chỉ định|新幹線の指定席を予約した。|Tôi đặt ghế chỉ định tàu Shinkansen.|O chair ticket train
+超える|こえる|Vượt quá|気温が三十度を超えた。|Nhiệt độ vượt 30 độ.|O thermo up
+痕跡|こんせき|Dấu vết|事件の痕跡が残っている。|Dấu vết vụ án vẫn còn.|O magnifier shoe
+各自|かくじ|Mỗi người|昼食は各自で用意すること。|Bữa trưa mỗi người tự chuẩn bị.|G.smile.smile.smile box
+それぞれ||Mỗi, từng|それぞれ意見が違う。|Mỗi người một ý.|G.think.smile.neutral speech
+頻繁に|ひんぱんに|Thường xuyên|頻繁に連絡を取る。|Thường xuyên liên lạc.|O phone phone calendar
+事件|じけん|Vụ án|事件が起きた。|Đã xảy ra vụ án.|O police warning

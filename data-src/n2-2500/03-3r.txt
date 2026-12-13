@@ -1,0 +1,14 @@
+料理する|りょうりする|Nấu ăn|週末は家で料理する。|Cuối tuần tôi nấu ăn ở nhà.|A.happy.hold pot
+要望する|ようぼうする|Yêu cầu, mong muốn|住民が公園の整備を要望した。|Cư dân yêu cầu cải tạo công viên.|G.neutral.neutral.neutral doc tree
+濃度|のうど|Nồng độ|塩の濃度を調べた。|Tôi đo nồng độ muối.|O water magnifier
+考案する|こうあんする|Nghĩ ra|新しいゲームを考案した。|Tôi nghĩ ra trò chơi mới.|A.happy.think bulb jigsaw
+改良する|かいりょうする|Cải tiến|機械を改良した。|Tôi cải tiến máy móc.|A.think.hold gear up
+アイデア||Ý tưởng|いいアイデアが浮かんだ。|Nảy ra ý tưởng hay.|A.surprised.up bulb
+差し込む|さしこむ|Cắm vào; chiếu vào|プラグを差し込んだ。|Tôi cắm phích vào.|O bulb right
+包む|つつむ|Gói|プレゼントを紙で包んだ。|Gói quà bằng giấy.|A.smile.hold gift
+味わう|あじわう|Thưởng thức|料理をゆっくり味わう。|Thưởng thức món ăn chậm rãi.|A.calm.mouth bowl
+香ばしい|こうばしい|Thơm lừng|パンの香ばしいにおい。|Mùi bánh mì thơm lừng.|O burger wind
+悪臭|あくしゅう|Mùi hôi thối|ごみから悪臭がする。|Rác bốc mùi hôi.|O trash wind
+温まる|あたたまる|Ấm lên|スープで体が温まった。|Súp làm cơ thể ấm lên.|A.happy.hold bowl heart
+保存|ほぞん|Bảo quản; lưu|冷蔵庫で保存する。|Bảo quản trong tủ lạnh.|O box snow
+既製品|きせいひん|Hàng làm sẵn|既製品の服を買う。|Mua quần áo may sẵn.|O shirt box

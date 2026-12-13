@@ -1,0 +1,28 @@
+行き先|いきさき|Nơi đến|バスの行き先を確認した。|Tôi kiểm tra điểm đến của xe buýt.|O bus map
+方面|ほうめん|Hướng, phía|新宿方面の電車に乗った。|Tôi lên tàu hướng Shinjuku.|O train right
+行き帰り|いきかえり|Đi và về|会社の行き帰りに本を読む。|Tôi đọc sách trên đường đi làm và về.|A.calm.hold book train
+横断（する）|おうだん（する）|Băng qua|横断歩道を渡った。|Tôi đi qua vạch sang đường.|A.happy.run car right
+通行（する）|つうこう（する）|Lưu thông, đi lại|この道は車の通行が禁止されている。|Đường này cấm xe lưu thông.|O car cross
+歩行者|ほこうしゃ|Người đi bộ|歩行者に注意して運転する。|Lái xe chú ý người đi bộ.|A.smile.run car warning
+絶えず|たえず|Không ngừng|この道は絶えず車が通っている。|Đường này xe chạy không ngớt.|O car car motion
+手段|しゅだん|Phương tiện, cách|移動の手段は電車がいちばんだ。|Phương tiện di chuyển tốt nhất là tàu điện.|O train bus bike
+公共|こうきょう|Công cộng|公共の交通機関を利用しよう。|Hãy dùng phương tiện công cộng.|O bus train
+運賃|うんちん|Tiền vé, cước|バスの運賃が値上がりした。|Giá vé xe buýt đã tăng.|O bus coin up
+つかまる||Bám, níu|電車ではつり革につかまってください。|Trên tàu hãy bám tay vịn.|A.neutral.up train
+アナウンス（する）||Thông báo (loa)|駅で遅れのアナウンスがあった。|Ở ga có thông báo tàu trễ.|O speaker train
+見合わせる|みあわせる|Tạm ngừng|大雪で運転を見合わせている。|Vì tuyết lớn nên tạm ngừng chạy tàu.|O train snow cross
+乱れる|みだれる|Rối loạn|事故でダイヤが乱れた。|Lịch tàu bị rối vì tai nạn.|O train clock q
+再開（する）|さいかい（する）|Hoạt động lại|一時間後に運転が再開された。|Một giờ sau tàu chạy lại.|O train check
+ICカード|アイシーカード|Thẻ IC|ICカードで改札を通った。|Tôi qua cửa soát vé bằng thẻ IC.|A.happy.hold ticket train
+免許|めんきょ|Bằng lái, giấy phép|車の免許を取った。|Tôi đã lấy bằng lái ô tô.|A.happy.hold doc car
+左右|さゆう|Trái phải|道を渡る前に左右を見なさい。|Nhìn trái phải trước khi qua đường.|A.think.down left right
+直線|ちょくせん|Đường thẳng|定規で直線を引いた。|Tôi kẻ đường thẳng bằng thước.|O ruler pen
+なだらかな||Thoai thoải|なだらかな坂を上った。|Tôi đi lên con dốc thoai thoải.|O slope
+間隔|かんかく|Khoảng cách|前の車と間隔をあけて走る。|Chạy xe cách xa xe phía trước.|O car ruler car
+スムーズな||Suôn sẻ, trôi chảy|道が空いていてスムーズに着いた。|Đường vắng nên tới nơi suôn sẻ.|O car check
+指す|さす|Chỉ vào|彼は地図の一点を指した。|Anh ấy chỉ vào một điểm trên bản đồ.|A.smile.point map
+のろのろ（な/する）||Chậm chạp, rì rì|渋滞で車がのろのろ進む。|Tắc đường nên xe đi rì rì.|O car car sweat
+ぐるぐる[と]||Loanh quanh, vòng vòng|道に迷って同じ所をぐるぐる回った。|Lạc đường nên tôi đi vòng vòng một chỗ.|A.worried.think map typhoon
+パンク（する）||Thủng lốp|自転車がパンクした。|Xe đạp bị thủng lốp.|O bike excl
+慎重な|しんちょうな|Thận trọng|雨の日は慎重に運転しよう。|Ngày mưa hãy lái xe thận trọng.|A.neutral.hold car rain
+気を抜く|きをぬく|Lơ là|運転中は気を抜いてはいけない。|Khi lái xe không được lơ là.|A.sleepy.down car warning

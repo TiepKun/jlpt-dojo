@@ -1,0 +1,28 @@
+発生（する）|はっせい（する）|Phát sinh, xảy ra|交差点で事故が発生した。|Xảy ra tai nạn ở ngã tư.|O car warning
+相次ぐ|あいつぐ|Liên tiếp|台風が相次いで上陸した。|Bão liên tiếp đổ bộ.|O typhoon typhoon
+飛び出す|とびだす|Lao ra|子どもが道路に飛び出した。|Đứa trẻ lao ra đường.|A.surprised.run car excl
+一瞬|いっしゅん|Khoảnh khắc|一瞬何が起きたかわからなかった。|Trong khoảnh khắc tôi không hiểu chuyện gì xảy ra.|A.surprised.head stopwatch
+あり得ない|ありえない|Không thể nào|こんなミスはあり得ない。|Lỗi như thế này không thể chấp nhận.|A.surprised.head cross
+荒っぽい|あらっぽい|Thô bạo|彼は運転が荒っぽい。|Anh ta lái xe ẩu.|O car motion warning
+少年|しょうねん|Thiếu niên|少年がボールを追いかけた。|Cậu thiếu niên đuổi theo quả bóng.|A.happy.run ball
+取り締まり|とりしまり|Kiểm soát, xử lý|スピード違反の取り締まりを強化する。|Tăng cường xử lý vi phạm tốc độ.|O police car
+防止（する）|ぼうし（する）|Ngăn chặn|事故防止のために信号をつけた。|Lắp đèn tín hiệu để ngăn ngừa tai nạn.|O car shield
+事情|じじょう|Hoàn cảnh, sự tình|事情を説明してください。|Hãy giải thích sự tình.|D.neutral.worried.point.mouth speech
+有無|うむ|Có hay không|けがの有無を確認した。|Kiểm tra có bị thương hay không.|O check cross
+目撃（する）|もくげき（する）|Chứng kiến|事故を目撃した。|Tôi chứng kiến vụ tai nạn.|A.surprised.cheek eye car
+判断（する）|はんだん（する）|Phán đoán|冷静に判断する。|Phán đoán bình tĩnh.|A.think.think scale
+見逃す|みのがす|Bỏ lỡ, bỏ qua|大事な場面を見逃した。|Tôi bỏ lỡ cảnh quan trọng.|A.sad.head tv
+行方|ゆくえ|Tung tích|犬の行方がわからない。|Không rõ tung tích con chó.|O dog q
+未だに|いまだに|Đến giờ vẫn|未だに原因がわからない。|Đến giờ vẫn chưa rõ nguyên nhân.|O q clock
+不明|ふめい|Không rõ|事故の原因は不明だ。|Nguyên nhân tai nạn không rõ.|O car q
+過失|かしつ|Sơ suất|運転手の過失による事故だ。|Tai nạn do sơ suất của tài xế.|O car cross
+誤る|あやまる|Sai sót|操作を誤ってデータを消した。|Thao tác nhầm làm mất dữ liệu.|A.surprised.head pc
+もめる||Tranh cãi|事故の後、運転手同士がもめた。|Sau tai nạn các tài xế cãi nhau.|D.shout.shout.point.point car
+予期（する）|よき（する）|Dự liệu|予期しない事故が起きた。|Tai nạn ngoài dự liệu đã xảy ra.|A.surprised.up excl
+流す|ながす|Cho chảy, cuốn trôi|大雨で橋が流された。|Cây cầu bị mưa lớn cuốn trôi.|O river rain
+爆発（する）|ばくはつ（する）|Nổ|工場でガスが爆発した。|Ga phát nổ ở nhà máy.|O bomb factory
+抜く|ぬく|Rút, nhổ|コンセントを抜いた。|Tôi rút phích cắm.|A.smile.hold bulb
+火災|かさい|Hỏa hoạn|火災が発生した。|Xảy ra hỏa hoạn.|O fire building
+消防車|しょうぼうしゃ|Xe cứu hỏa|消防車が走っていった。|Xe cứu hỏa chạy qua.|O fire car
+少なくとも|すくなくとも|Ít nhất|少なくとも三人がけがをした。|Ít nhất ba người bị thương.|O bandage num1
+救助（する）|きゅうじょ（する）|Cứu hộ|けが人を救助した。|Đã cứu người bị thương.|D.angry.cry.carry.down ambulance

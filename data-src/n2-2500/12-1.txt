@@ -1,0 +1,20 @@
+気が早い|きがはやい|Nôn nóng|まだ春なのに夏服を買うなんて気が早い。|Mới mùa xuân đã mua đồ hè thì nôn nóng quá.|A.happy.run shirt sun
+気が重い|きがおもい|Nặng lòng|明日の面接を考えると気が重い。|Nghĩ đến buổi phỏng vấn mai thấy nặng lòng.|A.sad.down weight
+気が合う|きがあう|Hợp tính|彼とは気が合う。|Tôi hợp tính với anh ấy.|D.happy.happy.give.give heart
+気が利く|きがきく|Chu đáo, tinh ý|彼女は気が利く人だ。|Cô ấy là người tinh ý.|D.smile.happy.give.down cup
+気がつく|きがつく|Nhận ra|間違いに気がついた。|Tôi nhận ra lỗi sai.|A.surprised.up bulb
+気が強い|きがつよい|Cứng cỏi|姉は気が強い。|Chị tôi tính cứng cỏi.|A.angry.hips fire
+気が小さい|きがちいさい|Nhát gan|彼は気が小さくて人前で話せない。|Anh ấy nhát nên không nói trước đông người.|A.shy.down sweat
+気を遣う|きをつかう|Để ý, giữ ý|お客様に気を遣う。|Để ý chăm chút khách.|D.smile.happy.give.down heart
+気が進まない|きがすすまない|Không hứng|今日は出かける気が進まない。|Hôm nay chẳng hứng đi ra ngoài.|A.sleepy.down door cross
+気にかかる|きにかかる|Lo lắng, bận tâm|母の病気が気にかかる。|Tôi bận tâm về bệnh của mẹ.|A.worried.think hospital
+気にくわない|きにくわない|Không ưa|彼の態度が気にくわない。|Tôi không ưa thái độ của hắn.|D.angry.laugh.hips.hips anger
+心が通う|こころがかよう|Thấu hiểu nhau|言葉が違っても心が通う。|Dù khác ngôn ngữ vẫn thấu hiểu nhau.|D.happy.happy.give.give heart
+心が狭い|こころがせまい|Hẹp hòi|そんなことで怒るなんて心が狭い。|Giận vì chuyện đó thật hẹp hòi.|A.angry.hips minus heart
+心が動く|こころがうごく|Lung lay, động lòng|高い給料に心が動いた。|Tôi động lòng vì mức lương cao.|A.surprised.think bill heart
+心を配る|こころをくばる|Quan tâm chu đáo|周りの人に心を配る。|Quan tâm chu đáo tới người xung quanh.|D.smile.happy.give.down heart
+心を引かれる|こころをひかれる|Bị cuốn hút|その絵に心を引かれた。|Tôi bị bức tranh cuốn hút.|A.calm.cheek film heart
+心を許す|こころをゆるす|Mở lòng|彼女は彼に心を許した。|Cô ấy đã mở lòng với anh.|D.smile.shy.give.down heart
+胸が痛む|むねがいたむ|Đau lòng|ニュースを見て胸が痛んだ。|Xem tin tức mà đau lòng.|A.cry.down tv brokenheart
+胸が一杯になる|むねがいっぱいになる|Xúc động dâng trào|卒業式で胸が一杯になった。|Tôi xúc động dâng trào ở lễ tốt nghiệp.|A.cry.up heart sparkle
+胸をはずませる|むねをはずませる|Lòng rộn ràng|胸をはずませて旅行に出かけた。|Lòng rộn ràng lên đường du lịch.|A.laugh.run suitcase heart

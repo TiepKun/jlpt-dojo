@@ -1,0 +1,12 @@
+捨てる|すてる|Vứt đi|ごみを捨てた。|Tôi vứt rác.|A.smile.give trash
+貼る|はる|Dán|切手を貼った。|Tôi dán tem.|O mail hand
+名簿|めいぼ|Danh sách tên|名簿に名前を書いた。|Ghi tên vào danh sách.|O doc pen
+下ろす|おろす|Hạ xuống; rút (tiền)|荷物を棚から下ろした。|Tôi hạ hành lý từ giá xuống.|A.smile.carry box down
+背負う|せおう|Đeo trên lưng|リュックを背負って出かけた。|Tôi đeo ba lô lên đường.|A.happy.carry bag
+元気になる|げんきになる|Khỏe lại|薬を飲んで元気になった。|Uống thuốc xong khỏe lại.|A.happy.up pill
+外見|がいけん|Bề ngoài|外見で人を判断しない。|Không đánh giá người qua vẻ ngoài.|O mirror cross
+急いで|いそいで|Vội vàng|急いで駅に向かった。|Tôi vội vàng ra ga.|A.worried.run train
+ちょうど||Vừa đúng|ちょうど三時だ。|Vừa đúng 3 giờ.|O clock check
+確かに|たしかに|Quả thật|確かに彼の言うとおりだ。|Quả thật anh ấy nói đúng.|A.calm.down check
+まさか||Không lẽ nào|まさか彼が犯人だとは。|Không lẽ nào anh ta là hung thủ.|A.surprised.cheek excl
+受信|じゅしん|Nhận (tín hiệu)|メールを受信した。|Tôi nhận được email.|O mail phone

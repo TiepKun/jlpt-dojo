@@ -1,0 +1,21 @@
+肌|はだ|Làn da|赤ちゃんの肌はやわらかい。|Da em bé mềm mại.|O baby sparkle
+手入れ（する）|ていれ（する）|Chăm sóc|毎晩、肌の手入れをする。|Mỗi tối tôi chăm sóc da.|A.happy.cheek mirror
+ケア（する）||Chăm sóc|髪のケアに気をつける。|Chú ý chăm sóc tóc.|A.happy.head brush
+維持（する）|いじ（する）|Duy trì|健康を維持するために運動する。|Vận động để duy trì sức khỏe.|A.happy.run heart
+機能（する）|きのう（する）|Chức năng|このクリームは保湿機能がある。|Kem này có chức năng dưỡng ẩm.|O water gear
+かえって||Ngược lại|洗いすぎると、かえって肌に悪い。|Rửa nhiều quá lại hại da.|A.surprised.cheek water down
+刺激|しげき|Kích thích|肌への刺激が少ない。|Ít kích ứng da.|O hand excl
+かさかさ（な/する）||Khô ráp|冬は肌がかさかさになる。|Mùa đông da khô ráp.|O hand snow
+低下（する）|ていか（する）|Suy giảm|年とともに体力が低下する。|Thể lực giảm theo tuổi.|O chartdown
+くっきり（する）||Rõ nét|眉をくっきり描いた。|Tôi kẻ lông mày rõ nét.|A.happy.cheek pen mirror
+つや||Độ bóng|髪につやがある。|Tóc bóng mượt.|O sparkle brush
+脂肪|しぼう|Mỡ|おなかの脂肪を減らしたい。|Tôi muốn giảm mỡ bụng.|A.worried.hips weight
+肥満（する）|ひまん（する）|Béo phì|肥満は病気の原因になる。|Béo phì là nguyên nhân gây bệnh.|O burger weight warning
+減量（する）|げんりょう（する）|Giảm cân|三か月で五キロ減量した。|Ba tháng tôi giảm năm cân.|A.happy.up weight down
+急激な|きゅうげきな|Đột ngột|急激なダイエットは体に悪い。|Giảm cân đột ngột hại cơ thể.|O chartdown warning
+一向に（〜ない）|いっこうに（〜ない）|Hoàn toàn không|一向にやせない。|Mãi chẳng gầy đi chút nào.|A.cry.hips weight cross
+疑わしい|うたがわしい|Đáng ngờ|この商品の効果は疑わしい。|Hiệu quả của sản phẩm này đáng ngờ.|A.think.hold box q
+姿勢|しせい|Tư thế; thái độ|姿勢を正して座る。|Ngồi thẳng lưng.|A.calm.down chair check
+（医者に）かかる|（いしゃに）かかる|Đi khám (bác sĩ)|かかりつけの医者にかかった。|Tôi đi khám ở bác sĩ quen.|D.smile.worried.point.down hospital
+依存（する）|いぞん（する）|Lệ thuộc, nghiện|スマホに依存している。|Tôi nghiện điện thoại.|A.sleepy.hold phone
+映す|うつす|Soi, chiếu|鏡に顔を映した。|Tôi soi mặt vào gương.|A.happy.cheek mirror

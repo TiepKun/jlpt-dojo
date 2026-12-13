@@ -1,0 +1,20 @@
+家族|かぞく|Gia đình|家族で旅行に行った。|Cả gia đình đi du lịch.|G.happy.happy.laugh house
+迷惑な|めいわくな|Phiền phức|夜遅くの電話は迷惑だ。|Gọi điện khuya thật phiền.|A.angry.head phone moon
+育てる|そだてる|Nuôi nấng|母は一人で三人の子を育てた。|Mẹ một mình nuôi ba đứa con.|A.smile.carry baby heart
+役割|やくわり|Vai trò|一人一人に役割がある。|Mỗi người đều có vai trò.|G.smile.smile.smile jigsaw
+責任|せきにん|Trách nhiệm|失敗の責任をとる。|Chịu trách nhiệm về thất bại.|A.neutral.carry box
+任務|にんむ|Nhiệm vụ|大切な任務を任された。|Tôi được giao nhiệm vụ quan trọng.|A.angry.hips flag
+教育|きょういく|Giáo dục|子どもの教育にお金がかかる。|Giáo dục con cái tốn tiền.|A.smile.point book school
+礼儀|れいぎ|Lễ phép|礼儀正しい子だ。|Đứa trẻ lễ phép.|A.calm.down sparkle
+マナー||Cách cư xử|電車の中のマナーを守ろう。|Hãy giữ phép lịch sự trên tàu.|O train check
+一人暮らし|ひとりぐらし|Sống một mình|一人暮らしは自由だ。|Sống một mình thì tự do.|A.happy.down house key
+重んじる|おもんじる|Coi trọng|日本では礼儀を重んじる。|Ở Nhật người ta coi trọng lễ nghi.|O scale star
+軽視する|けいしする|Coi nhẹ|安全を軽視してはいけない。|Không được coi nhẹ an toàn.|O shield minus
+了解する|りょうかいする|Hiểu rõ, đã rõ|了解しました。すぐ行きます。|Đã rõ. Tôi đi ngay.|A.happy.up check
+承知する|しょうちする|Chấp thuận, biết|ご依頼の件、承知しました。|Tôi đã nắm được yêu cầu của anh.|A.calm.down check
+理解する|りかいする|Hiểu|先生の説明をよく理解した。|Tôi hiểu rõ lời giải thích của thầy.|A.happy.think bulb
+後悔する|こうかいする|Hối hận|言いすぎて後悔した。|Nói quá lời nên hối hận.|A.cry.head speech
+無視する|むしする|Phớt lờ|話しかけたのに無視された。|Tôi bắt chuyện mà bị phớt lờ.|D.worried.neutral.wave.down speech cross
+看護する|かんごする|Chăm sóc (bệnh nhân)|病院で患者を看護する。|Chăm sóc bệnh nhân ở bệnh viện.|D.smile.sleepy.give.down hospital
+受け継ぐ|うけつぐ|Kế thừa|祖父の技術を受け継いだ。|Tôi kế thừa kỹ thuật của ông.|D.smile.happy.give.hold tool
+育児|いくじ|Nuôi con|夫婦で育児をしている。|Hai vợ chồng cùng nuôi con.|D.happy.happy.carry.down baby

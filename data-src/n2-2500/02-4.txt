@@ -1,0 +1,32 @@
+購入（する）|こうにゅう（する）|Mua|ネットで新しいパソコンを購入した。|Tôi đã mua máy tính mới qua mạng.|A.happy.hold pc bill
+[お]買い得|[お]かいどく|Mua được giá hời|このセットはとてもお買い得だ。|Bộ này mua rất hời.|A.happy.point percent bag
+手頃な|てごろな|Vừa phải, phải chăng|手頃な値段のかばんを探している。|Tôi đang tìm túi giá phải chăng.|A.smile.hold bag check
+値引き（する）|ねびき（する）|Giảm giá|閉店前で弁当が値引きされていた。|Trước giờ đóng cửa cơm hộp được giảm giá.|O bowl percent down
+おまけ（する）||Khuyến mãi, tặng thêm|一つ買うと、もう一つおまけにもらえる。|Mua một cái được tặng thêm một cái.|A.happy.hold gift plus
+返品（する）|へんぴん（する）|Trả hàng|サイズが合わないので返品した。|Không vừa cỡ nên tôi trả hàng.|D.worried.smile.give.down box left
+返金（する）|へんきん（する）|Hoàn tiền|商品が届かず返金してもらった。|Hàng không đến nên tôi được hoàn tiền.|D.smile.happy.give.hold bill left
+価格|かかく|Giá cả|野菜の価格が上がっている。|Giá rau đang tăng.|O carrot up coin
+高価な|こうかな|Đắt tiền|高価な時計をプレゼントされた。|Tôi được tặng một chiếc đồng hồ đắt tiền.|A.surprised.hold clock sparkle
+金額|きんがく|Số tiền|請求書の金額を確認した。|Tôi kiểm tra số tiền trên hóa đơn.|A.think.hold doc coin
+価値|かち|Giá trị|この絵には大きな価値がある。|Bức tranh này có giá trị lớn.|O film star coin
+品質|ひんしつ|Chất lượng|値段は高いが品質がいい。|Giá cao nhưng chất lượng tốt.|O medal check
+消費税|しょうひぜい|Thuế tiêu dùng|値段には消費税が含まれている。|Giá đã gồm thuế tiêu dùng.|O bill percent
+ネットオークション||Đấu giá trên mạng|古いカメラをネットオークションで売った。|Tôi bán máy ảnh cũ qua đấu giá trên mạng.|A.happy.hold pc camera
+名物|めいぶつ|Đặc sản|この町の名物はうなぎだ。|Đặc sản của thị trấn này là lươn.|O fish star city
+取り寄せる|とりよせる|Đặt mang đến|北海道からかにを取り寄せた。|Tôi đặt cua gửi từ Hokkaido về.|O box right house
+扱う|あつかう|Bán; xử lý, đối xử|この店は輸入品を扱っている。|Cửa hàng này bán hàng nhập khẩu.|A.smile.hold box globe
+買い換（替）える|かいか（か）える|Mua đổi cái mới|古い冷蔵庫を買い換えた。|Tôi đổi tủ lạnh cũ lấy cái mới.|O box right sparkle
+売り出す|うりだす|Tung ra bán|新しいゲームが来月売り出される。|Trò chơi mới sẽ được bán ra tháng sau.|A.happy.up box star
+チラシ||Tờ rơi|スーパーのチラシで安売りを調べた。|Tôi xem tờ rơi siêu thị để tìm hàng giảm giá.|A.think.hold newspaper percent
+切り取る|きりとる|Cắt lấy|クーポンを切り取って使った。|Tôi cắt phiếu giảm giá ra để dùng.|O scissors ticket
+パック（する）||Gói, hộp; đắp mặt nạ|卵を一パック買った。|Tôi mua một hộp trứng.|O egg box
+包装（する）|ほうそう（する）|Gói, bao bì|プレゼント用に包装してもらった。|Tôi nhờ gói làm quà.|D.smile.happy.give.down gift
+試食（する）|ししょく（する）|Ăn thử|スーパーでソーセージを試食した。|Tôi ăn thử xúc xích ở siêu thị.|D.smile.happy.give.mouth bowl
+試着（する）|しちゃく（する）|Mặc thử|このシャツを試着してもいいですか。|Tôi mặc thử áo này được không?|A.happy.hold shirt mirror
+わりあい[に]||Tương đối|この店はわりあい安い。|Cửa hàng này tương đối rẻ.|A.smile.point bag coin
+ダブる||Trùng lặp|同じ本をダブって買ってしまった。|Tôi lỡ mua trùng cuốn sách.|A.surprised.head book book
+よす||Thôi, bỏ|高いから買うのはよそう。|Đắt quá nên thôi không mua.|A.neutral.hips bag cross
+わりと||Khá là|このケーキ、わりとおいしいね。|Bánh này khá ngon đấy.|A.happy.mouth cake
+実物|じつぶつ|Đồ thật|実物は写真より小さかった。|Đồ thật nhỏ hơn trong ảnh.|A.surprised.hold camera box
+粒|つぶ|Hạt, viên|この米は粒が大きい。|Gạo này hạt to.|O rice magnifier
+スペース||Khoảng trống|部屋に机を置くスペースがない。|Phòng không có chỗ đặt bàn.|O window chair q

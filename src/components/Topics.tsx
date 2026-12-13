@@ -97,7 +97,10 @@ export function TopicPage<T extends {id: string}>({
   showProgress,
   search,
   renderTopic,
+  header,
 }: {
+  /** Phần đặt trên ô tìm kiếm của trang danh sách, ví dụ nút chọn bộ từ. */
+  header?: ReactNode;
   title: string;
   lead: string;
   groups: Group<T>[];
@@ -125,6 +128,7 @@ export function TopicPage<T extends {id: string}>({
   const found = search && q.trim() ? search(q.trim().toLowerCase()) : null;
   return (
     <Page title={title} lead={lead}>
+      {header}
       {search && (
         <TextInput
           type="search"

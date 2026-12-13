@@ -1,0 +1,29 @@
+頭が痛い|あたまがいたい|Đau đầu (vì lo)|借金のことで頭が痛い。|Đau đầu vì chuyện nợ nần.|A.worried.head bill
+頭が固い|あたまがかたい|Cứng nhắc|父は頭が固くて話を聞かない。|Bố cứng nhắc, không chịu nghe.|A.angry.hips wall
+頭にくる|あたまにくる|Bực mình|彼の態度に頭にきた。|Tôi phát bực vì thái độ của anh ta.|A.angry.hips anger fire
+頭が下がる|あたまがさがる|Khâm phục|彼の努力には頭が下がる。|Tôi khâm phục nỗ lực của anh ấy.|D.calm.happy.down.hips star
+顔が広い|かおがひろい|Quen biết rộng|彼は顔が広い。|Anh ấy quen biết rộng.|G.happy.happy.happy handshake
+顔を出す|かおをだす|Có mặt, ghé qua|パーティーに少し顔を出した。|Tôi ghé qua bữa tiệc một chút.|A.happy.wave door cup
+目がない|めがない|Mê tít|私は甘い物に目がない。|Tôi mê tít đồ ngọt.|A.laugh.hold cake heart
+目が離せない|めがはなせない|Không rời mắt được|小さい子どもからは目が離せない。|Không thể rời mắt khỏi trẻ nhỏ.|A.worried.down baby eye
+目が回る|めがまわる|Bận tối mắt; chóng mặt|今日は目が回るほど忙しい。|Hôm nay bận tối mắt tối mũi.|A.worried.carry doc typhoon
+目に浮かぶ|めにうかぶ|Hiện ra trước mắt|故郷の景色が目に浮かぶ。|Cảnh quê hiện ra trước mắt.|A.calm.think thought mountain
+目にする|めにする|Bắt gặp|最近よく目にする広告だ。|Đây là quảng cáo dạo này hay bắt gặp.|A.smile.down eye tv
+目に付く|めにつく|Đập vào mắt|赤い看板が目に付いた。|Tấm biển đỏ đập vào mắt.|O flag eye
+目を疑う|めをうたがう|Không tin vào mắt|値段を見て目を疑った。|Nhìn giá mà không tin vào mắt mình.|A.surprised.cheek coin eye
+目を向ける|めをむける|Hướng mắt tới|環境問題に目を向ける。|Quan tâm đến vấn đề môi trường.|A.think.point globe eye
+目を通す|めをとおす|Xem lướt|書類に目を通した。|Tôi xem lướt hồ sơ.|A.think.hold doc eye
+耳が痛い|みみがいたい|Nghe mà chột dạ|先生の注意は耳が痛い。|Lời nhắc của thầy nghe mà chột dạ.|D.neutral.sad.point.cheek speech
+耳が遠い|みみがとおい|Lãng tai|祖父は耳が遠い。|Ông tôi bị lãng tai.|A.think.cheek speaker q
+耳にする|みみにする|Nghe thấy|変なうわさを耳にした。|Tôi nghe thấy tin đồn lạ.|A.surprised.cheek speech
+耳を傾ける|みみをかたむける|Lắng nghe|子どもの話に耳を傾ける。|Lắng nghe con nói.|D.calm.happy.cheek.mouth speech
+耳を疑う|みみをうたがう|Không tin vào tai|そのニュースに耳を疑った。|Tôi không tin vào tai mình khi nghe tin đó.|A.surprised.cheek speaker excl
+口がうまい|くちがうまい|Khéo ăn nói|彼は口がうまいから気をつけて。|Anh ta khéo miệng nên cẩn thận.|D.laugh.happy.mouth.down sparkle
+口が堅い|くちがかたい|Kín miệng|彼女は口が堅いので安心だ。|Cô ấy kín miệng nên yên tâm.|A.calm.mouth lock
+口が軽い|くちがかるい|Hở miệng|彼は口が軽いから秘密は話せない。|Anh ta hay hở miệng nên không kể bí mật được.|A.laugh.mouth speech lock
+口が重い|くちがおもい|Ít nói, ngại nói|彼は口が重い。|Anh ấy ít nói.|A.neutral.down dots
+口が滑る|くちがすべる|Lỡ miệng|つい口が滑って秘密を話した。|Lỡ miệng nói ra bí mật.|A.surprised.mouth speech excl
+口が悪い|くちがわるい|Độc miệng|彼は口が悪いが優しい。|Anh ta độc miệng nhưng tốt bụng.|A.angry.mouth speech heart
+口にする|くちにする|Ăn; nói ra|朝から何も口にしていない。|Từ sáng chưa ăn gì.|A.sad.down bowl cross
+口に合う|くちにあう|Hợp khẩu vị|お口に合うといいのですが。|Mong là hợp khẩu vị của anh.|D.smile.happy.give.mouth bowl
+口を出す|くちをだす|Xen vào|人のことに口を出さないで。|Đừng xen vào chuyện người khác.|D.angry.neutral.point.mouth speech

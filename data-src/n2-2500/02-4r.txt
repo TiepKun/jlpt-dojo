@@ -1,0 +1,21 @@
+売却|ばいきゃく|Bán đi|土地を売却した。|Tôi bán mảnh đất.|O map coin
+セール||Giảm giá|デパートでセールをしている。|Trung tâm thương mại đang giảm giá.|O bag percent
+安価な|あんかな|Rẻ|安価な材料で作った。|Làm bằng nguyên liệu rẻ.|O coin down
+サービス||Dịch vụ; miễn phí|コーヒーはサービスです。|Cà phê là miễn phí.|D.happy.happy.give.down cup
+交換|こうかん|Trao đổi, đổi|不良品を交換してもらった。|Tôi được đổi hàng lỗi.|O box left right
+値段|ねだん|Giá|値段が高すぎる。|Giá đắt quá.|O coin up
+贅沢な|ぜいたくな|Xa xỉ|たまには贅沢な食事をする。|Thỉnh thoảng ăn bữa xa xỉ.|O cake crown
+高級|こうきゅう|Cao cấp|高級なレストランに行った。|Tôi đi nhà hàng cao cấp.|O building star
+品物|しなもの|Hàng hóa|品物を棚に並べた。|Tôi xếp hàng lên kệ.|O box box
+土産|みやげ|Quà lưu niệm|旅行の土産を買った。|Tôi mua quà lưu niệm.|A.happy.hold gift suitcase
+届く|とどく|Được gửi đến|荷物が届いた。|Đồ đã được giao tới.|O box house
+取り替える|とりかえる|Đổi, thay|電池を取り替えた。|Tôi thay pin.|O battery right
+広告|こうこく|Quảng cáo|新聞に広告を出した。|Đăng quảng cáo lên báo.|O newspaper speaker
+切る|きる|Cắt|はさみで紙を切った。|Cắt giấy bằng kéo.|O scissors doc
+梱包|こんぽう|Đóng gói|商品を梱包して送った。|Đóng gói hàng rồi gửi đi.|O box mail
+味見|あじみ|Nếm thử|スープを味見した。|Tôi nếm thử súp.|A.think.mouth pot
+重複する|ちょうふくする|Trùng lặp|データが重複している。|Dữ liệu bị trùng.|O doc doc equal
+中止する|ちゅうしする|Hủy|イベントを中止した。|Đã hủy sự kiện.|O calendar cross
+始める|はじめる|Bắt đầu|新しい仕事を始めた。|Tôi bắt đầu công việc mới.|A.happy.up flag
+諦める|あきらめる|Từ bỏ|夢を諦めないで。|Đừng từ bỏ ước mơ.|A.sad.down star
+現物|げんぶつ|Hiện vật|現物を見てから買う。|Xem hàng thật rồi mới mua.|A.think.hold box eye

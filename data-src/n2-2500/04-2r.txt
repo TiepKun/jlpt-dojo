@@ -1,0 +1,8 @@
+パスポート||Hộ chiếu|パスポートを申請した。|Tôi xin cấp hộ chiếu.|O book plane
+身分証|みぶんしょう|Thẻ căn cước|身分証を見せてください。|Vui lòng cho xem thẻ căn cước.|A.smile.give ticket
+公共施設|こうきょうしせつ|Cơ sở công cộng|図書館は公共施設だ。|Thư viện là cơ sở công cộng.|O building book
+新装する|しんそうする|Trang hoàng mới|店が新装オープンした。|Cửa hàng mở cửa lại sau khi sửa mới.|O building sparkle
+近づく|ちかづく|Đến gần|試験が近づいた。|Kỳ thi đã đến gần.|O calendar doc
+集める|あつめる|Thu thập|切手を集めている。|Tôi sưu tầm tem.|O mail mail mail
+対処する|たいしょする|Xử lý, đối phó|問題にすばやく対処した。|Xử lý vấn đề nhanh chóng.|A.angry.hold tool warning
+目的|もくてき|Mục đích|旅行の目的は何ですか。|Mục đích chuyến đi là gì?|O flag q

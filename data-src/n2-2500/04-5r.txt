@@ -1,0 +1,27 @@
+消費|しょうひ|Tiêu dùng|電気の消費を減らす。|Giảm tiêu thụ điện.|O bulb down
+電力|でんりょく|Điện năng|夏は電力が足りない。|Mùa hè thiếu điện.|O bulb batterylow
+農業|のうぎょう|Nông nghiệp|この村は農業が盛んだ。|Làng này phát triển nông nghiệp.|O sprout rice
+養殖|ようしょく|Nuôi trồng (thủy sản)|海で魚を養殖する。|Nuôi cá trên biển.|O fish wave
+水産業|すいさんぎょう|Ngành thủy sản|水産業で働く人が多い。|Nhiều người làm ngành thủy sản.|O fish ship
+廃れる|すたれる|Lụi tàn|古い習慣が廃れた。|Phong tục cũ đã mai một.|O house chartdown
+流行|りゅうこう|Thịnh hành|今年流行の色は青だ。|Màu thịnh hành năm nay là xanh.|O shirt up
+増加|ぞうか|Gia tăng|人口が増加した。|Dân số tăng.|O chartup
+急減|きゅうげん|Giảm mạnh|客が急減した。|Khách giảm mạnh.|O chartdown
+雰囲気|ふんいき|Bầu không khí|この店は雰囲気がいい。|Quán này không khí dễ chịu.|O cup note
+進歩|しんぽ|Tiến bộ|科学の進歩はすごい。|Sự tiến bộ của khoa học thật đáng kinh ngạc.|O rocket up
+能力|のうりょく|Năng lực|彼は能力が高い。|Anh ấy năng lực cao.|A.happy.hips star
+企画|きかく|Kế hoạch, dự án|新しい企画を考える。|Nghĩ kế hoạch mới.|A.think.hold doc bulb
+会議|かいぎ|Cuộc họp|会議は十時からだ。|Cuộc họp bắt đầu lúc 10 giờ.|G.neutral.neutral.neutral doc
+考慮|こうりょ|Cân nhắc|天気を考慮して決める。|Cân nhắc thời tiết rồi quyết định.|A.think.think cloud scale
+不要な|ふような|Không cần thiết|不要な物を捨てる。|Vứt đồ không cần.|O box trash
+邪魔する|じゃまする|Làm phiền|勉強の邪魔をしないで。|Đừng làm phiền tôi học.|D.laugh.angry.wave.hold book
+妨害する|ぼうがいする|Cản trở|工事が交通を妨害した。|Công trình làm cản trở giao thông.|O hammer car cross
+障害|しょうがい|Chướng ngại|多くの障害を乗り越えた。|Vượt qua nhiều chướng ngại.|O wall up
+伸びる|のびる|Dài ra; tăng|背が伸びた。|Cao lên.|O ruler up
+芽生える|めばえる|Nảy mầm|春に新しい命が芽生える。|Mùa xuân sự sống mới nảy mầm.|O sprout sun
+抜ける|ぬける|Rụng; thoát|歯が抜けた。|Răng bị rụng.|O tooth down
+成長|せいちょう|Tăng trưởng, lớn lên|子どもの成長は早い。|Trẻ con lớn nhanh.|O sprout tree up
+危険|きけん|Nguy hiểm|ここで泳ぐのは危険だ。|Bơi ở đây nguy hiểm.|O wave warning
+安全|あんぜん|An toàn|安全第一で作業する。|Làm việc an toàn là trên hết.|O shield check
+現場|げんば|Hiện trường|事故の現場に行った。|Tôi đến hiện trường tai nạn.|O car police
+海外|かいがい|Nước ngoài|海外旅行に行きたい。|Tôi muốn đi du lịch nước ngoài.|O plane globe

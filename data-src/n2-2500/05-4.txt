@@ -1,0 +1,31 @@
+受講（する）|じゅこう（する）|Dự học, nghe giảng|経済学の講義を受講している。|Tôi đang theo học bài giảng kinh tế học.|A.smile.hold book school
+書き留める|かきとめる|Ghi lại|大事なことをノートに書き留めた。|Tôi ghi lại điều quan trọng vào vở.|A.think.hold book pen
+目標|もくひょう|Mục tiêu|今年の目標はN2合格だ。|Mục tiêu năm nay là đỗ N2.|A.angry.point flag star
+心構え|こころがまえ|Chuẩn bị tinh thần|社会人としての心構えを学ぶ。|Học cách chuẩn bị tinh thần làm người đi làm.|A.calm.hips heart shield
+学問|がくもん|Học vấn, học thuật|学問に年齢は関係ない。|Học vấn không phân biệt tuổi tác.|O book bulb
+分野|ぶんや|Lĩnh vực|彼は医学の分野で有名だ。|Ông ấy nổi tiếng trong lĩnh vực y học.|O hospital book
+取り組む|とりくむ|Bắt tay vào, nỗ lực|環境問題に取り組んでいる。|Tôi đang nỗ lực với vấn đề môi trường.|A.angry.hold globe sprout
+意欲|いよく|Ý muốn, động lực|学生たちは学ぶ意欲が高い。|Sinh viên có động lực học cao.|A.happy.up book fire
+思いつく|おもいつく|Nghĩ ra|いいアイデアを思いついた。|Tôi nghĩ ra ý hay.|A.surprised.up bulb
+発明（する）|はつめい（する）|Phát minh|エジソンは電球を発明した。|Edison đã phát minh ra bóng đèn.|A.happy.hold bulb gear
+分析（する）|ぶんせき（する）|Phân tích|データを分析した。|Tôi phân tích dữ liệu.|A.think.hold chartup magnifier
+継続（する）|けいぞく（する）|Duy trì|研究を継続することが大切だ。|Duy trì nghiên cứu là quan trọng.|O calendar right right
+ほんの||Chỉ một chút|ほんの気持ちですが、どうぞ。|Chỉ là chút lòng thành, xin nhận cho.|D.shy.happy.give.down gift
+受け入れる|うけいれる|Tiếp nhận|大学は留学生を受け入れている。|Trường đại học tiếp nhận du học sinh.|D.happy.smile.wave.down school plane
+キャンパス||Khuôn viên trường|大学のキャンパスは広い。|Khuôn viên đại học rất rộng.|O school tree
+休講（する）|きゅうこう（する）|Nghỉ giảng|今日の授業は休講になった。|Buổi học hôm nay được nghỉ.|O school cross
+講師|こうし|Giảng viên|有名な講師の授業を受けた。|Tôi học lớp của giảng viên nổi tiếng.|A.smile.point book microphone
+学会|がっかい|Hội nghị học thuật|学会で研究を発表した。|Tôi trình bày nghiên cứu tại hội nghị học thuật.|A.smile.point microphone chartup
+わずか[な/に]||Ít ỏi|残り時間はわずかだ。|Thời gian còn lại rất ít.|O stopwatch minus
+論理的な|ろんりてきな|Logic|彼の説明は論理的でわかりやすい。|Giải thích của anh ấy logic, dễ hiểu.|O gear check
+論じる|ろんじる|Bàn luận|教育問題について論じた。|Tôi bàn về vấn đề giáo dục.|D.think.think.mouth.mouth speech book
+引用（する）|いんよう（する）|Trích dẫn|論文に本の一部を引用した。|Tôi trích dẫn một phần sách vào luận văn.|O book right doc
+訳す|やくす|Dịch|英語の文を日本語に訳した。|Tôi dịch câu tiếng Anh sang tiếng Nhật.|O doc right speech
+編集（する）|へんしゅう（する）|Biên tập|雑誌の編集をしている。|Tôi làm biên tập tạp chí.|A.think.hold book scissors
+要旨|ようし|Bản tóm tắt|論文の要旨をまとめた。|Tôi tóm tắt nội dung luận văn.|O doc minus
+明確な|めいかくな|Rõ ràng|目的を明確にしよう。|Hãy làm rõ mục đích.|O check bulb
+挙げる|あげる|Đưa ra, nêu|例を挙げて説明した。|Tôi nêu ví dụ để giải thích.|A.smile.up num1 excl
+用いる|もちいる|Sử dụng|新しい方法を用いて実験した。|Tôi thí nghiệm bằng phương pháp mới.|A.think.hold gear tool
+手書き|てがき|Viết tay|手書きの手紙はうれしい。|Thư viết tay thật đáng quý.|A.happy.hold mail pen
+一気に|いっきに|Một mạch|レポートを一気に書き上げた。|Tôi viết bản báo cáo một mạch.|A.angry.hold doc motion
+完成（する）|かんせい（する）|Hoàn thành|卒業論文が完成した。|Luận văn tốt nghiệp đã hoàn thành.|A.happy.up doc sparkle

@@ -1,0 +1,26 @@
+挑戦（する）|ちょうせん（する）|Thử thách|N2に挑戦する。|Tôi thử sức với N2.|A.angry.up flag mountain
+範囲|はんい|Phạm vi|試験の範囲を確認した。|Tôi xem phạm vi thi.|O book circle
+パターン||Kiểu, mẫu|問題のパターンを覚えた。|Tôi nhớ các dạng bài.|O jigsaw doc
+あらゆる||Mọi, tất cả|あらゆる方法を試した。|Tôi đã thử mọi cách.|O tool gear key
+課題|かだい|Bài tập, vấn đề|夏休みの課題が終わらない。|Bài tập hè mãi không xong.|A.worried.hold doc sweat
+段落|だんらく|Đoạn văn|第二段落を読みなさい。|Hãy đọc đoạn văn thứ hai.|O doc num1
+箇所|かしょ|Chỗ, điểm|間違えた箇所を直した。|Tôi sửa chỗ bị sai.|O doc cross pen
+用紙|ようし|Tờ giấy (mẫu)|解答用紙に名前を書く。|Ghi tên vào phiếu trả lời.|O doc pen
+応用（する）|おうよう（する）|Ứng dụng|基本を応用して問題を解く。|Ứng dụng kiến thức cơ bản để giải bài.|A.think.hold bulb gear
+選択（する）|せんたく（する）|Lựa chọn|四つの中から一つを選択する。|Chọn một trong bốn.|A.think.point check q
+当てはまる|あてはまる|Phù hợp, đúng với|当てはまるものに丸をつけなさい。|Khoanh tròn vào cái phù hợp.|O jigsaw check
+述べる|のべる|Trình bày|自分の意見を述べた。|Tôi trình bày ý kiến của mình.|A.smile.mouth speech
+言い換える|いいかえる|Nói cách khác|難しい言葉を簡単に言い換えた。|Tôi diễn đạt lại từ khó cho dễ hiểu.|A.smile.mouth speech equal
+考え込む|かんがえこむ|Trầm ngâm|彼は問題を前に考え込んだ。|Anh ấy trầm ngâm trước bài toán.|A.worried.think thought dots
+限る|かぎる|Giới hạn; là nhất|参加者は学生に限る。|Người tham gia chỉ giới hạn ở sinh viên.|O doc circle
+紛らわしい|まぎらわしい|Dễ nhầm lẫn|紛らわしい選択肢が多い。|Có nhiều lựa chọn dễ nhầm.|A.worried.think q q
+さっぱり（〜ない）||Hoàn toàn không|この問題はさっぱりわからない。|Bài này tôi hoàn toàn không hiểu.|A.worried.head q
+勘|かん|Trực giác|勘で答えを選んだ。|Tôi chọn đáp án theo cảm tính.|A.think.think bulb q
+本番|ほんばん|Lúc chính thức|本番で緊張してしまった。|Đến lúc thi thật tôi hồi hộp.|A.worried.down stage sweat
+迫る|せまる|Đến gần|試験の日が迫ってきた。|Ngày thi đang đến gần.|O calendar excl
+必死な|ひっしな|Hết sức, liều mạng|試験に向けて必死に勉強した。|Tôi học hết sức cho kỳ thi.|A.angry.hold book sweat
+いっせいに||Đồng loạt|合図でいっせいに書き始めた。|Có hiệu lệnh, mọi người đồng loạt bắt đầu viết.|G.neutral.neutral.neutral pen
+終了（する）|しゅうりょう（する）|Kết thúc|試験は三時に終了した。|Kỳ thi kết thúc lúc 3 giờ.|O clock check
+回収（する）|かいしゅう（する）|Thu hồi|試験の後、答案を回収した。|Sau giờ thi bài làm được thu lại.|A.smile.hold doc doc
+採点（する）|さいてん（する）|Chấm điểm|先生がテストを採点している。|Thầy đang chấm bài kiểm tra.|A.think.hold doc check
+確実な|かくじつな|Chắc chắn|合格は確実だ。|Chắc chắn đỗ.|O check shield

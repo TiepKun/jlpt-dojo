@@ -1,0 +1,15 @@
+田舎|いなか|Nông thôn|田舎でのんびり暮らしたい。|Tôi muốn sống thong thả ở quê.|O house tree mountain
+都心|としん|Trung tâm thành phố|都心のマンションは高い。|Căn hộ ở trung tâm đắt đỏ.|O city building
+商店街|しょうてんがい|Phố mua sắm|駅前の商店街で買い物した。|Tôi mua sắm ở phố buôn bán trước ga.|O bag city
+用地|ようち|Khu đất (dự án)|学校の用地が決まった。|Đã quyết định khu đất xây trường.|O map school
+通行人|つうこうにん|Người qua đường|通行人に道を聞いた。|Tôi hỏi đường người qua đường.|D.think.smile.mouth.point map
+続く|つづく|Tiếp tục|雨が三日続いた。|Mưa kéo dài ba ngày.|O rain calendar
+住宅地|じゅうたくち|Khu dân cư|静かな住宅地に住む。|Sống ở khu dân cư yên tĩnh.|O house house tree
+地域|ちいき|Khu vực|地域の祭りに参加した。|Tôi tham gia lễ hội khu vực.|O map flag
+当選する|とうせんする|Trúng (cử, thưởng)|選挙で当選した。|Đắc cử trong cuộc bầu cử.|A.happy.up ballot
+トレーニング||Luyện tập|ジムでトレーニングする。|Tập luyện ở phòng gym.|A.angry.up dumbbell
+練習する|れんしゅうする|Luyện tập|毎日ピアノを練習する。|Mỗi ngày tôi tập piano.|A.happy.hold note
+巡回する|じゅんかいする|Tuần tra|警備員が建物を巡回する。|Bảo vệ tuần tra tòa nhà.|A.neutral.run police building
+見守る|みまもる|Trông chừng|親が子どもを見守る。|Bố mẹ trông chừng con.|D.smile.happy.down.run baby
+構築する|こうちくする|Xây dựng (hệ thống)|新しいシステムを構築した。|Xây dựng hệ thống mới.|O gear building
+推測|すいそく|Suy đoán|それは推測にすぎない。|Đó chỉ là suy đoán.|A.think.think thought q

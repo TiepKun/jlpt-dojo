@@ -1,0 +1,10 @@
+気持ちいい|きもちいい|Dễ chịu|風が気持ちいい。|Gió thật dễ chịu.|A.calm.up wind
+不快な|ふかいな|Khó chịu|不快な音。|Âm thanh khó chịu.|A.angry.head speaker
+爽やかな|さわやかな|Tươi mát|爽やかな朝だ。|Buổi sáng tươi mát.|O sun wind
+爽快な|そうかいな|Sảng khoái|山の上は爽快だ。|Trên núi thật sảng khoái.|A.happy.up mountain
+息抜き|いきぬき|Nghỉ xả hơi|散歩で息抜きをする。|Đi dạo để xả hơi.|A.calm.run tree
+安心な|あんしんな|Yên tâm|これで安心だ。|Thế là yên tâm rồi.|A.calm.down check
+幸せ|しあわせ|Hạnh phúc|今、とても幸せだ。|Bây giờ tôi rất hạnh phúc.|A.happy.up heart
+胸が躍る|むねがおどる|Lòng rộn ràng|旅行を考えると胸が躍る。|Nghĩ đến chuyến đi lòng rộn ràng.|A.laugh.up heart suitcase
+期待|きたい|Kỳ vọng|期待している。|Tôi đang kỳ vọng.|A.happy.up star
+美しい|うつくしい|Đẹp|美しい花が咲いた。|Hoa đẹp đã nở.|O flower sparkle

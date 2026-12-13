@@ -1,0 +1,19 @@
+事故|じこ|Tai nạn|交通事故に気をつけて。|Cẩn thận tai nạn giao thông.|O car warning
+連続する|れんぞくする|Liên tục|三日連続で雨だ。|Mưa ba ngày liên tục.|O rain calendar
+道路|どうろ|Đường sá|道路が混んでいる。|Đường đông.|O car car
+荒い|あらい|Dữ dội, thô|波が荒い。|Sóng dữ.|O wave wind
+促進|そくしん|Thúc đẩy|販売を促進する。|Thúc đẩy bán hàng.|O chartup right
+都合|つごう|Sự thuận tiện|都合のいい日を教えて。|Cho tôi biết ngày bạn tiện.|A.smile.hold calendar
+見かける|みかける|Bắt gặp|駅で先生を見かけた。|Tôi bắt gặp thầy ở ga.|A.surprised.point eye train
+結論|けつろん|Kết luận|会議で結論が出た。|Cuộc họp đã có kết luận.|O doc check
+見落とす|みおとす|Bỏ sót|大事な点を見落とした。|Bỏ sót điểm quan trọng.|A.surprised.head magnifier
+行方不明|ゆくえふめい|Mất tích|猫が行方不明だ。|Con mèo mất tích.|O cat q
+判明|はんめい|Sáng tỏ|原因が判明した。|Nguyên nhân đã sáng tỏ.|O magnifier check
+誤り|あやまり|Lỗi sai|誤りを直した。|Đã sửa lỗi sai.|O doc pen cross
+予想|よそう|Dự đoán|予想が当たった。|Dự đoán trúng.|O q check
+意外|いがい|Bất ngờ|意外な結果だった。|Kết quả bất ngờ.|A.surprised.cheek excl
+涙|なみだ|Nước mắt|涙が止まらない。|Nước mắt không ngừng rơi.|A.cry.down water
+爆弾|ばくだん|Bom|古い爆弾が見つかった。|Đã tìm thấy quả bom cũ.|O bomb warning
+救急車|きゅうきゅうしゃ|Xe cứu thương|救急車を呼んだ。|Tôi gọi xe cứu thương.|O ambulance phone
+消防士|しょうぼうし|Lính cứu hỏa|消防士が火を消した。|Lính cứu hỏa dập lửa.|A.angry.hold fire water
+少ない|すくない|Ít|この町は人が少ない。|Thị trấn này ít người.|O house minus

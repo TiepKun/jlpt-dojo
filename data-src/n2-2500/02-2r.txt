@@ -1,0 +1,18 @@
+支出|ししゅつ|Chi tiêu|今月は支出が多い。|Tháng này chi tiêu nhiều.|O bill down
+給料|きゅうりょう|Tiền lương|給料が上がった。|Lương đã tăng.|A.happy.hold bill up
+所得|しょとく|Thu nhập|所得に応じて税金を払う。|Nộp thuế theo thu nhập.|O bill doc
+費用|ひよう|Chi phí|旅行の費用を計算した。|Tôi tính chi phí đi du lịch.|O suitcase coin
+損失|そんしつ|Tổn thất|会社に大きな損失を与えた。|Gây tổn thất lớn cho công ty.|O chartdown coin
+支払う|しはらう|Thanh toán|カードで支払った。|Tôi trả bằng thẻ.|A.smile.give ticket
+納税|のうぜい|Nộp thuế|納税の期限が近い。|Sắp đến hạn nộp thuế.|O coin calendar
+支払い|しはらい|Sự thanh toán|支払いは月末です。|Thanh toán vào cuối tháng.|O bill calendar
+口座|こうざ|Tài khoản ngân hàng|銀行に口座を作った。|Tôi mở tài khoản ngân hàng.|O wallet building
+料金|りょうきん|Phí, tiền|電気料金が上がった。|Tiền điện tăng.|O bulb coin up
+引き出す|ひきだす|Rút (tiền)|ATMでお金を引き出した。|Tôi rút tiền ở ATM.|A.happy.hold bill
+のんびり||Thong thả|休日はのんびり過ごす。|Ngày nghỉ sống thong thả.|A.calm.down sofa sun
+詳細な|しょうさいな|Chi tiết|詳細な説明を聞いた。|Tôi nghe giải thích chi tiết.|O doc magnifier
+努力する|どりょくする|Nỗ lực|毎日努力している。|Ngày nào tôi cũng nỗ lực.|A.angry.hold book sweat
+怠る|おこたる|Lơ là|準備を怠って失敗した。|Lơ là chuẩn bị nên thất bại.|A.sleepy.down cross
+助成する|じょせいする|Trợ cấp|市が費用の一部を助成する。|Thành phố trợ cấp một phần chi phí.|O building coin
+返す|かえす|Trả lại|図書館に本を返した。|Tôi trả sách cho thư viện.|A.smile.give book
+落ち着く|おちつく|Bình tĩnh, ổn định|深呼吸して落ち着いた。|Hít thở sâu để bình tĩnh.|A.calm.down wind

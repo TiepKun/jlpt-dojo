@@ -1,0 +1,14 @@
+恋|こい|Tình yêu|初めて恋をした。|Lần đầu tôi biết yêu.|A.shy.cheek heart
+じっと||Chăm chú, yên|じっと待っていた。|Tôi đứng yên chờ.|A.neutral.down clock
+必ず|かならず|Nhất định|必ず連絡します。|Nhất định tôi sẽ liên lạc.|A.happy.hold phone check
+調べる|しらべる|Tra cứu|辞書で言葉を調べた。|Tôi tra từ trong từ điển.|A.think.hold book magnifier
+探す|さがす|Tìm kiếm|かぎを探している。|Tôi đang tìm chìa khóa.|A.worried.hold magnifier key
+表す|あらわす|Biểu hiện|気持ちを言葉で表す。|Diễn đạt cảm xúc bằng lời.|A.happy.mouth heart speech
+理由|りゆう|Lý do|遅れた理由を話した。|Tôi nói lý do đến muộn.|A.worried.mouth clock q
+叫ぶ|さけぶ|Hét lên|大声で助けを叫んだ。|Hét to kêu cứu.|A.shout.up speaker
+禁止|きんし|Cấm|ここは駐車禁止だ。|Ở đây cấm đỗ xe.|O car cross
+許可する|きょかする|Cho phép|撮影を許可した。|Đã cho phép chụp ảnh.|O camera check
+決心する|けっしんする|Quyết tâm|禁煙を決心した。|Tôi quyết tâm bỏ thuốc.|A.angry.hips fire
+迷う|まよう|Do dự; lạc|どちらにするか迷った。|Tôi phân vân chọn cái nào.|A.worried.think q q
+結婚|けっこん|Kết hôn|来月結婚する。|Tháng sau tôi kết hôn.|D.happy.happy.give.give ring heart
+約束する|やくそくする|Hứa|また会うと約束した。|Hứa sẽ gặp lại.|D.happy.happy.give.give handshake

@@ -1,0 +1,61 @@
+# chương-bài	tên chương	tên chương (JP)	tên bài	tên bài (JP)
+01-1	Quan hệ giữa người với người	人と人との関係	Gia đình	家族
+01-2	Quan hệ giữa người với người	人と人との関係	Bạn bè	友達
+01-3	Quan hệ giữa người với người	人と人との関係	Người quen, giao tiếp	知人・付き合い
+01-4	Quan hệ giữa người với người	人と人との関係	Người yêu	恋人
+01-5	Quan hệ giữa người với người	人と人との関係	Quan hệ xấu đi	関係悪化
+02-1	Đời sống	暮らし	Nơi ở	住まい
+02-2	Đời sống	暮らし	Tiền bạc	お金
+02-3	Đời sống	暮らし	Bữa ăn	食事
+02-4	Đời sống	暮らし	Mua sắm	買い物
+02-5	Đời sống	暮らし	Từ chỉ thời gian	時を表す言葉
+03-1	Ở nhà	家で	Buổi sáng	朝
+03-2	Ở nhà	家で	Việc hằng ngày	日課
+03-3	Ở nhà	家で	Nấu ăn	料理
+03-4	Ở nhà	家で	Việc nhà	家事
+03-5	Ở nhà	家で	Chuyển nhà	引っ越し
+04-1	Phố xá	町	Phố xá	町
+04-2	Phố xá	町	Cơ quan hành chính	役所
+04-3	Phố xá	町	Quê hương	ふるさと
+04-4	Phố xá	町	Giao thông	交通
+04-5	Phố xá	町	Các ngành nghề	産業
+05-1	Ở trường	学校で	Trường học	学校
+05-2	Ở trường	学校で	Học tập	勉強
+05-3	Ở trường	学校で	Thi cử	試験
+05-4	Ở trường	学校で	Đại học, cao học	大学・大学院
+05-5	Ở trường	学校で	Máy tính, điện thoại	パソコン（スマホ）
+06-1	Ở công ty	会社で	Tìm việc	就職
+06-2	Ở công ty	会社で	Công ty	会社
+06-3	Ở công ty	会社で	Công việc	仕事
+06-4	Ở công ty	会社で	Quan hệ trên dưới	上下関係
+06-5	Ở công ty	会社で	Nghỉ việc, chuyển việc	退職・転職
+07-1	Sở thích	お気に入り	Thi đấu	競技
+07-2	Sở thích	お気に入り	Thời trang	ファッション
+07-3	Sở thích	お気に入り	Giải trí	エンターテインメント
+07-4	Sở thích	お気に入り	Sách	本
+07-5	Sở thích	お気に入り	Thú vui, ý thích	趣味・好み
+08-1	Thiên nhiên, thư giãn	自然・レジャー	Khí hậu, thời tiết	気候と天気
+08-2	Thiên nhiên, thư giãn	自然・レジャー	Bão, động đất	台風・地震
+08-3	Thiên nhiên, thư giãn	自然・レジャー	Thiên nhiên	自然
+08-4	Thiên nhiên, thư giãn	自然・レジャー	Ngày nghỉ	休日
+08-5	Thiên nhiên, thư giãn	自然・レジャー	Du lịch	旅行
+09-1	Sức khỏe	健康のために	Cơ thể và sức khỏe	体と健康
+09-2	Sức khỏe	健康のために	Trước khi ốm	病気になる前に
+09-3	Sức khỏe	健康のために	Triệu chứng	症状
+09-4	Sức khỏe	健康のために	Bệnh và điều trị	病気と治療
+09-5	Sức khỏe	健康のために	Làm đẹp	美容
+10-1	Tin tức	ニュース	Rắc rối, vụ việc	トラブル・事件
+10-2	Tin tức	ニュース	Tai nạn	事故
+10-3	Tin tức	ニュース	Chính trị	政治
+10-4	Tin tức	ニュース	Xã hội	社会
+10-5	Tin tức	ニュース	Thế giới, môi trường	世界・環境
+11-1	Tính cách, hình ảnh	様子・イメージ	Tính cách	性格
+11-2	Tính cách, hình ảnh	様子・イメージ	Tâm trạng vui	いい気分
+11-3	Tính cách, hình ảnh	様子・イメージ	Tâm trạng buồn	ブルーな気分
+11-4	Tính cách, hình ảnh	様子・イメージ	Ấn tượng tốt	プラスのイメージ
+11-5	Tính cách, hình ảnh	様子・イメージ	Ấn tượng xấu	マイナスのイメージ
+12-1	Cách nói dễ nhầm	間違えやすい表現	Thành ngữ: khí, tâm, ngực	慣用句①気・心・胸
+12-2	Cách nói dễ nhầm	間違えやすい表現	Thành ngữ: đầu, mặt	慣用句②頭・顔
+12-3	Cách nói dễ nhầm	間違えやすい表現	Thành ngữ: cơ thể	慣用句③体
+12-4	Cách nói dễ nhầm	間違えやすい表現	Phó từ	副詞
+12-5	Cách nói dễ nhầm	間違えやすい表現	Từ nối	接続の言葉

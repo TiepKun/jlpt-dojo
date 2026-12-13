@@ -1,0 +1,24 @@
+事業|じぎょう|Sự nghiệp kinh doanh|新しい事業を始めた。|Bắt đầu mảng kinh doanh mới.|A.happy.up building rocket
+商取引|しょうとりひき|Giao dịch thương mại|ネットでの商取引が増えた。|Giao dịch thương mại trên mạng tăng.|O pc handshake
+辞める|やめる|Nghỉ (việc)|アルバイトを辞めた。|Tôi nghỉ làm thêm.|A.neutral.wave building
+仕事|しごと|Công việc|仕事が忙しい。|Công việc bận rộn.|A.worried.hold pc doc
+不安|ふあん|Lo âu|将来が不安だ。|Lo lắng về tương lai.|A.worried.think q
+取引先|とりひきさき|Đối tác|取引先を訪ねた。|Tôi đến thăm đối tác.|D.smile.smile.give.give handshake
+予約|よやく|Đặt trước|レストランを予約した。|Tôi đặt bàn nhà hàng.|A.smile.hold phone calendar
+訪問|ほうもん|Thăm|お客様の家を訪問した。|Tôi đến thăm nhà khách hàng.|A.smile.wave house
+電話|でんわ|Điện thoại|母に電話した。|Tôi gọi cho mẹ.|A.happy.hold phone
+伝える|つたえる|Truyền đạt|気持ちを伝える。|Truyền đạt cảm xúc.|D.smile.happy.mouth.down heart
+チーム||Đội|チームで働く。|Làm việc theo nhóm.|G.happy.happy.happy flag
+発見|はっけん|Phát hiện|新しい星を発見した。|Phát hiện ngôi sao mới.|A.surprised.point star magnifier
+頼む|たのむ|Nhờ|友達に手伝いを頼んだ。|Tôi nhờ bạn giúp.|D.worried.smile.give.down hand
+器用|きよう|Khéo tay|彼は手先が器用だ。|Anh ấy khéo tay.|A.happy.hold scissors star
+失敗|しっぱい|Thất bại|失敗から学ぶ。|Học từ thất bại.|A.sad.head cross
+労働|ろうどう|Lao động|長時間労働が問題だ。|Lao động quá giờ là vấn đề.|A.sleepy.carry box clock
+作業員|さぎょういん|Công nhân|作業員が道路を直している。|Công nhân đang sửa đường.|A.neutral.hold tool
+決定|けってい|Quyết định|会議で決定した。|Đã quyết định trong cuộc họp.|O doc check
+事柄|ことがら|Sự việc|大切な事柄をメモする。|Ghi lại việc quan trọng.|O doc star
+すぐに||Ngay lập tức|すぐに返事をする。|Trả lời ngay.|A.happy.run mail
+大至急|だいしきゅう|Cực gấp|大至急来てください。|Hãy đến cực gấp.|O excl clock
+手続き|てつづき|Thủ tục|入学の手続きをした。|Tôi làm thủ tục nhập học.|O doc school
+職人|しょくにん|Thợ thủ công|職人が家具を作る。|Thợ thủ công làm đồ gỗ.|A.happy.hold hammer chair
+警察|けいさつ|Cảnh sát|警察に届けた。|Tôi báo cảnh sát.|O police building

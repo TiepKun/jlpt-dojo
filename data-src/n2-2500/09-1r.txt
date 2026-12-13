@@ -1,0 +1,8 @@
+持久力|じきゅうりょく|Sức bền|マラソンで持久力をつける。|Rèn sức bền bằng chạy marathon.|A.angry.run stopwatch
+健康な|けんこうな|Khỏe mạnh|健康な体を保つ。|Giữ cơ thể khỏe mạnh.|A.happy.up heart
+元気な|げんきな|Khỏe khoắn|元気な子どもたち。|Những đứa trẻ khỏe khoắn.|A.laugh.run sun
+足指|あしゆび|Ngón chân|足指を動かす。|Cử động ngón chân.|O shoe hand
+滑らかな|なめらかな|Mịn màng|滑らかな肌。|Làn da mịn màng.|O sparkle hand
+ざらざら||Thô ráp|壁がざらざらしている。|Bức tường thô ráp.|O wall hand
+打ち勝つ|うちかつ|Chiến thắng|病気に打ち勝った。|Đã chiến thắng bệnh tật.|A.happy.up medal
+傷|きず|Vết thương|手に傷がある。|Tay có vết thương.|O hand bandage

@@ -1,0 +1,28 @@
+競技（する）|きょうぎ（する）|Môn thi đấu|陸上競技の大会に出た。|Tôi tham gia giải điền kinh.|A.happy.run medal
+競う|きそう|Cạnh tranh, đua|二人はいつも成績を競っている。|Hai người luôn đua nhau về thành tích.|D.angry.angry.run.run trophy
+戦う|たたかう|Chiến đấu|最後まであきらめずに戦った。|Chúng tôi chiến đấu đến cùng không bỏ cuộc.|D.angry.angry.point.point excl
+勝負（する）|しょうぶ（する）|Thắng thua, đấu|正々堂々と勝負しよう。|Hãy đấu một cách đường đường chính chính.|D.angry.angry.hips.hips trophy
+勝敗|しょうはい|Thắng bại|勝敗は最後まで分からなかった。|Thắng bại không rõ cho tới phút cuối.|O trophy q
+勝利（する）|しょうり（する）|Chiến thắng|チームは三対一で勝利した。|Đội thắng 3–1.|G.happy.laugh.happy trophy
+破る|やぶる|Đánh bại; xé|強豪チームを破った。|Chúng tôi đánh bại đội mạnh.|A.happy.up trophy star
+やっつける||Hạ gục|ライバルをやっつけた。|Tôi đã hạ gục đối thủ.|D.laugh.cry.up.down star
+敗れる|やぶれる|Thua|決勝で敗れてしまった。|Chúng tôi thua ở trận chung kết.|A.cry.head soccer
+攻める|せめる|Tấn công|後半は積極的に攻めた。|Hiệp hai chúng tôi tấn công tích cực.|A.angry.run soccer right
+逆転（する）|ぎゃくてん（する）|Lội ngược dòng|最後の一分で逆転した。|Lội ngược dòng ở phút cuối.|O chartdown chartup
+開会（する）|かいかい（する）|Khai mạc|開会式が始まった。|Lễ khai mạc đã bắt đầu.|O flag sparkle
+中断（する）|ちゅうだん（する）|Gián đoạn|雨で試合が中断した。|Trận đấu bị gián đoạn vì mưa.|O soccer rain
+延長（する）|えんちょう（する）|Kéo dài, hiệp phụ|試合は延長戦になった。|Trận đấu bước vào hiệp phụ.|O stopwatch plus
+勇ましい|いさましい|Dũng mãnh|選手たちが勇ましく入場した。|Các tuyển thủ hùng dũng tiến vào sân.|A.angry.up flag
+勢い|いきおい|Khí thế, đà|チームは勢いに乗っている。|Đội đang có đà tốt.|A.angry.run fire motion
+さすが[に]||Quả là|さすがプロは上手だ。|Quả là dân chuyên nghiệp có khác.|A.happy.hips star
+観客|かんきゃく|Khán giả|観客が大声で応援した。|Khán giả cổ vũ rất to.|G.laugh.happy.laugh flag
+敵|てき|Đối thủ, kẻ thù|今日の敵は強い。|Đối thủ hôm nay mạnh.|D.angry.angry.point.hips anger
+グラウンド||Sân vận động|放課後、グラウンドで練習する。|Sau giờ học, tập ở sân.|O soccer flag
+順位|じゅんい|Thứ hạng|チームの順位が上がった。|Thứ hạng của đội tăng.|O stairs num1
+トレーナー||Huấn luyện viên; áo nỉ|トレーナーと一緒に筋トレをした。|Tôi tập cơ với huấn luyện viên.|D.happy.angry.point.up dumbbell
+指導（する）|しどう（する）|Chỉ đạo, hướng dẫn|コーチの指導を受けた。|Tôi được huấn luyện viên chỉ dạy.|D.smile.happy.point.down soccer
+取り入れる|とりいれる|Áp dụng, tiếp thu|新しい練習方法を取り入れた。|Áp dụng phương pháp tập mới.|A.happy.hold doc check
+ハードな||Vất vả, khắc nghiệt|毎日ハードな練習をしている。|Ngày nào cũng tập nặng.|A.angry.up dumbbell sweat
+通用（する）|つうよう（する）|Có tác dụng, dùng được|彼の技は世界でも通用する。|Kỹ thuật của anh ấy dùng được cả ở tầm thế giới.|O globe check
+技|わざ|Kỹ thuật, đòn|柔道の技を覚えた。|Tôi học đòn judo.|A.angry.up star
+今に|いまに|Rồi sẽ|今に見ていろ。|Rồi sẽ biết tay.|A.angry.point clock

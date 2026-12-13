@@ -1,0 +1,12 @@
+図鑑|ずかん|Sách tranh bách khoa|魚の図鑑を見る。|Xem sách tranh về cá.|O book fish
+筆者|ひっしゃ|Người viết|筆者の意見を読み取る。|Đọc hiểu ý kiến người viết.|A.think.hold pen doc
+作家|さっか|Nhà văn|有名な作家の本。|Sách của nhà văn nổi tiếng.|A.calm.hold pen book
+近代|きんだい|Thời cận đại|近代の歴史を学ぶ。|Học lịch sử cận đại.|O book train
+不思議な|ふしぎな|Kỳ lạ|不思議な話を聞いた。|Tôi nghe chuyện kỳ lạ.|A.surprised.think q sparkle
+変な|へんな|Lạ|変な音がする。|Có tiếng động lạ.|A.surprised.cheek q
+普通の|ふつうの|Bình thường|普通の会社員だ。|Là nhân viên công ty bình thường.|A.smile.down tie
+現実|げんじつ|Hiện thực|夢と現実は違う。|Mơ và thực khác nhau.|O thought neq house
+案の定|あんのじょう|Quả đúng như dự đoán|案の定、雨が降った。|Quả đúng như dự đoán, trời mưa.|A.neutral.down rain check
+着想|ちゃくそう|Ý tưởng|面白い着想だ。|Ý tưởng thú vị.|O bulb sparkle
+想像する|そうぞうする|Tưởng tượng|未来を想像する。|Tưởng tượng về tương lai.|A.happy.think thought rocket
+発行部数|はっこうぶすう|Số lượng phát hành|雑誌の発行部数が減った。|Số lượng phát hành tạp chí giảm.|O book chartdown

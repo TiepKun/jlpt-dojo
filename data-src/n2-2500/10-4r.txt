@@ -1,0 +1,13 @@
+募金|ぼきん|Quyên góp|駅前で募金をした。|Tôi quyên góp trước ga.|A.smile.hold box coin
+人権|じんけん|Nhân quyền|人権を守る。|Bảo vệ nhân quyền.|O scale heart
+不平等|ふびょうどう|Bất bình đẳng|不平等をなくす。|Xóa bỏ bất bình đẳng.|O scale neq
+被災地|ひさいち|Vùng thiên tai|被災地にボランティアに行った。|Tôi đi tình nguyện ở vùng thiên tai.|O house quake heart
+仕組み|しくみ|Cơ chế|機械の仕組みを調べる。|Tìm hiểu cơ chế máy.|O gear magnifier
+商況|しょうきょう|Tình hình kinh doanh|年末の商況は好調だ。|Tình hình kinh doanh cuối năm tốt.|O chartup coin
+平均|へいきん|Trung bình|テストの平均点は七十点だ。|Điểm trung bình bài thi là 70.|O doc equal
+公式|こうしき|Chính thức|公式に発表された。|Đã được công bố chính thức.|O doc speaker
+驚く|おどろく|Ngạc nhiên|ニュースに驚いた。|Tôi ngạc nhiên vì tin tức.|A.surprised.cheek tv
+保護|ほご|Bảo vệ|動物を保護する。|Bảo vệ động vật.|O dog shield
+漏洩|ろうえい|Rò rỉ|情報が漏洩した。|Thông tin bị rò rỉ.|O doc lock warning
+煙霧|えんむ|Khói mù|町が煙霧に覆われた。|Thị trấn bị khói mù bao phủ.|O city cloud
+生放送|なまほうそう|Phát trực tiếp|生放送の番組に出た。|Tôi xuất hiện trong chương trình trực tiếp.|O tv microphone

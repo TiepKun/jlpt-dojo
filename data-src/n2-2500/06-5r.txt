@@ -1,0 +1,17 @@
+失業|しつぎょう|Thất nghiệp|会社が倒産して失業した。|Công ty phá sản nên tôi thất nghiệp.|A.sad.down building cross
+不景気|ふけいき|Kinh tế suy thoái|不景気で物が売れない。|Kinh tế suy thoái nên hàng không bán được.|O chartdown coin
+解雇|かいこ|Sa thải|多くの社員が解雇された。|Nhiều nhân viên bị sa thải.|G.cry.sad.cry building
+起業|きぎょう|Khởi nghiệp|大学生で起業した。|Tôi khởi nghiệp từ khi là sinh viên.|A.happy.up rocket
+どんどん||Ào ào, nhanh chóng|仕事がどんどん増える。|Công việc tăng ào ào.|O doc up
+こらえる||Kìm nén|涙をこらえた。|Tôi kìm nước mắt.|A.sad.hips sweat
+怪我|けが|Vết thương|転んで怪我をした。|Ngã nên bị thương.|O bandage
+同化する|どうかする|Đồng hóa|新しい環境に同化する。|Hòa nhập vào môi trường mới.|G.smile.smile.smile equal
+進んで|すすんで|Tự nguyện|進んで手伝った。|Tôi tự nguyện giúp.|A.happy.up hand
+没頭|ぼっとう|Say mê, chìm đắm|研究に没頭する。|Chìm đắm vào nghiên cứu.|A.angry.hold magnifier book
+送り出す|おくりだす|Tiễn đi|子どもを学校へ送り出す。|Tiễn con đi học.|D.smile.happy.wave.run school
+偶然|ぐうぜん|Tình cờ|偶然、駅で友達に会った。|Tình cờ gặp bạn ở ga.|D.surprised.happy.up.up train
+止める|とめる|Dừng; ngăn|車を止めた。|Tôi dừng xe.|O car cross
+特別な|とくべつな|Đặc biệt|今日は特別な日だ。|Hôm nay là ngày đặc biệt.|O calendar star
+独特な|どくとくな|Độc đáo|独特な味がする。|Có vị độc đáo.|O bowl star
+一般的な|いっぱんてきな|Thông thường|一般的な方法を使う。|Dùng cách thông thường.|O check doc
+状態|じょうたい|Trạng thái|車の状態がいい。|Xe đang trong tình trạng tốt.|O car check
